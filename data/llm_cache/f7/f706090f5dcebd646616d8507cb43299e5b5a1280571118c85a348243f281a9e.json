@@ -1,0 +1,17 @@
+{
+ "key": "f706090f5dcebd646616d8507cb43299e5b5a1280571118c85a348243f281a9e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:29+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3952,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Of the 83 evaluable patients with BCG-unresponsive CIS treated with INLEXZO in Cohort 2 of SunRISe-1, seven patients (8%) progressed to muscle invasive (T2 or greater) bladder cancer.\"}, {\"passage\": \"P1\", \"quote\": \"Delaying cystectomy in patients with BCG-unresponsive CIS could lead to development of muscle invasive or metastatic bladder cancer, which can be lethal.\"}], \"message\": \"The 8% figure matches P2 (7 of 83 evaluable Cohort 2 patients progressed to T2 or greater), and the delay-risk sentence matches P1. The claim's 83 denominator is Cohort 2 only, so the claim is supported as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5051,
+  "output_tokens": 1721,
+  "cost_usd": 0.0018172100000000003,
+  "duration_ms": 14257
+ }
+}

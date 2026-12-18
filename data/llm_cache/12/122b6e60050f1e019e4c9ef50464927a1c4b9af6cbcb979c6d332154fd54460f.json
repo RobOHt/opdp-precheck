@@ -1,0 +1,17 @@
+{
+ "key": "122b6e60050f1e019e4c9ef50464927a1c4b9af6cbcb979c6d332154fd54460f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:43+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4478,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the MG-ADL total score change from baseline [-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)].\"}, {\"passage\": \"P1\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the QMG total score change from baseline [-5.4 points and -6.7 points in RYSTIGGO-treated group at ≈7 mg/kg and ≈10 mg/kg dose level, respectively, vs -1.9 points in the placebo-treated group (p<0.001)].\"}], \"message\": \"The claim matches the PI: Study 1 was placebo-controlled, and at Day 43 MG-ADL changed by -3.4 vs -0.8 points and QMG by -5.4 and -6.7 vs -1.9 points (p<0.001). The population, endpoints, time point, doses and comparator all agree with the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5581,
+  "output_tokens": 408,
+  "cost_usd": 0.0173128,
+  "duration_ms": 3952
+ }
+}

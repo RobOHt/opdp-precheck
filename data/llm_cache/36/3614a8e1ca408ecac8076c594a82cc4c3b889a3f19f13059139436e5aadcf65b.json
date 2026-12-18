@@ -1,0 +1,17 @@
+{
+ "key": "3614a8e1ca408ecac8076c594a82cc4c3b889a3f19f13059139436e5aadcf65b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:16+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 18526,
+ "text": "{\"claims\": [{\"text\": \"PACE 5-year data in CML: ICLUSIS (ponatinia) delilvered deep and durable efficacy\\\"\", \"kind\": \"efficacy\"}, {\"text\": \"CF-CML patients in the PACE trial had highly-reoistamt diowe-80% of patients wene nesistant to prior TKI therapy and 24% had at least one BCl:-ABL1 mutation=\", \"kind\": \"other\"}, {\"text\": \"AT ENROLLMENT, FEW STUDY PATIENTS HAD PREVIOUSLY RESPONDED TO A PRIOR TKP3\", \"kind\": \"other\"}, {\"text\": \"IN PACE, TKI-RESISTANT PATIENTS ACHIEVED DEEP, CLINICALLY SIGNIFICANT RESPONSES AND HIGH RATES OF MMR1\", \"kind\": \"efficacy\"}, {\"text\": \"Proven long-term benefit in patients with TKI-resistant CP-CML (n=267)1\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG ACHIEVED A DEEP AND DURABLE RESPONSE OVER 5 YEARS IN CP-CML, TKI-RESISTANT, AND T315I PATIENTS1\", \"kind\": \"efficacy\"}, {\"text\": \"CONSISTENT ESTIMATED OS/PFS THROUGH YEAR 5, EVEN IN PATIENTS WITH A T315I MUTATION2\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG demonstrated long-term efficacy in the PACE trial\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG DEMONSTRATED EFFICACY IN AP- AND BP-CML PATIENTS WITH RESISTANT OR INTOLERANT ADVANCED DISEASE\", \"kind\": \"efficacy\"}, {\"text\": \"PATIENTS IN PACE ACHIEVED AND SUSTAINED RESPONSES1\", \"kind\": \"efficacy\"}, {\"text\": \"An established safety profile CP-CML\", \"kind\": \"safety\"}, {\"text\": \"ICLUSIG (ponatinib) has a distinct inhibitory mechanism in CP-CML\", \"kind\": \"mechanism\"}, {\"text\": \"In PACE, patients received a starting dose of ICLUSIG 45 mg arlyonce daly\", \"kind\": \"dosing\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 10990,
+  "output_tokens": 837,
+  "cost_usd": 0.0495708,
+  "duration_ms": 7406
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "83a592a0d6017965ea07e518b28c0c31193c0fc297ee45bac4c87f8fd4c3bf3a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:45:28+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4163,
+ "text": "{\"claims\": [{\"text\": \"Don’t fear the fungus\", \"kind\": \"quality_of_life\"}, {\"text\": \"I had it too. My doctor prescribed a topical treatment. Don’t fear the fungus.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Apply to afected toenails for 48 weeks.\", \"kind\": \"dosing\"}, {\"text\": \"JUBLIA is the #1 prescribed topical brand used to treat toenail fungal infections, also known as onychomycosis.\", \"kind\": \"comparative\"}, {\"text\": \"JUBLIA is a prescription medicine used to treat fungal infections on toenails in patients 6 years & older.\", \"kind\": \"indication\"}, {\"text\": \"Apply JUBLIA to clean, dry afected toenails and surrounding skin only.\", \"kind\": \"administration\"}, {\"text\": \"Don’t use in your mouth, eyes, or vagina.\", \"kind\": \"administration\"}, {\"text\": \"JUBLIA may cause irritation.\", \"kind\": \"safety\"}, {\"text\": \"May pay as little as $0 co-pay\", \"kind\": \"other\"}, {\"text\": \"Don’t fear the fungus, with JUBLIA.\", \"kind\": \"quality_of_life\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3745,
+  "output_tokens": 3963,
+  "cost_usd": 0.0029965800000000004,
+  "duration_ms": 19716
+ }
+}

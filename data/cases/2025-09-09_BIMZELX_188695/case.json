@@ -1,0 +1,269 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_BIMZELX_188695",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "UCB, Inc.",
+  "brand": "BIMZELX",
+  "generic": "bimekizumab-bkzx",
+  "letter_url": "https://www.fda.gov/media/188695/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement “Can't Wait To Say ‘I'm Back’ 60” (US-BK-2400890) (TV ad), psoriatic arthritis",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188696/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_BIMZELX_188695/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "26b88358-871f-4c80-9d80-b2fb16477f81",
+   "version": 14,
+   "published_date": "2025-06-18",
+   "effective_date": "20250616",
+   "path": "data/raw/labels/26b88358-871f-4c80-9d80-b2fb16477f81/v14.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard (eight pages, no text layer). Page 2 of the letter PDF has no text layer and is missing from the shared txt; it was read with the Read tool and OCR'd into data/cases/2025-09-09_BIMZELX_188695/letter_text.txt, and quotes from it are verified against that file. A (b)(4) redaction on page 2 hides part of FDA's PRO reasoning. The magnitude objection rests on the PI's ACR50 results and the HRQoL objection on the PI's HAQ-DI and FACIT-Fatigue data. Several VO quotes join lines from different frames, pages or speakers and the on-screen quote carries FDA's “(logo)” note, so those claims stay below the OCR threshold although each part is visible on the storyboard.",
+  "categories": [
+   "EFF",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r1",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "I’ve always known how to fix things. … But with psoriatic arthritis, … My body felt broken. … Mornings were a nightmare. … But it’s not going to control me anymore.",
+   "location": "VO, frames 1-5",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "First, the magnitude of change suggested by these claims implies a greater improvement than was demonstrated in the clinical trials for Bimzelx.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r2",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "With BIMZELX… I can’t wait to say, … I’m Back.",
+   "location": "VO, frames 6-8",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "First, the magnitude of change suggested by these claims implies a greater improvement than was demonstrated in the clinical trials for Bimzelx.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r3",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "BIMZELX can deliver transformative relief of joint pain, and stiffness.",
+   "location": "VO, frame 13",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "Therefore, the TV ad is misleading because it suggests that Bimzelx has been shown to demonstrate “transformative” improvements in a patient's emotional and social functioning to a greater extent than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r4",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "Bimzelx (logo) CAN DELIVER TRANSFORMATIVE RELIEF",
+   "location": "on-screen text, frame 13",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "Therefore, the TV ad is misleading because it suggests that Bimzelx has been shown to demonstrate “transformative” improvements in a patient's emotional and social functioning to a greater extent than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r5",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "I’m back to what moves me. … I’m back to reaching for new heights.",
+   "location": "VO, frames 15-16",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "First, the magnitude of change suggested by these claims implies a greater improvement than was demonstrated in the clinical trials for Bimzelx.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r6",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "I’m back to what inspires me.",
+   "location": "VO, frame 20",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "Therefore, the TV ad is misleading because it suggests that Bimzelx has been shown to demonstrate “transformative” improvements in a patient's emotional and social functioning to a greater extent than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r7",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "Give yourself a chance to say, ‘I’m Back.’",
+   "location": "VO, frame 28",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "First, the magnitude of change suggested by these claims implies a greater improvement than was demonstrated in the clinical trials for Bimzelx.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188695#r8",
+   "letter_id": "2025-09-09_BIMZELX_188695",
+   "record_kind": "claim",
+   "claim_text": "I’m Back",
+   "location": "on-screen text, frames 8, 9, 11, and 28",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "The before-and-after claims (body felt broken, mornings a nightmare, then back to reaching for new heights) imply a greater improvement than the trials showed: in the PI's Clinical Studies about 44% of Bimzelx patients reached ACR50 at week 16 versus 7% to 10% on placebo. They also suggest a transformative effect on emotional and social functioning that the HAQ-DI and FACIT-Fatigue data do not support, a concern heightened by the suicidal ideation and behavior warning.",
+   "fda_quote": "First, the magnitude of change suggested by these claims implies a greater improvement than was demonstrated in the clinical trials for Bimzelx.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S14.2",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/26b88358-871f-4c80-9d80-b2fb16477f81/v14.xml"
+}

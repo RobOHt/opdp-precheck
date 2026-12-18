@@ -1,0 +1,17 @@
+{
+ "key": "bbaad64518c32363fba26b21620e02f9010c0bfd6dc840c5ca962a08a300abfa",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:26+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5329,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\", \"QNT\", \"IND\", \"QOL\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Study 1 UBRELVY 50 mg: 38.6 | Study 1 UBRELVY 100 mg: 37.7 | Study 1 Placebo: 27.8 | Study 2 UBRELVY 50 mg: 38.9 | Study 2 Placebo: 27.4\"}, {\"passage\": \"P1\", \"quote\": \"The efficacy of UBRELVY was established by an effect on pain freedom at 2 hours post-dose and most bothersome symptom (MBS) freedom at 2 hours post-dose, compared to placebo, for Studies 1 and 2.\"}], \"message\": \"The percentages match the PI's most bothersome symptom freedom responder rates at 2 hours, but the claim presents this secondary endpoint as if it were a main result, and it omits that the PI establishes efficacy on pain freedom and MBS freedom together. The claim also uses 'moderate to severe pain' and 'free of' language, while the PI reports MBS freedom only among patients who selected an MBS, with photophobia, phonophobia and nausea as the commonly selected symptoms, and does not report a patient-reported quality of life outcome.\", \"suggestion\": \"In two placebo-controlled studies of adults treated for migraine with or without aura, 38.6% and 38.9% of patients who took Ubrelvy 50 mg were free of their most bothersome symptom (photophobia, phonophobia or nausea) 2 hours after their dose, compared with 27.8% and 27.4% of patients who took placebo. Ubrelvy is indicated for the acute treatment of migraine, not for prevention.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5642,
+  "output_tokens": 614,
+  "cost_usd": 0.0015942200000000001,
+  "duration_ms": 3905
+ }
+}

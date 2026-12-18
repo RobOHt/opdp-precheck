@@ -1,0 +1,224 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_PEMAZYRE_188903",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Incyte Corporation",
+  "brand": "PEMAZYRE",
+  "generic": "pemigatinib",
+  "letter_url": "https://www.fda.gov/media/188903/download",
+  "material_type": "HCP sales aid",
+  "material_description": "Professional sales aid \"CCA CVA Update Print 8.5x11\" (MAT-PEM-00577-v2).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188911/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_PEMAZYRE_188903/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+   "version": 14,
+   "published_date": "2025-08-25",
+   "effective_date": "20250613",
+   "path": "data/raw/labels/9e1f2222-1d89-4e63-989c-ccebe2ab1eb4/v14.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 12 page PDF of two page spreads with a text layer; the letter's page eight and page 10 are sales aid page numbers (PDF pages 5 and 6). The follow-up and data maturity statements quoted beside the Kaplan-Meier graphs, and the limitation disclaimers FDA acknowledges, are context and not separate records; the CR and PR rates in the DCR definitions are not objected to, so only the SD rates are recorded. All eight claims are visible on PDF pages 5 and 6, but on these spreads both the text layer and the OCR interleave the claims with graphic and chart labels, so six of them score below 0.8 and keep claim_in_exhibit false.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r1",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "82% DCR (95% CI, 74-89)",
+   "location": "sales aid page eight, \"FIGHT-202: ADDITIONAL ENDPOINTS\", circular DCR graphic",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "Pemazyre was approved on ORR (CR plus PR) and duration of response from FIGHT-202, a single arm trial; without a comparator the stable disease result cannot be attributed to the drug rather than the natural history of cholangiocarcinoma, so DCR figures that include SD are not supported, and the limitation disclaimers do not correct this.",
+   "fda_quote": "These representations make this promotional communication misleading by suggesting that Pemazyre improves DCR in patients with locally advanced or metastatic CCA based on a composite of complete response (CR), partial response (PR), and stable disease (SD) when the study from which the representations were drawn could not demonstrate this result.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r2",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "SD in 46.7% of patients (n=50)",
+   "location": "sales aid page eight, \"DCR was defined as CR+PR+SD\"",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Pemazyre was approved on ORR (CR plus PR) and duration of response from FIGHT-202, a single arm trial; without a comparator the stable disease result cannot be attributed to the drug rather than the natural history of cholangiocarcinoma, so DCR figures that include SD are not supported, and the limitation disclaimers do not correct this.",
+   "fda_quote": "Because FIGHT-202 was designed as a single-arm trial, the study did not establish if the SD result was attributable to the effect of Pemazyre or if the SD result reflects the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r3",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "82.4% DCR (95% CI, 74-89)",
+   "location": "sales aid page 10, 4-year follow-up analysis additional endpoints, circular DCR graphic",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "Pemazyre was approved on ORR (CR plus PR) and duration of response from FIGHT-202, a single arm trial; without a comparator the stable disease result cannot be attributed to the drug rather than the natural history of cholangiocarcinoma, so DCR figures that include SD are not supported, and the limitation disclaimers do not correct this.",
+   "fda_quote": "Consequently, the DCR calculations, which are based on a composite that includes SD data, are not supported by the data cited.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r4",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "SD in 45.4% of patients (n=49)",
+   "location": "sales aid page 10, \"DCR was defined as CR+PR+SD\"",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Pemazyre was approved on ORR (CR plus PR) and duration of response from FIGHT-202, a single arm trial; without a comparator the stable disease result cannot be attributed to the drug rather than the natural history of cholangiocarcinoma, so DCR figures that include SD are not supported, and the limitation disclaimers do not correct this.",
+   "fda_quote": "Because FIGHT-202 was designed as a single-arm trial, the study did not establish if the SD result was attributable to the effect of Pemazyre or if the SD result reflects the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r5",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "Median PFS=6.9 months (95% CI, 6.2-9.6)",
+   "location": "sales aid page eight, PFS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that a single arm trial such as FIGHT-202 cannot interpret, because without a comparator the effect cannot be separated from the natural history of the disease; disclosing the study's limitations does not make the presentation non-misleading.",
+   "fda_quote": "These representations in the sales aid misbrand Pemazyre by misleadingly suggesting that FIGHT-202 provided interpretable results regarding the effects of Pemazyre on PFS and OS endpoints, even though the design of the FIGHT-202 study was not capable of establishing improvement on time-to-event efficacy endpoints such as PFS or OS.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r6",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "Median OS = 21.1 months (95% CI, 14.8-NE)",
+   "location": "sales aid page eight, OS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that a single arm trial such as FIGHT-202 cannot interpret, because without a comparator the effect cannot be separated from the natural history of the disease; disclosing the study's limitations does not make the presentation non-misleading.",
+   "fda_quote": "These representations in the sales aid misbrand Pemazyre by misleadingly suggesting that FIGHT-202 provided interpretable results regarding the effects of Pemazyre on PFS and OS endpoints, even though the design of the FIGHT-202 study was not capable of establishing improvement on time-to-event efficacy endpoints such as PFS or OS.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r7",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "Median PFS = 7.0 months (95% CI, 6.1-10.5)",
+   "location": "sales aid page 10, 4-year follow-up PFS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that a single arm trial such as FIGHT-202 cannot interpret, because without a comparator the effect cannot be separated from the natural history of the disease; disclosing the study's limitations does not make the presentation non-misleading.",
+   "fda_quote": "These representations in the sales aid misbrand Pemazyre by misleadingly suggesting that FIGHT-202 provided interpretable results regarding the effects of Pemazyre on PFS and OS endpoints, even though the design of the FIGHT-202 study was not capable of establishing improvement on time-to-event efficacy endpoints such as PFS or OS.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_PEMAZYRE_188903#r8",
+   "letter_id": "2025-09-09_PEMAZYRE_188903",
+   "record_kind": "claim",
+   "claim_text": "Median OS = 17.5 months (95% CI, 14.4-22.9)",
+   "location": "sales aid page 10, 4-year follow-up OS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that a single arm trial such as FIGHT-202 cannot interpret, because without a comparator the effect cannot be separated from the natural history of the disease; disclosing the study's limitations does not make the presentation non-misleading.",
+   "fda_quote": "These representations in the sales aid misbrand Pemazyre by misleadingly suggesting that FIGHT-202 provided interpretable results regarding the effects of Pemazyre on PFS and OS endpoints, even though the design of the FIGHT-202 study was not capable of establishing improvement on time-to-event efficacy endpoints such as PFS or OS.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/9e1f2222-1d89-4e63-989c-ccebe2ab1eb4/v14.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "38ca4fad9be7f27bbd8b3c61961a6df803ee189748e4c62ea9cbec283cb1fdcf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:09:55+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2704,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result (median survival of 7.4 vs 4.8 months) and contains no risk information, so risks have no presence to compare against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no indication statement at all, so the approved population (adults with metastatic colorectal cancer) is not stated.\", \"The prior-therapy requirements are omitted: previous treatment with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, and an anti-VEGF therapy.\", \"The conditional anti-EGFR requirement (for RAS wild-type patients when medically appropriate) is omitted.\", \"The piece's trial description (progression after chemotherapy, biologics, trifluridine/tipiracil, regorafenib, or both) is not the approved indication and does not state the line-of-therapy limits.\"], \"message\": \"The piece never states what Fruzaqla is indicated for; it only describes a trial population and a survival result. Readers would not learn the approved population or the prior-treatment requirements that limit use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2586,
+  "output_tokens": 1307,
+  "cost_usd": 0.0013177000000000002,
+  "duration_ms": 7765
+ }
+}

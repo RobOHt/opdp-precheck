@@ -1,0 +1,17 @@
+{
+ "key": "7994a76b965f46376219dbbdb2d7ea713d74768dc2040f0c2ae179facffb45b4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:55+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4765,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R18\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the risks are not presented with any prominence relative to the drug's benefits.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Ph+ ALL indication (newly diagnosed in combination with chemotherapy, and monotherapy for patients with T315I-positive Ph+ ALL or for whom no other kinase inhibitors are indicated)\", \"Accelerated approval status of the newly diagnosed Ph+ ALL indication and the contingency on confirmatory trial verification\", \"CP-CML requirement of resistance or intolerance to at least two prior kinase inhibitors\", \"AP-CML and BP-CML indication limited to patients for whom no other kinase inhibitors are indicated\", \"T315I-positive CML indication\", \"Limitation that ICLUSIG is not indicated and not recommended for newly diagnosed CP-CML\"], \"message\": \"The piece gives only CP-CML dosing and states no indication, so it does not identify the disease or patient population. It omits the Ph+ ALL indication and the prior-kinase-inhibitor requirement for CP-CML, and it does not state that ICLUSIG is not recommended for newly diagnosed CP-CML.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3457,
+  "output_tokens": 1851,
+  "cost_usd": 0.0018499,
+  "duration_ms": 9004
+ }
+}

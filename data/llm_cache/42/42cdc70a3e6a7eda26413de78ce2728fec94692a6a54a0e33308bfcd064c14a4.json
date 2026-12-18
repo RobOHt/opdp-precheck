@@ -1,0 +1,17 @@
+{
+ "key": "42cdc70a3e6a7eda26413de78ce2728fec94692a6a54a0e33308bfcd064c14a4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:14+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4093,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Adverse reactions to epinephrine include anxiety, apprehensiveness, restlessness, tremor, weakness, dizziness, sweating, palpitations, pallor, nausea and vomiting, headache, and/or respiratory difficulties.\"}, {\"passage\": \"P6\", \"quote\": \"AUVI-Q may cause serious side effects.\"}], \"message\": \"The instructions on thigh injection, prohibited sites, ER follow-up, injection-site infections and the statement that side effects may be serious match P1, P2, P4, P6, P9 and P10. The passages list these adverse reactions without frequency, so the word \\\"common\\\" cannot be checked here and would need the full PI adverse reactions section (section 6) to confirm it. The fast-onset flag does not apply: \\\"right away\\\" refers to seeking emergency care, not to drug onset.\", \"suggestion\": \"Auvi-Q may cause serious side effects. Side effects reported with epinephrine include a fast, irregular, or pounding heartbeat, sweating, shakiness, headache, paleness, anxiety, weakness, dizziness, nausea and vomiting, and breathing problems. Remove \\\"common\\\" unless the full PI frequency data support it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4889,
+  "output_tokens": 2340,
+  "cost_usd": 0.00208296,
+  "duration_ms": 12776
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "54ce4b2b19ee2d8a5276dbb7f7d53c6ae7a4c421e79fb74e559ccb581f462f89",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:38+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3366,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common adverse reactions (≥30%) were stomatitis in 27 (79%) patients, fatigue and rash in 23 (68%) patients each, infection in 20 (59%) patients\"}, {\"passage\": \"P6\", \"quote\": \"The safety of FYARRO was assessed in a single-arm study (AMPECT). Thirty-four patients received FYARRO\"}], \"message\": \"The PI lists the same 13 adverse reactions at ≥30% (P2), so the list matches. The rates come from a single-arm study of 34 patients (P6), which the claim does not mention but does not change its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4787,
+  "output_tokens": 956,
+  "cost_usd": 0.00134716,
+  "duration_ms": 5862
+ }
+}

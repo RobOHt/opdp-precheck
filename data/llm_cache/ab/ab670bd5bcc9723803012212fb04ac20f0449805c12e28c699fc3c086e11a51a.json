@@ -1,0 +1,17 @@
+{
+ "key": "ab670bd5bcc9723803012212fb04ac20f0449805c12e28c699fc3c086e11a51a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:01+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6185,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with and without cardiovascular risk factors, including patients age 50 years or younger, experienced these events.\"}], \"message\": \"The claim accurately summarizes the Boxed Warning, which lists AOEs (including fatalities), VTEs, heart failure (including fatalities), and hepatotoxicity (including liver failure and death), and the required monitoring and interruption or discontinuation. The age 50 reference appears in the Boxed Warning's safety language, not in the indication, so it is not an indication claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5370,
+  "output_tokens": 900,
+  "cost_usd": 0.00162152,
+  "duration_ms": 5262
+ }
+}

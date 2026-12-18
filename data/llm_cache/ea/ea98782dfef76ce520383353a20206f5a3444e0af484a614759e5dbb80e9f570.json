@@ -1,0 +1,17 @@
+{
+ "key": "ea98782dfef76ce520383353a20206f5a3444e0af484a614759e5dbb80e9f570",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:47:21+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 8848,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI says nothing about price, copay programs or out-of-pocket cost, so \\\"as little as $0\\\" cannot be checked against it. Verifying it requires the terms and eligibility rules of the copay program, and the eligibility and \\\"limitations apply\\\" qualifiers are also outside the PI.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"INDICATIONS AND USAGE\", \"quote\": \"KESIMPTA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.\"}], \"message\": \"The claim presents KESIMPTA as approved for RMS without the population limit, but the Indications and Usage section limits use to adults and to active secondary progressive disease within the relapsing forms. Omitting \\\"adults\\\" and \\\"active\\\" makes the approved population look broader than the PI states.\", \"suggestion\": \"Ask your doctor about KESIMPTA for adults with relapsing forms of multiple sclerosis, including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6330,
+  "output_tokens": 2671,
+  "cost_usd": 0.0027845200000000004,
+  "duration_ms": 15675
+ }
+}

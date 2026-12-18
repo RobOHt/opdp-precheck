@@ -1,0 +1,17 @@
+{
+ "key": "b2f327c31bc679e5d60ad5ee595e2a5b3051dcfd793c6bcfaee5db2058d6036b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"is administered as a single intramuscular (IM) injection.\"}, {\"passage\": \"P9\", \"quote\": \"Less than 5 kg | Recommended Dosage: 50 mg by IM injection\"}, {\"passage\": \"P1\", \"quote\": \"Up to 24 months of age | Recommended Dosage: 200 mg administered as two IM injections of (2 × 100 mg)\"}, {\"passage\": \"P3\", \"quote\": \"For children up to 24 months of age, regardless of body weight, who remain at increased risk for severe RSV disease in their second RSV season, refer to Table 2 below for recommended dosage.\"}], \"message\": \"The PI supports the dosing as stated: a single IM injection for the first season, 50 mg below 5 kg and 100 mg at 5 kg or more (Table 1), and 200 mg as two 100 mg IM injections regardless of body weight for children up to 24 months at increased risk in their second season (Table 2). The flagged 'up to 24 months' is an age limit, not a speed or durability claim, and '5 kg' is a dosing weight, not a population term outside the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6127,
+  "output_tokens": 1438,
+  "cost_usd": 0.00201941,
+  "duration_ms": 10806
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "bde3a977b5f12f1f7c22d96c28cb26c86c3503684dc94dd790a17169160e5b86",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:26:17+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2228,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows only an efficacy result and no risk information, so risks have no presence to compare with the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what TAZVERIK is indicated for is present\", \"Epithelioid sarcoma indication (metastatic or locally advanced, not eligible for complete resection, age 16 and older) is omitted\", \"Follicular lymphoma indication (relapsed or refractory) is omitted\", \"EZH2 mutation requirement, confirmed by an FDA-approved test, is omitted\", \"At-least-2-prior-systemic-therapies requirement is omitted\", \"No-satisfactory-alternative-treatment indication is omitted\", \"Accelerated approval status and the contingency on confirmatory trials are omitted\", \"The cited cohort is EZH2 wild-type patients, which falls outside the EZH2-mutation-restricted indication and is not stated as a limitation\"], \"message\": \"The piece makes no indication statement and shows only efficacy data from an EZH2 wild-type cohort. Readers would not learn the approved populations, the EZH2 mutation requirement, or the accelerated approval status.\"}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2184,
+  "output_tokens": 1198,
+  "cost_usd": 0.001275,
+  "duration_ms": 8447
+ }
+}

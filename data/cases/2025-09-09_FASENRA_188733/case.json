@@ -1,0 +1,231 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_FASENRA_188733",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "AstraZeneca Pharmaceuticals LP",
+  "brand": "FASENRA",
+  "generic": "benralizumab",
+  "letter_url": "https://www.fda.gov/media/188733/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television advertisement (TV ad) titled “FASENRA Rachel's Story - End card update” (US-102362)",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "da6aca1a-19ed-44a4-abb7-696c7d58b784",
+   "version": 26,
+   "published_date": "2024-10-18",
+   "effective_date": "20240917",
+   "path": "data/raw/labels/da6aca1a-19ed-44a4-abb7-696c7d58b784/v26.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached; out of scope. “[My doctor] ran some tests and recommended adding Fasenra.” is quoted only as narration and is not recorded. The asthma control claims are checkable against the PI's Clinical Studies; the social and emotional claims rest on the AQLQ(S)+12 design, which is not in the PI. The “before-and-after” quote is verified against data/cases/2025-09-09_FASENRA_188733/letter_text.txt (letter PDF re-extracted with real line-break hyphens kept) because the shared txt prints “before-andafter”.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "QNT",
+   "MS",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r1",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "Asthma was making me miss out on things I love, like spending time with my kids. My treatment plan was not doing enough for me. I was concerned about future attacks. So, I asked my doctor if we could do more.",
+   "location": "Rachel, opening, to camera",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Rachel's before-and-after story implies a greater and longer-term improvement in asthma control than shown, plus better social and emotional functioning. The PI's Clinical Studies show SIROCCO and CALIMA patients did not achieve complete prevention of exacerbations and that the trials lasted 48 and 56 weeks, while the trials were not designed to measure the social or emotional items of the AQLQ(S)+12.",
+   "fda_quote": "Specifically, the compelling before-and-after presentations imply a greater and longer-term improvement in asthma control than has been demonstrated in clinical studies, as well as an improvement in social and emotional functioning.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r2",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "Now I’m breathing better. I haven’t had an asthma attack in a year and I’m back to the things I’ve missed.",
+   "location": "Rachel, at the outdoor celebration",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Rachel's before-and-after story implies a greater and longer-term improvement in asthma control than shown, plus better social and emotional functioning. The PI's Clinical Studies show SIROCCO and CALIMA patients did not achieve complete prevention of exacerbations and that the trials lasted 48 and 56 weeks, while the trials were not designed to measure the social or emotional items of the AQLQ(S)+12.",
+   "fda_quote": "According to the CLINICAL STUDIES section of the Prescribing Information for Fasenra, patients who received Fasenra in the SIROCCO and CALIMA clinical trials did not achieve complete prevention of exacerbations.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "ID_96fea628-a435-49b2-8dee-acfd071be3bc"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r3",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "Like cheering for my boys.",
+   "location": "Rachel, at a soccer game",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Rachel's before-and-after story implies a greater and longer-term improvement in asthma control than shown, plus better social and emotional functioning. The PI's Clinical Studies show SIROCCO and CALIMA patients did not achieve complete prevention of exacerbations and that the trials lasted 48 and 56 weeks, while the trials were not designed to measure the social or emotional items of the AQLQ(S)+12.",
+   "fda_quote": "Therefore, an improvement in the total AQLQ(S)+12 score does not necessarily correlate with a positive effect on individual components of the score.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r4",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "Running my shop, and spending time with friends.",
+   "location": "Rachel, working in a store",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Rachel's before-and-after story implies a greater and longer-term improvement in asthma control than shown, plus better social and emotional functioning. The PI's Clinical Studies show SIROCCO and CALIMA patients did not achieve complete prevention of exacerbations and that the trials lasted 48 and 56 weeks, while the trials were not designed to measure the social or emotional items of the AQLQ(S)+12.",
+   "fda_quote": "Therefore, an improvement in the total AQLQ(S)+12 score does not necessarily correlate with a positive effect on individual components of the score.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r5",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "Haven’t you missed enough?",
+   "location": "Rachel, at the soccer game",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Rachel's before-and-after story implies a greater and longer-term improvement in asthma control than shown, plus better social and emotional functioning. The PI's Clinical Studies show SIROCCO and CALIMA patients did not achieve complete prevention of exacerbations and that the trials lasted 48 and 56 weeks, while the trials were not designed to measure the social or emotional items of the AQLQ(S)+12.",
+   "fda_quote": "The totality of these claims and presentations misleadingly suggests that Fasenra provides greater benefits to patients ages 6 years and older with severe asthma, and with an eosinophilic phenotype than has been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r6",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "claim",
+   "claim_text": "In two studies, 65% and 60% did not have an asthma attack",
+   "location": "SUPER, concurrent with Rachel's claims",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Shown with “I haven't had an asthma attack in a year”, the SUPER adds to the impression of lasting, complete control by leaving out the study durations; the PI's Clinical Studies give SIROCCO and CALIMA as 48 and 56 week trials in which patients did not achieve complete prevention of exacerbations.",
+   "fda_quote": "In fact, the SUPER, “In two studies, 65% and 60% did not have an asthma attack,” that is presented concurrently with these claims, further contributes to the misleading impression by omitting the study durations.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "ID_96fea628-a435-49b2-8dee-acfd071be3bc"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r7",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement (audio)",
+   "categories": [
+    "RISK",
+    "MS"
+   ],
+   "fda_reasoning": "Hypersensitivity information appears only in the SUPERs; the audio does not tell patients to tell their healthcare provider or get emergency help right away for symptoms of an allergic reaction, as the Patient Package Insert does.",
+   "fda_quote": "The TV ad fails to communicate in the audio that patients should tell their healthcare provider or get emergency help right away if they have symptoms of an allergic reaction, as conveyed in the Patient Package Insert for Fasenra.",
+   "label_sections_cited": [
+    "Patient Package Insert"
+   ],
+   "label_section_ids": [
+    "ID_d2aaba75-0364-4796-a4d1-a715b63861fa"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FASENRA_188733#r8",
+   "letter_id": "2025-09-09_FASENRA_188733",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Parts of the major statement lack the verbatim transcript or key terms on screen, and some SUPER text does not come from the audio, so the major statement is not presented in both audio and text (dual modality).",
+   "fda_quote": "Therefore, the TV ad is misleading because it fails to present the major statement concurrently using both audio and text (dual modality).",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/da6aca1a-19ed-44a4-abb7-696c7d58b784/v26.xml"
+}

@@ -1,0 +1,221 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_SKYRIZI_188908",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "AbbVie, Inc.",
+  "brand": "SKYRIZI",
+  "generic": "risankizumab-rzaa",
+  "letter_url": "https://www.fda.gov/media/188908/download",
+  "material_type": "HCP webpage",
+  "material_description": "\"SKYRIZI VS STELARA (ustekinumab)\" webpage of the healthcare provider branded website (US-SKZG-241257).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188897/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_SKYRIZI_188908/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "7148c8eb-b39e-e20a-6494-a6df82392858",
+   "version": 166,
+   "published_date": "2025-09-01",
+   "effective_date": "20250514",
+   "path": "data/raw/labels/7148c8eb-b39e-e20a-6494-a6df82392858/v166.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Every claim rests on the open label SEQUENCE study, which the Skyrizi PI does not contain, so no record is checkable from the label. Exhibit is a 10 page image PDF (OCR only). Converted from the hand checked sample (3 records) and re-verified; where FDA joins a headline and a chart title or logo line with \"[;]\" only the claim is kept, and the endoscopic remission claim quoted twice is one record. Three callout claims (r4, r6, r7) are on the exhibit, but the OCR interleaves them with chart labels (match ratios 0.72 to 0.79), so they keep claim_in_exhibit false.",
+  "categories": [
+   "SEC",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r1",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "SKYRIZI ACHIEVED SUPERIORITY ACROSS SEVERAL RANKED ENDPOINTS IN A HEAD-TO-HEAD STUDY",
+   "location": "top of webpage, headline under \"SKYRIZI vs STELARA® (ustekinumab)\"",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "For these reasons, SEQUENCE was inadequately designed to support conclusory representations that Skyrizi is superior to Stelara.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r2",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "FIRST APPROVED CROHN’S DISEASE THERAPY THAT MET ENDOSCOPIC SUPERIORITY ENDPOINTS IN A HEAD-TO-HEAD TRIAL",
+   "location": "webpage, below the headline",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "These claims misleadingly represent that Skyrizi has been shown to be superior to Stelara in the treatment of patients with moderately to severely active Crohn’s disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r3",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "Superiority Endpoint: ENDOSCOPIC REMISSION (SES-CD ≤4) AT WEEK 48, Endpoint Met",
+   "location": "webpage, \"PRIMARY ENDPOINTS EVALUATED\" list",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "The open-label nature of the SEQUENCE study introduces bias and reduces the internal validity of the study results.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r4",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "~2X MORE PATIENTS ON SKYRIZI DEMONSTRATED ENDOSCOPIC REMISSION VS STELARA AT WEEK 48",
+   "location": "webpage, primary endpoints section and \"ENDOSCOPIC REMISSION\" subsection (quoted twice)",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "The open-label nature of the SEQUENCE study introduces bias and reduces the internal validity of the study results.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r5",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "SUPERIORITY MET ACROSS ENDOSCOPIC OUTCOMES",
+   "location": "\"ENDOSCOPIC DATA\" section, \"ENDOSCOPIC RESPONSE\", \"ENDOSCOPIC REMISSION\" and \"STEROID-FREE ENDOSCOPIC REMISSION\" subsections",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "Specifically, they represent that Skyrizi is superior to Stelara with respect to endoscopic remission at Week 48, endoscopic response at Weeks 24 and 48, steroid-free endoscopic remission at Week 48, and clinical remission at Week 48.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r6",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "MORE PATIENTS ON SKYRIZI EXPERIENCED ENDOSCOPIC RESPONSE VS STELARA AT WEEKS 24 AND 48",
+   "location": "\"ENDOSCOPIC RESPONSE\" subsection",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "Specifically, they represent that Skyrizi is superior to Stelara with respect to endoscopic remission at Week 48, endoscopic response at Weeks 24 and 48, steroid-free endoscopic remission at Week 48, and clinical remission at Week 48.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r7",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "~2X MORE PATIENTS ON SKYRIZI WERE IN ENDOSCOPIC REMISSION WITHOUT STEROIDS (STEROID-FREE ENDOSCOPIC REMISSION) VS STELARA AT WEEK 48",
+   "location": "\"STEROID-FREE ENDOSCOPIC REMISSION\" subsection",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "The open-label nature of the SEQUENCE study introduces bias and reduces the internal validity of the study results.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_SKYRIZI_188908#r8",
+   "letter_id": "2025-09-09_SKYRIZI_188908",
+   "record_kind": "claim",
+   "claim_text": "MET SUPERIORITY",
+   "location": "badges with the data under the endoscopic subsections and the \"PRIMARY ENDPOINTS\" and \"CLINICAL REMISSION DATA\" sections",
+   "categories": [
+    "SUP",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims present Skyrizi as superior to Stelara in moderately to severely active Crohn's disease based on SEQUENCE, an open label Phase 3b study whose design cannot support superiority conclusions (patients knew their treatment, 90.2% versus 72.8% completed, 16% versus 34% were missing the Week 48 endoscopy, and endoscopists were not blinded); the 'DATA LIMITATION' statement does not cure this. SEQUENCE is not in the Skyrizi PI.",
+   "fda_quote": "Specifically, they represent that Skyrizi is superior to Stelara with respect to endoscopic remission at Week 48, endoscopic response at Weeks 24 and 48, steroid-free endoscopic remission at Week 48, and clinical remission at Week 48.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/7148c8eb-b39e-e20a-6494-a6df82392858/v166.xml"
+}

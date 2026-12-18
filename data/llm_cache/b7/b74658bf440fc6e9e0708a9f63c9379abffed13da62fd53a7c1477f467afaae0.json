@@ -1,0 +1,17 @@
+{
+ "key": "b74658bf440fc6e9e0708a9f63c9379abffed13da62fd53a7c1477f467afaae0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:31:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4405,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Study 5 enrolled 234 adult patients with moderate to severe OSA and obesity who were unable or unwilling to use Positive Airway Pressure (PAP) therapy.\"}, {\"passage\": \"P5\", \"quote\": \"Table 9: Changes in Apnea-Hypopnea Index (AHI), Hypoxic Burden, and Body Weight at Week 52 in Study 5 and Study 6 | AHI (events/hr) | Change from baseline | -5.3 | -25.3 | -5.5 | -29.3\"}], \"message\": \"The population and the Week 52 AHI changes (-25.3 from a baseline of 52.9, and -5.3 from 50.1) match the PI's Table 9 for Study 5. The provided passages do not label the table columns or name placebo as the comparator, so the placebo comparison and the claim that all participants received diet and activity instruction cannot be confirmed from the PI text provided.\", \"suggestion\": \"In adults with moderate to severe OSA and obesity who were unable or unwilling to use PAP therapy, Zepbound reduced the apnea-hypopnea index by 25.3 events/hr from a baseline of 52.9 at Week 52 (Study 5), compared with a change of -5.3 events/hr from a baseline of 50.1 in the comparator arm as labeled in Table 9 of the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4694,
+  "output_tokens": 2184,
+  "cost_usd": 0.00206332,
+  "duration_ms": 10706
+ }
+}

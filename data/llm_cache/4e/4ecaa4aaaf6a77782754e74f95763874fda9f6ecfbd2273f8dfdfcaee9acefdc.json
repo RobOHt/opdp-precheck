@@ -1,0 +1,17 @@
+{
+ "key": "4ecaa4aaaf6a77782754e74f95763874fda9f6ecfbd2273f8dfdfcaee9acefdc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:17+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4558,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The PI reports a median duration of response of 8.5 months (95% CI 6.2, 13.8) for the 112 KRYSTAL-1 NSCLC patients, and duration of response is measured among responders, so the responder population and the CI match. The result comes from a single-arm trial supporting accelerated approval, which the claim does not mention.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4807,
+  "output_tokens": 1849,
+  "cost_usd": 0.0019303200000000001,
+  "duration_ms": 9485
+ }
+}

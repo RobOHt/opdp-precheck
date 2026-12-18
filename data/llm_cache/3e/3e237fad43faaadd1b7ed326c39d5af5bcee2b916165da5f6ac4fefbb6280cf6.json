@@ -1,0 +1,17 @@
+{
+ "key": "3e237fad43faaadd1b7ed326c39d5af5bcee2b916165da5f6ac4fefbb6280cf6",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:07+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8548,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In clinical studies, elevations in aminotransferases (ALT or AST) of at least 3-times the Upper Limit of Normal (ULN) have been observed in up to 3.5% of FILSPARI-treated patients, including cases confirmed with rechallenge.\"}, {\"passage\": \"P3\", \"quote\": \"•Measure liver aminotransferases and total bilirubin prior to initiation of treatment and ALT and AST every 3 months during treatment (2.2, 2.6, 5.1).\"}], \"message\": \"The claim matches the boxed warning: aminotransferase elevations of at least 3-times ULN in up to 3.5% of treated patients, including cases confirmed with rechallenge, and measurement before treatment and every 3 months. This is risk information and it is presented accurately.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6696,
+  "output_tokens": 332,
+  "cost_usd": 0.021102,
+  "duration_ms": 3848
+ }
+}

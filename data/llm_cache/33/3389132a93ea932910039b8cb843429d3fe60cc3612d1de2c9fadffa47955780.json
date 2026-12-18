@@ -1,0 +1,17 @@
+{
+ "key": "3389132a93ea932910039b8cb843429d3fe60cc3612d1de2c9fadffa47955780",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:49+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4373,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Immune-mediated adverse reactions, which may be severe or fatal, can occur in any organ system or tissue.\"}, {\"passage\": \"P2\", \"quote\": \"Immune-mediated adverse reactions can occur at any time after starting treatment with a PD-1/PD-L1 blocking antibody.\"}, {\"passage\": \"P2\", \"quote\": \"immune-mediated adverse reactions can also manifest after discontinuation of PD-1/PD-L1 blocking antibodies.\"}, {\"passage\": \"P1\", \"quote\": \"Evaluate liver enzymes, creatinine, and thyroid function at baseline and periodically during treatment.\"}, {\"passage\": \"P3\", \"quote\": \"Withhold or permanently discontinue TEVIMBRA depending on severity\"}], \"message\": \"Each element of the safety statement matches the PI: adverse reactions may be severe or fatal, can occur in any organ system and at any time, and can manifest after discontinuation (P2); baseline and periodic liver, renal and thyroid monitoring (P1); and withhold or permanently discontinue depending on severity (P3). The 'severe' flag is a false positive, because it is a safety term from the PI's own warning rather than an indication or population term.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5017,
+  "output_tokens": 1347,
+  "cost_usd": 0.0016303600000000002,
+  "duration_ms": 7113
+ }
+}

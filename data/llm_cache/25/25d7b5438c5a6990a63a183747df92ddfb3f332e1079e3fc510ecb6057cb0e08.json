@@ -1,0 +1,17 @@
+{
+ "key": "25d7b5438c5a6990a63a183747df92ddfb3f332e1079e3fc510ecb6057cb0e08",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:02:27+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6244,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"given 1 month apart for 2 consecutive months\"}, {\"passage\": \"P1\", \"quote\": \"is a single 600-mg (3-mL) intramuscular injection of APRETUDE every 2 months\"}, {\"passage\": \"P3\", \"quote\": \"You must get tested to make sure that you do not already have HIV-1 infection.\"}], \"message\": \"The dosing matches the PI: 600 mg gluteal intramuscular initiation injections given 1 month apart for 2 consecutive months, then one injection every 2 months (P1, P2). Testing before starting is supported by P3, and the boxed warning, which was not among the passages provided, states testing before each injection.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5355,
+  "output_tokens": 2246,
+  "cost_usd": 0.00228132,
+  "duration_ms": 11580
+ }
+}

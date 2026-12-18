@@ -1,0 +1,17 @@
+{
+ "key": "60fe7cde64b05e3df3bd86d5a956e0e50845894a12351d9e1e5575a21736714a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:44+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4555,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents benefit headlines (\\\"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT\\\") and treatment imagery but contains no risk information at all, only a referral to the full Prescribing Information at www.photofrin.com.\"}, \"indication\": {\"statement\": \"Esophogeai Cancer. Palliation of petients witht completely abstructing asophagea cancer, or of patients with partially obstructing esophageai cancer who; int the apinion of their physician; cannot be satisfoetarlly treoted with Nd YAG laser herapy\", \"missing\": [\"Microinvasive endobronchial non-small-cell lung cancer (NSCLC) indication in patients for whom surgery and radiotherapy are not indicated\", \"Reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC\", \"Ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy\", \"Headline 'ATTACK CANCER MARGINS' and 'Adenocarcinoma' labeling broaden the palliative esophageal indication by implying a curative/margin-targeting effect on esophageal adenocarcinoma, which is not what the PI states\"], \"message\": \"The piece states only the esophageal cancer palliation indication (accurately reflecting the completely/partially obstructing and Nd:YAG limitation) and omits the endobronchial NSCLC and Barrett's esophagus HGD indications; the 'attack cancer margins' headline implies a broader, tumor-eradicating benefit than palliation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3370,
+  "output_tokens": 854,
+  "cost_usd": 0.0204499,
+  "duration_ms": 6957
+ }
+}

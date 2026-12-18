@@ -1,0 +1,17 @@
+{
+ "key": "274d0638d33182c5dce46cb6bca78fea081e2ced5ef11a01213241901fd67741",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:24:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1380,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and includes no risk information, so none of the PI risks receive prominence comparable to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of the indication is present: the piece does not say RYSTIGGO is for generalized myasthenia gravis (gMG)\", \"Adult population restriction is absent\", \"Requirement that patients be anti-acetylcholine receptor (AChR) or anti-muscle-specific tyrosine kinase (MuSK) antibody positive is absent\"], \"message\": \"The piece gives no indication statement, so readers cannot tell what the drug is for or who it is for. The efficacy data it reports should be paired with the full indication, including the adult and antibody-positive limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2008,
+  "output_tokens": 735,
+  "cost_usd": 0.0010338,
+  "duration_ms": 5273
+ }
+}

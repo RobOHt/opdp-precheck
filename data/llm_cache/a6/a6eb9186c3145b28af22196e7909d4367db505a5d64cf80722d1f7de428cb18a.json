@@ -1,0 +1,17 @@
+{
+ "key": "a6eb9186c3145b28af22196e7909d4367db505a5d64cf80722d1f7de428cb18a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:42:19+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2490,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Myelosuppression: Perform complete blood counts.\"}, {\"passage\": \"P2\", \"quote\": \"PLUVICTO may cause temporary or permanent infertility.\"}], \"message\": \"The PI supports the low blood cell count and infertility parts of this safety statement, but none of the passages provided address kidney problems. Check the kidney claim against the full PI's warnings section on renal toxicity before submission.\", \"suggestion\": \"PLUVICTO can cause low blood cell counts (myelosuppression) and may cause temporary or permanent infertility in males.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4409,
+  "output_tokens": 2031,
+  "cost_usd": 0.00180456,
+  "duration_ms": 17246
+ }
+}

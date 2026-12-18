@@ -1,0 +1,17 @@
+{
+ "key": "852fef43611a985046d3ed5fcf2551743f321205b866d6d9818d02a266bc104f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:45+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9403,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with and without cardiovascular risk factors, including patients age 50 years or younger, experienced these events.\"}, {\"passage\": \"P4\", \"quote\": \"Heart failure, including fatalities, occurred in ICLUSIG-treated patients.\"}], \"message\": \"The boxed warning lists AOEs, VTEs, heart failure and hepatotoxicity with fatalities, and P1 states that patients with and without risk factors, including those aged 50 years or younger, experienced AOEs. The age reference describes who had these events, not a broader treatment population, so the claim is supported.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7224,
+  "output_tokens": 750,
+  "cost_usd": 0.0019761600000000002,
+  "duration_ms": 5773
+ }
+}

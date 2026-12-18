@@ -1,0 +1,17 @@
+{
+ "key": "700b20968055a90a450058edca8dcfe8f004cf17d258f468d128840ec9150a37",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:19+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8221,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PDT with PHOTOFRIN was utilized in a multicenter, single-arm study in 17 patients with completely obstructing esophageal carcinoma.\"}, {\"passage\": \"P2\", \"quote\": \"OBJECTIVE TUMOR RESPONSE(% of patients) | Month 1 | 35%\"}], \"message\": \"The 94% response rate is accurate but is the 'any assessment' figure; the PI reports only 82% at Week 1 and 35% at Month 1, and the claim's 'at Week 1 or Month 1' wording does not disclose that the 94% combines both time points, which the PI describes as a single-arm study. The 76% dysphagia figure is likewise an 'any assessment' value, and the PI reports only 71% at Week 1 and 47% at Month 1.\", \"suggestion\": \"In a single-arm study of 17 patients with completely obstructing esophageal cancer, a single course of Photofrin PDT produced an objective tumor response at any assessment in 94% of patients (82% at Week 1; 35% at Month 1) and improvement in dysphagia at any assessment in 76% of patients (71% at Week 1; 47% at Month 1).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6778,
+  "output_tokens": 473,
+  "cost_usd": 0.0017031099999999999,
+  "duration_ms": 3626
+ }
+}

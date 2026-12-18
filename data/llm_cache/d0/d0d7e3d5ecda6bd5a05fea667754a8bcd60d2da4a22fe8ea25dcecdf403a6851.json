@@ -1,0 +1,17 @@
+{
+ "key": "d0d7e3d5ecda6bd5a05fea667754a8bcd60d2da4a22fe8ea25dcecdf403a6851",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:05+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5314,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Similar responses were seen in Trial PsA-2 up to Week 16.\"}, {\"passage\": \"P1\", \"quote\": \"Responses in Trial PsA-2 (anti-TNF experienced) were similar to Trial PsA-1.\"}], \"message\": \"The figures 43.4% and 6.8% do not appear in the listed passages, so the numbers match flagged by the measurement is not confirmed. The PI describes ACR50 responses in PsA-2 only as 'similar' to PsA-1 and refers to Table 4 and Figure 3, which were not provided, so the figures must be checked against those tables before submission.\", \"suggestion\": \"In a placebo-controlled study of adults with active psoriatic arthritis who had an inadequate response to or intolerance of a TNF blocker, treatment with BIMZELX resulted in significant improvement in ACR response compared with placebo at Week 16.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5518,
+  "output_tokens": 2272,
+  "cost_usd": 0.00225986,
+  "duration_ms": 14644
+ }
+}

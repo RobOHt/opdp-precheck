@@ -1,0 +1,17 @@
+{
+ "key": "1587045be5ddfd87cfc92a423cdcde7252f960611008e0d5a2a312dcee76f05a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:26+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5456,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Immune-mediated adverse reactions, which may be severe or fatal, can occur in any organ system or tissue.\"}, {\"passage\": \"P2\", \"quote\": \"Evaluate liver enzymes, creatinine, and thyroid function at baseline and periodically during treatment.\"}, {\"passage\": \"P4\", \"quote\": \"Withhold or permanently discontinue TEVIMBRA depending on severity [see Dosage and Administration (2.2)].\"}], \"message\": \"The claim accurately reflects the PI's warning that immune-mediated adverse reactions may be severe or fatal, can occur in any organ system, and can occur at any time, including after discontinuation, along with the monitoring and withhold-or-discontinue instructions. The population_scope flag is a false positive: \\\"severe\\\" describes the adverse reactions, not the patient population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5387,
+  "output_tokens": 938,
+  "cost_usd": 0.0015625600000000002,
+  "duration_ms": 5772
+ }
+}

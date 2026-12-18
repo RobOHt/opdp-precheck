@@ -1,0 +1,17 @@
+{
+ "key": "22bef6f31a9435f42643b768f0d13892cc32a59bd086377ae176070a748d7356",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:48+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6567,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Sucraid ®(sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older.\"}, {\"passage\": \"P4\", \"quote\": \"Sucraid ®(sacrosidase) Oral Solution is an oral enzyme replacement therapy.\"}], \"message\": \"The claim matches the Indications and Usage: treatment of sucrase deficiency, which is part of CSID, in adult and pediatric patients 5 months and older. The PI also describes Sucraid as an oral enzyme replacement therapy.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5802,
+  "output_tokens": 295,
+  "cost_usd": 0.017050500000000003,
+  "duration_ms": 3741
+ }
+}

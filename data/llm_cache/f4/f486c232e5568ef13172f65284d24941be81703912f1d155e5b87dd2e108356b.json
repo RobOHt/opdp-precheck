@@ -1,0 +1,17 @@
+{
+ "key": "f486c232e5568ef13172f65284d24941be81703912f1d155e5b87dd2e108356b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:29+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7690,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Withhold for at least 28 days prior to elective surgery. Do not administer for at least 28 days following major surgery and until adequate wound healing.\"}, {\"passage\": \"P5\", \"quote\": \"the incidence of wound healing complications, including serious and fatal complications, was 15% in patients with mCRC who underwent surgery while receiving bevacizumab and 4% in patients who did not receive bevacizumab.\"}], \"message\": \"The PI states that Alymsys should be withheld for at least 28 days before elective surgery and not given for at least 28 days after major surgery and until adequate wound healing. It also reports serious and fatal wound healing complications, so this risk statement matches the PI. The word 'healed' here describes the wound status required before resuming, not an efficacy claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6253,
+  "output_tokens": 324,
+  "cost_usd": 0.019191,
+  "duration_ms": 4589
+ }
+}

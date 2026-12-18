@@ -1,0 +1,17 @@
+{
+ "key": "0d91c6f6f5958bbd28f3f6541f9c70e77be13045e3f95096a0a985fe1b0a032b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:37:15+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2501,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"RISK\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Delaying cystectomy can lead to the development of metastatic bladder cancer, which can be lethal.\"}], \"message\": \"The claim presents INLEXZO as designed for patients seeking bladder preservation, but the Indications and Usage section limits use to adult patients with BCG-unresponsive NMIBC with CIS, and no passage describes bladder preservation as a purpose. The PI also warns that delaying cystectomy can lead to lethal metastatic bladder cancer, which the claim does not mention.\", \"suggestion\": \"INLEXZO is indicated for the treatment of adult patients with BCG-unresponsive, non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS), with or without papillary tumors.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4451,
+  "output_tokens": 1662,
+  "cost_usd": 0.00159201,
+  "duration_ms": 10986
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "cf91f6feaf472394ca45bd81a6b7e38d44db609dbeb0ffb08698290c46f41a84",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:44:06+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4805,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Hypersensitivity Reactions Including Anaphylaxis: Serious hypersensitivity reactions have been reported lollowing Beyforus administration.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Beyforu shoulb gve w cuon toinfan and chlren w thromboytoa, an coaulton disoder ort indivduals on anticogulation theragy\"}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit and population-health claims dominate the body and an order-now call to action, while safety information is limited to a short Important Safety Information block placed after the benefit content, with the Warnings and Precautions deferred to a continued section and a pointer to the full PI.\"}, \"indication\": {\"statement\": \"Beyfortus is indicated for the prevention of respiatory syncytial virus (RSV) lower respiratory tract dsease in:\", \"missing\": [\"The population bullets are not legible in the piece text: the 'neonates and infants born during or entering their first RSV season' population is absent, and only a fragment ('disease through their second RSV season') of the second population remains, with the 'children up to 24 months of age who remain vulnerable to severe RSV disease' limit not shown.\"], \"message\": \"The indication statement is cut off after 'in:' and the first population (neonates and infants born during or entering their first RSV season) and the age limit of up to 24 months for the second-season population are not visible in the text. As provided, the piece does not fully state the PI's populations.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3361,
+  "output_tokens": 516,
+  "cost_usd": 0.017036799999999998,
+  "duration_ms": 6707
+ }
+}

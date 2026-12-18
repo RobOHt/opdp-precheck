@@ -1,0 +1,17 @@
+{
+ "key": "323e651cd9c69c0eca762092e75429491d94cbcfb9739a93d66a6c351cd981db",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6206,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Objective tumor response rates (CR + PR), which demonstrate reduction of obstruction, were 59% for PDT and 58% for Nd:YAG at Week 1.\"}], \"message\": \"The PI reports these Week 1 CR+PR rates (59% PDT, 58% Nd:YAG) from the two randomized studies in obstructing endobronchial NSCLC, with the same N values in Table 11. The PI also reports 60% vs 41% at Month 1 or later, so the Week 1 figures should not be read as the full comparison.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5985,
+  "output_tokens": 1195,
+  "cost_usd": 0.00192226,
+  "duration_ms": 10459
+ }
+}

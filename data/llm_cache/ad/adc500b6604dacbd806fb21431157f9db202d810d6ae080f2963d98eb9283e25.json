@@ -1,0 +1,17 @@
+{
+ "key": "adc500b6604dacbd806fb21431157f9db202d810d6ae080f2963d98eb9283e25",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5426,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Spin transfer from porfimer sodium to molecular oxygen may then generate singlet oxygen.\"}, {\"passage\": \"P1\", \"quote\": \"Cellular damage caused by PDT with PHOTOFRIN is a consequence of the propagation of radical reactions.\"}, {\"passage\": \"P2\", \"quote\": \"Tumor selectivity in treatment occurs through a combination of selective retention of PHOTOFRIN and selective delivery of light.\"}], \"message\": \"The PI supports each mechanism statement in this claim: spin transfer may generate singlet oxygen, cellular damage is a consequence of radical propagation, and tumor selectivity comes from selective retention plus selective light delivery. The claim describes mechanism only and makes no efficacy or clinical benefit statement.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5405,
+  "output_tokens": 1072,
+  "cost_usd": 0.0016612100000000002,
+  "duration_ms": 7494
+ }
+}

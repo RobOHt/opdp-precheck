@@ -1,0 +1,17 @@
+{
+ "key": "73c62826a472e6e8b66b2439bdd79abeab53ba00fc2829bba64a88c8e1a6b623",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:39:59+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3124,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Incidence % (n): 1.2% (12) | Efficacy (95% CI): 74.9% (50.6, 87.3)\"}, {\"passage\": \"P5\", \"quote\": \"BEYFORTUS was evaluated in one Phase 3 randomized, double-blind, placebo-controlled multicenter trial, Trial 04, for the prevention of MA RSV LRTI in term and late preterm infants GA greater than or equal to 35 weeks entering their first RSV season.\"}], \"message\": \"The 1.2% vs 5.0% incidence, the 74.9% efficacy (95% CI 50.6, 87.3), the 150-day timepoint and the trial design match Table 6 and Trial 04 in the PI. The 1,490 total is the sum of the arm Ns (994 + 496), and the PI does not state the basis of the efficacy figure as relative risk reduction, though nothing in the PI contradicts it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4339,
+  "output_tokens": 2382,
+  "cost_usd": 0.00204122,
+  "duration_ms": 12016
+ }
+}

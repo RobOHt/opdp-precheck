@@ -1,0 +1,228 @@
+{
+ "letter": {
+  "letter_id": "2024-08-01_KRAZATI_180633",
+  "date": "2024-08-01",
+  "letter_type": "untitled",
+  "company": "Mirati Therapeutics Inc., a Bristol Myers Squibb Co.",
+  "brand": "KRAZATI",
+  "generic": "adagrasib",
+  "letter_url": "https://www.fda.gov/media/180633/download",
+  "material_type": "HCP webpage",
+  "material_description": "The \"KRYSTAL-1 Efficacy\" webpage of the KRAZATI healthcare provider website (US-KRA-22-00152), with its ORR, DCR, Intracranial ORR, OS, PFS and DOR tabs.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/180634/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2024-08-01_KRAZATI_180633/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "0b8bf078-34c2-4f45-9012-38a8ac082b01",
+   "version": 8,
+   "published_date": "2024-07-01",
+   "effective_date": "20240627",
+   "path": "data/raw/labels/0b8bf078-34c2-4f45-9012-38a8ac082b01/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 12 page PDF with no text layer (OCR only). The intracranial ORR claim rests on post hoc analysis details (prior brain radiation) that the PI does not contain.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r1",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "DCR IN PATIENTS TAKING KRAZATI: 80% (n=112; 95% CI: 70.8-86.5)",
+   "location": "\"DCR\" tab of the \"KRYSTAL-1 Efficacy\" webpage, headline",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.",
+   "fda_quote": "This presentation misleadingly suggests that Krazati improves DCR and “depth of response” in patients with KRAS G12C-mutated locally advanced or metastatic NSCLC based on a composite of CR, PR, and SD, even though the study was not designed to demonstrate this.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r2",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "Depth of response: 80% of patients experienced tumor shrinkage of any magnitude.",
+   "location": "\"DCR\" tab of the \"KRYSTAL-1 Efficacy\" webpage",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.",
+   "fda_quote": "This presentation misleadingly suggests that Krazati improves DCR and “depth of response” in patients with KRAS G12C-mutated locally advanced or metastatic NSCLC based on a composite of CR, PR, and SD, even though the study was not designed to demonstrate this.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r3",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "Stable Disease: 37%",
+   "location": "\"DCR\" tab, waterfall plot \"Stable Disease\" button",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.",
+   "fda_quote": "Because KRYSTAL-1 was designed as a single arm trial, the study did not establish that the SD result was attributable to the effect of the drug; for example, the result may instead reflect the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r4",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS",
+   "location": "\"OS\" tab of the \"KRYSTAL-1 Efficacy\" webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that are uninterpretable in a single arm trial such as KRYSTAL-1, which supported approval on ORR and DOR only; disclaimers do not correct the claims.",
+   "fda_quote": "Thus, these claims are misleading because they are based on the results of a trial that is not capable of producing interpretable OS and PFS results.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r5",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS",
+   "location": "\"PFS\" tab of the \"KRYSTAL-1 Efficacy\" webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "PFS and OS are time to event endpoints that are uninterpretable in a single arm trial such as KRYSTAL-1, which supported approval on ORR and DOR only; disclaimers do not correct the claims.",
+   "fda_quote": "Thus, these claims are misleading because they are based on the results of a trial that is not capable of producing interpretable OS and PFS results.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r6",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "DESCRIPTIVE ANALYSIS MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS",
+   "location": "\"DOR\" tab of the \"KRYSTAL-1 Efficacy\" webpage, graph title",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Table 7 of the PI gives a median DOR of 8.5 months (95% CI 6.2 to 13.8); the 12.5 months comes from pooled data on file that FDA could not verify.",
+   "fda_quote": "The median DOR reported from this graph, “12.5 MONTHS,” misleadingly overstates the efficacy of Krazati.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES (Table 7)"
+   ],
+   "label_section_ids": [
+    "S14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r7",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES",
+   "location": "\"Intracranial ORR\" tab of the \"KRYSTAL-1 Efficacy\" webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The intracranial results come from a post hoc subgroup of a single arm cohort in which most patients (27 of 33) had prior brain radiation and prior treatment was not documented, so the effect cannot be attributed to Krazati.",
+   "fda_quote": "These claims are misleading because they imply that Krazati is effective in treating brain metastases even though such an effect is not established by this post hoc analysis.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-01_KRAZATI_180633#r8",
+   "letter_id": "2024-08-01_KRAZATI_180633",
+   "record_kind": "claim",
+   "claim_text": "INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33; 95% CI: 68-95)",
+   "location": "\"Intracranial ORR\" tab of the \"KRYSTAL-1 Efficacy\" webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Besides the post hoc confounding by prior radiation, intracranial DCR includes stable disease, which a single arm trial cannot attribute to the drug.",
+   "fda_quote": "In addition to the confounding factors affecting the interpretability of intracranial ORR in the trial, intracranial DCR is not interpretable as an effect of treatment with Krazati due to the limitations described above regarding the single-arm design of the trial.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/0b8bf078-34c2-4f45-9012-38a8ac082b01/v8.xml"
+}

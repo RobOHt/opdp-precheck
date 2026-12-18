@@ -1,0 +1,17 @@
+{
+ "key": "dc99e37b0c3dab092db327427019038f8dfdfe207fbace571ad8d66544be3115",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:28:31+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4367,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"stomach side effects were reported by 73% of people taking Wegovy and 47% taking placebo, including severe stomach side effects in 4.1% vs 0.9%\"}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The piece shows no benefit claims, so no comparison with benefit prominence can be made from this text; its single risk sentence is a generic GI-only statement that does not address the other PI risks.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece, so it omits that Wegovy is used with a reduced-calorie diet and increased physical activity\", \"Omits reduction of major adverse CV events (CV death, non-fatal MI, non-fatal stroke) in adults with established CV disease and either obesity or overweight\", \"Omits reduction of excess body weight and long-term weight maintenance in adults and pediatric patients aged 12 years and older with obesity\", \"Omits weight reduction in adults with overweight who have at least one weight-related comorbid condition\", \"Omits treatment of noncirrhotic MASH with moderate to advanced liver fibrosis (F2 to F3) in adults, including that this indication is under accelerated approval\", \"Omits the limitation of use that coadministration with other semaglutide-containing products or any other GLP-1 receptor agonist is not recommended\"], \"message\": \"The piece makes no statement of what Wegovy is indicated for, so none of the approved indications, populations, or limitations of use are communicated. It should state all indications with their population limits, the accelerated approval status of the MASH indication, and the coadministration limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3126,
+  "output_tokens": 1893,
+  "cost_usd": 0.001771,
+  "duration_ms": 9529
+ }
+}

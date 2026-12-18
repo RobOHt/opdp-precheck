@@ -1,0 +1,17 @@
+{
+ "key": "697e45e2ec492737883180c417cfe8ad75290c8ff774652f854a70f713371adf",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:43:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 9361,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": true, \"note\": \"The full Important Safety Information, including the hypersensitivity warning and contraindication, appears in the same email as the benefit messaging and is not hidden behind a link, though it sits below the promotional headline and trial offer.\"}, \"indication\": {\"statement\": \"Sucraid® (sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older.\", \"missing\": [\"The body copy calls Sucraid the 'only FDA-approved enzyme replacement therapy for the treatment of CSID', which broadens the indication from the sucrase deficiency component of CSID to CSID as a whole, even though the ISI says it does not replace the deficient isomaltase.\"], \"message\": \"The formal indication statement matches the PI and is complete, including the age limit of 5 months and older. The promotional claim of 'treatment of CSID' is broader than the labeled sucrase deficiency indication and should be reworded to match.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5078,
+  "output_tokens": 807,
+  "cost_usd": 0.0269192,
+  "duration_ms": 8391
+ }
+}

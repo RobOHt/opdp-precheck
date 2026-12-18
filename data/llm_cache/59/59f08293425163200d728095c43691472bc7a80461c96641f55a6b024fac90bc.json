@@ -1,0 +1,17 @@
+{
+ "key": "59f08293425163200d728095c43691472bc7a80461c96641f55a6b024fac90bc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:29+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7124,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"The SKAMP-Combined scores test day average was statistically significantly lower (improved) with COTEMPLA XR-ODT compared to placebo (difference of -11 (95% CI: -13.9, -8.2)) (Table 3).\"}], \"message\": \"The PI supports this: the randomized, double-blind comparison in the 6-to-12-year laboratory classroom study shows a statistically significant improvement with Cotempla XR-ODT versus placebo, with LS means of 14.3 versus 25.3 (Table 3). The open-label period was only for dose optimization, so the comparison rests on the randomized phase.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6220,
+  "output_tokens": 2700,
+  "cost_usd": 0.00267416,
+  "duration_ms": 16212
+ }
+}

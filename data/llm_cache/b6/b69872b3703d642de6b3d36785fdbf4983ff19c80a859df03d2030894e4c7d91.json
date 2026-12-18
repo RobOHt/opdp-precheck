@@ -1,0 +1,17 @@
+{
+ "key": "b69872b3703d642de6b3d36785fdbf4983ff19c80a859df03d2030894e4c7d91",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8720,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The interim analysis showed a 45% decrease in UPCR at Week 36 relative to baseline for patients treated with FILSPARI compared to a 15% decrease for patients treated with irbesartan resulting in a 35% reduction in the ratio of mean UPCR (95% CI: 23% to 45% reduction; p<0.0001).\"}], \"message\": \"The PI reports these figures as the interim analysis of the randomized comparison with irbesartan in PROTECT, and the claim labels them as interim, so the population, endpoint, time point, magnitude and comparator all match P1. P1 also states that the final analysis of 404 patients was consistent with these results.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6910,
+  "output_tokens": 1130,
+  "cost_usd": 0.0020981100000000003,
+  "duration_ms": 10228
+ }
+}

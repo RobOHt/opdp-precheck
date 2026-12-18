@@ -1,0 +1,17 @@
+{
+ "key": "fd93f7439257ac2a2af5f6bfd78cb334cf0a7577167770c124dbc18d62018aa2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:12:25+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7624,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no Zepbound risk information at all; its only safety language concerns counterfeit or online knockoff products, while it presents access, pricing, and the website as the main content.\"}, \"indication\": {\"statement\": \"safe, FDA-approved, authentic obesity medicines to be used in conjunction with lifestyle interventions founded in healthy nutrition and regular physical activities\", \"missing\": [\"Limited to adults; the piece's references to \\\"adults with obesity\\\" and \\\"patients living with obesity\\\" do not state an adult-only restriction\", \"Overweight pathway: use in adults with overweight who have at least one weight-related comorbid condition is omitted\", \"Obstructive sleep apnea indication in adults with obesity is omitted entirely\", \"Limitation of use that coadministration with other tirzepatide-containing products or GLP-1 receptor agonists is not recommended is omitted\", \"Generic \\\"obesity medicines\\\" framing broadens the claim to a drug class rather than Zepbound's specific indications\"], \"message\": \"The piece never names Zepbound's indications and describes it only as an obesity medicine for patients living with obesity. It omits the adult population limit, the overweight-with-comorbidity pathway, the sleep apnea indication, and the coadministration limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4361,
+  "output_tokens": 2179,
+  "cost_usd": 0.0016861699999999999,
+  "duration_ms": 11914
+ }
+}

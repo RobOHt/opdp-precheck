@@ -1,0 +1,17 @@
+{
+ "key": "1bfc08dead42beb93d0d2e53077b7a2a51b20d84d8293927d7f2315c5a0c1067",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:39:57+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 8795,
+ "text": "{\"claims\": [{\"text\": \"YOU BRING YOUR A-GAME\", \"kind\": \"other\"}, {\"text\": \"Playdate? You bring your A-game.\", \"kind\": \"other\"}, {\"text\": \"Ready to score? You bring your A-game.\", \"kind\": \"other\"}, {\"text\": \"Bring your A-game to your sexual wellness. And include...\", \"kind\": \"other\"}, {\"text\": \"For adults and adolescents at least 77 pounds.\", \"kind\": \"indication\"}, {\"text\": \"...APRETUDE, a prescription medicine used to reduce the risk of HIV.\", \"kind\": \"indication\"}, {\"text\": \"HELPS GIVE YOU 2 MONTHS OF CONTINUOUS PROTECTION WITH EACH INJECTION after 2 once-monthly starter doses\", \"kind\": \"efficacy\"}, {\"text\": \"APRETUDE is given by a doctor. Stay under their care while receiving it.\", \"kind\": \"administration\"}, {\"text\": \"APRETUDE helps give you continuous protection when taken every other month.\", \"kind\": \"efficacy\"}, {\"text\": \"SUPERIOR HIV PROTECTION VS. A DAILY PrEP PILL\", \"kind\": \"comparative\"}, {\"text\": \"In two large studies, APRETUDE showed superior HIV protection vs. daily TRUVADA.\", \"kind\": \"comparative\"}, {\"text\": \"You must be HIV negative and get tested before each injection.\", \"kind\": \"administration\"}, {\"text\": \"And it's proven superior to a once-daily PrEP in reducing the risk of HIV.\", \"kind\": \"comparative\"}, {\"text\": \"You must be HIV negative to receive APRETUDE and get tested before each injection.\", \"kind\": \"administration\"}, {\"text\": \"Does not prevent other sexually transmitted infections. Practice safer sex to reduce your risk.\", \"kind\": \"safety\"}, {\"text\": \"APRETUDE does not prevent other sexually transmitted infections. Practice safer sex to reduce your risk.\", \"kind\": \"safety\"}, {\"text\": \"Get as scheduled. Missing doses increases your HIV risk.\", \"kind\": \"dosing\"}, {\"text\": \"Get APRETUDE as scheduled.\", \"kind\": \"dosing\"}, {\"text\": \"Missing doses increases your HIV risk.\", \"kind\": \"dosing\"}, {\"text\": \"PAY AS LITTLE AS $O\", \"kind\": \"other\"}, {\"text\": \"Eligible patients may pay as little as a $0 copay per injection on prescribed APRETUDE.\", \"kind\": \"other\"}, {\"text\": \"You bring your A-game...\", \"kind\": \"other\"}, {\"text\": \"...to everything you do.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6528,
+  "output_tokens": 7390,
+  "cost_usd": 0.005487680000000001,
+  "duration_ms": 30443
+ }
+}

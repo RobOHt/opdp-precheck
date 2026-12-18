@@ -1,0 +1,17 @@
+{
+ "key": "391e0763508ce7fb16b3000595453b3b12a01866e381aab8a58b27708695b319",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:34+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5204,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Table 5: Efficacy Endpoints in Study 3 | Monthly Migraine Days (MMD) across 12 weeks | Mean change from baseline | QULIPTA 60 mg QD N= 256: -6.9 | Placebo N= 246: -5.1\"}, {\"passage\": \"P4\", \"quote\": \"The mean migraine frequency at baseline was approximately 19 migraine days per month and was similar across treatment groups.\"}, {\"passage\": \"P1\", \"quote\": \"The efficacy of QULIPTA for the preventive treatment of chronic migraine in adults was demonstrated in a randomized, multicenter, double-blind, placebo-controlled study (Study 3).\"}], \"message\": \"The PI reports a mean change in monthly migraine days across 12 weeks of -6.9 for Qulipta 60 mg versus -5.1 for placebo in the chronic migraine study, with a baseline of about 19 migraine days per month. The claim matches the population, endpoint, time frame, dose and placebo comparator; the 5.1 figure is the placebo arm of the same PI table, not a head-to-head comparison.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5410,
+  "output_tokens": 447,
+  "cost_usd": 0.017002,
+  "duration_ms": 4491
+ }
+}

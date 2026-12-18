@@ -1,0 +1,17 @@
+{
+ "key": "1f3ad049bfcd6ce0f16b7de407691cb93ccd06cbbf14145962ce4b27f9127707",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:00+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5043,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The efficacy of ATTRUBY was demonstrated in a multicenter, international, randomized, double-blind, placebo-controlled study in 611 adult patients with wild-type or variant (hereditary or de novo) ATTR-CM (NCT03860935).\"}, {\"passage\": \"P2\", \"quote\": \"The F-S test demonstrated a statistically significant reduction (p=0.018) in ACM and cumulative frequency of CVH in the ATTRUBY arm versus the placebo arm.\"}, {\"passage\": \"P2\", \"quote\": \"All-cause mortality was reported in 19% and 26% of participants in the ATTRUBY and placebo groups, respectively.\"}, {\"passage\": \"P2\", \"quote\": \"CVH was reported in 27% and 43% of participants in the ATTRUBY and placebo groups, respectively.\"}], \"message\": \"The PI supports the claim: a randomized, double-blind, placebo-controlled study of 611 adults over 30 months showed a statistically significant reduction in the hierarchical composite of all-cause mortality and CV hospitalization (p=0.018), with death in 19% vs 26% and CV hospitalization in 27% vs 43%. The significance applies to the hierarchical composite test, not to each component separately, so the claim should not be read as separately significant for each outcome.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5346,
+  "output_tokens": 2267,
+  "cost_usd": 0.00224086,
+  "duration_ms": 11645
+ }
+}

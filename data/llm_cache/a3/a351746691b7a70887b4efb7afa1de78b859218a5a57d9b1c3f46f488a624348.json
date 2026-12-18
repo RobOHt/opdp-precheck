@@ -1,0 +1,17 @@
+{
+ "key": "a351746691b7a70887b4efb7afa1de78b859218a5a57d9b1c3f46f488a624348",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:50+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7009,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Glabellar Lines Administration: 0.1 mL (4 Units) by intramuscular injection into each of five sites, for a total dose of 20 Units (2.2, 2.3)\"}, {\"passage\": \"P4\", \"quote\": \"Retreatment of JEUVEAU should be administered no more frequently than every three months.\"}, {\"passage\": \"P7\", \"quote\": \"They are not interchangeable with other preparations of botulinum toxin products\"}], \"message\": \"The dose, the five-site distribution, the three-month retreatment limit and the non-interchangeability of Units all match the PI. The PI also requires considering cumulative dose when other botulinum toxins have been used (P4), and the Medication Guide restricts use after other toxins within 4 months (P8), so a reviewer may want to confirm those conditions are not left out of the presentation.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5995,
+  "output_tokens": 2659,
+  "cost_usd": 0.00257591,
+  "duration_ms": 12790
+ }
+}

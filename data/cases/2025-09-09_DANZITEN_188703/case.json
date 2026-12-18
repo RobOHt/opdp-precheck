@@ -1,0 +1,155 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_DANZITEN_188703",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Azurity Pharmaceuticals, Inc.",
+  "brand": "DANZITEN",
+  "generic": "nilotinib",
+  "letter_url": "https://www.fda.gov/media/188703/download",
+  "material_type": "TV background + video",
+  "material_description": "Professional and direct-to-consumer TV Skin/Background (PP-DAN-US-0177) and Video (PP-DAN-US-0172)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188704/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_DANZITEN_188703/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "d288d165-3505-49bb-9b2e-124490d65f49",
+   "version": 3,
+   "published_date": "2025-07-31",
+   "effective_date": "20250728",
+   "path": "data/raw/labels/d288d165-3505-49bb-9b2e-124490d65f49/v3.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The exhibit is the TV skin/background (PP-DAN-US-0177) only; the video (PP-DAN-US-0172) was not attached, so the video-only findings (low blood count severity, order of risk information) cannot be seen on the exhibit, although the background also omits myelosuppression entirely. The indication omission is recorded as an omission with category IND and no omitted_risks. The pinned label (v3, July 2025) also lists a newly diagnosed CML-CP indication (1.1); FDA quotes only the resistant or intolerant indication (1.2).",
+  "categories": [
+   "RISK",
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_DANZITEN_188703#r1",
+   "letter_id": "2025-09-09_DANZITEN_188703",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "background and video",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The background and video promote Danziten's use and benefits but completely omit the warnings and precautions for cardiac and arterial vascular occlusive events, tumor lysis syndrome, hemorrhage, fluid retention and embryo-fetal toxicity; the referral to the full Prescribing Information and Boxed Warning does not cure this.",
+   "fda_quote": "Specifically, the background and video completely omit information regarding the warnings and precautions for cardiac and arterial vascular occlusive events, tumor lysis syndrome, hemorrhage, fluid retention, and embryo-fetal toxicity.",
+   "label_sections_cited": [
+    "warnings and precautions, cardiac and arterial vascular occlusive events",
+    "warnings and precautions, tumor lysis syndrome",
+    "warnings and precautions, hemorrhage",
+    "warnings and precautions, fluid retention",
+    "warnings and precautions, embryo-fetal toxicity"
+   ],
+   "label_section_ids": [
+    "Section_5.5",
+    "Section_5.9",
+    "Section_5.10",
+    "Section_5.13",
+    "Section_5.15"
+   ],
+   "omitted_risks": [
+    "5.5 Cardiac and Arterial Vascular Occlusive Events",
+    "5.9 Tumor Lysis Syndrome",
+    "5.10 Hemorrhage",
+    "5.13 Fluid Retention",
+    "5.15 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_DANZITEN_188703#r2",
+   "letter_id": "2025-09-09_DANZITEN_188703",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The video mentions low blood counts without conveying that they are common but also severe, which minimizes the myelosuppression risk.",
+   "fda_quote": "Additionally, the video fails to communicate that low blood cell counts are common but also severe.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "5.2 Myelosuppression"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_DANZITEN_188703#r3",
+   "letter_id": "2025-09-09_DANZITEN_188703",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "video, risk information sequence",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The video presents an adverse reaction (high blood sugar) before warnings and precautions (elevated liver enzymes, low blood counts, pancreatitis), so the risks are not in order of severity and the later ones seem less serious.",
+   "fda_quote": "Furthermore, the presentation of risk information in the video does not appear in a sequence that discloses risk information in the order of severity, and thus misleadingly minimizes the risks associated with Danziten.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS",
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "Section_6",
+    "Section_5"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_DANZITEN_188703#r4",
+   "letter_id": "2025-09-09_DANZITEN_188703",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "background and video",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "The background suggests Danziten is for adults taking Tasigna and the video suggests it is for chronic or accelerated phase CML after resistance or intolerance to any prior therapy; neither says the indication is limited to patients resistant or intolerant to prior therapy that included imatinib.",
+   "fda_quote": "Both the background and video do not specify that Danziten is indicated for patients who are resistant or intolerant to prior therapy that included imatinib.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "Section_1.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/d288d165-3505-49bb-9b2e-124490d65f49/v3.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "fc6e53cddc2a7029a7c3555fd934b424d8aabda6033a55325bb52b687421e7fd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:11:06+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4583,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}], \"message\": \"The label presents a median HFS endpoint, which the PI does not report. The only median the PI gives is the median duration of response, which was not reached (NR, 95% CI 6.5 to NE months).\", \"suggestion\": \"Remove the \\\"MEDIAN HFS\\\" figure. If a duration figure is shown, label it as the median duration of response and state that it was not reached (95% CI 6.5 months to not estimable) in the 12 responders.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Range in months | FYARRO (N=31): 5.6, 55.5\"}], \"message\": \"The PI reports a maximum observed duration of 55.5 months (about 4.6 years) for a single responder, not a typical duration. The median duration of response was not reached, so a \\\">4 years\\\" label implies durability the PI does not show.\", \"suggestion\": \"The median duration of response was not reached (95% CI 6.5 months to not estimable); the longest observed response was 55.5 months in the AMPECT study of 31 patients.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5365,
+  "output_tokens": 2105,
+  "cost_usd": 0.00209206,
+  "duration_ms": 11609
+ }
+}

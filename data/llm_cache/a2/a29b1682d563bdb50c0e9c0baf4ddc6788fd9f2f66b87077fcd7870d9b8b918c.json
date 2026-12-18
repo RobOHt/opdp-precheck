@@ -1,0 +1,17 @@
+{
+ "key": "a29b1682d563bdb50c0e9c0baf4ddc6788fd9f2f66b87077fcd7870d9b8b918c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7302,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Overall Response Rate (95% CI)* | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 69% (53%, 82%)\"}, {\"passage\": \"P6\", \"quote\": \"Complete Response | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 12%\"}, {\"passage\": \"P7\", \"quote\": \"Partial Response | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 57%\"}, {\"passage\": \"P2\", \"quote\": \"The efficacy of TAZVERIK was evaluated in two open-label, single-arm cohorts (Cohorts 4 and 5)\"}], \"message\": \"The PI reports an overall response rate of 69% (complete response 12%, partial response 57%) in the 42 EZH2 mutant patients, in open-label, single-arm cohorts of adults with R/R FL after at least 2 prior systemic therapies. The claim matches these figures, denominator, population and design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6511,
+  "output_tokens": 1687,
+  "cost_usd": 0.0022213099999999998,
+  "duration_ms": 8829
+ }
+}

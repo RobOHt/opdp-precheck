@@ -1,0 +1,17 @@
+{
+ "key": "7a3a07c73f2b278a6ac8df56b91c176d8130962c91ccf9c890b389529a924fc2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:27+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7064,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The mean number of unscheduled bleeding/spotting days per cycle also gradually decreased over time, with a mean of 0.4 (± 1.42) bleeding days at Cycle 1, versus a mean of 0.2 (± 0.98) bleeding days at Cycle 12.\"}], \"message\": \"The PI reports a mean of 0.4 unscheduled bleeding/spotting days at Cycle 1 and 0.2 at Cycle 12 from C302 diaries, and defines unscheduled bleeding as Day 4 through Day 24 of a 28-day cycle. The claim matches the PI on figures, time points, study and definition.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6045,
+  "output_tokens": 286,
+  "cost_usd": 0.017963700000000003,
+  "duration_ms": 7201
+ }
+}

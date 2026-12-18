@@ -1,0 +1,17 @@
+{
+ "key": "d74868def70042f3d636e83ac1ade1f30871a2a5baf4ddcfdc33174abc70d876",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:07+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3106,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}, {\"passage\": \"P2\", \"quote\": \"Patients 15 to 30 kg (33 to 66 pounds): AUVI-Q 0.15 mg\"}, {\"passage\": \"P3\", \"quote\": \"Patients greater than or equal to 30 kg (approximately 66 pounds or more): AUVI-Q 0.3 mg\"}, {\"passage\": \"P4\", \"quote\": \"It can be injected through your clothing, if needed.\"}], \"message\": \"The dose strengths and weight bands match P1 to P3, and the outer thigh and through-clothing instructions match P4. The statement that each device holds a single dose is not in the listed passages and needs confirmation against the device labeling.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4663,
+  "output_tokens": 1976,
+  "cost_usd": 0.00184046,
+  "duration_ms": 9840
+ }
+}

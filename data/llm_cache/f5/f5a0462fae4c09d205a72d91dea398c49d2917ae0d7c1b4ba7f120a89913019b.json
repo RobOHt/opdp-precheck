@@ -1,0 +1,17 @@
+{
+ "key": "f5a0462fae4c09d205a72d91dea398c49d2917ae0d7c1b4ba7f120a89913019b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:49+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3670,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition [see Clinical Studies (14.1)].\"}], \"message\": \"The claim matches the PI: APRETUDE is used as part of a comprehensive prevention strategy including adherence to the administration schedule and safer sex practices, including condoms, and is not always effective in preventing HIV-1 acquisition (P2). The wording is plain and does not state or imply a level of protection beyond what the PI reports.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4753,
+  "output_tokens": 229,
+  "cost_usd": 0.0009923599999999999,
+  "duration_ms": 2737
+ }
+}

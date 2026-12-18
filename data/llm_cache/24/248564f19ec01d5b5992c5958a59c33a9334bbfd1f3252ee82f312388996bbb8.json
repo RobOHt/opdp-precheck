@@ -1,0 +1,17 @@
+{
+ "key": "248564f19ec01d5b5992c5958a59c33a9334bbfd1f3252ee82f312388996bbb8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:43:18+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1884,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Delaying cystectomy in patients with BCG-unresponsive CIS could lead to muscle invasive or metastatic bladder cancer, which can be lethal.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims or headlines to compare against, so the single risk statement in the body text cannot be judged as less prominent than benefit content, though the excerpt is too short to confirm prominence in the full piece.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Adult patient population\", \"Non-muscle invasive bladder cancer (NMIBC) as the disease treated\", \"Carcinoma in situ (CIS) as the indicated condition\", \"BCG-unresponsive requirement as a stated eligibility condition for use\", \"Coverage of CIS with or without papillary tumors\"], \"message\": \"The piece contains no statement of what INLEXZO is indicated for, so none of the PI's population, disease, or prior-treatment limits are communicated. The only mention of BCG-unresponsive CIS appears in a risk sentence, not as an indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2158,
+  "output_tokens": 1397,
+  "cost_usd": 0.0013898,
+  "duration_ms": 7356
+ }
+}

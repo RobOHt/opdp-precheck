@@ -1,0 +1,17 @@
+{
+ "key": "690d136f04d19e694e249005c06dcb07f89f896fc3bf3ffd23155681a3a4f004",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:13:11+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 11544,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Infusion-related reactions are common with Niktimvo and can be serious.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Niktimvo may harm your unborn baby.\"}], \"prominence\": {\"comparable\": false, \"note\": \"The benefit claims appear in prominent headlines such as \\\"FIRST and ONLY treatment\\\" and \\\"fast and lasting responses,\\\" while the risk information appears only in the Important Safety Information block at the bottom of the page, with no risk content in any headline or callout.\"}, \"indication\": {\"statement\": \"Niktimvo(axatilimab-csfr) is a prescription medicine used to treat adults and children who weigh at least 88.2 pounds (40 kg) with chronic graft-versus-host disease (cGVHD) after receiving at least 2 prior treatments (systemic therapy) and they did not wark.\", \"missing\": [], \"message\": \"The piece's indication covers the population (adults and children), the weight limit of at least 40 kg, the disease, and the requirement of at least 2 prior systemic therapies that did not work, matching the PI. No omissions or broadening were found.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5954,
+  "output_tokens": 1542,
+  "cost_usd": 0.0026192999999999998,
+  "duration_ms": 8694
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "729cb4039ff438b4c6a0f8fd5c10abd29f60538b08174d447bd25df9746454e4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4792,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The efficacy of NIKTIMVO was based on overall response rate (ORR) through Cycle 7 Day 1, where overall response included complete response or partial response according to the 2014 NIH Consensus Development Project on Response Criteria.\"}, {\"passage\": \"P1\", \"quote\": \"Overall response rate, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)\"}, {\"passage\": \"P7\", \"quote\": \"Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)\"}], \"message\": \"The PI reports an overall response rate of 75% (95% CI 64, 84) through Cycle 7 Day 1 in 79 patients at 0.3 mg/kg every 2 weeks, with 0% complete response, so the claim that all responses were partial is accurate. The population (at least two prior lines) matches AGAVE-201 eligibility, and the open-label design is correctly described.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5499,
+  "output_tokens": 1814,
+  "cost_usd": 0.00201991,
+  "duration_ms": 15147
+ }
+}

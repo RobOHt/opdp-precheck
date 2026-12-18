@@ -1,0 +1,17 @@
+{
+ "key": "21a3f842c49b346bd752481a803d19e6d908b8b7744cde84b1313c16906672b8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:19+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4499,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery and radiotherapy are not indicated.\"}, {\"passage\": \"P3\", \"quote\": \"PHOTOFRIN is indicated for the reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC.\"}], \"message\": \"The claim restates both Indications and Usage statements: microinvasive endobronchial NSCLC in patients for whom surgery and radiotherapy are not indicated (P2), and reduction of obstruction and palliation of symptoms in completely or partially obstructing endobronchial NSCLC (P3). The population limits are preserved, and the lead-in 'In endobronchial NSCLC' keeps the second clause within that indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5077,
+  "output_tokens": 1148,
+  "cost_usd": 0.0015282100000000001,
+  "duration_ms": 6052
+ }
+}

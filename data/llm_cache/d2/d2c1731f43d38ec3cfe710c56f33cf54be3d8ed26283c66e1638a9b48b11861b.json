@@ -1,0 +1,17 @@
+{
+ "key": "d2c1731f43d38ec3cfe710c56f33cf54be3d8ed26283c66e1638a9b48b11861b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:17+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6679,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 39% of patients receiving LYTGOBI.\"}, {\"passage\": \"P2\", \"quote\": \"The most common (≥20%) adverse reactions were nail toxicity, musculoskeletal pain, constipation, diarrhea, fatigue, dry mouth, alopecia, stomatitis, abdominal pain, dry skin, arthralgia, dysgeusia, dry eye, nausea, decreased appetite, urinary tract infection, palmar-plantar erythrodysesthesia syndrome, and vomiting.\"}], \"message\": \"The PI reports serious adverse reactions in 39% of LYTGOBI patients and lists the same adverse reactions occurring in at least 20%. The n=103 matches the TAS-120-101 safety table. The claim states these results as the PI does and does not downplay risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6157,
+  "output_tokens": 715,
+  "cost_usd": 0.022721699999999997,
+  "duration_ms": 8054
+ }
+}

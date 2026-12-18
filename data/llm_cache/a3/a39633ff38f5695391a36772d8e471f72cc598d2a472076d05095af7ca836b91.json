@@ -1,0 +1,17 @@
+{
+ "key": "a39633ff38f5695391a36772d8e471f72cc598d2a472076d05095af7ca836b91",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 10992,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"up to three courses of PDT (each separated by a minimum of 30 days) can be given.\"}, {\"passage\": \"P1\", \"quote\": \"Before each course of treatment, patients with esophageal cancer should be evaluated for the presence of a tracheoesophageal or bronchoesophageal fistula\"}, {\"passage\": \"P7\", \"quote\": \"The recommended dosage of PHOTOFRIN is 2 mg/kg of body weight administered as a single slow intravenous injection over 3 to 5 minutes.\"}, {\"passage\": \"P5\", \"quote\": \"A second laser light treatment may be given as early as 96 hours or as late as 120 hours after the initial injection with PHOTOFRIN.\"}], \"message\": \"The dosing description matches the PI: 2 mg/kg IV over 3 to 5 minutes, 300 J/cm of diffuser length for esophageal cancer, light at 40 to 50 hours, an optional second light treatment at 96 to 120 hours, and up to three courses at least 30 days apart with fistula evaluation before each.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7468,
+  "output_tokens": 419,
+  "cost_usd": 0.025149900000000003,
+  "duration_ms": 4030
+ }
+}

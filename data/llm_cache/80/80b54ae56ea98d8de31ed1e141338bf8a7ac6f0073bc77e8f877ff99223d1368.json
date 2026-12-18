@@ -1,0 +1,17 @@
+{
+ "key": "80b54ae56ea98d8de31ed1e141338bf8a7ac6f0073bc77e8f877ff99223d1368",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:05:09+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3141,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The percentage of subjects achieving ACR50 responses in Trial PsA-1 by visit through Week 16 is shown in Figure 3.\"}], \"message\": \"The linked passages say ACR50 response through Week 16 is shown in Figure 3 but do not report the 43.9% or 10.0% values, so the figures cannot be checked against them. The claim also says \\\"relief of joint pain and swelling,\\\" but ACR50 is a composite response measure, and the linked passages do not describe a pain-relief result or a biologic-naive subgroup.\", \"suggestion\": \"In a clinical study of adults with active psoriatic arthritis, BIMZELX produced ACR50 responses at Week 16 compared with placebo (see Figure 3 of the Prescribing Information for response rates by visit).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4108,
+  "output_tokens": 1837,
+  "cost_usd": 0.0017480199999999999,
+  "duration_ms": 10070
+ }
+}

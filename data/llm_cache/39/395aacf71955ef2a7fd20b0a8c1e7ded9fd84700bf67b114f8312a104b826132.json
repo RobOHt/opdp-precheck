@@ -1,0 +1,17 @@
+{
+ "key": "395aacf71955ef2a7fd20b0a8c1e7ded9fd84700bf67b114f8312a104b826132",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:06+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6922,
+ "text": "{\"judgments\": [{\"claim_id\": \"c25\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During RECORLEV treatment, regularly monitor liver enzymes, with more frequent monitoring during dosage titration\"}, {\"passage\": \"P5\", \"quote\": \"Obtain a baseline QT interval measurement and regularly monitor ECG for an effect on the QT interval during RECORLEV treatment.\"}], \"message\": \"The PI directs regular monitoring of liver enzymes and ECG (QT interval) during treatment, so the statement that the doctor will test regularly is consistent with the PI.\", \"suggestion\": null}, {\"claim_id\": \"c26\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Your healthcare provider will tell you how much RECORLEV to take and when to take it.\"}], \"message\": \"The PI says the healthcare provider determines how much RECORLEV to take, and the claim is a general instruction to report how you feel so the dose can be adjusted. It makes no efficacy claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6020,
+  "output_tokens": 398,
+  "cost_usd": 0.018992099999999998,
+  "duration_ms": 5662
+ }
+}

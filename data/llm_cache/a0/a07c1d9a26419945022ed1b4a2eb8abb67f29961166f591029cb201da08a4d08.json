@@ -1,0 +1,17 @@
+{
+ "key": "a07c1d9a26419945022ed1b4a2eb8abb67f29961166f591029cb201da08a4d08",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6223,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"The proportion of responders was significantly higher in the PHOTOFRIN PDT + OM group than in the OM Only group (77% vs. 39%, respectively; p<0.0001).\"}, {\"passage\": \"P4\", \"quote\": \"TABLE 14 . Complete Response Rates After a Minimum Follow-Up of 24 Months in the ITT Population | Proportion (%) 95% CI | 0.768 (76.8) | 0.386 (38.6) | <0.0001\"}], \"message\": \"The PI reports this randomized, controlled, pathology-blinded comparison directly: 76.8% vs 38.6% (77% vs 39%) with CR3 or better at any evaluation time point, ITT, minimum 24 months follow-up, p<0.0001. The comparator, population, endpoint and magnitude match. The comparative and 'monotherapy' flags do not apply, because the PI describes this head-to-head comparison and the claim does not use that word.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5844,
+  "output_tokens": 812,
+  "cost_usd": 0.0224299,
+  "duration_ms": 7243
+ }
+}

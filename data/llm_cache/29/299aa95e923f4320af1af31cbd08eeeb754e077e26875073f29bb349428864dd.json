@@ -1,0 +1,17 @@
+{
+ "key": "299aa95e923f4320af1af31cbd08eeeb754e077e26875073f29bb349428864dd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:38+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3239,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PLUVICTO can cause severe and life-threatening myelosuppression, including anemia, thrombocytopenia, leukopenia, and neutropenia.\"}, {\"passage\": \"P2\", \"quote\": \"Withhold, reduce dose, or permanently discontinue PLUVICTO based on the severity of renal toxicity\"}], \"message\": \"The PI supports the risk statements: P1 describes severe and life-threatening myelosuppression with these exact cell lines, and P2 describes renal toxicity graded by severity. The monitoring and hydration advice matches P2 and P4.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4554,
+  "output_tokens": 1523,
+  "cost_usd": 0.00161456,
+  "duration_ms": 9176
+ }
+}

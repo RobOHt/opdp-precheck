@@ -1,0 +1,17 @@
+{
+ "key": "1d4ec83e89c366a63b8ed4ce6fe31da3b6aab624123bc68b11c93d8f7fc6e60f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5334,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Drug-resistant HIV-1 variants have been identified with use of APRETUDE by individuals with undiagnosed HIV-1 infection.\"}, {\"passage\": \"P1\", \"quote\": \"Individuals who acquire HIV-1 while receiving APRETUDE for PrEP must transition to a complete HIV-1 treatment regimen.\"}, {\"passage\": \"P3\", \"quote\": \"To minimize this risk, it is essential to clinically reassess individuals for risk of HIV-1 acquisition and to test before each injection to confirm HIV-1 negative status.\"}], \"message\": \"The claim matches the boxed warning: resistant variants have been identified in people with undiagnosed HIV-1, a negative HIV-1 test is required before starting and before each injection, and anyone who acquires HIV-1 on Apretude must move to a complete treatment regimen. It does not broaden or soften the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5652,
+  "output_tokens": 368,
+  "cost_usd": 0.017178,
+  "duration_ms": 7009
+ }
+}

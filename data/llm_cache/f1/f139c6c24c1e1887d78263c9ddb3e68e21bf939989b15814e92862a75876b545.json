@@ -1,0 +1,17 @@
+{
+ "key": "f139c6c24c1e1887d78263c9ddb3e68e21bf939989b15814e92862a75876b545",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:43:34+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 3819,
+ "text": "{\"claims\": [{\"text\": \"HELP PREVENT RSV DISEASE IN INFANTS WITH BEYFORTUS*\", \"kind\": \"efficacy\"}, {\"text\": \"AND SEE HOW YOU CAN AFFECT POPULATION HEALTH\", \"kind\": \"other\"}, {\"text\": \"As you nay know, immunizing infants to help protect against the risk of RSV disease\", \"kind\": \"efficacy\"}, {\"text\": \"MORE can be done to help protect infants this RSV season with\", \"kind\": \"efficacy\"}, {\"text\": \"Beyfortus is a monocloral antibody that helps prevent RSV disease starting from Day 1\", \"kind\": \"mechanism\"}, {\"text\": \"It is important to keep inmunization eflorts strong throughout the RSV seasan to\", \"kind\": \"efficacy\"}, {\"text\": \"help protect infants from RSV-LRTI when they need it most.\", \"kind\": \"efficacy\"}, {\"text\": \"Take the opportunity to administer Beyfortus at the hospta after birth, orat the fist\", \"kind\": \"administration\"}, {\"text\": \"week wel-baby visit, to help prolect infants fromRSV-LRTI.\", \"kind\": \"administration\"}, {\"text\": \"Thank you for doing your part to help protect intants fror RSV disease tis season.\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3457,
+  "output_tokens": 453,
+  "cost_usd": 0.014840800000000001,
+  "duration_ms": 5642
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "20965e4f479850515174f95aad99cfff3925b32a03c8c0043fcee15125b0c358",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:05+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7734,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR.\"}], \"message\": \"The claim gives a median DOR of 12.5 months, but none of the listed passages report this figure. The PI's Clinical Studies tables report a median DOR of 8.5 months in NSCLC and 5.8 months in CRC, so the claim is not supported by the PI as written.\", \"suggestion\": \"State the median DOR the PI reports for the specific indication, for example 8.5 months (95% CI: 6.2, 13.8) in previously treated KRAS G12C-mutated NSCLC (n=112).\"}, {\"claim_id\": \"c34\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}, {\"passage\": \"P10\", \"quote\": \"Table 10: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6)\"}], \"message\": \"The claim reports a median DOR of 12.5 months (n=55; 95% CI: 7.0-15.6), but the PI reports 8.5 months (95% CI: 6.2, 13.8) in NSCLC (n=112) and 5.8 months (95% CI: 4.2, 7.6) in CRC (n=94). The figure and the n=55 subset do not appear in the PI, and the chart is labeled as a descriptive analysis, so it appears to come from a subgroup or a different data cut.\", \"suggestion\": \"Use the median DOR from the PI for the indicated population, for example 8.5 months (95% CI: 6.2, 13.8) in NSCLC, and do not present a subgroup or descriptive analysis as the overall result.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6845,
+  "output_tokens": 768,
+  "cost_usd": 0.026081200000000002,
+  "duration_ms": 7108
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c10016919ffaa332ead53d37bb7f75523abfce340ac3629f49f880cab6c34183",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:47+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6055,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"MG-ADL Total Score | Difference from placebo (95% CI) | RYSTIGGO ≈7mg/kg N = 66: -2.6 (-4.1, -1.2) | RYSTIGGO ≈10mg/kg N = 67: -2.6 (-4.0, -1.2) | Placebo N = 67: -\"}, {\"passage\": \"P2\", \"quote\": \"MG-ADL Total Score | p-value | RYSTIGGO ≈7mg/kg N = 66: <0.001 | RYSTIGGO ≈10mg/kg N = 67: <0.001 | Placebo N = 67: -\"}, {\"passage\": \"P8\", \"quote\": \"a total of 200 patients were randomized 1:1:1 to receive weight-tiered doses of RYSTIGGO (n=133)\"}], \"message\": \"The PI reports a change from baseline to Day 43 in MG-ADL of -2.6 points versus placebo (95% CI -4.1, -1.2 at ≈7 mg/kg and -4.0, -1.2 at ≈10 mg/kg; p<0.001 for both) in 200 randomized patients with anti-AChR or anti-MuSK antibody-positive gMG, so the claim is supported as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6492,
+  "output_tokens": 2347,
+  "cost_usd": 0.00253511,
+  "duration_ms": 10221
+ }
+}

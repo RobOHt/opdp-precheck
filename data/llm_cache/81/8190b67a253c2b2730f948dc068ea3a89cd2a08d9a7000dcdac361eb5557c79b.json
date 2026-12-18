@@ -1,0 +1,17 @@
+{
+ "key": "8190b67a253c2b2730f948dc068ea3a89cd2a08d9a7000dcdac361eb5557c79b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:40+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6547,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"30.3% at Cycle 1 versus 17.4% at Cycle 12\"}], \"message\": \"The PI reports the proportion of subjects with unscheduled bleeding or spotting (Day 4 through Day 24 of a 28-day cycle) as 30.3% at Cycle 1 and 17.4% at Cycle 12 in Study C302. The PI limits this diary data to the US/CA cohort, which the claim does not mention, but that omission does not change the meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5807,
+  "output_tokens": 982,
+  "cost_usd": 0.00167006,
+  "duration_ms": 6523
+ }
+}

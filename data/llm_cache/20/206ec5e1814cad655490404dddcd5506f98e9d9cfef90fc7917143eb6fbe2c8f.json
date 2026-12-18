@@ -1,0 +1,17 @@
+{
+ "key": "206ec5e1814cad655490404dddcd5506f98e9d9cfef90fc7917143eb6fbe2c8f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:24+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2328,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The excerpt contains no risk information, so risks cannot be presented with prominence comparable to any benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state that KESIMPTA is indicated for relapsing forms of multiple sclerosis\", \"Does not name the covered forms: clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease\", \"Does not state the adult population restriction\"], \"message\": \"The excerpt gives only dosing information and never says what KESIMPTA is for. The full piece must state the relapsing MS indication, the covered disease forms, and the adult population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2284,
+  "output_tokens": 727,
+  "cost_usd": 0.001077,
+  "duration_ms": 6864
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "376da16a0cd348a48643ec8c760ba531d571a19ee603cb47e4aff16e1bb9e3c4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:23:50+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2749,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Administer the recommended dosage as a subcutaneous infusion using an infusion pump at a rate of up to 20 mL/hour once weekly for 6 weeks.\"}, {\"passage\": \"P2\", \"quote\": \"Less than 50 kg | Dose: 420 mg | Volume to be Infused: 3 mL\"}, {\"passage\": \"P1\", \"quote\": \"The safety of initiating subsequent cycles sooner than 63 days from the start of the previous treatment cycle has not been established.\"}], \"message\": \"The dosing rate, schedule, weight-based doses and the 63-day cycle limit all match the PI passages. The statement that Rystiggo is given by a healthcare provider does not appear in the cited passages, so it needs the full Section 2.2 text to confirm.\", \"suggestion\": \"Rystiggo is given as a subcutaneous infusion using an infusion pump at a rate of up to 20 mL/hour, once weekly for 6 weeks, at a weight-based dose of 420 mg (less than 50 kg), 560 mg (50 kg to less than 100 kg), or 840 mg (100 kg and above). Subsequent treatment cycles are based on clinical evaluation; the safety of initiating a new cycle sooner than 63 days from the start of the previous cycle has not been established.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4094,
+  "output_tokens": 1839,
+  "cost_usd": 0.00174292,
+  "duration_ms": 10159
+ }
+}

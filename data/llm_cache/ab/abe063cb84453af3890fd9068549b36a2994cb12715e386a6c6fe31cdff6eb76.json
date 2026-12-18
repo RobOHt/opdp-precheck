@@ -1,0 +1,17 @@
+{
+ "key": "abe063cb84453af3890fd9068549b36a2994cb12715e386a6c6fe31cdff6eb76",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:57:50+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3773,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no identifiable risk information; its only safety-related text is a vague note that dose reduction is recommended for elderly patients due to increased toxicity, so risk prominence cannot be comparable to any benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece does not state that HEMADY is indicated for the treatment of multiple myeloma (MM).\", \"The piece does not state the adult population (adults only).\", \"The piece does not state that HEMADY is indicated only in combination with other anti-myeloma products.\"]}, \"message\": \"The piece gives only dosing information and never states what HEMADY is for. It should state the multiple myeloma indication, the adult population, and the requirement for use in combination with other anti-myeloma products.\"}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2830,
+  "output_tokens": 1190,
+  "cost_usd": 0.0015024,
+  "duration_ms": 6985
+ }
+}

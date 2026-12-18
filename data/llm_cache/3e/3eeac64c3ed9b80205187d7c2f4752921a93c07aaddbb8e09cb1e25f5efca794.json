@@ -1,0 +1,17 @@
+{
+ "key": "3eeac64c3ed9b80205187d7c2f4752921a93c07aaddbb8e09cb1e25f5efca794",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3512,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}], \"message\": \"The claim matches the Indications and Usage (P1) for adults with ATTR-CM, wild-type or variant, to reduce cardiovascular death and cardiovascular-related hospitalization. The 'prescription medicine' wording is consistent with the Patient Information (P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4781,
+  "output_tokens": 629,
+  "cost_usd": 0.00118956,
+  "duration_ms": 4643
+ }
+}

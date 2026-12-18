@@ -1,0 +1,17 @@
+{
+ "key": "8a4d4162a089432adbe6f029ce8b92738a5165790fd3a647b84755fbebb80ca4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:27:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4985,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only indication and benefit text and no risk information at all, so no risk content is presented with any prominence against the benefit claims.\"}, \"indication\": {\"statement\": \"Wegovy is a prescription medicine used with a reduced-calorie diet and increased physical activity to reduce the risk of major cardiovascular events (cardiovascular death, non-fatal heart attack, or non-fatal stroke) in adults with established cardiovascular disease and either obesity or overweight; to reduce excess body weight and keep it off long term in adults and children aged 12 years and older with obesity, and in adults with overweight who have at least one weight-related medical problem; and to treat noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH) with moderate to advanced liver fibrosis (stages F2 to F3) in adults. The MASH indication is approved under accelerated approval based on improvement of MASH and fibrosis, and continued approval may depend on a confirmatory trial. Wegovy contains semaglutide, and using it with other semaglutide-containing products or any other GLP-1 receptor agonist is not recommended.\", \"missing\": [], \"message\": \"The piece states all three PI indications with their populations, age limit, comorbidity requirement, MASH fibrosis stage, accelerated approval status, and the limitation on coadministration. No limits are left out or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3319,
+  "output_tokens": 1820,
+  "cost_usd": 0.0018995000000000001,
+  "duration_ms": 8757
+ }
+}

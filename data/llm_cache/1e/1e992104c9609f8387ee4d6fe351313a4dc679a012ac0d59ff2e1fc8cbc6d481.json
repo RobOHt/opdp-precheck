@@ -1,0 +1,17 @@
+{
+ "key": "1e992104c9609f8387ee4d6fe351313a4dc679a012ac0d59ff2e1fc8cbc6d481",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:34+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 11695,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Obtain ECGs to monitor the QTc at baseline, seven days after initiation, and periodically thereafter, and following any dose adjustments.\"}, {\"passage\": \"P1\", \"quote\": \"Do not administer DANZITEN to patients with hypokalemia, hypomagnesemia, or long QT syndrome.\"}, {\"passage\": \"P1\", \"quote\": \"Avoid use of concomitant drugs known to prolong the QT interval and strong CYP3A4 inhibitors.\"}], \"message\": \"The summary matches the boxed warning for QT prolongation and sudden deaths, including the electrolyte monitoring, ECG schedule, contraindicated patient groups and drug avoidance. It adds no benefit claim and omits no risk that changes its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8042,
+  "output_tokens": 1288,
+  "cost_usd": 0.00252146,
+  "duration_ms": 7108
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "4aa6b748c21190f56d291d31b21fbc645ffab658a8425c3262ac2a6352108a8e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:05+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1635,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents an efficacy result (74.9% relative risk reduction) but contains no risk information, so risks are not presented with any prominence against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Statement of the indication: prevention of RSV lower respiratory tract disease\", \"Population: neonates and infants born during or entering their first RSV season\", \"Second-season population: children up to 24 months of age who remain vulnerable to severe RSV disease through their second RSV season\"], \"message\": \"The piece gives no indication statement; its only population reference describes the clinical trial enrollment, not what the drug is indicated for. The full indication, including the second-season population up to 24 months, needs to be stated.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2044,
+  "output_tokens": 905,
+  "cost_usd": 0.0011057,
+  "duration_ms": 5988
+ }
+}

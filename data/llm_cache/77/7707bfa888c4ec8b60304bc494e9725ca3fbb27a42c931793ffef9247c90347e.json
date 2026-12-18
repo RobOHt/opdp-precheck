@@ -1,0 +1,17 @@
+{
+ "key": "7707bfa888c4ec8b60304bc494e9725ca3fbb27a42c931793ffef9247c90347e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:26:25+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2598,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result (objective response rate and duration of response) and contains no risk information, so risks are not presented at all against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Omits the epithelioid sarcoma indication: metastatic or locally advanced disease not eligible for complete resection, ages 16 and older\", \"Omits the FL indication: adult patients with relapsed or refractory FL\", \"Omits the EZH2 mutation requirement, tumors positive by an FDA-approved test\", \"Omits the requirement of at least 2 prior systemic therapies, and the separate indication for patients with no satisfactory alternative treatment options\", \"Omits that both indications are accelerated approvals based on overall response rate and duration of response, with continued approval contingent on confirmatory trials\"], \"message\": \"The piece gives no statement of what TAZVERIK is indicated for. Its only efficacy data come from EZH2 wild-type patients, which falls outside the FL indication that requires an EZH2-mutation-positive tumor.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2323,
+  "output_tokens": 1110,
+  "cost_usd": 0.0012793000000000001,
+  "duration_ms": 7932
+ }
+}

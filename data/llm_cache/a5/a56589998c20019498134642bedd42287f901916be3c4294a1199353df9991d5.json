@@ -1,0 +1,17 @@
+{
+ "key": "a56589998c20019498134642bedd42287f901916be3c4294a1199353df9991d5",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4297,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common (>15%) adverse reactions, including laboratory abnormalities, were urinary frequency, urinary tract infection, dysuria, micturition urgency, decreased hemoglobin, increased lipase, urinary tract pain, decreased lymphocytes, hematuria, increased creatinine, increased potassium, increased AST, decreased sodium, bladder irritation, and increased ALT.\"}], \"message\": \"The claim restates the PI's list of most common (>15%) adverse reactions, including laboratory abnormalities, word for word. It is a factual safety statement and does not minimize risk by what it says.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5178,
+  "output_tokens": 274,
+  "cost_usd": 0.0143171,
+  "duration_ms": 3017
+ }
+}

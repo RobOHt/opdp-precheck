@@ -1,0 +1,17 @@
+{
+ "key": "90db5695db663e0490abd45f867e9acac416c8ad27070ed7b9a16f2a3f9b9e12",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:50+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 19268,
+ "text": "{\"judgments\": [{\"claim_id\": \"c25\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"ADM\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Animal studies show that tirzepatide distributes to and activates neurons in brain regions involved in regulation of appetite and food intake.\"}, {\"passage\": \"P7\", \"quote\": \"GLP-1 is a physiological regulator of appetite and caloric intake.\"}], \"message\": \"The PI describes animal data showing tirzepatide activates brain regions involved in appetite regulation. It does not mention \\\"food noise\\\" or show that this effect reduces it in patients, so the claim presents a mechanism and a patient-experienced benefit as established.\", \"suggestion\": \"Tirzepatide is a GIP and GLP-1 receptor agonist; animal studies show it activates neurons in brain regions involved in regulation of appetite and food intake.\"}, {\"passage\": \"P6\", \"quote\": \"Tirzepatide is a GIP receptor and GLP-1 receptor agonist.\"}], \"message\": \"placeholder\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 11046,
+  "output_tokens": 377,
+  "cost_usd": 0.039295,
+  "duration_ms": 4576
+ }
+}

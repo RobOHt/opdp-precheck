@@ -1,0 +1,17 @@
+{
+ "key": "7dec4996c5e33beacf8c400148595ecb553bbd9ac655d21848f6a05f501972d1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5351,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The PI reports a median duration of response of 8.5 months (95% CI 6.2, 13.8) for adagrasib (n = 112) in KRYSTAL-1, and the claim correctly limits this to patients who responded. The population matches the indication's 'at least one prior systemic therapy' for NSCLC.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5639,
+  "output_tokens": 1797,
+  "cost_usd": 0.00206586,
+  "duration_ms": 9315
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "22cd3d4e6d59ad3624d132e97273584b1b27b53f851f2514df3d089d362a54fe",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4347,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Table 6. Efficacy Results in AMPECT | Overall Response Rate (95% CI) | FYARRO (N=31): 39% (22%, 58%)\"}, {\"passage\": \"P2\", \"quote\": \"The major efficacy outcome measures were overall response rate (ORR) and duration of response (DOR) as assessed by blinded independent central review (BICR) using RECIST v.1.1.\"}, {\"passage\": \"P4\", \"quote\": \"Two patients with partial response converted to complete response during the follow up-period.\"}], \"message\": \"The PI reports an ORR of 39% (95% CI 22%, 58%) by BICR in AMPECT, a single-arm trial. The claim's wording matches this, and 'partial or complete response' is faithful because two partial responders later converted to complete response.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5206,
+  "output_tokens": 496,
+  "cost_usd": 0.0166502,
+  "duration_ms": 5491
+ }
+}

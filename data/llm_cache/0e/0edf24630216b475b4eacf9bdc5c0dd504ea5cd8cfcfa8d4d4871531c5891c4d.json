@@ -1,0 +1,17 @@
+{
+ "key": "0edf24630216b475b4eacf9bdc5c0dd504ea5cd8cfcfa8d4d4871531c5891c4d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:17+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5830,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Patients with events n (%) Placebo N=8,801: 701 (8%) | Patients with events n (%) WEGOVY N=8,803: 569 (6.5%) | Hazard Ratio (95% CI): 0.8 (0.72; 0.9)*\"}, {\"passage\": \"P4\", \"quote\": \"Patients with a history of type 1 or type 2 diabetes were excluded.\"}, {\"passage\": \"P6\", \"quote\": \"The median follow-up duration was 41.8 months.\"}], \"message\": \"The event rates (6.5% with Wegovy vs 8% with placebo), the 41.8-month median follow-up, and the trial population (age 45 or older, established CV disease, BMI 27 or greater, no diabetes) all match the PI's cardiovascular outcomes trial results. The 17,604 total equals the sum of the two arm sizes in P3.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5524,
+  "output_tokens": 1811,
+  "cost_usd": 0.00203956,
+  "duration_ms": 10353
+ }
+}

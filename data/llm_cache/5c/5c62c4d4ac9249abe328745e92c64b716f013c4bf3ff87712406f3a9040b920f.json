@@ -1,0 +1,17 @@
+{
+ "key": "5c62c4d4ac9249abe328745e92c64b716f013c4bf3ff87712406f3a9040b920f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:06:07+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2124,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Camzyos may cause serious side effects, including heart failure, a condition where the heart cannot pump with enough force, which can lead to death.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Camzyos may cause serious side effects, including heart failure, a condition where the heart cannot pump with enough force, which can lead to death.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Camzyos is available only through a restricted program called the CAMZYOS REMS Program\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Based on animal studies, Camzyos may harm an unborn baby\"}], \"prominence\": {\"comparable\": true, \"note\": \"The risk information appears in the main body text, not in a footer or behind a link, but the excerpt contains no benefit claims or headlines, so comparability cannot be fully judged.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Adult-only population\", \"Symptomatic NYHA class II-III disease severity\", \"Obstructive hypertrophic cardiomyopathy as the specific condition\", \"Goal of improving functional capacity and symptoms\"], \"message\": \"The piece never states what Camzyos is indicated for, so readers get no population, disease, or severity context. The PI limits use to adults with symptomatic NYHA class II-III obstructive HCM to improve functional capacity and symptoms.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2238,
+  "output_tokens": 1627,
+  "cost_usd": 0.0015257,
+  "duration_ms": 8931
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "1194945ee809ec28f18af751422c3f009d8f3bfbf517c8d5774b534c5d79bd17",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:08:11+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5789,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During RECORLEV treatment, regularly monitor liver enzymes, with more frequent monitoring during dosage titration [see Dosage and Administration (2.3)].\"}], \"message\": \"The PI does call for regular liver enzyme and ECG monitoring (P1, P5), but the claim omits what is monitored and why. The boxed warning reports fatal hepatotoxicity and dose-related QT prolongation with life-threatening arrhythmias, and it requires interrupting treatment for signs of liver injury and temporarily discontinuing it if QTcF exceeds 500 msec. Placed after 'Side effects can occur... some that are serious,' the line suggests routine testing will catch serious problems, which minimizes the risk.\", \"suggestion\": \"Your doctor will check your liver enzymes and heart rhythm (ECG) regularly during treatment. Serious liver problems and heart rhythm changes can occur with Recorlev, and your doctor may need to stop treatment if they happen.\"}, {\"claim_id\": \"c34\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Your healthcare provider will tell you how much RECORLEV to take and when to take it.\"}], \"message\": \"The PI says the healthcare provider determines the dose and timing, but nothing in the passages provided says that patient-reported feelings are used to find the right dose. The line implies symptom-guided titration, which would need to be checked against the Dosage and Administration section (2.x) and its dose-adjustment criteria, which were not provided.\", \"suggestion\": \"Tell your doctor or pharmacist how you are feeling while taking Recorlev, and share what medicines you take, including vitamins and over-the-counter medicines. Your doctor will decide your dose and when to take it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5581,
+  "output_tokens": 2427,
+  "cost_usd": 0.00233436,
+  "duration_ms": 14847
+ }
+}

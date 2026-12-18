@@ -1,0 +1,17 @@
+{
+ "key": "bb0f2ed1f642c49e813ba772dee469da815a0661467af329521de8ea5feae809",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:43:11+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4886,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [], \"message\": \"The PI contains no pricing or vial availability information, so the $349 to $499 monthly prices cannot be checked against it, and the flagged \\\"per month\\\" basis is not stated. Confirm the prices and their time basis against current LillyDirect pricing before submission.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not report prices, so the $399 and $499 figures and the characterization of them as \\\"amazing\\\" and \\\"very affordable\\\" need current pricing data to support; the cited passages are adverse reaction text. The $399 figure also differs from the $349 low dose stated in c9, so the two price statements must be reconciled.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5257,
+  "output_tokens": 1769,
+  "cost_usd": 0.00197796,
+  "duration_ms": 10000
+ }
+}

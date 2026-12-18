@@ -1,0 +1,17 @@
+{
+ "key": "40114f662a654b92f4c57666d3b9168b7adcc92130b2e937f1a12ece9c698df5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:20+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5172,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"whose disease had progressed on or after at least 1 prior therapy\"}, {\"passage\": \"P4\", \"quote\": \"ORR (95% CI) | PEMAZYRE N = 107: 36% (27, 45)\"}, {\"passage\": \"P6\", \"quote\": \"Complete response | PEMAZYRE N = 107: 2.8%\"}, {\"passage\": \"P3\", \"quote\": \"Median DoR (months) (95% CI) | PEMAZYRE N = 107: 9.1 (6.0, 14.5)\"}], \"message\": \"The trial design, population, 107 patients, ORR of 36% (95% CI: 27, 45), 2.8% complete response rate and median duration of response of 9.1 months (95% CI: 6.0, 14.5) all match the PI. The attribution of these results to an independent review committee does not appear in the PI passages provided, so it must be confirmed against the study report or full label before submission.\", \"suggestion\": \"In FIGHT-202, a multicenter, open-label, single-arm trial of 107 patients with locally advanced unresectable or metastatic cholangiocarcinoma with an FGFR2 fusion or rearrangement whose disease had progressed on or after at least 1 prior therapy, PEMAZYRE produced an overall response rate of 36% (95% CI: 27, 45), including 2.8% complete responses, with a median duration of response of 9.1 months (95% CI: 6.0, 14.5).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5561,
+  "output_tokens": 2798,
+  "cost_usd": 0.00252006,
+  "duration_ms": 16915
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "26cbe1bc3dbce8ba2c905870470511e0c1b944f3afdd9dfcc67763bf84591392",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7516,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\", \"ADM\"], \"evidence\": [], \"message\": \"The ad says Adzenys XR-ODT is an 'equivalent' or 'comparable' option to Adderall XR and offers savings, but none of the listed PI passages compare Adzenys XR-ODT with Adderall XR or address bioequivalence, supply, or cost. Support would need a bioequivalence or comparability reference and the approval or supply history. The claim also gives no risk information, such as the boxed warning on abuse and misuse.\", \"suggestion\": \"Remove 'equivalent' and 'comparable' unless supported by a cited bioequivalence reference, and include the boxed warning on abuse, misuse, and addiction with the savings offer.\"}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The 30-day supply and copay terms describe a savings program and are not PI content. None of the listed passages (P8 to P14) address copay, pre-authorization, or supply length, so they cannot be checked against the PI. The program terms would need to be verified against the sponsor's offer documentation.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6360,
+  "output_tokens": 443,
+  "cost_usd": 0.0208233,
+  "duration_ms": 6407
+ }
+}

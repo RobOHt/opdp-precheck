@@ -1,0 +1,17 @@
+{
+ "key": "b5a2a0d6dce17488ac83d9474cbf1b4ec309c73fd9e276f904edf0fb2eefb9b0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:43+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5509,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The effects of all botulinum toxin products, including JEUVEAU, may spread from the area of injection to produce symptoms consistent with botulinum toxin effects.\"}], \"message\": \"The PI's boxed warning for distant spread of toxin effect states that these effects may spread from the injection area, are reported hours to weeks after injection, and that swallowing and breathing difficulties can be life threatening, with reports of death. The claim accurately reflects this.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5340,
+  "output_tokens": 650,
+  "cost_usd": 0.00138281,
+  "duration_ms": 4006
+ }
+}

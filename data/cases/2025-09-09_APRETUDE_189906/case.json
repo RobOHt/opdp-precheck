@@ -1,0 +1,163 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_APRETUDE_189906",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "GlaxoSmithKline LLC",
+  "brand": "APRETUDE",
+  "generic": "cabotegravir extended-release injectable suspension",
+  "letter_url": "https://www.fda.gov/media/189906/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (TV ad) titled “A Game 60 TV Ad Pool Out 2025” (PM-US-CBT-STBD-250001)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/189907/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_APRETUDE_189906/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "4338428e-43d4-4e02-ac9d-bd98e738a7da",
+   "version": 8,
+   "published_date": "2025-04-21",
+   "effective_date": "20250411",
+   "path": "data/raw/labels/4338428e-43d4-4e02-ac9d-bd98e738a7da/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard (six pages, no text layer). “You bring your A-game to everything you do.” and the attention-grabbing quote are verified against a re-extraction of the letter PDF that keeps real hyphens at line breaks (data/cases/2025-09-09_APRETUDE_189906/letter_text.txt), because the shared txt drops them (“Agame”, “attentiongrabbing”). The closing VO is split over the last two storyboard pages, so that claim is not contiguous on any one page (claim_in_exhibit false).",
+  "categories": [
+   "RISK",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_APRETUDE_189906#r1",
+   "letter_id": "2025-09-09_APRETUDE_189906",
+   "record_kind": "claim",
+   "claim_text": "Playdate? You bring your A-game",
+   "location": "VO, opening scenes",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Paired with sexually suggestive scenes, the claims suggest Apretude gives a sense of sexual freedom without the need to practice safer sex to reduce the risk of STIs. The PI's Warnings and Precautions say Apretude is used as part of a comprehensive prevention strategy that includes safer sex practices such as condoms, and the ad's statement that Apretude does not prevent other STIs does not cure the impression.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Apretude provides a sense of sexual freedom without the need to practice safer sex to reduce the risk of sexually transmitted infections (STIs).",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "ID_4b0811ab-1110-42f7-a018-8eb50e893cc0"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_APRETUDE_189906#r2",
+   "letter_id": "2025-09-09_APRETUDE_189906",
+   "record_kind": "claim",
+   "claim_text": "Ready to score? You bring your A-game",
+   "location": "VO, opening scenes",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Paired with sexually suggestive scenes, the claims suggest Apretude gives a sense of sexual freedom without the need to practice safer sex to reduce the risk of STIs. The PI's Warnings and Precautions say Apretude is used as part of a comprehensive prevention strategy that includes safer sex practices such as condoms, and the ad's statement that Apretude does not prevent other STIs does not cure the impression.",
+   "fda_quote": "This misleading impression is further exacerbated by claims such as, “Playdate?” and “Ready to score?” and scenes with the individuals engaging in sexually suggestive behaviors as described above.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "ID_4b0811ab-1110-42f7-a018-8eb50e893cc0"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_APRETUDE_189906#r3",
+   "letter_id": "2025-09-09_APRETUDE_189906",
+   "record_kind": "claim",
+   "claim_text": "Bring your A-game to your sexual wellness.",
+   "location": "VO, opening scenes",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Paired with sexually suggestive scenes, the claims suggest Apretude gives a sense of sexual freedom without the need to practice safer sex to reduce the risk of STIs. The PI's Warnings and Precautions say Apretude is used as part of a comprehensive prevention strategy that includes safer sex practices such as condoms, and the ad's statement that Apretude does not prevent other STIs does not cure the impression.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Apretude provides a sense of sexual freedom without the need to practice safer sex to reduce the risk of sexually transmitted infections (STIs).",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "ID_4b0811ab-1110-42f7-a018-8eb50e893cc0"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_APRETUDE_189906#r4",
+   "letter_id": "2025-09-09_APRETUDE_189906",
+   "record_kind": "claim",
+   "claim_text": "You bring your A-game to everything you do. Ask your doctor about APRETUDE.",
+   "location": "end of the TV ad, with couples walking together under a glowing “A”",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Paired with sexually suggestive scenes, the claims suggest Apretude gives a sense of sexual freedom without the need to practice safer sex to reduce the risk of STIs. The PI's Warnings and Precautions say Apretude is used as part of a comprehensive prevention strategy that includes safer sex practices such as condoms, and the ad's statement that Apretude does not prevent other STIs does not cure the impression.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Apretude provides a sense of sexual freedom without the need to practice safer sex to reduce the risk of sexually transmitted infections (STIs).",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "ID_4b0811ab-1110-42f7-a018-8eb50e893cc0"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_APRETUDE_189906#r5",
+   "letter_id": "2025-09-09_APRETUDE_189906",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Frequent scene changes and attention-grabbing visuals, including the sexually suggestive behavior, during the major statement interfere with comprehension of the major statement.",
+   "fda_quote": "Furthermore, the TV ad is misleading because the frequent scene changes and attention-grabbing visuals (e.g., the sexually suggestive behaviors described above) during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/4338428e-43d4-4e02-ac9d-bd98e738a7da/v8.xml"
+}

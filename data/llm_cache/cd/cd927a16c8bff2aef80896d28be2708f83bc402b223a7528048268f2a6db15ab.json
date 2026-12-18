@@ -1,0 +1,17 @@
+{
+ "key": "cd927a16c8bff2aef80896d28be2708f83bc402b223a7528048268f2a6db15ab",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3004,
+ "text": "{\"judgments\": [{\"claim_id\": \"c8\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The listed PI passages (Medication Guide sections) say nothing about whether Qelbree is a stimulant or how it compares with other ADHD medications. The comparison to 'most ADHD medications' would need an outside reference, such as the drug's pharmacologic class labeling and market or prescribing data on the share of ADHD drugs that are stimulants.\", \"suggestion\": \"Qelbree is a non-stimulant treatment for ADHD in adults and pediatric patients 6 years and older.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4483,
+  "output_tokens": 226,
+  "cost_usd": 0.011002900000000001,
+  "duration_ms": 3184
+ }
+}

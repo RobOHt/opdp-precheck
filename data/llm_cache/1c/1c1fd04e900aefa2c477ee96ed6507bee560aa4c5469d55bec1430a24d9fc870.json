@@ -1,0 +1,17 @@
+{
+ "key": "1c1fd04e900aefa2c477ee96ed6507bee560aa4c5469d55bec1430a24d9fc870",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4888,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Based on 48 patients that achieved a complete response at any time; reflects period from the time complete response was achieved.\"}, {\"passage\": \"P2\", \"quote\": \"a single-arm, multicenter trial in 77 adults with BCG-unresponsive, high-risk, NMIBC with CIS with or without Ta/T1 papillary disease following transurethral resection.\"}], \"message\": \"The 58% and 40% duration figures are drawn from the 48 complete responders, not all 77 treated patients, and the PI describes the trial as single-arm and open label, so the claim should state that the durations apply only among complete responders and that the results are uncontrolled. The claim does not state the 62% complete response rate that the PI reports for all 77 patients, and it does not disclose the 47.0+ month maximum range or the ongoing-response marker.\", \"suggestion\": \"In a single-arm trial of 77 patients with BCG-unresponsive NMIBC with CIS, 62% (95% CI: 51, 73) achieved a complete response with ANKTIVA plus BCG. Among the 48 patients who achieved a complete response at any time, 58% had a duration of response of 12 months or longer and 40% had a duration of response of 24 months or longer, measured from the time complete response was achieved.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5319,
+  "output_tokens": 497,
+  "cost_usd": 0.0013515600000000001,
+  "duration_ms": 3913
+ }
+}

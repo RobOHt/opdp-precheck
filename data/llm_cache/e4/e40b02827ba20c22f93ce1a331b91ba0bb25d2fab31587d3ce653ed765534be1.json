@@ -1,0 +1,17 @@
+{
+ "key": "e40b02827ba20c22f93ce1a331b91ba0bb25d2fab31587d3ce653ed765534be1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 10992,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"The recommended dosage of PHOTOFRIN is 2 mg/kg of body weight administered as a single slow intravenous injection over 3 to 5 minutes.\"}, {\"passage\": \"P1\", \"quote\": \"In the treatment of esophageal cancer, a light dose of 300 Joules/cm (J/cm) of diffuser length should be delivered.\"}, {\"passage\": \"P5\", \"quote\": \"A second laser light treatment may be given as early as 96 hours or as late as 120 hours after the initial injection with PHOTOFRIN.\"}, {\"passage\": \"P1\", \"quote\": \"For the treatment of esophageal cancer, patients may receive a second course of PDT a minimum of 30 days after the initial therapy; up to three courses of PDT (each separated by a minimum of 30 days) can be given.\"}, {\"passage\": \"P1\", \"quote\": \"Before each course of treatment, patients with esophageal cancer should be evaluated for the presence of a tracheoesophageal or bronchoesophageal fistula\"}], \"message\": \"The PI supports the esophageal cancer dosing sequence: 2 mg/kg as a slow IV injection over 3 to 5 minutes, 300 J/cm light 40 to 50 hours later, an optional second light treatment at 96 to 120 hours, up to three courses at least 30 days apart, and fistula evaluation before each course.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7489,
+  "output_tokens": 1538,
+  "cost_usd": 0.00244471,
+  "duration_ms": 7553
+ }
+}

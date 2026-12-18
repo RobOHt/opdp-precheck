@@ -1,0 +1,17 @@
+{
+ "key": "adb78850127ea9e292e2ba4af3b531027640c1d774384412bd1e637e92f3625b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:50:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4120,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"SLYND is contraindicated in females with conditions that predispose to hyperkalemia (e.g. renal impairment, hepatic impairment, and adrenal insufficiency).\"}, {\"passage\": \"P2\", \"quote\": \"Recommendation to check serum potassium levels during the first treatment cycle in females receiving daily, long-term treatment for chronic conditions of diseases with medications that may increase serum potassium concentrations\"}], \"message\": \"The PI supports the contraindication, the potential for hyperkalemia, and the serum potassium check during the first treatment cycle for females on daily, long-term medications that may increase potassium. The exclusivity flag on \\\"the first treatment\\\" is a dosing-timing reference rather than a claim of being first, and \\\"long-term\\\" describes the patient population, not a duration of benefit, so neither flag applies.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4335,
+  "output_tokens": 1493,
+  "cost_usd": 0.00150692,
+  "duration_ms": 8142
+ }
+}

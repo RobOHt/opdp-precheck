@@ -1,0 +1,17 @@
+{
+ "key": "7621c25705318d24c79dc65bbfb75b9248a9ecd7fb8b2458bacd98c9916ceb94",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:59+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2656,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"During these cycles, a total of 17 (1.8%) females reported pregnancy, leading to a Pearl Index (95% CI) of 4.0 (2.3, 6.4).\"}], \"message\": \"The counts, percentage, Pearl Index and 95% CI match the PI, and the age group matches the PI's Table 4 population (females ≤ 35 years). The PI passages do not describe the study design or location, so \\\"single-arm\\\" and \\\"multicenter U.S.\\\" cannot be checked against the PI; the study protocol or the clinical studies section would be needed to verify them.\", \"suggestion\": \"In Study CF111/303, 17 of 953 females aged 35 years or younger (1.8%) reported pregnancy over 5,547 evaluable cycles with SLYND, for a Pearl Index of 4.0 (95% CI: 2.3, 6.4).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4153,
+  "output_tokens": 1631,
+  "cost_usd": 0.00152082,
+  "duration_ms": 9662
+ }
+}

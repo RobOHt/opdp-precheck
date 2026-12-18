@@ -1,0 +1,17 @@
+{
+ "key": "132603c3573a9e17601608c91c4e9d57fc25e0c84961cc03df208d1014fd2450",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:16:03+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2678,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a survival benefit claim from MONALEESA-2 and includes no risk information, so risks are not presented with any prominence relative to the benefit.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what KISQALI is indicated for; the piece gives only a trial result\", \"No statement that KISQALI is for adults with HR-positive, HER2-negative breast cancer\", \"No statement of the advanced or metastatic setting or of the adjuvant early breast cancer indication\", \"No statement that KISQALI must be used in combination with an aromatase inhibitor or fulvestrant\", \"No statement of the initial endocrine-based therapy or post-progression on endocrine therapy limits\"], \"message\": \"The piece does not state an indication, so readers cannot tell what KISQALI is approved for or the required combination and line-of-therapy limits. The trial description implies a first-line advanced breast cancer population with letrozole, but that is not presented as the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2490,
+  "output_tokens": 1331,
+  "cost_usd": 0.0013035,
+  "duration_ms": 8334
+ }
+}

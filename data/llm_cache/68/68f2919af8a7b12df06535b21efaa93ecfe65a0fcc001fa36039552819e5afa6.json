@@ -1,0 +1,17 @@
+{
+ "key": "68f2919af8a7b12df06535b21efaa93ecfe65a0fcc001fa36039552819e5afa6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:36:06+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5360,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, only benefit-oriented indication language, so risk prominence cannot be comparable to the benefit claims.\"}, \"indication\": {\"statement\": \"ADCETRIS plus CHP is an FDA-approved option for adults with previously untreated systemic anaplastic large cell lymphoma (sALCL) or other CD30-expressing peripheral T-cell lymphomas (PTCL), including angioimmunoblastic T-cell lymphoma and PTCL not otherwise specified.\", \"missing\": [], \"message\": \"The piece's statement matches the PI's sALCL/CD30-expressing PTCL indication in population (adults), line of therapy (previously untreated), and combination partners (CHP, which abbreviates cyclophosphamide, doxorubicin, and prednisone). It does not broaden the indication, though it leaves out the PI's other indications, which is not itself a misstatement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3573,
+  "output_tokens": 1436,
+  "cost_usd": 0.0016782,
+  "duration_ms": 6972
+ }
+}

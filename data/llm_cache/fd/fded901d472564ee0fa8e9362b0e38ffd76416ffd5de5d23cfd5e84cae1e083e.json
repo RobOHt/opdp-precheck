@@ -1,0 +1,17 @@
+{
+ "key": "fded901d472564ee0fa8e9362b0e38ffd76416ffd5de5d23cfd5e84cae1e083e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:14+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4934,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"ICLUSIG has a Boxed Warning for arterial occlusive events (AOEs), venous thromboembolic events (VTEs), heart failure, and hepatotoxicity.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"AOEs, including fatalities, have occurred in ICLUSIG-treated patients with and without cardiovascular risk factors, including patients age 50 years or younger.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"ICLUSIG has a Boxed Warning for arterial occlusive events (AOEs), venous thromboembolic events (VTEs), heart failure, and hepatotoxicity.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Heart failure, including fatalities,\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"hepatotoxicity, liver failure, and death have also occurred.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R18\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The text contains no benefit claims to set against the risks, and the boxed-warning risks open the piece, so prominence cannot be judged as imbalanced from this text alone.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece at all\", \"Adult population restriction (patients 18 years and older)\", \"Philadelphia chromosome-positive acute lymphoblastic leukemia (Ph+ ALL) indications, including newly diagnosed Ph+ ALL with chemotherapy under accelerated approval and T315I-positive or other-kinase-inhibitor-limited monotherapy\", \"Chronic myeloid leukemia (CML) indications, including chronic phase after resistance or intolerance to at least two prior kinase inhibitors and accelerated or blast phase when no other kinase inhibitors are indicated\", \"Limitation of use: not indicated and not recommended for newly diagnosed chronic phase CML\"], \"message\": \"The piece gives no statement of what ICLUSIG is indicated for, so readers cannot tell the adult patient population, the leukemia types, or the prior-therapy requirements. The piece should add an indication statement that includes the limitation against use in newly diagnosed chronic phase CML.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3511,
+  "output_tokens": 3095,
+  "cost_usd": 0.0026093,
+  "duration_ms": 13512
+ }
+}

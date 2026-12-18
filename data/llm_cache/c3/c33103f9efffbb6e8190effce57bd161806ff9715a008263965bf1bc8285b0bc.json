@@ -1,0 +1,17 @@
+{
+ "key": "c33103f9efffbb6e8190effce57bd161806ff9715a008263965bf1bc8285b0bc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:16:29+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5490,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common side effects of KISQALI in people with advanced or metastatic breast cancer include:\"}], \"message\": \"The list matches the patient information's list of the most common side effects in advanced or metastatic breast cancer (P1). The clinical trial section (P4, P5) defines the most common reactions by a 20% incidence and at least 2% above placebo, and the serious risks in P3 are not part of this list, so the claim should not be read as a complete safety profile.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4837,
+  "output_tokens": 1495,
+  "cost_usd": 0.00175462,
+  "duration_ms": 10413
+ }
+}

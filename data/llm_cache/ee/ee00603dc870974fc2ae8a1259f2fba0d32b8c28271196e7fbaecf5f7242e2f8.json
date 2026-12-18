@@ -1,0 +1,17 @@
+{
+ "key": "ee00603dc870974fc2ae8a1259f2fba0d32b8c28271196e7fbaecf5f7242e2f8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:45+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 14284,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"high blood pressure\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"severe bleeding\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"infections\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"liver problems\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"protein in your urine\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"hand-foot skin reactions\"}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"blood clots that may lead to death\"}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"FRUZAQLA may harm your unborn baby. Do not become pregnant while on treatment.\"}], \"prominence\": {\"comparable\": true, \"note\": \"Risk information is read aloud in the VO and shown as on-screen supers in a dedicated 0:29-0:47 segment, matching the delivery of the benefit claims, though it is a single run-on list of serious risks that omits several PI risks and the later 'more Safety Information' is deferred to the website.\"}, \"indication\": {\"statement\": \"FRUZAQLA® (fruquintinib) treats adults with colorectal cancer that has spread to other parts of the body who have previously received certain anti-cancer treatments.\", \"missing\": [\"Does not name the specific prior therapies required (fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy); 'certain anti-cancer treatments' is vague and could broaden the eligible population\"], \"message\": \"The piece correctly limits use to adults with previously treated metastatic colorectal cancer but replaces the specific required prior regimens with the generic phrase 'certain anti-cancer treatments,' omitting the line-of-therapy detail including the RAS wild-type/anti-EGFR condition.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7482,
+  "output_tokens": 791,
+  "cost_usd": 0.0367278,
+  "duration_ms": 8831
+ }
+}

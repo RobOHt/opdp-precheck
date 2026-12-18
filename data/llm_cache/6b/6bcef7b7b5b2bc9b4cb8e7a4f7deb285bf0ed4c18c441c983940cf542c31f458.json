@@ -1,0 +1,17 @@
+{
+ "key": "6bcef7b7b5b2bc9b4cb8e7a4f7deb285bf0ed4c18c441c983940cf542c31f458",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:54+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3565,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"along with antidepressant medicines to treat major depressive disorder (MDD) in adults\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if REXULTI is safe and effective in children with MDD.\"}], \"message\": \"The PI states that REXULTI is used along with antidepressant medicines to treat MDD in adults (P1, also Indications and Usage P4/P5). It also states that it is not known if REXULTI is safe and effective in children with MDD (P2), so both sentences match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4654,
+  "output_tokens": 686,
+  "cost_usd": 0.00118956,
+  "duration_ms": 4905
+ }
+}

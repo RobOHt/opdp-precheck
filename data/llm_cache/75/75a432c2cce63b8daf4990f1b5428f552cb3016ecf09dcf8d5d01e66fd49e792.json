@@ -1,0 +1,17 @@
+{
+ "key": "75a432c2cce63b8daf4990f1b5428f552cb3016ecf09dcf8d5d01e66fd49e792",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:40+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6790,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"16 (17%) patients had normal mUFC at the end of the extended evaluation phase without dose increase during maintenance or extended evaluation phase.\"}, {\"passage\": \"P1\", \"quote\": \"Out of the 94 patients who enrolled in Study 2, 63 (67%) patients had normal mUFC at the end of the titration phase,\"}], \"message\": \"The 17% figure is only the 16 patients who had normal urinary free cortisol at the end of the extended evaluation phase without any dose increase during maintenance or extended evaluation, so 'by the end of the study' drops a qualifier that changes its meaning. The 67% figure (63 of 94 at the end of titration) is accurate. The quality of life flag does not apply: 'normal' refers to the urinary free cortisol laboratory value, not a patient reported outcome.\", \"suggestion\": \"Of the 94 patients who enrolled in Study 2, 63 (67%) had normal urinary free cortisol (mUFC) at the end of the titration phase. 16 (17%) had normal mUFC at the end of the extended evaluation phase without a dose increase during maintenance or extended evaluation. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5854,
+  "output_tokens": 1998,
+  "cost_usd": 0.0022397600000000004,
+  "duration_ms": 11424
+ }
+}

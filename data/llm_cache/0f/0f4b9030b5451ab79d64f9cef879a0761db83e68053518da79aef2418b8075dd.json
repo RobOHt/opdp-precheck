@@ -1,0 +1,17 @@
+{
+ "key": "0f4b9030b5451ab79d64f9cef879a0761db83e68053518da79aef2418b8075dd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:17+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4278,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During these cycles, a total of 17 (1.8%) females reported pregnancy, leading to a Pearl Index (95% CI) of 4.0 (2.3, 6.4).\"}], \"message\": \"The PI reports these same figures for females aged 35 or younger in the single-arm Study CF111/303: 17 (1.8%) pregnancies, a Pearl Index of 4.0, and a 95% CI of 2.3 to 6.4, over 5,547 evaluable cycles. The claim states the single-arm design, so it does not present the result as controlled.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5325,
+  "output_tokens": 910,
+  "cost_usd": 0.00149381,
+  "duration_ms": 8516
+ }
+}

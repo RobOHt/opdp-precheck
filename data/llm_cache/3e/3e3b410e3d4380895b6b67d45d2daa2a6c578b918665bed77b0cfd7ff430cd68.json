@@ -1,0 +1,17 @@
+{
+ "key": "3e3b410e3d4380895b6b67d45d2daa2a6c578b918665bed77b0cfd7ff430cd68",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12900,
+ "text": "{\"judgments\": [{\"claim_id\": \"c25\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Table 5: Mean change from Baseline in ACR Component Scores at Week 16 in Trial PsA-1 and Trial PsA-2 | Number of Swollen Joints | Mean change at Week 16 | Trial PsA-1 – bDMARD naïve Placebo (N=281): -3.0 | Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W (N=431): -6.6 | Trial PsA-2 – anti-TNFα experienced Placebo (N=133): -2.0 | Trial PsA-2 – anti-TNFα experienced BIMZELX 160 mg Q4W (N=267): -7.0\"}], \"message\": \"The claim implies some patients reach zero swollen joints, but the PI reports only the mean change in swollen joint count at Week 16 (about -6.6 to -7.0 from a baseline of about 9 to 10), not the proportion of patients with no swollen joints. The PI contains no data supporting complete resolution of swollen joints.\", \"suggestion\": \"In adults with active psoriatic arthritis, BIMZELX reduced the mean number of swollen joints at Week 16 compared with placebo.\"}, {\"claim_id\": \"c26\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P14\", \"quote\": \"IGA 0 (\\\"clear\\\") | Trial Ps-1 BIMZELX 320 mg every 4 weeks (N=321) n (%): 188 (59%) | Trial Ps-1 Placebo (N=83) n (%): 0 (0%) | Trial Ps-2 BIMZELX 320 mg every 4 weeks (N=349) n (%): 243 (70%)\"}], \"message\": \"The claim says 100% clear skin for most patients, but the PI shows that at Week 16 59% (Trial Ps-1) and 68% (Trial Ps-2) achieved PASI 100, and 59% and 70% achieved IGA 0. This is not 100% of patients, and it applies only to plaque psoriasis at the 320 mg dose, not to psoriatic arthritis.\", \"suggestion\": \"At Week 16, 59% to 68% of adults with moderate to severe plaque psoriasis achieved 100% skin clearance (PASI 100) with BIMZELX 320 mg every 4 weeks, compared with 0% to 1% on placebo.\"}, {\"claim_id\": \"c27\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The statement implies a return to daily life and personal fulfillment, but none of the listed PI passages report quality of life or functional outcomes supporting this benefit. The passages only describe the medication's use, side effects and administration.\", \"suggestion\": null}, {\"claim_id\": \"c28\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The cost claim concerns a co-pay program, which the PI does not address; the listed passages cover only infections. It would need to be checked against the program's terms and eligibility rules. The claim is also not tied to the drug's indications or risks.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 9644,
+  "output_tokens": 1179,
+  "cost_usd": 0.0416553,
+  "duration_ms": 8401
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c6a8ef7c0114cd4745e158c94974e15b1994ade8ed12770c13d8491b51d632e4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:00+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6083,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In rodents, semaglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures.\"}, {\"passage\": \"P5\", \"quote\": \"Low blood sugar in patients with type 2 diabetes who receive WEGOVY can be both a serious and common side effect.\"}, {\"passage\": \"P1\", \"quote\": \"WEGOVY may increase the chance of food getting into your lungs during surgery or other procedures.\"}], \"message\": \"The listed thyroid C-cell tumor, hypoglycemia (limited to type 2 diabetes) and aspiration risks match the passages provided, so those items are supported. The provided passages do not include the PI text for pancreatitis, gallbladder problems, dehydration and kidney problems, severe stomach problems, allergic reactions, vision changes, increased heart rate, or depression and suicidal thoughts, so those items need the full Warnings and Precautions section to be checked.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5641,
+  "output_tokens": 2055,
+  "cost_usd": 0.00205966,
+  "duration_ms": 10536
+ }
+}

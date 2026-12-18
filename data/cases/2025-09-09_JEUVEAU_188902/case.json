@@ -1,0 +1,228 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_JEUVEAU_188902",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Evolus, Inc.",
+  "brand": "JEUVEAU",
+  "generic": "prabotulinumtoxinA-xvfs",
+  "letter_url": "https://www.fda.gov/media/188902/download",
+  "material_type": "professional newsletter",
+  "material_description": "Professional newsletter “Science Behind Jeuveau” (US-JUV-2500066)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188910/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_JEUVEAU_188902/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "17a914c1-e54b-4b50-965d-b0fd9111bba4",
+   "version": 8,
+   "published_date": "2023-12-14",
+   "effective_date": "20230428",
+   "path": "data/raw/labels/17a914c1-e54b-4b50-965d-b0fd9111bba4/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Professional newsletter (one tall page, no text layer, OCR'd in strips with a layout-aware reading order). The superiority claims rest on FDA knowing of no head-to-head studies and on the cited review article, which are outside the PI; the immunogenicity claims are checkable against the PI's Immunogenicity section and the “may diffuse less” claim against the Boxed Warning on distant spread of toxin effect. The capture clips the left edge of the NAP claims and FDA's quote of the first one inserts “[botulinum neurotoxin type A]”, so that claim stays below the OCR threshold although it is visible on the page.",
+  "categories": [
+   "RISK",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r1",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "MANUFACTURING MATTERS-NOT ALL TOXINS ARE CREATED EQUAL",
+   "location": "newsletter",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest that Jeuveau's manufacturing process and formulation (vacuum-dried, 900 kDa complex with accessory proteins) give it benefits over other botulinum toxin products. FDA knows of no head-to-head studies against other botulinum toxins for glabellar lines that could support “full efficacy” or “full benefit” claims.",
+   "fda_quote": "The newsletter is misleading because it includes claims and representations that suggest that because of its manufacturing process and formulation, Jeuveau offers benefits over other botulinum toxin products, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r2",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "ENSURE PATIENTS GET THE FULL BENEFITS OF TREATMENT",
+   "location": "newsletter",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest that Jeuveau's manufacturing process and formulation (vacuum-dried, 900 kDa complex with accessory proteins) give it benefits over other botulinum toxin products. FDA knows of no head-to-head studies against other botulinum toxins for glabellar lines that could support “full efficacy” or “full benefit” claims.",
+   "fda_quote": "The newsletter is misleading because it includes claims and representations that suggest that because of its manufacturing process and formulation, Jeuveau offers benefits over other botulinum toxin products, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r3",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "Consistency and efficacy starts with manufacturing. Trust vacuum-dried Jeuveau®, a 900 kDa BoNT/A that utilizes the full complex with active accessory protein for full efficacy.",
+   "location": "newsletter",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest that Jeuveau's manufacturing process and formulation (vacuum-dried, 900 kDa complex with accessory proteins) give it benefits over other botulinum toxin products. FDA knows of no head-to-head studies against other botulinum toxins for glabellar lines that could support “full efficacy” or “full benefit” claims.",
+   "fda_quote": "We are not aware of any head-to-head studies comparing Jeuveau to other botulinum toxin products for this use that could be used to support claims that Jeuveau has any unique or added benefits contributing to “full efficacy” or “full benefit” of treatment.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r4",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "NAPs play an active role in BoNT/A [botulinum neurotoxin type A] activity…",
+   "location": "newsletter, nontoxin accessory proteins section",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "In this promotional context, the claims about nontoxin accessory proteins and the 900 kDa molecule imply that Jeuveau's formulation offers added benefits over other botulinum products, but the cited review article only theorizes about BoNT/A products in general and gives no comparative evidence.",
+   "fda_quote": "In the context of this promotional newsletter for Jeuveau, these claims create a misleading impression that Jeuveau’s formulation, which contains NAPs and has a 900 kDa molecular weight, offers additional benefits compared to other botulinum products with differing characteristics, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r5",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "BoNT/A with NAPs effectively reduce glabellar strain vs non-complexed formulation",
+   "location": "newsletter, nontoxin accessory proteins section",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "In this promotional context, the claims about nontoxin accessory proteins and the 900 kDa molecule imply that Jeuveau's formulation offers added benefits over other botulinum products, but the cited review article only theorizes about BoNT/A products in general and gives no comparative evidence.",
+   "fda_quote": "The article only theorizes about the generalized impacts to BoNT/A products and does not evaluate or provide evidence to support the comparative advantage claims above.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r6",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "The field effect of the 900 kDa molecule may contribute to the precision profile, supporting the theory larger structures may diffuse less",
+   "location": "newsletter, nontoxin accessory proteins section",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "In this promotional context, the claims about nontoxin accessory proteins and the 900 kDa molecule imply that Jeuveau's formulation offers added benefits over other botulinum products, but the cited review article only theorizes about BoNT/A products in general and gives no comparative evidence. The “may diffuse less” claim also minimizes the serious risk of distant spread of toxin effect in the Boxed Warning.",
+   "fda_quote": "This is especially concerning considering the claim, “900 kDa molecule[s]…may diffuse less” which also minimizes the serious risk of distant spreading of toxin effects detailed in the BOXED WARNING associated with Jeuveau.",
+   "label_sections_cited": [
+    "BOXED WARNING"
+   ],
+   "label_section_ids": [
+    "ID_a65252ec-c044-4b52-9780-c005fcb503d9"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r7",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "Avoids crystal formation, helping maintain integrity of the toxin, including accessory proteins, for efficacy with less risk of antibody formation.",
+   "location": "newsletter, manufacturing process section",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Jeuveau's manufacturing process reduces or eliminates antibody formation and so the risk of immunogenicity. The cited studies do not show this, and the PI's Immunogenicity section says there is a potential for immunogenicity and that comparing antibody incidence across studies or products may be misleading.",
+   "fda_quote": "These claims suggest that Jeuveau’s manufacturing process reduces or eliminates the formation of antibodies and thus, reduces the risk of immunogenicity, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Immunogenicity"
+   ],
+   "label_section_ids": [
+    "ID_496ceb97-3ee3-4880-a94d-5e782b1191b4"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JEUVEAU_188902#r8",
+   "letter_id": "2025-09-09_JEUVEAU_188902",
+   "record_kind": "claim",
+   "claim_text": "In clinical studies, vacuum-dried toxin formulations produced no antibodies after exposure.",
+   "location": "newsletter, manufacturing process section",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Jeuveau's manufacturing process reduces or eliminates antibody formation and so the risk of immunogenicity. The cited studies do not show this, and the PI's Immunogenicity section says there is a potential for immunogenicity and that comparing antibody incidence across studies or products may be misleading.",
+   "fda_quote": "Thus, the newsletter minimizes the risk of immunogenicity with Jeuveau treatment and misleadingly suggests Jeuveau offers additional benefits compared to other botulinum products due to manufacturing processes.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Immunogenicity"
+   ],
+   "label_section_ids": [
+    "ID_496ceb97-3ee3-4880-a94d-5e782b1191b4"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/17a914c1-e54b-4b50-965d-b0fd9111bba4/v8.xml"
+}

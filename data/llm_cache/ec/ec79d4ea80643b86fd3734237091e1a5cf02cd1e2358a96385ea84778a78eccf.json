@@ -1,0 +1,17 @@
+{
+ "key": "ec79d4ea80643b86fd3734237091e1a5cf02cd1e2358a96385ea84778a78eccf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:51:17+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3042,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"PHEXXI is indicated for the prevention of pregnancy in females of reproductive potential for use as an on-demand method of contraception.\"}, {\"passage\": \"P1\", \"quote\": \"Administer one pre-filled applicator of PHEXXI (5 grams) vaginally immediately before or up to one hour before each act of vaginal intercourse.\"}], \"message\": \"The claim matches the PI: P4 gives the on-demand contraception indication in females of reproductive potential, and P1 gives the 5 gram dose immediately before or up to one hour before each act of vaginal intercourse. The after-sex limitation matches the Limitations of Use in the Indications section, which is not among the listed passages.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4098,
+  "output_tokens": 1903,
+  "cost_usd": 0.00163912,
+  "duration_ms": 9183
+ }
+}

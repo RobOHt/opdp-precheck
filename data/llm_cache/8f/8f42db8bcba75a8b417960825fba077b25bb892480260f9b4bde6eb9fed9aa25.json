@@ -1,0 +1,17 @@
+{
+ "key": "8f42db8bcba75a8b417960825fba077b25bb892480260f9b4bde6eb9fed9aa25",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:19:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5472,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Photodynamic therapy (PDT) with PHOTOFRIN is a two-stage process requiring administration of both drug and light.\"}, {\"passage\": \"P3\", \"quote\": \"one injection of PHOTOFRIN (2 mg/kg administered as a slow intravenous infusion over 3–5 minutes)\"}, {\"passage\": \"P1\", \"quote\": \"up to three courses of PDT (each separated by a minimum of 30 days) can be given.\"}, {\"passage\": \"P1\", \"quote\": \"Before each course of treatment, patients with esophageal cancer should be evaluated for the presence of a tracheoesophageal or bronchoesophageal fistula\"}], \"message\": \"The two-stage sequence, 2 mg/kg dose, 300 J/cm light dose, 40 to 50 hour and 96 to 120 hour light timing, up to three courses at least 30 days apart, and pre-course fistula evaluation all match the PI for esophageal cancer. The PI describes the drug as a slow infusion over 3 to 5 minutes, which the claim calls an injection, but this does not change the dose or timing.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4958,
+  "output_tokens": 2088,
+  "cost_usd": 0.00207622,
+  "duration_ms": 12470
+ }
+}

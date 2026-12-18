@@ -1,0 +1,17 @@
+{
+ "key": "261bc1fc2e65b4a81349cbf96f382af3625d19527f8fdc3e8303dcef07a315d8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:09:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7394,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece gives prominent efficacy headlines and statistics, while its only safety reference is a 'View the safety profile' link to a separate page, and no risk statements appear in the text shown.\"}, \"indication\": {\"statement\": \"Futibatinib (LYTGOBI) is recommended as a National Comprehensive Cancer Network® (NCCN) subsequent-line systemic therapy option for unresectable or metastatic intrahepatic or extrahepatic cholangiocarcinoma with FGFR2 fusions or rearrangements if disease progression\", \"missing\": [\"Adult population: the piece does not state that the indication is limited to adult patients\", \"Intrahepatic only: the piece broadens the use to extrahepatic cholangiocarcinoma, which the approved indication does not include\"], \"message\": \"The piece has no labeled indication statement and instead quotes an NCCN guideline recommendation that extends use to extrahepatic cholangiocarcinoma and omits the adult limit. Viewers could read the recommendation as the approved use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4601,
+  "output_tokens": 2211,
+  "cost_usd": 0.0025294,
+  "duration_ms": 13667
+ }
+}

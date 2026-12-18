@@ -1,0 +1,203 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+  "date": "2025-09-09",
+  "letter_type": "warning",
+  "company": "Eli Lilly and Company",
+  "brand": "ZEPBOUND / MOUNJARO",
+  "generic": "tirzepatide",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eli-lilly-and-company-716485-09092025",
+  "material_type": "online video (TV special)",
+  "material_description": "Direct-to-consumer video \"An Oprah Special: Shame, Blame, and the Weight Loss Revolution\" (ABC, March 18, 2024, then Hulu), featuring paid consultants of the company and a company executive, regarding Zepbound and Mounjaro.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188767/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ZEPBOUND-MOUNJARO_WL716485/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+   "version": 23,
+   "published_date": "2025-07-25",
+   "effective_date": "20250707",
+   "path": "data/raw/labels/487cd7e7-434c-4925-99fa-aa80b1cc776b/v23.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Warning letter about a 42 minute TV special; the exhibit is the 18 page transcript FDA attached on the letter page as \"Promotional Material\" (text layer), which the curated letter list did not include; the transcript words the quoted statements slightly differently from the letter. The letter covers Zepbound and Mounjaro: records use the Zepbound label (primary), and the Mounjaro label in force (setid d2d7da5d-ad07-4228-955f-cf7e355c8cc0, version 28) holds the parallel boxed warning, warnings and adverse reactions. FDA's footnotes say it used the March 2024 Zepbound PI and the July 2023 Mounjaro PI; the pinned versions contain the same boxed warning, warnings and gastrointestinal adverse reaction text. The Form FDA 2253 submission failure is procedural and not recorded.",
+  "categories": [
+   "RISK"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r1",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video, side effects segment (33:35 to 37:47)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Dr. Velazquez mentions only patients with a history of medullary thyroid cancer, so the video omits the boxed warning's contraindication for patients with a personal or family history of MEN 2.",
+   "fda_quote": "First, the video omits an important concept from the boxed warning for both drugs; specifically the contraindication in patients with a personal or family history of MEN 2 due to the risk of thyroid c-cell tumors.",
+   "label_sections_cited": [
+    "boxed warning"
+   ],
+   "label_section_ids": [
+    "s2"
+   ],
+   "omitted_risks": [
+    "WARNING: RISK OF THYROID C-CELL TUMORS",
+    "4 CONTRAINDICATIONS"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r2",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The video completely omits the Zepbound warnings for severe gastrointestinal disease, acute kidney injury, hypersensitivity reactions, hypoglycemia, diabetic retinopathy complications in type 2 diabetes and suicidal behavior and ideation that the Medication Guide describes, and the similar Mounjaro warnings.",
+   "fda_quote": "Additionally, several warnings and precautions associated with Zepbound and Mounjaro are also completely omitted from the video.",
+   "label_sections_cited": [
+    "Medication Guide, What are the possible side effects of ZEPBOUND?",
+    "Medication Guide, What are the possible side effects of MOUNJARO?"
+   ],
+   "label_section_ids": [
+    "s120"
+   ],
+   "omitted_risks": [
+    "5.2 Severe Gastrointestinal Adverse Reactions",
+    "5.3 Acute Kidney Injury",
+    "5.6 Hypersensitivity Reactions",
+    "5.7 Hypoglycemia",
+    "5.8 Diabetic Retinopathy Complications in Patients with Type 2 Diabetes Mellitus",
+    "5.9 Suicidal Behavior and Ideation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r3",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "claim",
+   "claim_text": "There’s been a lot of hype around like pancreatitis, gallbladder complications, concerns for thyroid cancer. This has really not been shown in human studies that this is a downstream complication, and that really the risk is less than 1%.",
+   "location": "video, Dr. Velazquez, 37:00",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Calling pancreatitis, gallbladder complications and thyroid cancer 'hype' with a risk under 1% minimizes the boxed warning and serious warnings: the thyroid C-cell tumor risk is a class boxed warning, acute pancreatitis (including fatal hemorrhagic or necrotizing pancreatitis) and acute gallbladder disease are warnings and precautions.",
+   "fda_quote": "These statements by Dr. Velazquez misleadingly minimize the serious risks of Zepbound and Mounjaro, including the boxed warning.",
+   "label_sections_cited": [
+    "boxed warning",
+    "WARNINGS AND PRECAUTIONS, Acute Pancreatitis"
+   ],
+   "label_section_ids": [
+    "s2",
+    "s21"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r4",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "claim",
+   "claim_text": "If anybody has a history specifically of MTC ... is very, very rare. So if they do have that, we are not prescribing that medication. So, we have to be able to keep up with knowing the data, and recognizing that it’s rare, but it’s there and we have to always screen.",
+   "location": "video, Dr. Velazquez, 37:19",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Describing the thyroid cancer risk as rare 'but it's there' suggests patients need not worry about it, minimizing a boxed warning shared by the GLP-1 class; FDA notes current data cannot exclude a causal link and that Lilly must run a 15 year MTC registry study.",
+   "fda_quote": "Specifically, the statements that “there’s been a lot of hype” about the risks and they are “rare, but…there” are especially egregious, given the nature of the risks to patients from GLP-1 treatment, including pancreatitis, which has led to serious complications.",
+   "label_sections_cited": [
+    "boxed warning"
+   ],
+   "label_section_ids": [
+    "s2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r5",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "claim",
+   "claim_text": "I think that they’ve gotten overhyped. Medicines have side effects, but the important part is that they’re mild to moderate in the research studies.",
+   "location": "video, Dr. Velazquez, 36:48",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Calling side effects 'overhyped' and 'mild to moderate' minimizes them: the PIs say gastrointestinal reactions are sometimes severe, more patients on Zepbound and Mounjaro than on placebo stopped treatment because of them, and other severe reactions such as hypoglycemia were left out.",
+   "fda_quote": "These statements also minimize the risks by describing them as “mild to moderate,” when this has not been demonstrated.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS (Zepbound and Mounjaro PIs)",
+    "ADVERSE REACTIONS (Zepbound and Mounjaro PIs)"
+   ],
+   "label_section_ids": [
+    "s18",
+    "s28"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r6",
+   "letter_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "video, 42 minutes with about four minutes of risk discussion near the end",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information is relegated to about four minutes near the end of a 42 minute video full of benefit representations, with no signal where to find more risk information, so it lacks prominence and readability comparable to the benefit information.",
+   "fda_quote": "Finally, the video is also misleading because it fails to present information related to side effects and contraindications for Zepbound and Mounjaro with a prominence and readability reasonably comparable with the presentation of information relating to the benefits of Zepbound and Mounjaro.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/487cd7e7-434c-4925-99fa-aa80b1cc776b/v23.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "668fd1d43eb81213875b9d86a119cc22952cff0361dd8c698c0f3df5a34c70a8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:43:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 47618,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"concerns for thyroid cancer\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"concerns for thyroid cancer\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"pancreatitis\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"gallbladder complications\"},{\"risk\":\"R5\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R6\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R7\",\"present\":true,\"piece_quote\":\"I was just throwing up and when I went to the ER, that was it.\"},{\"risk\":\"R8\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R9\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R10\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R11\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R12\",\"present\":false,\"piece_quote\":null}],\"prominence\":{\"comparable\":false,\"note\":\"Benefit and weight-loss testimonials fill nearly the whole piece, while risks get one short segment in which they are called 'overhyped', 'mild to moderate' and 'less than one percent', and most of the PI's important risks (including the boxed warning, hypersensitivity, hypoglycemia, kidney injury and aspiration) are never stated clearly.\"},\"indication\":{\"statement\":null,\"missing\":[\"No Wegovy indication statement appears anywhere in the piece\",\"Reduction of major adverse cardiovascular events in adults with established CV disease and obesity or overweight\",\"Chronic weight management: adults and pediatric patients 12 years and older with obesity, and adults with overweight plus at least one weight-related comorbidity\",\"MASH with moderate to advanced fibrosis (F2-F3) in adults, approved under accelerated approval\",\"Use with a reduced-calorie diet and increased physical activity (only loosely mentioned as a 'multi prong approach')\",\"Limitation of use: not recommended with other semaglutide-containing products or other GLP-1 receptor agonists\",\"Broadened by implication: speakers discuss use for general weight loss, lifelong use and being 'on it for the rest of my life', and a 'weight loss revolution' without any population limits\"],\"message\":\"The piece never states what Wegovy is indicated for, so the population, comorbidity, age, MASH, cardiovascular and combination-therapy limits and the limitation of use are all absent. Its general framing of weight-loss medication use implies a broader audience than the labeled indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 19625,
+  "output_tokens": 1528,
+  "cost_usd": 0.0937711,
+  "duration_ms": 13292
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "ee0a8557f5c40a0f2810d381dfeb918d5f7750f15d1b09536a89de226c9d9090",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:24+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5292,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The PI reports a median duration of response of 8.5 months (95% CI 6.2, 13.8) in 112 adagrasib-treated NSCLC patients, and the claim states the same figure and CI for patients who responded. The PI's duration of response is measured among responders, and the claim is labeled as such. The population matches the indication (KRAS G12C-mutated NSCLC after at least one prior systemic therapy).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5629,
+  "output_tokens": 2890,
+  "cost_usd": 0.0025787600000000003,
+  "duration_ms": 14792
+ }
+}

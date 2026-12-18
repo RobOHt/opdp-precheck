@@ -1,0 +1,17 @@
+{
+ "key": "8de15d97284aa3d6e22d9e7919799374f7a0bfaeab5469387489139ed2065231",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:08:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6776,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not mention Adderall XR, therapeutic equivalence, or any savings offer, so the 'Save' headline and the nearby 'Equivalent option' statement cannot be checked against it. Substantiate the equivalence claim with a reference outside the PI and confirm the savings terms with the program documents. The ADHD indication itself matches the PI's Indications and Usage.\", \"suggestion\": \"Save on ADHD treatment with Adzenys XR-ODT, subject to program terms. Remove 'equivalent option' unless it is supported by a specific reference.\"}, {\"claim_id\": \"c10\", \"verdict\": \"not_assessed\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [], \"message\": \"This is a legal footnote on the terms of a savings offer, not a claim about the drug's clinical use. The '30-day' term is not expected to appear in the PI and is not a flagged efficacy or safety figure; confirm it against the program terms.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6014,
+  "output_tokens": 2250,
+  "cost_usd": 0.00237766,
+  "duration_ms": 14313
+ }
+}

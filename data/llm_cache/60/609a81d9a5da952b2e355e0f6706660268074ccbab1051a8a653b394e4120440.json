@@ -1,0 +1,17 @@
+{
+ "key": "609a81d9a5da952b2e355e0f6706660268074ccbab1051a8a653b394e4120440",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:23+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5285,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\"}, {\"passage\": \"P6\", \"quote\": \"Adults and pediatric patients aged 12 years and older with obesity\"}, {\"passage\": \"P4\", \"quote\": \"The indication for MASH is approved under accelerated approval based on improvement of MASH and fibrosis [see Clinical Studies ( 14.4 )] .\"}], \"message\": \"Each approved use in the claim matches the Indications and Usage: cardiovascular risk reduction in adults with established CV disease and obesity or overweight (P1), weight management in patients aged 12 and older with obesity (P6), and MASH under accelerated approval with confirmatory trial dependence (P4). The phrase \\\"long term\\\" mirrors the PI's own \\\"maintain weight reduction long term\\\" indication wording and does not describe response time or duration.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5268,
+  "output_tokens": 2164,
+  "cost_usd": 0.00211596,
+  "duration_ms": 14840
+ }
+}

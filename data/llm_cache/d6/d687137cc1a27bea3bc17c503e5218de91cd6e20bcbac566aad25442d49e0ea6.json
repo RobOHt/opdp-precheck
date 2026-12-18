@@ -1,0 +1,17 @@
+{
+ "key": "d687137cc1a27bea3bc17c503e5218de91cd6e20bcbac566aad25442d49e0ea6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:42:03+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2537,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes an efficacy claim with no risk information at all, so risks are not presented with any prominence against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The IgAN indication is limited to adults at risk for disease progression, and the piece omits this population qualifier.\", \"The FSGS indication (reduce proteinuria in adult and pediatric patients aged 8 years and older without nephrotic syndrome) is omitted entirely.\"], \"message\": \"The piece has no explicit indication statement; its only efficacy claim is for adults with IgAN and drops the 'at risk for disease progression' limit. It also omits the FSGS indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2464,
+  "output_tokens": 1266,
+  "cost_usd": 0.0013635000000000001,
+  "duration_ms": 7199
+ }
+}

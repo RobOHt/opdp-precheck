@@ -1,0 +1,17 @@
+{
+ "key": "6a766646e703c05f09418bbac68f04a926b609352044b0a096d7c86f6c8b3a57",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6281,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Subjects were injected intramuscularly at five sites, one in the procerus muscle and two in each corrugator supercilii muscle, for a total dose in the active treatment groups of 20 Units.\"}, {\"passage\": \"P4\", \"quote\": \"Retreatment of JEUVEAU should be administered no more frequently than every three months.\"}, {\"passage\": \"P7\", \"quote\": \"They are not interchangeable with other preparations of botulinum toxin products and, therefore, units of biological activity of JEUVEAU cannot be compared to nor converted into units of any other botulinum toxin products assessed with any other specific assay method [see Description (11)].\"}], \"message\": \"The PI supports each part of the claim: five-site injection of 0.1 mL (4 Units) per site for a 20 Unit total dose (P3), retreatment no more often than every three months (P4), and Units not interchangeable with other botulinum toxin products (P7). The comparative wording \\\"more frequent than\\\" matches P4's \\\"no more frequently than.\\\"\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5721,
+  "output_tokens": 1238,
+  "cost_usd": 0.0017813599999999998,
+  "duration_ms": 7342
+ }
+}

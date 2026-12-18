@@ -1,0 +1,129 @@
+{
+ "letter": {
+  "letter_id": "2026-01-07_ANKTIVA_190567",
+  "date": "2026-01-07",
+  "letter_type": "untitled",
+  "company": "Altor BioScience, LLC (an indirect wholly-owned subsidiary of ImmunityBio, Inc.)",
+  "brand": "ANKTIVA",
+  "generic": "nogapendekin alfa inbakicept-pmln",
+  "letter_url": "https://www.fda.gov/media/190567/download",
+  "material_type": "HCP + consumer webpages",
+  "material_description": "“Efficacy and Safety” webpage (US-ANK-250071-v1.0) of the ANKTIVA HCP branded website and “Why ANKTIVA®” webpage (US-ANK-250072-v1.0) of the ANKTIVA consumer website",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/190568/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-01-07_ANKTIVA_190567/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "eae31db8-3e7a-d9e0-708d-74419d1b50ff",
+   "version": 9,
+   "published_date": "2025-06-26",
+   "effective_date": "20250624",
+   "path": "data/raw/labels/eae31db8-3e7a-d9e0-708d-74419d1b50ff/v9.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The letter names no label section, but the PI's CLINICAL STUDIES describes QUILT-3.032 as a single-arm trial whose efficacy outcomes were complete response and duration of response only, so the cystectomy and survival claims are checkable from the label. Records 1 and 2 join a heading and its value that the letter prints as nested bullets. An untitled letter of September 9, 2025 addressed similar claims.",
+  "categories": [
+   "EFF",
+   "SEC"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-01-07_ANKTIVA_190567#r1",
+   "letter_id": "2026-01-07_ANKTIVA_190567",
+   "record_kind": "claim",
+   "claim_text": "% Of Responders Who Were Cystectomy Free At 36 Months 84%",
+   "location": "“Efficacy and Safety” HCP webpage",
+   "categories": [
+    "SEC",
+    "EFF"
+   ],
+   "fda_reasoning": "The 36-month cystectomy-free rate is a time-to-event result from QUILT-3.032, a single-arm study in which Anktiva was approved on complete response and duration of response, so it cannot be attributed to Anktiva without a comparator. The footnote calling it a prespecified secondary endpoint to be interpreted with caution does not cure this.",
+   "fda_quote": "These representations on the webpage and consumer webpage misbrand Anktiva by misleadingly suggesting that QUILT-3.032 provided interpretable results regarding the effects of Anktiva on cystectomy avoidance and DSS, even though the design of the QUILT-3.032 study was not capable of establishing improvement on these time-to-event efficacy endpoints.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-01-07_ANKTIVA_190567#r2",
+   "letter_id": "2026-01-07_ANKTIVA_190567",
+   "record_kind": "claim",
+   "claim_text": "Disease-Specific Overall Survival at 36 Months 99%",
+   "location": "“Efficacy and Safety” HCP webpage",
+   "categories": [
+    "SEC",
+    "EFF"
+   ],
+   "fda_reasoning": "Disease-specific survival at 36 months is a time-to-event result from the single-arm QUILT-3.032 study, so it is uninterpretable without a comparator and may reflect the natural history of the disease.",
+   "fda_quote": "However, as QUILT-3.032 was designed as a single-arm study (i.e., with no comparator arm) and cystectomy avoidance and DSS are time-to-event efficacy endpoints, the reported cystectomy avoidance and DSS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Anktiva or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-01-07_ANKTIVA_190567#r3",
+   "letter_id": "2026-01-07_ANKTIVA_190567",
+   "record_kind": "claim",
+   "claim_text": "84% of patients who responded to ANKTIVA were able to keep their bladders at 36 months (n=100)",
+   "location": "“Why ANKTIVA®” consumer webpage",
+   "categories": [
+    "SEC",
+    "EFF"
+   ],
+   "fda_reasoning": "Consumer version of the cystectomy avoidance result from the single-arm QUILT-3.032 study, which cannot establish an effect of Anktiva on a time-to-event endpoint.",
+   "fda_quote": "These representations on the webpage and consumer webpage misbrand Anktiva by misleadingly suggesting that QUILT-3.032 provided interpretable results regarding the effects of Anktiva on cystectomy avoidance and DSS, even though the design of the QUILT-3.032 study was not capable of establishing improvement on these time-to-event efficacy endpoints.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-01-07_ANKTIVA_190567#r4",
+   "letter_id": "2026-01-07_ANKTIVA_190567",
+   "record_kind": "claim",
+   "claim_text": "99% Disease-Specific Overall Survival at 36 Months",
+   "location": "“Why ANKTIVA®” consumer webpage",
+   "categories": [
+    "SEC",
+    "EFF"
+   ],
+   "fda_reasoning": "Consumer version of the disease-specific survival result from the single-arm QUILT-3.032 study, which cannot establish an effect of Anktiva on a time-to-event endpoint.",
+   "fda_quote": "However, as QUILT-3.032 was designed as a single-arm study (i.e., with no comparator arm) and cystectomy avoidance and DSS are time-to-event efficacy endpoints, the reported cystectomy avoidance and DSS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Anktiva or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/eae31db8-3e7a-d9e0-708d-74419d1b50ff/v9.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "19163e4068641a062f058ddfee555b91fc96b00baf0f6b53ad4a69db2cce3eba",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:12:16+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2233,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not address out-of-pocket cost, co-pay amounts, or insurance coverage, so the $0 co-pay claim cannot be checked against it. The claim should be confirmed against the current terms of the JubliaRx co-pay program, and the \\\"most commercially insured patients\\\" population and eligibility limits should be documented. \\\"May\\\" does not remove the implied offer.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The claim implies that JUBLIA removes patients' fear of the fungus, a psychological or quality of life benefit. No PI passage reports any quality of life, patient reported, or emotional outcome, and the PI describes only treatment of toenail onychomycosis due to T. rubrum and T. mentagrophytes.\", \"suggestion\": \"JUBLIA is indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4313,
+  "output_tokens": 1764,
+  "cost_usd": 0.00151596,
+  "duration_ms": 9721
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "8f06786203d51dd81c577298f3afde089eaee71d511350569993e3228c1bd225",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:39:15+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4016,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"All patients who receive Photofrin will be photosensitive and must avoid exposing their skin and eyes to direct sunlight or bright indoor light for at least 30 days; some patients may remain photosensitive for up to 90 days or more.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Instruct patients to wear dark sunglasses with an average white light transmittance of <4% when outdoors for at least 30 days and until ocular sensitivity resolves.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, so the prominence judgment is limited to this photosensitivity-only text, which does not show risks being buried or hidden behind benefit headlines.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Palliation of patients with completely obstructing esophageal cancer\", \"Palliation of patients with partially obstructing esophageal cancer who, in the opinion of their healthcare provider, cannot be satisfactorily treated with Nd:YAG laser therapy\", \"Treatment of microinvasive endobronchial non-small-cell lung cancer in patients for whom surgery and radiotherapy are not indicated\", \"Reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC\", \"Ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy\"], \"message\": \"The piece contains no statement of what Photofrin is indicated for, so none of the PI's indications are communicated. A reader cannot tell the drug's approved uses, populations, or limits from this text.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2976,
+  "output_tokens": 2097,
+  "cost_usd": 0.0018294000000000001,
+  "duration_ms": 9695
+ }
+}

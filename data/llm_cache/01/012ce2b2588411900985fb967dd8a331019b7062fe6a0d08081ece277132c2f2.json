@@ -1,0 +1,17 @@
+{
+ "key": "012ce2b2588411900985fb967dd8a331019b7062fe6a0d08081ece277132c2f2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:53+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 23502,
+ "text": "{\"claims\": [{\"text\": \"• Significant differences observed at Cycle 6\", \"kind\": \"other\"}, {\"text\": \"NEXTSTELLIS was effective in preventing pregnancy\", \"kind\": \"efficacy\"}, {\"text\": \"ACROSS A RANGE OF BODY WEIGHTS1\", \"kind\": \"efficacy\"}, {\"text\": \"98%\", \"kind\": \"efficacy\"}, {\"text\": \"Broad and inclusive population: age, race, and BMI\", \"kind\": \"other\"}, {\"text\": \"Demonstrates consistency of cycle patterns and the withdrawal bleed\", \"kind\": \"efficacy\"}, {\"text\": \"85%\", \"kind\": \"efficacy\"}, {\"text\": \"of women experienced regular withdrawal bleeding\", \"kind\": \"efficacy\"}, {\"text\": \"(range: 82% to 87% across cycles)\", \"kind\": \"efficacy\"}, {\"text\": \"2.8%\", \"kind\": \"safety\"}, {\"text\": \"of patients withdrew from treatment due to bleeding irregularities\", \"kind\": \"safety\"}, {\"text\": \"<1 DAY\", \"kind\": \"efficacy\"}, {\"text\": \"of any unscheduled spotting or bleeding on average per cycle after cycle 1.\", \"kind\": \"efficacy\"}, {\"text\": \"<1.1 lb\", \"kind\": \"safety\"}, {\"text\": \"Very Low Rates of Adverse Reactions Leading\", \"kind\": \"safety\"}, {\"text\": \"Of 3,632 females (ages 16-50 years) in the two phase 3 studies, only 9.6% discontinued due to an adverse reaction.\", \"kind\": \"safety\"}, {\"text\": \"The most common reason for discontinuation ≥1% was bleeding irregularity at 2.8%.\", \"kind\": \"safety\"}, {\"text\": \"One VTE in the phase 3 study program equates to 3.66 per 10,000 women-years\", \"kind\": \"safety\"}, {\"text\": \"One VTE in the global phase 3 studies\", \"kind\": \"safety\"}, {\"text\": \"NEXTSTELLIS had no significant effects on serum fasting glucose or hemoglobin A1C over the 13 cycles of the clinical trial (N=1,864)\", \"kind\": \"safety\"}, {\"text\": \"For women in the phase 3 study, NEXTSTELLIS had minimal impact on lipid\", \"kind\": \"safety\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 13053,
+  "output_tokens": 4408,
+  "cost_usd": 0.09377109999999998,
+  "duration_ms": 27457
+ }
+}

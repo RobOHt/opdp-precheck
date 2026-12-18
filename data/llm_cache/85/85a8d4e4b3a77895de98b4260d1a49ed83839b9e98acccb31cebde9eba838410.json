@@ -1,0 +1,17 @@
+{
+ "key": "85a8d4e4b3a77895de98b4260d1a49ed83839b9e98acccb31cebde9eba838410",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5156,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 days or >35 days in length and cycles in which no intercourse was reported.\"}, {\"passage\": \"P1\", \"quote\": \"The efficacy of PHEXXI for the prevention of pregnancy was evaluated in a multi-center, open-label, single-arm clinical trial in the United States (AMP002; NCT03243305).\"}], \"message\": \"The PI reports a 7-cycle typical-use cumulative pregnancy rate of 13.7% among 1183 subjects with evaluable cycles, from an open-label, single-arm trial in women aged 18 to 35 with regular cycles, so the claim matches the PI. The age range describes the trial population, not the indication, so the population flag does not apply; the claim also omits the 95% CI (10.0%, 17.5%), which is acceptable here.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5388,
+  "output_tokens": 1845,
+  "cost_usd": 0.00199186,
+  "duration_ms": 9289
+ }
+}

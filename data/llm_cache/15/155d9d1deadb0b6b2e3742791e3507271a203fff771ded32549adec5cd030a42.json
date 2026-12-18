@@ -1,0 +1,17 @@
+{
+ "key": "155d9d1deadb0b6b2e3742791e3507271a203fff771ded32549adec5cd030a42",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:47:57+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 1202,
+ "text": "{\"claims\": [{\"text\": \"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT WITHPHOTODYNAMICTHERAPY\", \"kind\": \"mechanism\"}, {\"text\": \"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT WITH PHOTODYNAMIC THERAPY\", \"kind\": \"mechanism\"}, {\"text\": \"ATTACK CANCER MARGINS WITHNON-THERMALLIGHT WITHPHOTODYNAMIC THERAPY\", \"kind\": \"mechanism\"}, {\"text\": \"TARGETING CA\", \"kind\": \"mechanism\"}, {\"text\": \"ESOPHAGEALCANCER\", \"kind\": \"indication\"}, {\"text\": \"Adenocarcinema\", \"kind\": \"indication\"}, {\"text\": \"Pre Treatment\", \"kind\": \"other\"}, {\"text\": \"During Treatment\", \"kind\": \"other\"}, {\"text\": \"1 Month Post Treatment\", \"kind\": \"efficacy\"}, {\"text\": \"12 Months Post Treatment\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2521,
+  "output_tokens": 3559,
+  "cost_usd": 0.0024139799999999996,
+  "duration_ms": 17628
+ }
+}

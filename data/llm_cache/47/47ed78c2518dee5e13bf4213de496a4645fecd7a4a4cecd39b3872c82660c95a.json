@@ -1,0 +1,17 @@
+{
+ "key": "47ed78c2518dee5e13bf4213de496a4645fecd7a4a4cecd39b3872c82660c95a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7750,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Table 9: Efficacy Results for KRYSTAL-1 | Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}, {\"passage\": \"P12\", \"quote\": \"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1.\"}], \"message\": \"The PI reports a confirmed ORR of 43% (95% CI 34, 53; n=112) by BICR in KRYSTAL-1, a single-arm, open-label study. 'Previously treated' is consistent with the indication requiring at least one prior systemic therapy, and the claim discloses the single-arm design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6590,
+  "output_tokens": 325,
+  "cost_usd": 0.0206224,
+  "duration_ms": 9765
+ }
+}

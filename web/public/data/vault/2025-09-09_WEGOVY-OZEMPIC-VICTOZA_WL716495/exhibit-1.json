@@ -1,0 +1,2381 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+  "version": 11,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 171322,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "66e922b989f8fcc7",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 GLP-1 is a physiological regulator of appetite and caloric intake, and the GLP-1 receptor is present in several areas of the brain invo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 50048,
+      "text_end_index__sys": 50211
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Body weight categories (74 and 143 kg) represent the 5% and 95% percentiles in the dataset.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 54103,
+      "text_end_index__sys": 54194
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Body Weight | Baseline mean (kg) | Study 2 (Obesity or overweight with comorbidity) PLACEBO N=655: 105.2 | Study 2 (Obesity or overweig",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 77653,
+      "text_end_index__sys": 77829
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "Medication Guide WEGOVY slows stomach emptying and can affect medicines that need to pass through the stomach quickly.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 157331,
+      "text_end_index__sys": 157432
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Semaglutide is a GLP-1 analogue with 94% sequence homology to human GLP-1.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 49839,
+      "text_end_index__sys": 49913
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 Administer WEGOVY in combination with a reduced-calorie diet and increased physical activity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2829,
+      "text_end_index__sys": 2922
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Table 5. Mean Changes in Anthropometry and Cardiometabolic Parameters at Week 104 in Study 1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 66336,
+      "text_end_index__sys": 66428
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "Medication Guide that may help adults and children aged 12 years and older with obesity, or some adults with excess weight (overweight) who ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 154613,
+      "text_end_index__sys": 154829
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.3 Waist Circumference (cm) | PLACEBO N=67 Baseline: 107.3 | PLACEBO N=67 Change from Baseline (LSMean): -0.6 | WEGOVY N=134 Baseline: 111",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 134597,
+      "text_end_index__sys": 134786
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Body Weight | % change from baseline (LSMean) | Study 6 (BMI ≥35 kg/m2with at least one comorbidity or BMI 27-34.9 kg/m2with at least t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 90494,
+      "text_end_index__sys": 90652
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 17920,
+      "text_end_index__sys": 18184
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.4 The safety and effectiveness of WEGOVY have not been established in pediatric patients:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 45622,
+      "text_end_index__sys": 45709
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.4 Use of WEGOVY for this indication is supported by a 68-week, double-blind, placebo-controlled clinical trial in 201 pediatric patients a",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 43997,
+      "text_end_index__sys": 44155
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 acute pancreatitis was confirmed by adjudication in 4 WEGOVY-treated patients (0.2 cases per 100 patient years) and 1 in placebo-treated",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25501,
+      "text_end_index__sys": 25691
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "Medication Guide WEGOVY may cause serious side effects, including:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 153640,
+      "text_end_index__sys": 153689
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 One episode of severe hypoglycemia (requiring the assistance of another person) was reported in one WEGOVY-treated patient versus no pla",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10502,
+      "text_end_index__sys": 10659
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Acute pancreatitis, including fatal and non-fatal hemorrhagic or necrotizing pancreatitis, has been observed in patients treated with GL",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8360,
+      "text_end_index__sys": 8535
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 It is unknown whether WEGOVY causes thyroid C-cell tumors, including MTC, in humans, as human relevance of semaglutide-induced rodent th",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6917,
+      "text_end_index__sys": 7097
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "Medication Guide Do not use WEGOVY if you or any of your family have ever had a type of thyroid cancer called medullary thyroid carcinoma (M",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 154153,
+      "text_end_index__sys": 154386
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 The safety and efficacy of WEGOVY for weight reduction and long-term maintenance of body weight in conjunction with a reduced calorie d",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 71243,
+      "text_end_index__sys": 71496
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 WEGOVY lowers blood glucose and can cause hypoglycemia.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10154,
+      "text_end_index__sys": 10209
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 There have been postmarketing reports of acute kidney injury, in some cases requiring hemodialysis, in patients treated with semaglutide",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11633,
+      "text_end_index__sys": 11770
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 Serious hypersensitivity reactions (e.g., anaphylaxis, angioedema) have been reported with WEGOVY.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 12590,
+      "text_end_index__sys": 12688
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 In a 2-year trial with semaglutide 0.5 mg and 1 mg once-weekly injection in adult patients with type 2 diabetes and high CV risk, diabet",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13360,
+      "text_end_index__sys": 13600
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Treatment with WEGOVY was associated with increases in resting heart rate.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 14575,
+      "text_end_index__sys": 14649
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 Suicidal behavior and ideation have been reported in clinical trials with other weight management products.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15637,
+      "text_end_index__sys": 15744
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 WEGOVY delays gastric emptying [see Clinical Pharmacology ( 12.2 )] .",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16144,
+      "text_end_index__sys": 16213
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 WEGOVY is indicated in combination with a reduced calorie diet and increased physical activity:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1070,
+      "text_end_index__sys": 1165
+     }
+    }
+   ],
+   "anchor_keys": [
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p2",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_48c45835-6ada-4d41-8ccc-88d1593364c3#p16",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p12",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p31",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_7df6ec8f-a0b5-476a-8715-51d26e824fa8#p4",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_a70fd91e-17e2-4820-aa40-9d42e2c0e84e#p26",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p12",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_1babf240-162a-439d-a6da-66360d7acf97#p33",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p41",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_2380cefa-97cb-4a62-8a29-963ed5283806#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_23092d1f-3463-45da-8abf-3c9eed9157f9#p4",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_23092d1f-3463-45da-8abf-3c9eed9157f9#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_2380cefa-97cb-4a62-8a29-963ed5283806#p62",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p6",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_4ec5f127-cf14-4c4b-afe2-2ef26a06ed39#p2",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_1f308454-493d-40b2-a3a5-1a5806534c65#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_f2bce736-e8a5-453c-844c-87bf0c284f09#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p8",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_4ec5f127-cf14-4c4b-afe2-2ef26a06ed39#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_e31e47cc-0f8c-4e3f-8650-b8a49eacbe06#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_e2b07e95-3596-4a46-97c8-4368de62dfa6#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_7c8844c1-824c-426d-8b8b-6745e22c8063#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_6a54bb7f-dfdb-4dc4-9d13-82ad1b0cfffe#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_447bccea-f565-49f6-b2c5-99530fc2cff7#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_20ba794c-63c6-4809-a4f2-5ca74b5328c8#p1",
+    "ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_dc3213f5-a82e-49c5-bd95-ce4580247b2a#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "These drugs quiet the food noise or the cravings to eat.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       570.43,
+       481.68,
+       570.43,
+       90.0,
+       553.82,
+       481.68,
+       553.82,
+       90.0,
+       554.4,
+       165.96,
+       554.4,
+       90.0,
+       538.24,
+       165.96,
+       538.24
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim says these drugs quiet food noise or cravings, but the PI reports no food noise or craving endpoint. It describes only an appetite-regulation mechanism, and the listed passages do not address cravings at all.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       570.43,
+       481.68,
+       570.43,
+       90.0,
+       553.82,
+       481.68,
+       553.82,
+       90.0,
+       554.4,
+       165.96,
+       554.4,
+       90.0,
+       538.24,
+       165.96,
+       538.24
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I've lost over 110 pounds on Wegovy, Mounjaro, and semaglutide compound, and I am now back on Wegovy again.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       486.91,
+       500.88,
+       486.91,
+       90.0,
+       470.3,
+       500.88,
+       470.3,
+       90.0,
+       470.88,
+       466.2,
+       470.88,
+       90.0,
+       454.72,
+       466.2,
+       454.72
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_48c45835-6ada-4d41-8ccc-88d1593364c3#p16}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): This is an individual testimonial of over 110 pounds lost across several products, including a compounded semaglutide and Mounjaro. The PI reports no such result for WEGOVY and presents no individual or typical weight loss figure in the listed passages.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       486.91,
+       500.88,
+       486.91,
+       90.0,
+       470.3,
+       500.88,
+       470.3,
+       90.0,
+       470.88,
+       466.2,
+       470.88,
+       90.0,
+       454.72,
+       466.2,
+       454.72
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It literally gives you your life back because it gives you your freaking brain back.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       156.96,
+       504.24,
+       156.96,
+       90.0,
+       140.8,
+       504.24,
+       140.8,
+       90.0,
+       141.12,
+       118.68,
+       141.12,
+       90.0,
+       124.96,
+       118.68,
+       124.96
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim implies WEGOVY restores a person's life and cognition. The PI reports no quality of life or cognitive benefit, and the animal mechanism data on food intake regulation do not support it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       156.96,
+       504.24,
+       156.96,
+       90.0,
+       140.8,
+       504.24,
+       140.8,
+       90.0,
+       141.12,
+       118.68,
+       141.12,
+       90.0,
+       124.96,
+       118.68,
+       124.96
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In my lifetime, I never dreamed that we would be talking about medicines that are providing hope for people like me who have struggled for years with being overweight or with obesity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       657.84,
+       522.12,
+       657.84,
+       90.0,
+       641.68,
+       522.12,
+       641.68,
+       90.0,
+       642.0,
+       524.04,
+       642.0,
+       90.0,
+       625.84,
+       524.04,
+       625.84,
+       90.0,
+       626.16,
+       505.92,
+       626.16,
+       90.0,
+       610.0,
+       505.92,
+       610.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QOL): The claim says medicines provide hope to people with overweight or obesity, implying a benefit in well-being. The PI reports weight reduction results, not hope or other quality of life outcomes, and the claim does not name the approved population (obesity, or overweight with a weight-related comorbidity).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       657.84,
+       522.12,
+       657.84,
+       90.0,
+       641.68,
+       522.12,
+       641.68,
+       90.0,
+       642.0,
+       524.04,
+       642.0,
+       90.0,
+       625.84,
+       524.04,
+       625.84,
+       90.0,
+       626.16,
+       505.92,
+       626.16,
+       90.0,
+       610.0,
+       505.92,
+       610.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The difference between, for me, being on the medication is now I can eat a half a bagel and be fine, right?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       548.71,
+       523.68,
+       548.71,
+       90.0,
+       532.1,
+       523.68,
+       532.1,
+       90.0,
+       532.68,
+       325.92,
+       532.68,
+       90.0,
+       516.52,
+       325.92,
+       516.52
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p31}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim implies patients can eat normal portions and be fine, an appetite or eating-behavior benefit. The PI reports no food intake or eating-behavior outcome, and a personal testimonial does not show it is typical.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       548.71,
+       523.68,
+       548.71,
+       90.0,
+       532.1,
+       523.68,
+       532.1,
+       90.0,
+       532.68,
+       325.92,
+       532.68,
+       90.0,
+       516.52,
+       325.92,
+       516.52
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI says nothing about how many weight management drugs are FDA approved, so the figure of seven cannot be checked against it. It would need FDA's list of approved weight management drugs, such as Drugs@FDA.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       282.43,
+       520.08,
+       282.43,
+       90.0,
+       265.82,
+       520.08,
+       265.82,
+       90.0,
+       266.4,
+       503.52,
+       266.4,
+       90.0,
+       250.24,
+       503.52,
+       250.24
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "There's the newer agents like GLP ones. These medications are a new era for the treatment of obesity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       250.44,
+       480.0,
+       250.44,
+       90.0,
+       234.28,
+       480.0,
+       234.28,
+       90.0,
+       234.6,
+       520.8,
+       234.6,
+       90.0,
+       218.44,
+       520.8,
+       218.44
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): \"A new era\" and \"newer agents\" are comparative or novelty claims. The PI describes semaglutide as a GLP-1 receptor agonist but cannot establish a new era of treatment; approval history or other literature would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       250.44,
+       480.0,
+       250.44,
+       90.0,
+       234.28,
+       480.0,
+       234.28,
+       90.0,
+       234.6,
+       520.8,
+       234.6,
+       90.0,
+       218.44,
+       520.8,
+       218.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When someone takes a GLP one receptor agonist or a GLP one medication, it is essentially copying what our normal GLP one hormone does in our body.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       145.51,
+       514.44,
+       145.51,
+       90.0,
+       128.9,
+       514.44,
+       128.9,
+       90.0,
+       129.36,
+       520.44,
+       129.36,
+       90.0,
+       113.2,
+       520.44,
+       113.2,
+       90.0,
+       113.52,
+       242.28,
+       113.52,
+       90.0,
+       97.36,
+       242.28,
+       97.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI says semaglutide is a GLP-1 analogue and receptor agonist with 94% sequence homology to human GLP-1, which supports a similar mechanism. 'Essentially copying' the natural hormone is simpler than that, and the claim then says it does it 'a little bit better', which the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       145.51,
+       514.44,
+       145.51,
+       90.0,
+       128.9,
+       514.44,
+       128.9,
+       90.0,
+       129.36,
+       520.44,
+       129.36,
+       90.0,
+       113.2,
+       520.44,
+       113.2,
+       90.0,
+       113.52,
+       242.28,
+       113.52,
+       90.0,
+       97.36,
+       242.28,
+       97.36
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says semaglutide copies the natural GLP-1 hormone 'a little bit better', a comparison to native GLP-1. No PI passage was retrieved for this claim, and the PI does not report a comparison of efficacy or activity against native GLP-1. It would need nonclinical or pharmacology data outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       87.6,
+       232.68,
+       87.6,
+       90.0,
+       71.44,
+       232.68,
+       71.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "What that means is it's working on the brain to help with reducing food noise.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       721.32,
+       466.08,
+       721.32,
+       90.0,
+       705.16,
+       466.08,
+       705.16
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI describes appetite regulation and animal data showing semaglutide activates neurons in brain regions involved in food intake. It does not mention 'food noise' or show that WEGOVY reduces it in patients, which implies a patient-experienced benefit the PI does not report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       721.32,
+       466.08,
+       721.32,
+       90.0,
+       705.16,
+       466.08,
+       705.16
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It's working directly on the gut to slow the digestion so that you're going to be noticing that you're feeling satiety faster, because right now we know from the science that individuals living with obesity, their GLP one is not working the way it should.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       695.4,
+       510.0,
+       695.4,
+       90.0,
+       679.24,
+       510.0,
+       679.24,
+       90.0,
+       679.56,
+       486.84,
+       679.56,
+       90.0,
+       663.4,
+       486.84,
+       663.4,
+       90.0,
+       663.72,
+       474.0,
+       663.72,
+       90.0,
+       647.56,
+       474.0,
+       647.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI describes GLP-1 receptor agonism but not that the drug works on the brain to reduce food noise, that it speeds satiety, or that GLP-1 does not work properly in obesity. The PI does mention slowed stomach emptying only in the Medication Guide.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       695.4,
+       510.0,
+       695.4,
+       90.0,
+       679.24,
+       510.0,
+       679.24,
+       90.0,
+       679.56,
+       486.84,
+       679.56,
+       90.0,
+       663.4,
+       486.84,
+       663.4,
+       90.0,
+       663.72,
+       474.0,
+       663.72,
+       90.0,
+       647.56,
+       474.0,
+       647.56
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And so now we're enhancing that by taking the medication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       637.8,
+       377.88,
+       637.8,
+       90.0,
+       621.64,
+       377.88,
+       621.64
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (ADM): The PI describes semaglutide as a GLP-1 receptor agonist. It does not say the drug 'enhances' a deficient native GLP-1 system, which carries over the unsupported premise that GLP-1 is not working in obesity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       637.8,
+       377.88,
+       637.8,
+       90.0,
+       621.64,
+       377.88,
+       621.64
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And so it allows for it to basically do the lock and key situation where you have a hormone that is the key and the receptor which is the lock and allowing it to bind to different organs to reprogram it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       612.0,
+       484.44,
+       612.0,
+       90.0,
+       595.84,
+       484.44,
+       595.84,
+       90.0,
+       596.16,
+       494.64,
+       596.16,
+       90.0,
+       580.0,
+       494.64,
+       580.0,
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The lock-and-key description of receptor binding is consistent with the PI. But the PI says binding is to the GLP-1 receptor, and says nothing of binding 'different organs' or 'reprogramming' them, which overstates the mechanism.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       612.0,
+       484.44,
+       612.0,
+       90.0,
+       595.84,
+       484.44,
+       595.84,
+       90.0,
+       596.16,
+       494.64,
+       596.16,
+       90.0,
+       580.0,
+       494.64,
+       580.0,
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF, QNT): The claim says this class gives 'double' the weight loss of prior medications over decades. The linked passages contain no head-to-head comparison or comparator data for earlier therapies, and the PI reports only placebo-controlled results. A comparison with prior treatments would need sources outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04,
+       90.0,
+       564.36,
+       508.08,
+       564.36,
+       90.0,
+       548.2,
+       508.08,
+       548.2,
+       90.0,
+       548.52,
+       512.88,
+       548.52,
+       90.0,
+       532.36,
+       512.88,
+       532.36
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In combination, of course, with a healthy lifestyle.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       548.52,
+       512.88,
+       548.52,
+       90.0,
+       532.36,
+       512.88,
+       532.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_7df6ec8f-a0b5-476a-8715-51d26e824fa8#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says these medications are a little more effective than other drugs used for 10-20 years. The PI lists no head-to-head comparison with other weight management drugs; other studies would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       413.28,
+       502.08,
+       413.28,
+       90.0,
+       397.12,
+       502.08,
+       397.12,
+       90.0,
+       397.44,
+       485.04,
+       397.44,
+       90.0,
+       381.28,
+       485.04,
+       381.28
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies WEGOVY reduces constant thoughts about food, a patient-reported benefit. None of the listed PI passages report food preoccupation or any such patient-reported outcome, so the PI does not support it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       182.88,
+       517.68,
+       182.88,
+       90.0,
+       166.72,
+       517.68,
+       166.72
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is a personal statement about combining the drug with exercise and diet. It makes no efficacy or safety claim about the drug beyond the indicated use with diet and physical activity, which the PI's indication already states.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       182.88,
+       517.68,
+       182.88,
+       90.0,
+       166.72,
+       517.68,
+       166.72,
+       90.0,
+       167.04,
+       512.52,
+       167.04,
+       90.0,
+       150.88,
+       512.52,
+       150.88,
+       90.0,
+       151.08,
+       524.4,
+       151.08,
+       90.0,
+       134.92,
+       524.4,
+       134.92
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Yeah, the data would support that. I mean, we have good trials showing that when these patients stop the medication, the disease comes back.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       544.51,
+       524.04,
+       544.51,
+       90.0,
+       527.9,
+       524.04,
+       527.9,
+       90.0,
+       528.48,
+       498.0,
+       528.48,
+       90.0,
+       512.32,
+       498.0,
+       512.32,
+       90.0,
+       512.83,
+       507.24,
+       512.83,
+       90.0,
+       496.22,
+       507.24,
+       496.22
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_a70fd91e-17e2-4820-aa40-9d42e2c0e84e#p26}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim says trials show the disease comes back after stopping the medication. The listed PI passages report no results on discontinuation or weight regain.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       544.51,
+       524.04,
+       544.51,
+       90.0,
+       527.9,
+       524.04,
+       527.9,
+       90.0,
+       528.48,
+       498.0,
+       528.48,
+       90.0,
+       512.32,
+       498.0,
+       512.32,
+       90.0,
+       512.83,
+       507.24,
+       512.83,
+       90.0,
+       496.22,
+       507.24,
+       496.22
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The statement is about Victoza, not WEGOVY, and says the drug helps her eat less. The WEGOVY PI passages listed contain no information about Victoza or reduced food intake, so there is no support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       90.0,
+       163.75,
+       343.2,
+       163.75,
+       90.0,
+       147.14,
+       343.2,
+       147.14
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When she started to lose that weight, it was like a butterfly coming out of a cocoon.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       90.0,
+       137.83,
+       518.64,
+       137.83,
+       90.0,
+       121.22,
+       518.64,
+       121.22,
+       90.0,
+       121.8,
+       282.96,
+       121.8,
+       90.0,
+       105.64,
+       282.96,
+       105.64
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The 'butterfly coming out of a cocoon' analogy implies a transformative personal and psychosocial benefit from weight loss. The PI describes only weight loss and weight maintenance and reports no quality of life or psychosocial outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       90.0,
+       137.83,
+       518.64,
+       137.83,
+       90.0,
+       121.22,
+       518.64,
+       121.22,
+       90.0,
+       121.8,
+       282.96,
+       121.8,
+       90.0,
+       105.64,
+       282.96,
+       105.64
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "She's lost 108 pounds.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       90.0,
+       554.4,
+       505.44,
+       554.4,
+       90.0,
+       538.24,
+       505.44,
+       538.24
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_1babf240-162a-439d-a6da-66360d7acf97#p33}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The claim of 108 pounds lost is an individual result, and the PI does not report that figure. The PI shows group mean results in a trial, and an individual outlier outcome implies a typical result the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       90.0,
+       554.4,
+       505.44,
+       554.4,
+       90.0,
+       538.24,
+       505.44,
+       538.24
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (IND): The question concerns Victoza's adolescent approval status. The WEGOVY PI passages listed do not address Victoza, so this can only be checked against the Victoza prescribing information.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       90.0,
+       486.91,
+       490.68,
+       486.91,
+       90.0,
+       470.3,
+       490.68,
+       470.3,
+       90.0,
+       470.88,
+       464.4,
+       470.88,
+       90.0,
+       454.72,
+       464.4,
+       454.72
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (IND, SUP): The claim says Mounjaro and Zepbound are not approved for adolescents and implies Victoza is the alternative. The WEGOVY PI does not address those products, so their labels would be needed. It also omits that WEGOVY is approved for patients aged 12 and older with obesity, which makes the comparison misleading.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       90.0,
+       470.88,
+       464.4,
+       470.88,
+       90.0,
+       454.72,
+       464.4,
+       454.72,
+       90.0,
+       455.04,
+       513.48,
+       455.04,
+       90.0,
+       438.88,
+       513.48,
+       438.88
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The statement implies Victoza is less effective than Wegovy for this patient. The PI passages listed contain no comparison with Victoza (liraglutide), so it cannot be checked against the PI; a head-to-head source would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       90.0,
+       302.35,
+       499.56,
+       302.35,
+       90.0,
+       285.74,
+       499.56,
+       285.74
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim implies a social and quality of life benefit (feeling more noticed, being treated differently). None of the listed PI passages report any such patient-reported outcome, so the PI does not support it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       90.0,
+       234.79,
+       503.28,
+       234.79,
+       90.0,
+       218.18,
+       503.28,
+       218.18,
+       90.0,
+       218.76,
+       497.04,
+       218.76,
+       90.0,
+       202.6,
+       497.04,
+       202.6,
+       90.0,
+       202.92,
+       294.48,
+       202.92,
+       90.0,
+       186.76,
+       294.48,
+       186.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The statement of making the cheer squad implies a functional or lifestyle benefit from treatment. The PI passages listed contain no evidence of improved social, athletic or daily-life function.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       90.0,
+       151.27,
+       498.48,
+       151.27,
+       90.0,
+       134.66,
+       498.48,
+       134.66,
+       90.0,
+       135.24,
+       202.32,
+       135.24,
+       90.0,
+       119.08,
+       202.32,
+       119.08
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim says the drug changed the patient's relationship with food and her entire life, a quality of life benefit. The PI reports no such patient-reported outcome, and an individual testimonial may be read as typical.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       522.79,
+       516.96,
+       522.79,
+       90.0,
+       506.18,
+       516.96,
+       506.18,
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I'm down now to 308 pounds, which is 85 pounds total, 55 I've started.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6,
+       90.0,
+       490.92,
+       384.48,
+       490.92,
+       90.0,
+       474.76,
+       384.48,
+       474.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p41}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): A single patient's loss of 85 pounds (about 22% of 370 pounds) is presented without the typical result. The PI shows a mean change of -13.2% with WEGOVY 2.4 mg versus -2.1% with placebo in Study 6, so an individual outcome suggests more than most patients achieve.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6,
+       90.0,
+       490.92,
+       384.48,
+       490.92,
+       90.0,
+       474.76,
+       384.48,
+       474.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim implies the drug gives patients hope and ends self-blame, a psychological benefit. The PI reports no such outcome; the \"Number one\" wording also adds a priority impression the PI cannot support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       240.67,
+       509.88,
+       240.67,
+       90.0,
+       224.06,
+       509.88,
+       224.06,
+       90.0,
+       224.64,
+       487.32,
+       224.64,
+       90.0,
+       208.48,
+       487.32,
+       208.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And then to hear all along, it's you fighting your brain.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       182.88,
+       510.72,
+       182.88,
+       90.0,
+       166.72,
+       510.72,
+       166.72
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_32b72df7-94b6-4674-9a52-2ebce5d87e0e#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The statement presents as established that obesity is a matter of fighting one's brain. The PI describes only that GLP-1 receptors are in appetite-regulating brain areas and that animal studies show semaglutide activates neurons there; it does not establish this as the cause of a patient's weight or the drug's effect in humans.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       182.88,
+       510.72,
+       182.88,
+       90.0,
+       166.72,
+       510.72,
+       166.72
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (IND): The statement that some people need medication because of a biological underpinning is a general disease-state claim, and the listed passages do not address it. It also does not state the approved indications or that use is with a reduced calorie diet and increased physical activity; support would need to come from a source outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       90.0,
+       343.92,
+       494.52,
+       343.92,
+       90.0,
+       327.76,
+       494.52,
+       327.76,
+       90.0,
+       328.08,
+       516.84,
+       328.08,
+       90.0,
+       311.92,
+       516.84,
+       311.92
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim cites an unnamed study of the drug class reporting nearly 17% discontinued for side effects. None of the listed passages (Medication Guide side effect text, MASH and weight tables) reports a discontinuation rate for WEGOVY, so the figure cannot be checked against the PI. The source study would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       705.67,
+       506.64,
+       705.67,
+       90.0,
+       689.06,
+       506.64,
+       689.06,
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Now, the vast majority of which were gastro intestinal,",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48,
+       90.0,
+       673.68,
+       513.84,
+       673.68,
+       90.0,
+       657.52,
+       513.84,
+       657.52
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_2380cefa-97cb-4a62-8a29-963ed5283806#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The listed passages do not state that the vast majority of discontinuations due to side effects were gastrointestinal. They address acute kidney injury secondary to GI reactions and retinal disorders, not the share of discontinuations. The source study would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48,
+       90.0,
+       673.68,
+       513.84,
+       673.68,
+       90.0,
+       657.52,
+       513.84,
+       657.52
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says GLP-1 agonists were first FDA approved for type 2 diabetes almost 20 years ago. The listed passages contain no approval history or dates, and a label does not establish approval timing or being first. FDA approval records would be needed. The statement also does not describe WEGOVY's approved indications.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       552.6,
+       521.28,
+       552.6,
+       90.0,
+       536.44,
+       521.28,
+       536.44,
+       90.0,
+       536.76,
+       499.56,
+       536.76,
+       90.0,
+       520.6,
+       499.56,
+       520.6
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So we have extensive safety and efficacy data. They have a good track record.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       536.76,
+       499.56,
+       536.76,
+       90.0,
+       520.6,
+       499.56,
+       520.6,
+       90.0,
+       520.92,
+       510.12,
+       520.92,
+       90.0,
+       504.76,
+       510.12,
+       504.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_23092d1f-3463-45da-8abf-3c9eed9157f9#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_23092d1f-3463-45da-8abf-3c9eed9157f9#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, EFF): The statement of extensive safety and efficacy data and a good track record is a broad reassurance that minimizes risk, given the PI's Boxed Warning on thyroid C-cell tumors and its warnings on hypoglycemia, acute kidney injury and other risks. The PI also notes that safety and effectiveness have not been established in some pediatric populations, so the data are not uniformly extensive.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       536.76,
+       499.56,
+       536.76,
+       90.0,
+       520.6,
+       499.56,
+       520.6,
+       90.0,
+       520.92,
+       510.12,
+       520.92,
+       90.0,
+       504.76,
+       510.12,
+       504.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (RISK, OTHER): The claim sets a frequency of one in 100,000 for a rare risk, but none of the listed passages reports an incidence figure for any adverse reaction at that rate. The PI does not quantify the thyroid C-cell tumor risk in humans, so this would need an outside source and should not minimize the boxed warning.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       409.8,
+       510.12,
+       409.8,
+       90.0,
+       393.64,
+       510.12,
+       393.64,
+       90.0,
+       393.96,
+       518.4,
+       393.96,
+       90.0,
+       377.8,
+       518.4,
+       377.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "That's one case, but if all of a sudden a million people are on that drug, you're going to see that rare risk or side effect 10 times.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       393.96,
+       518.4,
+       393.96,
+       90.0,
+       377.8,
+       518.4,
+       377.8,
+       90.0,
+       378.12,
+       508.92,
+       378.12,
+       90.0,
+       361.96,
+       508.92,
+       361.96
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_2380cefa-97cb-4a62-8a29-963ed5283806#p62}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK): The claim presents a hypothetical of 10 cases per million users as the expected rate of a rare risk. The PI reports acute pancreatitis at 0.2 cases per 100 patient years in trials, far higher than that, and gives no rate that supports the claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       393.96,
+       518.4,
+       393.96,
+       90.0,
+       377.8,
+       518.4,
+       377.8,
+       90.0,
+       378.12,
+       508.92,
+       378.12,
+       90.0,
+       361.96,
+       508.92,
+       361.96
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is a patient's personal account of nausea during treatment, not a claim about the drug's efficacy or safety profile. It does not state a benefit or minimize a risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       179.59,
+       508.68,
+       179.59,
+       90.0,
+       162.98,
+       508.68,
+       162.98,
+       90.0,
+       163.56,
+       381.6,
+       163.56,
+       90.0,
+       147.4,
+       381.6,
+       147.4
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is a patient's personal account of stopping treatment after vomiting and an ER visit. It is not a promotional claim about the drug, and it presents an adverse experience rather than a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       137.83,
+       512.28,
+       137.83,
+       90.0,
+       121.22,
+       512.28,
+       121.22,
+       90.0,
+       121.8,
+       521.4,
+       121.8,
+       90.0,
+       105.64,
+       521.4,
+       105.64
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I think that they've gotten overhyped. Medicines have side effects, but the important part is that they're mild to moderate in the research studies.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       419.35,
+       494.64,
+       419.35,
+       90.0,
+       402.74,
+       494.64,
+       402.74,
+       90.0,
+       403.32,
+       518.04,
+       403.32,
+       90.0,
+       387.16,
+       518.04,
+       387.16,
+       90.0,
+       387.48,
+       262.32,
+       387.48,
+       90.0,
+       371.32,
+       262.32,
+       371.32
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_4ec5f127-cf14-4c4b-afe2-2ef26a06ed39#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The claim says side effects are mild to moderate in the studies, but the PI lists serious side effects (pancreatitis, gallbladder problems, hypoglycemia, a boxed warning for thyroid C-cell tumors). The PI does not characterize adverse reactions overall as mild to moderate, and the claim minimizes the serious risks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       419.35,
+       494.64,
+       419.35,
+       90.0,
+       402.74,
+       494.64,
+       402.74,
+       90.0,
+       403.32,
+       518.04,
+       403.32,
+       90.0,
+       387.16,
+       518.04,
+       387.16,
+       90.0,
+       387.48,
+       262.32,
+       387.48,
+       90.0,
+       371.32,
+       262.32,
+       371.32
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So there's been a lot of hype around, like pancreatitis, gallbladder complications, concerns for thyroid cancer. So there this is really not been shown in human studies that this is a downstream complication and that really that the risk is less than one ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       303.96,
+       480.6,
+       303.96,
+       90.0,
+       287.8,
+       480.6,
+       287.8,
+       90.0,
+       288.12,
+       515.64,
+       288.12,
+       90.0,
+       271.96,
+       515.64,
+       271.96,
+       90.0,
+       272.16,
+       505.56,
+       272.16,
+       90.0,
+       256.0,
+       505.56,
+       256.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_1f308454-493d-40b2-a3a5-1a5806534c65#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_f2bce736-e8a5-453c-844c-87bf0c284f09#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK): The claim says pancreatitis, gallbladder and thyroid cancer concerns are hype and not shown in human studies, with risk under one percent. The PI warns of acute pancreatitis (including fatal cases) and gallbladder disease, and states that human relevance of thyroid C-cell tumors is unknown, not that it is disproven; no under one percent figure is given.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       303.96,
+       480.6,
+       303.96,
+       90.0,
+       287.8,
+       480.6,
+       287.8,
+       90.0,
+       288.12,
+       515.64,
+       288.12,
+       90.0,
+       271.96,
+       515.64,
+       271.96,
+       90.0,
+       272.16,
+       505.56,
+       272.16,
+       90.0,
+       256.0,
+       505.56,
+       256.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "medullary thyroid cancer is very, very rare.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       224.64,
+       524.64,
+       224.64,
+       90.0,
+       208.48,
+       524.64,
+       208.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_d36187e5-20e0-4ffb-b127-5f6593b713ea#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (RISK): The PI contraindicates WEGOVY in patients with a history of MTC but does not state how common MTC is. The rarity of MTC in the general population would need an epidemiologic source, and the statement should not play down the Boxed Warning, since it is unknown whether WEGOVY causes MTC in humans.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       224.64,
+       524.64,
+       224.64,
+       90.0,
+       208.48,
+       524.64,
+       208.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "They're seeing treatments that are showing this efficacy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 17,
+      "coordinates__sys": [
+       90.0,
+       248.76,
+       509.52,
+       248.76,
+       90.0,
+       232.6,
+       509.52,
+       232.6
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:ee06186f-2aa3-4990-a760-757579d8f77b:v11:ID_ab59ceb6-2b1a-4ba2-9144-0e0caefc328b#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The statement is vague and does not say which treatments, which condition or what efficacy. It implies general efficacy of obesity treatments, whereas the PI reports efficacy only for WEGOVY in its specific studied populations and with diet and physical activity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 17,
+      "coordinates__sys": [
+       90.0,
+       248.76,
+       509.52,
+       248.76,
+       90.0,
+       232.6,
+       509.52,
+       232.6
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.4 Hypoglycemia, 5.5 Acute Kidney Injury Due to Volume Depletion, 5.7 Hypersensitivity Reactions, 5.8 Diabetic Retinopathy Complications in Patients with Type 2 Diabetes, 5.9 Heart Rate Increase, 5.10 Suicidal Behavior and Ideation, 5.11 Pulmonary Aspiration During General Anesthesia or Deep Sedation from the PI, so it omits material risk information. Benefit and weight-loss testimonials fill nearly the whole piece, while risks get one short segment in which they are called 'overhyped', 'mild to moderate' and 'less than one percent', and most of the PI's important risks (including the boxed warning, hypersensitivity, hypoglycemia, kidney injury and aspiration) are never stated clearly.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece never states what Wegovy is indicated for, so the population, comorbidity, age, MASH, cardiovascular and combination-therapy limits and the limitation of use are all absent. Its general framing of weight-loss medication use implies a broader audience than the labeled indications.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

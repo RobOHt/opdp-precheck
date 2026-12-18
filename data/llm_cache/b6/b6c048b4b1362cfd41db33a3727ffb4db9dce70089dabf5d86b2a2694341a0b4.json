@@ -1,0 +1,17 @@
+{
+ "key": "b6c048b4b1362cfd41db33a3727ffb4db9dce70089dabf5d86b2a2694341a0b4",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7021,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The PI reports a median duration of response of 8.5 months (95% CI 6.2, 13.8) in KRYSTAL-1, and the claim correctly limits the result to patients who responded. The 'previously treated' wording is consistent with the indication requiring at least one prior systemic therapy.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6313,
+  "output_tokens": 245,
+  "cost_usd": 0.018667600000000003,
+  "duration_ms": 9516
+ }
+}

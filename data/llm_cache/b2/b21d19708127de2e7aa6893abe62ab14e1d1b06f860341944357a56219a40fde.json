@@ -1,0 +1,17 @@
+{
+ "key": "b21d19708127de2e7aa6893abe62ab14e1d1b06f860341944357a56219a40fde",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:30+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4045,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"QELBREE may increase suicidal thoughts or actions in children and adults with attention deficit hyperactivity disorder (ADHD), especially within the first few months of treatment or when the dose is changed.\"}, {\"passage\": \"P1\", \"quote\": \"Call your healthcare provider right away if you or your child has any new or sudden changes in mood, behavior, thoughts, or feelings, or if you or your child develops suicidal thoughts or actions.\"}], \"message\": \"The claim is a risk statement that tracks the Medication Guide: Qelbree may increase suicidal thoughts or actions in children and adults with ADHD, especially in the first few months or at dose changes, and patients should call their provider right away. 'Right away' is an instruction to the patient, not a claim about speed of onset or duration of effect, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4770,
+  "output_tokens": 344,
+  "cost_usd": 0.013373200000000002,
+  "duration_ms": 4239
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d411990c46786cea3ea3489fe94a15296f3f3f2a2a05ebe6202d414ea0707103",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:03+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3828,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the only claims it makes are benefit-oriented mechanism statements with no risk counterpart.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what Contrave is indicated for\", \"Adult population\", \"Chronic weight management as the indication\", \"Role as an adjunct to a reduced-calorie diet and increased physical activity\", \"BMI threshold of 30 kg/m2 or greater, or 27 kg/m2 or greater with at least one weight-related comorbid condition\", \"Limitation of use: effect on cardiovascular morbidity and mortality has not been established\", \"Limitation of use: safety and effectiveness with other weight-loss products have not been established\"], \"message\": \"The piece does not state what Contrave is for, so readers cannot tell the adult population, the diet and exercise adjunct role, or the BMI and comorbidity requirements. The full indication and limitations of use should be added.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2898,
+  "output_tokens": 1247,
+  "cost_usd": 0.0015182,
+  "duration_ms": 7209
+ }
+}

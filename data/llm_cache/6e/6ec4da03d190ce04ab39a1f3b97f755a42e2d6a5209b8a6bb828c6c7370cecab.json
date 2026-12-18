@@ -1,0 +1,17 @@
+{
+ "key": "6ec4da03d190ce04ab39a1f3b97f755a42e2d6a5209b8a6bb828c6c7370cecab",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:28+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4339,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Tell your healthcare provider right away, if you get any of the following symptoms of gastrointestinal perforation during treatment:\"}, {\"passage\": \"P4\", \"quote\": \"severe stomach (abdominal) pain or stomach pain that does not go away\"}], \"message\": \"The PI supports the core risk statement that gastrointestinal perforation can be serious and may lead to death, and it supports the severe or persistent stomach pain and blood in the stool or black stool warnings. The PI passages provided do not list vomiting, vomiting blood, fever, chills or nausea as symptoms, so those items need to be confirmed against the full patient information.\", \"suggestion\": \"Confirm the vomiting, fever, chills and nausea symptoms against the full patient information before use. If they are not in the PI, remove them. Otherwise, retain the supported symptoms as written.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5168,
+  "output_tokens": 1658,
+  "cost_usd": 0.0018093100000000002,
+  "duration_ms": 14606
+ }
+}

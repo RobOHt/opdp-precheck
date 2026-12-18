@@ -1,0 +1,17 @@
+{
+ "key": "40048151625ae5a72f585ef369b406dfa0cfc4ebb033a2aab8fcc5db35730dc8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:35:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8149,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"PRE\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID)\"}, {\"passage\": \"P1\", \"quote\": \"excessive gas, bloating, abdominal cramps, diarrhea, nausea, and vomiting may occur\"}], \"message\": \"The claim invites readers with IBS-like symptoms to consider the drug, but the PI indicates Sucraid only for sucrase deficiency as part of CSID and does not mention IBS. The listed symptoms appear in the PI as possible effects of unabsorbed sucrose, not as an indication.\", \"suggestion\": \"Remove the IBS-like symptom invitation. Describe the indication as stated in the PI: treatment of sucrase deficiency, which is part of CSID, in adult and pediatric patients 5 months of age and older.\"}, {\"claim_id\": \"c5\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"IND\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID)\"}, {\"passage\": \"P4\", \"quote\": \"Sucraid does not replace isomaltase.\"}], \"message\": \"The PI does not contain any statement that Sucraid is the only FDA-approved enzyme replacement therapy for CSID, so that exclusivity claim needs approval history from outside the PI. The claim also presents the drug as treating CSID overall, but the PI limits the indication to sucrase deficiency as part of CSID and says Sucraid does not replace isomaltase.\", \"suggestion\": \"Learn more about Sucraid, an oral enzyme replacement indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older, and download the prescription form.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6475,
+  "output_tokens": 2786,
+  "cost_usd": 0.00274721,
+  "duration_ms": 12656
+ }
+}

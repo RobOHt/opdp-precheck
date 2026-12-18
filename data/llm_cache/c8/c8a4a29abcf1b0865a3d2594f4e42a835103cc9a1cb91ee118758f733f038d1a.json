@@ -1,0 +1,17 @@
+{
+ "key": "c8a4a29abcf1b0865a3d2594f4e42a835103cc9a1cb91ee118758f733f038d1a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:31+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4510,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"150 mg every 2 weeks or 200 mg every 3 weeks or 300 mg every 4 weeks or 400 mg every 6 weeks as a single agent for treatment of unresectable or metastatic ESCC. (2.2)\"}, {\"passage\": \"P4\", \"quote\": \"150 mg every 2 weeks or 200 mg every 3 weeks or 300 mg every 4 weeks or 400 mg every 6 weeks in combination with platinum-containing chemotherapy for first-line treatment of unresectable or metastatic ESCC. (2.2)\"}], \"message\": \"The claim pairs single-agent use with both ESCC and first-line gastric cancer, but the PI gives single-agent dosing only for ESCC after prior systemic chemotherapy without a PD-(L)1 inhibitor. First-line ESCC is indicated only with platinum-containing chemotherapy, and first-line G/GEJ is indicated only with platinum and fluoropyrimidine-based chemotherapy.\", \"suggestion\": \"For previously treated ESCC, TEVIMBRA is given as a single agent at 150 mg every 2 weeks, 200 mg every 3 weeks, 300 mg every 4 weeks, or 400 mg every 6 weeks until disease progression or unacceptable toxicity. For first-line ESCC, it is given with platinum-containing chemotherapy, and for first-line HER2-negative G/GEJ adenocarcinoma, with platinum and fluoropyrimidine-based chemotherapy, using the same dosing schedules and duration.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5284,
+  "output_tokens": 2429,
+  "cost_usd": 0.00226646,
+  "duration_ms": 11789
+ }
+}

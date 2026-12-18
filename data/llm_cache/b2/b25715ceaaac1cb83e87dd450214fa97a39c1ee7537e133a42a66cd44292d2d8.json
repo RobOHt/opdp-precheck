@@ -1,0 +1,17 @@
+{
+ "key": "b25715ceaaac1cb83e87dd450214fa97a39c1ee7537e133a42a66cd44292d2d8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:38+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3687,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P4\", \"quote\": \"TAS-120-101 (NCT02052778), a multicenter, open-label, single-arm trial, evaluated the efficacy of LYTGOBI in 103 patients\"}], \"message\": \"The PI reports an ORR of 42% (95% CI 32, 52) in 103 patients in the open-label, single-arm TAS-120-101 trial, so the figure and the single-arm description match the PI. The claim does not state the indication population (previously treated, FGFR2 fusions or rearrangements), but it does not broaden it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4996,
+  "output_tokens": 1114,
+  "cost_usd": 0.00154476,
+  "duration_ms": 8130
+ }
+}

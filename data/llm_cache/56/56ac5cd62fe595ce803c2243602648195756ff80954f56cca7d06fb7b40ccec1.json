@@ -1,0 +1,17 @@
+{
+ "key": "56ac5cd62fe595ce803c2243602648195756ff80954f56cca7d06fb7b40ccec1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7694,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Placebo-subtracted Difference (95% CI): -3.7 (-6.2, -1.2)\"}], \"message\": \"The figures match the PI's Study 4 table, but the claim sets the two arms' raw changes side by side and omits the placebo-subtracted difference of -3.7 points (95% CI -6.2, -1.2), which is the primary treatment effect the PI reports. Presenting only the raw changes makes the drug's advantage harder to judge.\", \"suggestion\": \"In a 6-week, randomized, double-blind, placebo-controlled study of adults with ADHD, the AISRS total score fell by an average of 15.5 points on Qelbree from a baseline of 38.5, compared with 11.7 points on placebo from a baseline of 37.6. The difference between Qelbree and placebo was 3.7 points (95% CI -6.2 to -1.2).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6457,
+  "output_tokens": 1660,
+  "cost_usd": 0.00222731,
+  "duration_ms": 9930
+ }
+}

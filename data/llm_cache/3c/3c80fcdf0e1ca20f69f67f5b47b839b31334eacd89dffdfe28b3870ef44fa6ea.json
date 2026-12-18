@@ -1,0 +1,17 @@
+{
+ "key": "3c80fcdf0e1ca20f69f67f5b47b839b31334eacd89dffdfe28b3870ef44fa6ea",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:16:18+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2679,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows no risk information at all, so it cannot present risks with prominence comparable to its benefit claim.\"}, \"indication\": {\"statement\": \"Kisqali is a prescription medicine used to treat adults with hormone receptor (HR)-positive, HER2-negative advanced or metastatic breast cancer, in combination with an aromatase inhibitor as initial endocrine-based therapy, or with fulvestrant as initial endocrine-based therapy or following disease progression on endocrine therapy.\", \"missing\": [], \"message\": \"The stated advanced or metastatic indication matches the PI's wording for population, combination partners, and line of therapy. The piece does not mention the adjuvant early breast cancer indication, but that is an omission of a separate indication rather than a broadening of the one stated.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2483,
+  "output_tokens": 1232,
+  "cost_usd": 0.0014118,
+  "duration_ms": 7000
+ }
+}

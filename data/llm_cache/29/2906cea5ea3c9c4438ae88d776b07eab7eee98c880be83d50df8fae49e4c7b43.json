@@ -1,0 +1,17 @@
+{
+ "key": "2906cea5ea3c9c4438ae88d776b07eab7eee98c880be83d50df8fae49e4c7b43",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:36+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4045,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"QELBREE may increase suicidal thoughts or actions in children and adults with attention deficit hyperactivity disorder (ADHD), especially within the first few months of treatment or when the dose is changed.\"}], \"message\": \"The claim matches the Medication Guide's risk language (P2) for children and adults with ADHD, including the early-treatment and dose-change timing. The 'right away' wording is a safety instruction to call the provider, not an efficacy speed claim, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4796,
+  "output_tokens": 863,
+  "cost_usd": 0.00128891,
+  "duration_ms": 7832
+ }
+}

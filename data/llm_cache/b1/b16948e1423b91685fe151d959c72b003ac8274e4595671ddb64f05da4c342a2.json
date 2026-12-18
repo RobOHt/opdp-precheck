@@ -1,0 +1,17 @@
+{
+ "key": "b16948e1423b91685fe151d959c72b003ac8274e4595671ddb64f05da4c342a2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2434,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"BEYFORTUS is indicated for the prevention of Respiratory Syncytial Virus (RSV) lower respiratory tract disease in:\"}], \"message\": \"The PI's Indications and Usage states BEYFORTUS is indicated for prevention of RSV lower respiratory tract disease in neonates and infants born during or entering their first RSV season, which matches the claim's population and use.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4274,
+  "output_tokens": 721,
+  "cost_usd": 0.0010762100000000002,
+  "duration_ms": 12826
+ }
+}

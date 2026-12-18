@@ -1,0 +1,17 @@
+{
+ "key": "d5f2b96aa9d85c667203a038e1d12c3f3656822d820d545504bff78160b21eca",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:48+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4397,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"TAZVERIK is indicated for the treatment of adults and pediatric patients aged 16 years and older with metastatic or locally advanced epithelioid sarcoma not eligible for complete resection.\"}, {\"passage\": \"P3\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with relapsed or refractory (R/R) follicular lymphoma (FL) whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies.\"}, {\"passage\": \"P6\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with R/R FL who have no satisfactory alternative treatment options.\"}], \"message\": \"The claim states the follicular lymphoma indications and the accelerated approval basis accurately, but it omits the epithelioid sarcoma indication (adults and pediatric patients aged 16 years and older with metastatic or locally advanced disease not eligible for complete resection). It also does not make clear that the second FL indication is not limited to EZH2-positive tumors, which readers could confuse with the first. Presenting the indications as only two FL indications makes the statement incomplete.\", \"suggestion\": \"Tazverik is indicated for (1) adults and pediatric patients aged 16 years and older with metastatic or locally advanced epithelioid sarcoma not eligible for complete resection; (2) adults with relapsed or refractory follicular lymphoma whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies; and (3) adults with relapsed or refractory follicular lymphoma who have no satisfactory alternative treatment options. These indications are approved under accelerated approval based on overall response rate and duration of response; continued approval may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4864,
+  "output_tokens": 705,
+  "cost_usd": 0.0173732,
+  "duration_ms": 5598
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "89b18633a085cc8dd99fd56c8da5646bbbb95cee5d73925e7dfd77c7d750c9de",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:51+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6949,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR::ABL1.\"}, {\"passage\": \"P1\", \"quote\": \"Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dosage of 30 mg or 45 mg orally once daily.\"}, {\"passage\": \"P5\", \"quote\": \"Consider discontinuing ICLUSIG if hematologic response has not occurred by 3 months.\"}, {\"passage\": \"P9\", \"quote\": \"ICLUSIG may be taken with or without food.\"}], \"message\": \"The PI's dosage section states each element of the claim: the 45 mg starting dose, the reduction to 15 mg at ≤1% BCR::ABL1, re-escalation to 30 mg or 45 mg after loss of response, consideration of discontinuation if no hematologic response by 3 months, and dosing with or without food. The claim does not broaden the indication or imply a benefit.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6241,
+  "output_tokens": 835,
+  "cost_usd": 0.0242752,
+  "duration_ms": 7277
+ }
+}

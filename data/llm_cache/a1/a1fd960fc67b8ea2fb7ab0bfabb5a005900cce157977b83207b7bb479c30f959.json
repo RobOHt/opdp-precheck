@@ -1,0 +1,17 @@
+{
+ "key": "a1fd960fc67b8ea2fb7ab0bfabb5a005900cce157977b83207b7bb479c30f959",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:10:41+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2581,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results (overall response rate and duration of response) and contains no risk information at all, so the benefit claims have no risk counterpart.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what FYARRO is indicated for\", \"Adult population is not stated as a labeled indication (the adults in the AMPECT trial description are not an indication statement)\", \"Disease scope of locally advanced unresectable or metastatic malignant PEComa is not stated as the indication\"], \"message\": \"The piece never states what FYARRO is for, so readers cannot tell the approved population or disease scope. It describes only the AMPECT trial's patients, which is not a substitute for the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2489,
+  "output_tokens": 1074,
+  "cost_usd": 0.0011727,
+  "duration_ms": 6961
+ }
+}

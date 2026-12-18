@@ -1,0 +1,17 @@
+{
+ "key": "899180b398d2581d933c9a8e038afaabd476a822f2349accbff09c29ffc33712",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4171,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with relapsed or refractory (R/R) follicular lymphoma (FL) whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies.\"}, {\"passage\": \"P6\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with R/R FL who have no satisfactory alternative treatment options.\"}, {\"passage\": \"P2\", \"quote\": \"These indications are approved under accelerated approval based on overall response rate and duration of response [see Clinical Studies (14.2)].\"}], \"message\": \"The claim accurately states both follicular lymphoma indications, the EZH2 mutation and 2-prior-therapy criteria, the no-satisfactory-alternatives indication, and the accelerated approval basis with the confirmatory trial condition, all as the PI describes them. The rewording preserves the PI's population and limitations.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4759,
+  "output_tokens": 397,
+  "cost_usd": 0.00107356,
+  "duration_ms": 3337
+ }
+}

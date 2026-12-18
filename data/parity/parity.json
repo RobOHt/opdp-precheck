@@ -1,0 +1,647 @@
+{
+ "version": 1,
+ "tokenizer": {
+  "pattern": "[0-9]+(?:[.,][0-9]+)*%?|[a-z0-9]+(?:-[a-z0-9]+)*",
+  "stopwords": [
+   "a",
+   "an",
+   "and",
+   "are",
+   "as",
+   "at",
+   "be",
+   "been",
+   "but",
+   "by",
+   "can",
+   "for",
+   "from",
+   "had",
+   "has",
+   "have",
+   "if",
+   "in",
+   "into",
+   "is",
+   "it",
+   "its",
+   "may",
+   "of",
+   "on",
+   "or",
+   "than",
+   "that",
+   "the",
+   "their",
+   "these",
+   "they",
+   "this",
+   "those",
+   "to",
+   "was",
+   "were",
+   "which",
+   "who",
+   "will",
+   "with",
+   "you",
+   "your"
+  ],
+  "cases": [
+   {
+    "input": "Niktimvo™ (axatilimab-csfr) delivered fast and lasting responses",
+    "tokens": [
+     "niktimvo",
+     "axatilimab-csfr",
+     "axatilimab",
+     "csfr",
+     "delivered",
+     "fast",
+     "lasting",
+     "response"
+    ]
+   },
+   {
+    "input": "75% of people (59 out of 79) experienced a response",
+    "tokens": [
+     "75%",
+     "people",
+     "59",
+     "out",
+     "79",
+     "experienced",
+     "response"
+    ]
+   },
+   {
+    "input": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months).",
+    "tokens": [
+     "median",
+     "time",
+     "first",
+     "response",
+     "1.5",
+     "month",
+     "range",
+     "0.9",
+     "5.1",
+     "month"
+    ]
+   },
+   {
+    "input": "chronic graft–versus–host disease (cGVHD) in patients weighing ≥ 40 kg",
+    "tokens": [
+     "chronic",
+     "graft-versus-host",
+     "graft",
+     "versus",
+     "host",
+     "disease",
+     "cgvhd",
+     "patient",
+     "weighing",
+     "40",
+     "kg"
+    ]
+   },
+   {
+    "input": "Naïve patients: 1,000 mg once daily; Week 44 remission; COVID-19",
+    "tokens": [
+     "naive",
+     "patient",
+     "1,000",
+     "mg",
+     "once",
+     "daily",
+     "week",
+     "44",
+     "remission",
+     "covid-19",
+     "covid",
+     "19"
+    ]
+   },
+   {
+    "input": "It's the FIRST and ONLY treatment ® © — see the Patients' Guide",
+    "tokens": [
+     "first",
+     "only",
+     "treatment",
+     "see",
+     "patient",
+     "guide"
+    ]
+   },
+   {
+    "input": "",
+    "tokens": []
+   }
+  ]
+ },
+ "bm25": {
+  "k1": 1.5,
+  "b": 0.75,
+  "docs": [
+   "DRUGX is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.",
+   "DRUGX can cause infusion-related reactions. Infusion-related reactions occurred in 18% of patients who received DRUGX.",
+   "The median time to first response was 1.5 months (range, 0.9 to 5.1 months). The median duration of response was 1.9 months (95% CI: 1.6, 3.5).",
+   "Table 5: Efficacy Results | Overall response rate, n (%) | DRUGX (N = 79): 59 (75%)",
+   "Table 5: Efficacy Results | Complete response, n (%) | DRUGX (N = 79): 0 (0%)",
+   "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in 56% (95% CI: 44, 67) of patients."
+  ],
+  "queries": [
+   {
+    "query": "75% of people (59 out of 79) experienced a response",
+    "tokens": [
+     "75%",
+     "people",
+     "59",
+     "out",
+     "79",
+     "experienced",
+     "response"
+    ],
+    "scores": [
+     0.0,
+     0.0,
+     0.950871,
+     5.691136,
+     2.107806,
+     0.0
+    ]
+   },
+   {
+    "query": "DRUGX may offer fast and lasting responses",
+    "tokens": [
+     "drugx",
+     "offer",
+     "fast",
+     "lasting",
+     "response"
+    ],
+    "scores": [
+     0.362658,
+     0.654087,
+     0.950871,
+     1.344668,
+     1.388649,
+     0.0
+    ]
+   },
+   {
+    "query": "Infusion reactions were rare",
+    "tokens": [
+     "infusion",
+     "reaction",
+     "rare"
+    ],
+    "scores": [
+     0.0,
+     4.560937,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "query": "44 out of 79 people reported symptom improvement",
+    "tokens": [
+     "44",
+     "out",
+     "79",
+     "people",
+     "reported",
+     "symptom",
+     "improvement"
+    ],
+    "scores": [
+     0.0,
+     0.0,
+     0.0,
+     1.219842,
+     1.25974,
+     4.158172
+    ]
+   }
+  ]
+ },
+ "label": {
+  "setid": "00000000-0000-0000-0000-000000000000",
+  "version": 1,
+  "effective_date": "20260101",
+  "published_date": null,
+  "title": "DRUGX fixture label",
+  "brand": "DRUGX",
+  "generic": "examplumab",
+  "source_url": "fixture",
+  "sections": [
+   {
+    "id": "s1",
+    "code": "34067-9",
+    "code_name": null,
+    "title": "1 INDICATIONS AND USAGE",
+    "number": "1",
+    "parent_id": null,
+    "level": 1
+   },
+   {
+    "id": "s5",
+    "code": "43685-7",
+    "code_name": null,
+    "title": "5 WARNINGS AND PRECAUTIONS",
+    "number": "5",
+    "parent_id": null,
+    "level": 1
+   },
+   {
+    "id": "s5-1",
+    "code": "42229-5",
+    "code_name": null,
+    "title": "5.1 Infusion-Related Reactions",
+    "number": "5.1",
+    "parent_id": "s5",
+    "level": 2
+   },
+   {
+    "id": "s14",
+    "code": "34092-7",
+    "code_name": null,
+    "title": "14 CLINICAL STUDIES",
+    "number": "14",
+    "parent_id": null,
+    "level": 1
+   }
+  ],
+  "passages": [
+   {
+    "id": "s1#p1",
+    "section_id": "s1",
+    "kind": "paragraph",
+    "text": "DRUGX is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.",
+    "ordinal": 1
+   },
+   {
+    "id": "s5-1#p1",
+    "section_id": "s5-1",
+    "kind": "paragraph",
+    "text": "DRUGX can cause infusion-related reactions. Infusion-related reactions occurred in 18% of patients who received DRUGX.",
+    "ordinal": 1
+   },
+   {
+    "id": "s14#p1",
+    "section_id": "s14",
+    "kind": "paragraph",
+    "text": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months). The median duration of response was 1.9 months (95% CI: 1.6, 3.5).",
+    "ordinal": 1
+   },
+   {
+    "id": "s14#p2",
+    "section_id": "s14",
+    "kind": "table_row",
+    "text": "Table 5: Efficacy Results | Overall response rate, n (%) | DRUGX (N = 79): 59 (75%)",
+    "ordinal": 2
+   },
+   {
+    "id": "s14#p3",
+    "section_id": "s14",
+    "kind": "table_row",
+    "text": "Table 5: Efficacy Results | Complete response, n (%) | DRUGX (N = 79): 0 (0%)",
+    "ordinal": 3
+   },
+   {
+    "id": "s14#p4",
+    "section_id": "s14",
+    "kind": "paragraph",
+    "text": "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in 56% (95% CI: 44, 67) of patients.",
+    "ordinal": 4
+   }
+  ]
+ },
+ "search": [
+  {
+   "query": "75% of people (59 out of 79) experienced a response",
+   "query_tokens": [
+    "75%",
+    "people",
+    "59",
+    "out",
+    "79",
+    "experienced",
+    "response"
+   ],
+   "hits": [
+    {
+     "passage_id": "s14#p2",
+     "score": 5.619372,
+     "rank": 1
+    },
+    {
+     "passage_id": "s14#p3",
+     "score": 2.067987,
+     "rank": 2
+    },
+    {
+     "passage_id": "s14#p1",
+     "score": 0.970093,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "query": "DRUGX may offer fast and lasting responses",
+   "query_tokens": [
+    "offer",
+    "fast",
+    "lasting",
+    "response"
+   ],
+   "hits": [
+    {
+     "passage_id": "s14#p1",
+     "score": 0.970093,
+     "rank": 1
+    },
+    {
+     "passage_id": "s14#p3",
+     "score": 0.832045,
+     "rank": 2
+    },
+    {
+     "passage_id": "s14#p2",
+     "score": 0.810851,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "query": "Infusion reactions were rare",
+   "query_tokens": [
+    "infusion",
+    "reaction",
+    "rare"
+   ],
+   "hits": [
+    {
+     "passage_id": "s5-1#p1",
+     "score": 4.993861,
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "query": "44 out of 79 people reported symptom improvement",
+   "query_tokens": [
+    "44",
+    "out",
+    "79",
+    "people",
+    "reported",
+    "symptom",
+    "improvement"
+   ],
+   "hits": [
+    {
+     "passage_id": "s14#p4",
+     "score": 4.308613,
+     "rank": 1
+    },
+    {
+     "passage_id": "s14#p3",
+     "score": 1.235942,
+     "rank": 2
+    },
+    {
+     "passage_id": "s14#p2",
+     "score": 1.20446,
+     "rank": 3
+    }
+   ]
+  }
+ ],
+ "rrf": {
+  "k": 60,
+  "rankings": [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   [
+    "c",
+    "a",
+    "e"
+   ],
+   [
+    "b",
+    "e"
+   ]
+  ],
+  "fused": [
+   [
+    "a",
+    0.032522
+   ],
+   [
+    "b",
+    0.032522
+   ],
+   [
+    "c",
+    0.032266
+   ],
+   [
+    "e",
+    0.032002
+   ],
+   [
+    "d",
+    0.015625
+   ]
+  ]
+ },
+ "lexicons": {
+  "exclusivity": [
+   "\\bfirst[\\s-]+and[\\s-]+only\\b",
+   "\\bfirst[\\s-]+in[\\s-]+class\\b",
+   "\\bfirst[\\s-]+of[\\s-]+its[\\s-]+kind\\b",
+   "\\b(?:is\\s+)?the\\s+first\\s+(?:and\\s+only\\s+)?(?:fda[\\s-]+approved|approved|treatment|therapy|medicine|medication|drug|biologic|option|product)\\b",
+   "\\bfirst\\s+(?:fda[\\s-]+)?approved\\b",
+   "\\b(?:is\\s+)?the\\s+only\\b(?!\\s+(?:if|when|way|time))",
+   "\\bonly\\s+(?:fda[\\s-]+)?approved\\b",
+   "(?<!\\w)#\\s?1\\b",
+   "\\bnumber[\\s-]+one\\b",
+   "\\bno\\.\\s?1\\b",
+   "\\bleading\\b",
+   "\\bunique(?:ly)?\\b",
+   "\\bunlike\\s+(?:any|other)\\b",
+   "\\bone[\\s-]+of[\\s-]+a[\\s-]+kind\\b",
+   "\\bunmatched\\b",
+   "\\bnothing\\s+else\\s+(?:like|works\\s+like)\\b"
+  ],
+  "superlatives": [
+   "\\bbest\\b",
+   "\\b(?:fastest|strongest|safest|greatest|most\\s+(?:effective|powerful|potent|advanced|prescribed|trusted|recommended|complete|comprehensive))\\b",
+   "\\b(?:powerful|unparalleled|unprecedented|breakthrough|revolutionary|miracle|remarkable|exceptional|dramatic(?:ally)?|transformative|game[\\s-]+chang\\w+)\\b",
+   "\\bproven\\b",
+   "\\bguarantee[sd]?\\b",
+   "\\bcur(?:e|es|ed|ing)\\b",
+   "\\bheal(?:s|ed|ing)?\\b",
+   "\\beliminat(?:e|es|ed|ing)\\b"
+  ],
+  "comparative": [
+   "(?<!-)\\bvs\\.?(?=\\s)",
+   "(?<!-)\\bversus\\b(?!-)",
+   "\\bcompared\\s+(?:with|to)\\b",
+   "\\bin\\s+comparison\\s+(?:with|to)\\b",
+   "\\bbetter\\s+than\\b",
+   "\\bsuperior(?:ity)?\\b",
+   "\\boutperform\\w*\\b",
+   "\\bhead[\\s-]+to[\\s-]+head\\b",
+   "\\b\\d+(?:\\.\\d+)?\\s*[x\\u00d7]\\s*(?:more|greater|better|higher|faster|the)\\b",
+   "\\b(?:more|greater|larger|higher|lower|fewer|less|faster)\\b[^.;]{0,40}?\\bthan\\b(?!\\s+(?:\\d|half|one|two|three|a\\s+(?:third|quarter)))"
+  ]
+ },
+ "measurements": [
+  {
+   "claim": "75% of people (59 out of 79) experienced a response",
+   "passage_ids": [
+    "s14#p2",
+    "s14#p3",
+    "s14#p1"
+   ],
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"75%\", \"59 out of 79\"."
+    }
+   ],
+   "related": []
+  },
+  {
+   "claim": "Of the people who responded to treatment, half saw their first response in 6 weeks or less",
+   "passage_ids": [
+    "s14#p1",
+    "s1#p1",
+    "s14#p3",
+    "s14#p2"
+   ],
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "flag",
+     "detail": "Not stated in the label: \"half\", \"6 weeks\"."
+    },
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"in 6 weeks\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response was 1.9 months (95% CI: 1.6, 3.5).\""
+    },
+    {
+     "check": "responder_subset",
+     "status": "flag",
+     "detail": "Result among a subset \"Of the people who responded\"; the denominator is not everyone treated."
+    }
+   ],
+   "related": [
+    "s14#p1"
+   ]
+  },
+  {
+   "claim": "DRUGX is the FIRST and ONLY treatment for adults with mild cGVHD",
+   "passage_ids": [
+    "s1#p1",
+    "s14#p1"
+   ],
+   "measurements": [
+    {
+     "check": "exclusivity_language",
+     "status": "flag",
+     "detail": "Exclusivity or priority language \"is the FIRST and ONLY treatment\"; a label does not establish being first, only or leading, so this needs other substantiation."
+    },
+    {
+     "check": "population_scope",
+     "status": "flag",
+     "detail": "Population terms not in Indications and Usage: \"mild\". Indication: \"DRUGX is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.\""
+    }
+   ],
+   "related": []
+  },
+  {
+   "claim": "Patients felt better and got back to everyday life",
+   "passage_ids": [
+    "s14#p4",
+    "s5-1#p1",
+    "s1#p1"
+   ],
+   "measurements": [
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"everyday life\"; such claims need an adequate, well controlled PRO endpoint."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "related": []
+  },
+  {
+   "claim": "Well tolerated, with a proven safety profile vs placebo",
+   "passage_ids": [],
+   "measurements": [
+    {
+     "check": "absolute_safety",
+     "status": "flag",
+     "detail": "Unqualified safety language \"Well tolerated\", \"proven safety\"; compare with the warnings and adverse reactions in the label."
+    },
+    {
+     "check": "superlatives",
+     "status": "flag",
+     "detail": "Superlative or absolute efficacy language \"proven\"."
+    },
+    {
+     "check": "comparative_without_h2h",
+     "status": "flag",
+     "detail": "Comparative language \"vs\" against \"placebo\"; no linked label passage reports this comparison."
+    }
+   ],
+   "related": []
+  },
+  {
+   "claim": "~2X MORE PATIENTS ACHIEVED REMISSION VS OTHER THERAPY AT WEEK 48",
+   "passage_ids": [
+    "s1#p1",
+    "s14#p4",
+    "s5-1#p1"
+   ],
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "flag",
+     "detail": "Not stated in the label: \"week 48\", \"2x\"."
+    },
+    {
+     "check": "comparative_without_h2h",
+     "status": "info",
+     "detail": "Comparative language \"2X MORE\", \"VS\"; the linked passages name the comparator \"THERAPY\"."
+    },
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"REMISSION\"; such claims need an adequate, well controlled PRO endpoint."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "related": []
+  }
+ ]
+}

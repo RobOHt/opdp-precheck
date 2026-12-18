@@ -1,0 +1,17 @@
+{
+ "key": "4399b90b5b60fcd2247f3b8de5c92629f79a05f17da5348f48490d6525230400",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:41+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5499,
+ "text": "{\"judgments\": [{\"claim_id\": \"c2\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"The efficacy of PLUVICTO was evaluated in VISION (NCT03511664), a randomized (2:1), multicenter, open-label trial of PLUVICTO plus BSoC (N = 551) versus BSoC alone (N = 280) in patients with progressive, PSMA-positive mCRPC.\"}], \"message\": \"In a prescription drug ad for metastatic prostate cancer, \\\"You don't give up\\\" implies that PLUVICTO helps patients persevere and keep going through a difficult illness, a benefit to daily life and resilience. The PI describes the open-label VISION trial design and reports no quality of life, symptom, or patient-reported outcome result that supports this implication.\", \"suggestion\": \"Remove the implied quality of life or resilience benefit, or replace it with a statement of an efficacy result the PI reports, such as the VISION trial endpoint, for the approved population.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5539,
+  "output_tokens": 373,
+  "cost_usd": 0.016797,
+  "duration_ms": 3967
+ }
+}

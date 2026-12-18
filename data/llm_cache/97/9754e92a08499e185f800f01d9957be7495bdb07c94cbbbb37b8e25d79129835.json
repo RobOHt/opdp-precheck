@@ -1,0 +1,17 @@
+{
+ "key": "9754e92a08499e185f800f01d9957be7495bdb07c94cbbbb37b8e25d79129835",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:50:08+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4180,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Take one tablet daily for 28 consecutive days; one white active tablet daily during the first 24 days and one green inert tablet daily during the 4 following days.\"}], \"message\": \"The PI states the same dosing schedule: one white active tablet daily for 24 days, then one green inert tablet daily for 4 days, taken at the same time each day so the interval is 24 hours. The Day 1 start for females with no current hormonal contraception is in P2, and the 4 mg drospirenone content is in P5.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4409,
+  "output_tokens": 227,
+  "cost_usd": 0.0008939200000000001,
+  "duration_ms": 3076
+ }
+}

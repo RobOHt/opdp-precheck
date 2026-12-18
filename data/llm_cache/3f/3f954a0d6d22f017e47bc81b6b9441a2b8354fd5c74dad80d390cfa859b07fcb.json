@@ -1,0 +1,17 @@
+{
+ "key": "3f954a0d6d22f017e47bc81b6b9441a2b8354fd5c74dad80d390cfa859b07fcb",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12247,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Major (MCyR) | Overall (N = 267): 55% | Cohort R/I Cohort (N = 203): 51% | Cohort T315I Cohort (N = 64): 70%\"}, {\"passage\": \"P10\", \"quote\": \"Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Complete (CCyR) | Overall (N = 267): 46% | Cohort R/I Cohort (N = 203): 40% | Cohort T315I Cohort (N = 64): 66%\"}, {\"passage\": \"P20\", \"quote\": \"Primary endpoint for CP-CML cohorts was MCyR by 12 months, which combines both complete (no detectable Ph+ cells) and partial (1% to 35% Ph+ cells in at least 20 metaphases) cytogenetic responses.\"}], \"message\": \"The PI reports MCyR of 70% (95% CI 58%, 81%) and CCyR of 66% in the T315I cohort (N=64) of PACE. MCyR by 12 months is the primary endpoint, and the claim discloses the single-arm, open-label design and the 45 mg starting dose.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8629,
+  "output_tokens": 1141,
+  "cost_usd": 0.037140400000000004,
+  "duration_ms": 8275
+ }
+}

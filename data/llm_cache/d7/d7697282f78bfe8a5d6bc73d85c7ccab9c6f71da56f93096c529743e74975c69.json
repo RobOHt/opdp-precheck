@@ -1,0 +1,17 @@
+{
+ "key": "d7697282f78bfe8a5d6bc73d85c7ccab9c6f71da56f93096c529743e74975c69",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:02+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2716,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional [see Warnings and Precautions (5.2)].\"}, {\"passage\": \"P2\", \"quote\": \"Starting at Week 4 and then every month, the recommended dose is 20 mg of KESIMPTA administered by subcutaneous injection.\"}], \"message\": \"The PI supports the Week 4 monthly schedule after Weeks 0, 1, and 2 and the requirement that the first injection be given under healthcare professional guidance. The listed PI passages do not address home administration, so \\\"Take it at home\\\" needs confirmation from the Instructions for Use or another source.\", \"suggestion\": \"Once a month, starting at Week 4, after doses at Weeks 0, 1, and 2. The first injection should be performed under the guidance of a healthcare professional.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4382,
+  "output_tokens": 1492,
+  "cost_usd": 0.0014919599999999999,
+  "duration_ms": 8461
+ }
+}

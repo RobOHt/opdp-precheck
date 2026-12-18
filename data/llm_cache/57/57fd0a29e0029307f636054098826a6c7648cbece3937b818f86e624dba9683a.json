@@ -1,0 +1,17 @@
+{
+ "key": "57fd0a29e0029307f636054098826a6c7648cbece3937b818f86e624dba9683a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:12+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6051,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"for the treatment of adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement as detected by an FDA-approved test.\"}, {\"passage\": \"P4\", \"quote\": \"PEMAZYRE is indicated for the treatment of adults with relapsed or refractory myeloid/lymphoid neoplasms (MLNs) with fibroblast growth factor receptor 1 (FGFR1) rearrangement.\"}], \"message\": \"The statement matches the Indications and Usage for both the cholangiocarcinoma indication (previously treated, FGFR2 fusion or rearrangement detected by an FDA-approved test) and the MLN indication (relapsed or refractory, FGFR1 rearrangement). The accelerated approval and confirmatory trial language also matches P1 and P2.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5729,
+  "output_tokens": 1312,
+  "cost_usd": 0.00183981,
+  "duration_ms": 7262
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "4bff85fbaa2516f7bb5900174ec14cba0e0c2d5805ad064ee89fb7d7d1aba645",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:14:14+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3861,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Mksieierith Reoted Wdder henpromsisedé\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"EZ0 car anybesadycamet wit M undereraircondtions\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims appear as large headlines and response rates, while safety information is confined to a small, largely garbled 'Important Safety Information' block, so the risks are not presented with comparable prominence.\"}, \"indication\": {\"statement\": \"INLEXZO is designed for patients seeking bladder preservation\", \"missing\": [\"The BCG-unresponsive requirement is not stated in legible text.\", \"The adult-only limitation is not stated.\", \"The piece frames use as bladder preservation rather than treatment of BCG-unresponsive NMIBC with CIS.\", \"The papillary tumor scope is only partly legible.\"], \"message\": \"The piece describes INLEXZO as for patients seeking bladder preservation, which is not the labeled indication. It does not clearly state the BCG-unresponsive restriction or the adult-only population, so the indication is broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3360,
+  "output_tokens": 5771,
+  "cost_usd": 0.0033716100000000006,
+  "duration_ms": 28213
+ }
+}

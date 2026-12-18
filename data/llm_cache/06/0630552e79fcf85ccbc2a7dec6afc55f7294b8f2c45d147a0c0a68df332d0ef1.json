@@ -1,0 +1,17 @@
+{
+ "key": "0630552e79fcf85ccbc2a7dec6afc55f7294b8f2c45d147a0c0a68df332d0ef1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:45+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6830,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR::ABL1.\"}, {\"passage\": \"P5\", \"quote\": \"Consider discontinuing ICLUSIG if hematologic response has not occurred by 3 months.\"}, {\"passage\": \"P6\", \"quote\": \"ICLUSIG may be taken with or without food.\"}], \"message\": \"The PI supports the CP-CML starting dose of 45 mg, the reduction to 15 mg upon ≤1% BCR::ABL1, the 3-month hematologic response check, and the with-or-without-food instruction. The PI also allows re-escalation to 30 mg or 45 mg for patients with loss of response.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6146,
+  "output_tokens": 1264,
+  "cost_usd": 0.0019396599999999997,
+  "duration_ms": 7897
+ }
+}

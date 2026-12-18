@@ -1,0 +1,17 @@
+{
+ "key": "57d9722572e976d25c827df70a5f69a1d84bd9cf8069785cd0e919d1b79984ff",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:42:39+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8882,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage mentions the KDIGO 2025 Guideline, so the claim can only be checked against the guideline itself. Confirm the inclusion and the recommendation's wording against the current KDIGO document before using it.\", \"suggestion\": null}, {\"claim_id\": \"c74\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The PI contains no prescribing data, so the superlative '#1 most prescribed' cannot be verified from it. The cited source is Komodo total Rx data through 1/2025, which is nearly two years old and does not establish IgAN-specific leadership, so the superlative needs current substantiation or should be removed.\", \"suggestion\": \"Remove the '#1' superlative, or substitute a current, dated and sourced prescription claim that the reviewer can verify.\"}, {\"claim_id\": \"c75\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"on a stable dose of maximally-tolerated RAS inhibitor treatment\"}, {\"passage\": \"P11\", \"quote\": \"Concomitant use of sodium-glucose cotransporter-2 (SGLT2) inhibitors, other RAS inhibitors, and aldosterone blockers were prohibited.\"}], \"message\": \"The PI shows FILSPARI was compared with irbesartan in patients on a maximally tolerated RAS inhibitor. It does not describe a strategy of replacing a RAS inhibitor, nor does it show that switching is better than continuing one, so the directive implies a comparative benefit the PI does not show. The 'dual-acting' mechanism wording is also not found in the cited passages.\", \"suggestion\": \"For adults with IgAN who are at risk for disease progression, FILSPARI is indicated to slow kidney function decline. Ask the reviewer to confirm any dual-acting mechanism statement against the Clinical Pharmacology section of the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7069,
+  "output_tokens": 3743,
+  "cost_usd": 0.0034381099999999994,
+  "duration_ms": 17267
+ }
+}

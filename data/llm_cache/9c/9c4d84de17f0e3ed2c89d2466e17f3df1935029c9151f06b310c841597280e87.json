@@ -1,0 +1,17 @@
+{
+ "key": "9c4d84de17f0e3ed2c89d2466e17f3df1935029c9151f06b310c841597280e87",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5802,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Bupropion has caused some people to have suicidal thoughts or actions or unusual changes in behavior, whether or not they are taking medicines used to treat depression.\"}, {\"passage\": \"P1\", \"quote\": \"Stop taking CONTRAVE and call a healthcare provider right away if you, or your family member, have any of the following symptoms, especially if they are new, worse, or worry you:\"}, {\"passage\": \"P10\", \"quote\": \"thoughts about suicide or dying\"}], \"message\": \"The claim tracks the Medication Guide: bupropion has caused suicidal thoughts or actions or unusual behavior changes, and patients should stop CONTRAVE and call a provider right away if symptoms appear. The 'right away' timing is an instruction to the patient, not an efficacy or speed claim, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5536,
+  "output_tokens": 344,
+  "cost_usd": 0.0164667,
+  "duration_ms": 4971
+ }
+}

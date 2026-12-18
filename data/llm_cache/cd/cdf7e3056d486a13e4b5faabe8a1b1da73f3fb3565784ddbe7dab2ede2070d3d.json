@@ -1,0 +1,17 @@
+{
+ "key": "cdf7e3056d486a13e4b5faabe8a1b1da73f3fb3565784ddbe7dab2ede2070d3d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5178,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"taking medicines known as a strong CYP3A4 inhibitor, such as ketoconazole, clarithromycin, or itraconazole.\"}, {\"passage\": \"P3\", \"quote\": \"Hypersensitivity reactions can occur minutes, hours, or days after administration.\"}, {\"passage\": \"P2\", \"quote\": \"The most common adverse reactions (at least 2% and greater than placebo) were nausea and somnolence. (6.1)\"}], \"message\": \"The PI supports each element. Strong CYP3A4 inhibitors and allergy to ubrogepant or its ingredients are listed as reasons not to take UBRELVY. Hypersensitivity reactions including anaphylaxis, dyspnea and facial or throat edema can occur minutes, hours, or days after dosing. Nausea and somnolence are the most common adverse reactions at 2% or more and above placebo.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5479,
+  "output_tokens": 736,
+  "cost_usd": 0.020170300000000002,
+  "duration_ms": 9265
+ }
+}

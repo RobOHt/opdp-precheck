@@ -1,0 +1,17 @@
+{
+ "key": "3bbd7e6ab17d23708c6f67ada05c7b8d3a11ffd084c50e5e7f9a010228ab3e4b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7437,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"It is important to perform a debridement 2 to 3 days after each light administration to minimize the potential for obstruction caused by necrotic debris\"}, {\"passage\": \"P1\", \"quote\": \"Before providing a second laser light treatment, the residual tumor should be debrided.\"}], \"message\": \"The claim says debridement 'must be performed,' but the PI's Dosage and Administration section says it is 'important' to perform it; the 2 to 3 day timing and the pre-retreatment debridement of residual tumor are otherwise accurate. The PI describes debridement at 2 to 3 days as required only within the clinical studies (P6), so the stronger mandate should be attributed to those studies or softened to match the label.\", \"suggestion\": \"Following photodynamic therapy for endobronchial tumors, the PI states it is important to perform debridement 2 to 3 days after each light administration to minimize the potential for obstruction caused by necrotic debris, and residual tumor should be debrided before a second laser light treatment.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6070,
+  "output_tokens": 1381,
+  "cost_usd": 0.00195561,
+  "duration_ms": 10378
+ }
+}

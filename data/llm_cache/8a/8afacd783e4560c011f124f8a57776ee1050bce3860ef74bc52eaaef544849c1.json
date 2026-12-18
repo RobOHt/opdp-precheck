@@ -1,0 +1,17 @@
+{
+ "key": "8afacd783e4560c011f124f8a57776ee1050bce3860ef74bc52eaaef544849c1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:29+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7758,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"REXULTI is not approved for the treatment of people with dementia-related psychosis without agitation that may happen with dementia due to Alzheimer's disease.\"}, {\"passage\": \"P1\", \"quote\": \"REXULTI and antidepressant medicines may increase suicidal thoughts and actions in some people 24 years of age and younger, especially within the first few months of treatment or when the dose is changed.\"}], \"message\": \"The claim restates the Medication Guide risk language on increased mortality in elderly patients with dementia-related psychosis, the limit on approval, and suicidal thoughts and actions in people 24 and younger. It matches the PI and does not minimize the risk. The 'older adults' flag does not apply, since the claim says 'elderly people', as the PI does.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6328,
+  "output_tokens": 321,
+  "cost_usd": 0.019389299999999998,
+  "duration_ms": 8047
+ }
+}

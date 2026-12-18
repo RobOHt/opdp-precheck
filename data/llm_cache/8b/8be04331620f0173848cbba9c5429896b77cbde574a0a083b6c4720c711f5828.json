@@ -1,0 +1,17 @@
+{
+ "key": "8be04331620f0173848cbba9c5429896b77cbde574a0a083b6c4720c711f5828",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:34+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 916,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only a single benefit-oriented sentence describing Sucraid as an oral enzyme replacement therapy, with no risk information shown alongside it, so risk prominence cannot be judged comparable.\"}, \"indication\": {\"statement\": \"Learn more about Sucraid, an oral enzyme replacement therapy for the treatment of sucrase deficiency, which is part of CSID, in adult and pediatric patients 5 months of age and older.\", \"missing\": [\"The PI indication specifies treatment of sucrase deficiency as part of congenital sucrase-isomaltase deficiency (CSID), and the piece's wording is consistent with this; no population, line-of-therapy, severity, or combination-therapy limits are omitted or broadened.\", \"The piece does not state the full disease name 'congenital sucrase-isomaltase deficiency' in its own text, but it uses the abbreviation 'CSID' without expansion, which may be unclear to consumers.\"], \"message\": \"The piece's indication matches the PI in population (adult and pediatric patients 5 months of age and older) and disease (sucrase deficiency as part of CSID). The only gap is that the abbreviation CSID is not spelled out for readers.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1761,
+  "output_tokens": 446,
+  "cost_usd": 0.0007804999999999999,
+  "duration_ms": 3407
+ }
+}

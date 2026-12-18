@@ -1,0 +1,17 @@
+{
+ "key": "08a795e91c5197874663eb1069e4b7571a5a0caab1c21a088290df33538d3a52",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:19:04+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4983,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"OBJECTIVE TUMOR RESPONSE(% of patients) | Month 1 | 35%\"}, {\"passage\": \"P2\", \"quote\": \"OBJECTIVE TUMOR RESPONSE(% of patients) | Any assessment | 94%\"}, {\"passage\": \"P2\", \"quote\": \"IMPROVEMENTIN DYSPHAGIA (% of patients) | Month 1 | 47%\"}], \"message\": \"The 94% and 76% figures are pooled \\\"any assessment\\\" rates in Table 10, not Week 1 or Month 1 rates as the claim implies. The PI shows only 35% objective response and 47% dysphagia improvement at Month 1, so most responses were not sustained to the later assessment.\", \"suggestion\": \"In a single-arm study of 17 patients with completely obstructing esophageal cancer, a single course of Photofrin PDT produced an objective tumor response in 94% of patients at any assessment (82% at Week 1, 35% at Month 1) and at least a one-grade improvement in dysphagia in 76% at any assessment (71% at Week 1, 47% at Month 1).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5081,
+  "output_tokens": 2762,
+  "cost_usd": 0.00246582,
+  "duration_ms": 13656
+ }
+}

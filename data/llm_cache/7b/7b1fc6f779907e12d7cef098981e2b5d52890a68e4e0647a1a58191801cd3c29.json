@@ -1,0 +1,17 @@
+{
+ "key": "7b1fc6f779907e12d7cef098981e2b5d52890a68e4e0647a1a58191801cd3c29",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:21:38+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1826,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents efficacy results but no risk information at all, so risk prominence cannot be comparable to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement that Qelbree is indicated for the treatment of ADHD\", \"Pediatric patients 6 years and older are not included; the only population mentioned is adults\", \"The piece does not state the indicated population, so the age limit cannot be checked\"], \"message\": \"The piece has no indication statement. Any indication-related claim should state that Qelbree is indicated for ADHD in adults and pediatric patients 6 years and older.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2142,
+  "output_tokens": 892,
+  "cost_usd": 0.0011117000000000002,
+  "duration_ms": 7700
+ }
+}

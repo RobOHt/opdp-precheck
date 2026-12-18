@@ -1,0 +1,17 @@
+{
+ "key": "66f708c78fe697e4a53f43bb03e6c8be41d7146ed073c946f4fdfdd3cc2ac970",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7201,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Patients with events n (%) Placebo N=8,801: 701 (8%) | Patients with events n (%) WEGOVY N=8,803: 569 (6.5%) | Hazard Ratio (95% CI): 0.8 (0.72; 0.9)*\"}, {\"passage\": \"P5\", \"quote\": \"All patients were 45 years or older, with an initial BMI of 27 kg/m2 or greater and established CV disease (prior myocardial infarction, prior stroke, or peripheral arterial disease).\"}, {\"passage\": \"P8\", \"quote\": \"The median follow-up duration was 41.8 months.\"}], \"message\": \"The PI reports the primary composite endpoint (CV death, non-fatal MI, non-fatal stroke) in 6.5% of WEGOVY patients vs 8% of placebo patients, in the same population (age 45 and older, established CV disease, no diabetes) with a median follow-up of 41.8 months. The age and diabetes details come from the trial description and do not broaden the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6128,
+  "output_tokens": 409,
+  "cost_usd": 0.0195391,
+  "duration_ms": 5434
+ }
+}

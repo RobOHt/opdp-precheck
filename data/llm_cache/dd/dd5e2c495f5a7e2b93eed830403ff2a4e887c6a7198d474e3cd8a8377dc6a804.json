@@ -1,0 +1,17 @@
+{
+ "key": "dd5e2c495f5a7e2b93eed830403ff2a4e887c6a7198d474e3cd8a8377dc6a804",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:37:12+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2753,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)\"}, {\"passage\": \"P1\", \"quote\": \"Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)\"}], \"message\": \"Table 5 of the PI reports 59 of 79 (75%) partial responses and 0 complete responses for the 0.3 mg/kg every 2 weeks arm of AGAVE-201, through Cycle 7 Day 1, so the claim matches the PI for this endpoint and time point. The claim does not mention that AGAVE-201 is a single-arm study, so the reader should not assume a comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4131,
+  "output_tokens": 1369,
+  "cost_usd": 0.00149152,
+  "duration_ms": 7028
+ }
+}

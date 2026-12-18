@@ -1,0 +1,17 @@
+{
+ "key": "70afe86103ebd05f76d57063b79e53f3dbf439d8cca2a13a6d3ea1645e94f8d2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:36:22+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6859,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ADZENYS XR-ODT is a central nervous system (CNS) stimulant prescription medicine.\"}], \"message\": \"The claim presents Adzenys XR-ODT as an equivalent option to Adderall XR, but the PI does not mention Adderall XR or any equivalence to it. The PI supports only the ADHD indication, so the comparison cannot be substantiated from the label and would need an outside reference such as FDA therapeutic equivalence data.\", \"suggestion\": \"Adzenys XR-ODT is a central nervous system (CNS) stimulant indicated for the treatment of ADHD in patients 6 years and older.\"}, {\"claim_id\": \"c10\", \"verdict\": \"not_assessed\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [], \"message\": \"This is a terms-and-conditions line for the savings offer (dispensing quantity and copay), not a claim about the drug's efficacy or safety. The 30-day flag is a dispensing term, so the PI does not need to state it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6050,
+  "output_tokens": 2784,
+  "cost_usd": 0.00255186,
+  "duration_ms": 14816
+ }
+}

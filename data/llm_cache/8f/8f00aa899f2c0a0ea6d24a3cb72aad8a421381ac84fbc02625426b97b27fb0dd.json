@@ -1,0 +1,17 @@
+{
+ "key": "8f00aa899f2c0a0ea6d24a3cb72aad8a421381ac84fbc02625426b97b27fb0dd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:16:07+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4886,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not report prices, which vial strengths are offered, or the prescription requirement, so this claim can only be checked against current LillyDirect pricing. The $349 low-dose price also conflicts with the $399 low-dose price given in c10.\", \"suggestion\": \"Confirm each vial strength and its current LillyDirect self-pay price against the pricing source, state the date, and use the same prices throughout the piece.\"}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing or affordability information, so 'amazing' and 'very affordable' cannot be checked against it and depend on pricing data outside the label. The $399 and $499 figures also differ from the $349 low-dose price in c9.\", \"suggestion\": \"State the specific self-pay prices with their date and source, and drop the subjective characterizations 'amazing' and 'very affordable'.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5257,
+  "output_tokens": 1992,
+  "cost_usd": 0.0019184599999999999,
+  "duration_ms": 21603
+ }
+}

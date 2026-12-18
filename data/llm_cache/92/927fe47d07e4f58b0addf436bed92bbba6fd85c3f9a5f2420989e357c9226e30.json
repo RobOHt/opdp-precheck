@@ -1,0 +1,17 @@
+{
+ "key": "927fe47d07e4f58b0addf436bed92bbba6fd85c3f9a5f2420989e357c9226e30",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5215,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Drospirenone is a spironolactone analogue with anti-mineralocorticoid activity.\"}, {\"passage\": \"P1\", \"quote\": \"SLYND is contraindicated in females with conditions that predispose to hyperkalemia (e.g. renal impairment, hepatic impairment, and adrenal insufficiency).\"}, {\"passage\": \"P1\", \"quote\": \"Females receiving daily, long-term treatment for chronic conditions or diseases with medications that may increase serum potassium concentration should have their serum potassium concentration checked prior to starting treatment and during the first treatment cycle.\"}], \"message\": \"The PI supports each element of the claim: anti-mineralocorticoid activity with potential for hyperkalemia, the contraindications listed in 5.1, and potassium checks before starting and during the first treatment cycle for females on long-term medications that raise potassium. The 'first treatment cycle' wording refers to the monitoring timing, not to a claim of being first, and 'long-term' describes chronic therapy, not a durability claim, so the exclusivity and timing flags are dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5153,
+  "output_tokens": 1563,
+  "cost_usd": 0.00179336,
+  "duration_ms": 8211
+ }
+}

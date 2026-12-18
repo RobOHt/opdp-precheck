@@ -1,0 +1,17 @@
+{
+ "key": "8d631fa997a52b444ac9d8ea027153fd225db668df16dd31b2cdfdd557c8038b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:09:24+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6601,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit and savings claims ('No Co-Pay is Required', 'Equivalent option to Adderall XR® is available') are headlined, while risk information appears only as navigation links such as 'Side Effects', 'Important Safety Info', and 'Prescribing Information' with no risk content shown.\"}, \"indication\": {\"statement\": \"Extended-Release Tablets - Adzenys XR-ODT for ADHD\", \"missing\": [\"Population limit: patients 6 years and older\", \"Age restriction, since 'for ADHD' with no age limit implies use in all ages\"], \"message\": \"The piece names ADHD as the target condition but omits the age-6-and-older limit from the PI Indications and Usage, so it broadens the population. It also does not state that the product is a CNS stimulant.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4382,
+  "output_tokens": 1478,
+  "cost_usd": 0.0019436,
+  "duration_ms": 12935
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "838dae29ce9053ab046e70d10f15e4c5b67c79601cf7187500285f7be6463903",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5761,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"subjects 18 years and older (18 to 70 years of age)\"}], \"message\": \"The claim describes the studied population as all adults, but the PI reports that the trials enrolled subjects aged 18 to 70 years. The numbers themselves (17.8%, 15.2%, 3.3%, 5.5%) match Table 2 in the PI.\", \"suggestion\": \"In two 52-week randomized, double-blind studies of adults aged 18 to 70 years with 20% to 50% of the target toenail affected, 17.8% and 15.2% of people who applied Jublia once daily for 48 weeks had a complete cure at Week 52, compared with 3.3% and 5.5% of people who applied the vehicle solution. Complete cure meant 0% clinical involvement of the target toenail plus negative lab tests for fungus.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5764,
+  "output_tokens": 1617,
+  "cost_usd": 0.00197116,
+  "duration_ms": 8545
+ }
+}

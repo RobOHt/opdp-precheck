@@ -1,0 +1,17 @@
+{
+ "key": "dea0883979932ac467c42f4ecb4ff3d41b1e5b521af5d35b39ff1f593d2dada4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:50+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8664,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"QNT\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment\"}, {\"passage\": \"P7\", \"quote\": \"Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P1\", \"quote\": \"superior to placebo plus ADT in reducing mean MADRS total scores\"}], \"message\": \"The claim says REXULTI helps when added to any antidepressant, but the PI studied adults with an inadequate response to prior antidepressant treatment during an 8-week prospective antidepressant phase. The claim also gives the two raw change scores (8.4 and 5.2) without the 3.2-point placebo-subtracted difference (95% CI -4.9 to -1.5), which is the drug-attributable effect.\", \"suggestion\": \"In adults with major depressive disorder and an inadequate response to prior antidepressant treatment, REXULTI 2 mg added to an antidepressant reduced MADRS scores more than placebo added to an antidepressant at Week 6 (placebo-subtracted difference -3.2 points; 95% CI -4.9 to -1.5).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6947,
+  "output_tokens": 3228,
+  "cost_usd": 0.00311611,
+  "duration_ms": 15535
+ }
+}

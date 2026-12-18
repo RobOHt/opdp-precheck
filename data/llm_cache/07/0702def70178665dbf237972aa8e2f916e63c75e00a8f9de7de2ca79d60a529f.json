@@ -1,0 +1,17 @@
+{
+ "key": "0702def70178665dbf237972aa8e2f916e63c75e00a8f9de7de2ca79d60a529f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:40:52+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 21288,
+ "text": "{\"claims\":[{\"text\":\"Because Mounjaro and Zepbound are not approved for adolescence, Maggie's parents pay out of pocket for Maggie’s Victoza.\",\"kind\":\"indication\"},{\"text\":\"It's completely changed my relationship with food and it's honestly changed my entire life.\",\"kind\":\"quality_of_life\"},{\"text\":\"I'm down now to 308 pounds, which is 85 pounds total, 55 I've started.\",\"kind\":\"efficacy\"},{\"text\":\"A comprehensive study on this class of medicines found that nearly 17% of patients discontinued medication because of side effects.\",\"kind\":\"safety\"},{\"text\":\"Now, the vast majority of which were gastro intestinal\",\"kind\":\"safety\"},{\"text\":\"So we have extensive safety and efficacy data.\",\"kind\":\"safety\"},{\"text\":\"They have a good track record.\",\"kind\":\"safety\"},{\"text\":\"I think that they've gotten overhyped.\",\"kind\":\"safety\"},{\"text\":\"Medicines have side effects, but the important part is that they're mild to moderate in the research studies.\",\"kind\":\"safety\"},{\"text\":\"So there this is really not been shown in human studies that this is a downstream complication and that really that the risk is less than one percent.\",\"kind\":\"safety\"},{\"text\":\"medullary thyroid cancer is very, very rare.\",\"kind\":\"safety\"},{\"text\":\"They're seeing treatments that are showing this efficacy and so they're going out and they're speaking to their physicians.\",\"kind\":\"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 9991,
+  "output_tokens": 2387,
+  "cost_usd": 0.0610555,
+  "duration_ms": 15798
+ }
+}

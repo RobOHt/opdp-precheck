@@ -1,0 +1,17 @@
+{
+ "key": "532494c53bacd49ad2632f3bb37fab29ca83b9d7189bc88818b22cfae14d2637",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:15+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5574,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The recommended starting dosage of ZEPBOUND for all indications is 2.5 mg injected subcutaneously once weekly for 4 weeks.\"}, {\"passage\": \"P1\", \"quote\": \"The dosage may be increased in 2.5 mg increments, after at least 4 weeks on the current dose [see Dosage and Administration (2.2)].\"}, {\"passage\": \"P4\", \"quote\": \"The recommended maintenance dosage is 5 mg, 10 mg, or 15 mg, injected subcutaneously once weekly.\"}, {\"passage\": \"P5\", \"quote\": \"The recommended maintenance dosage is 10 mg or 15 mg injected subcutaneously once weekly.\"}, {\"passage\": \"P7\", \"quote\": \"Maximum Recommended Dosage: 15 mg injected subcutaneously once weekly. (2.2)\"}], \"message\": \"The PI supports each element: subcutaneous once-weekly injection, a 2.5 mg starting dose for 4 weeks, increases in 2.5 mg steps after at least 4 weeks, maintenance of 5, 10 or 15 mg for weight reduction and 10 or 15 mg for OSA, and a 15 mg maximum. The claim also correctly labels 2.5 mg as a starting dose, not a maintenance dose.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5647,
+  "output_tokens": 506,
+  "cost_usd": 0.0184486,
+  "duration_ms": 4520
+ }
+}

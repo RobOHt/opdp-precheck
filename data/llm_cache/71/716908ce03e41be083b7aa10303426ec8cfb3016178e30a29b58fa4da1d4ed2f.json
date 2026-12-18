@@ -1,0 +1,17 @@
+{
+ "key": "716908ce03e41be083b7aa10303426ec8cfb3016178e30a29b58fa4da1d4ed2f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:35:42+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5753,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During RECORLEV treatment, regularly monitor liver enzymes, with more frequent monitoring during dosage titration [see Dosage and Administration (2.3)].\"}, {\"passage\": \"P5\", \"quote\": \"Obtain a baseline QT interval measurement and regularly monitor ECG for an effect on the QT interval during RECORLEV treatment.\"}], \"message\": \"The PI supports regular testing during treatment: liver enzymes are to be monitored regularly, and ECG is to be monitored regularly for QT effects.\", \"suggestion\": null}, {\"claim_id\": \"c34\", \"verdict\": \"unsupported\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Your healthcare provider will tell you how much RECORLEV to take and when to take it.\"}], \"message\": \"The claim implies that patient-reported symptoms guide the dose, but the PI attributes dosing decisions to the healthcare provider and describes dose changes based on liver enzyme and QTcF monitoring, not patient-reported feelings.\", \"suggestion\": \"Tell your doctor how you are feeling while taking Recorlev. Your healthcare provider will decide how much Recorlev to take and when, and will check your liver tests and ECG during treatment.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5158,
+  "output_tokens": 1941,
+  "cost_usd": 0.0020915200000000004,
+  "duration_ms": 12023
+ }
+}

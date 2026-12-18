@@ -1,0 +1,17 @@
+{
+ "key": "78dd01df10c2615e1bb4a2290a27fe34f781d9b2b8e67d7c1bee50966958aef5",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6793,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"FRESCO-2 FRUZAQLA + BSC N=461: 7.4 (6.7, 8.2)\"}, {\"passage\": \"P6\", \"quote\": \"FRESCO-2 Placebo + BSC N=230: 4.8 (4.0, 5.8)\"}, {\"passage\": \"P1\", \"quote\": \"enrolled 691 patients with metastatic colorectal cancer\"}], \"message\": \"The PI reports FRESCO-2 overall survival of 7.4 months with Fruzaqla plus BSC versus 4.8 months with placebo plus BSC. It also describes a randomized, double-blind, placebo-controlled study of 691 patients with the same prior treatments. The word \\\"best\\\" is part of \\\"best supportive care,\\\" not a superlative claim, and the comparator is placebo, which matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6577,
+  "output_tokens": 915,
+  "cost_usd": 0.0264652,
+  "duration_ms": 7729
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "dd8124b1816314f1ca69aa189e04e2979d898190eac5ee2ad697557a221f1356",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:26:08+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6337,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with relapsed or refractory (R/R) follicular lymphoma (FL) whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies.\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 34% (22%, 48%)\"}], \"message\": \"The 34% response rate, 4% complete response and 30% partial response are EZH2 wild-type subgroup results, and the label indicates TAZVERIK only for EZH2 mutation-positive FL, so presenting this subgroup without that limit implies an indication the PI does not give. The claim also omits the 95% CI of 22% to 48% for the response rate; the 13.0-month median duration is reported in P1, so that figure is not the problem.\", \"suggestion\": \"In an open-label, single-arm study of adults with EZH2 mutation-positive relapsed or refractory follicular lymphoma who had received at least 2 prior systemic therapies, the overall response rate was 69% (95% CI: 53%, 82%), with 12% complete response and 57% partial response; the median duration of response was 10.9 months (95% CI: 7.2, NE).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5529,
+  "output_tokens": 2017,
+  "cost_usd": 0.00221702,
+  "duration_ms": 11411
+ }
+}

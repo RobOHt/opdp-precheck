@@ -1,0 +1,17 @@
+{
+ "key": "95f64d752782b486af1a6b65e7e6ebb28a4af4de7751b683e34f5ec3b3ee48d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:20:59+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 47618,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"medullary thyroid cancer is very, very rare. So if they do have that, we are not prescribing that medication.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"medullary thyroid cancer is very, very rare. So if they do have that, we are not prescribing that medication.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"I have diarrhea, sulfur burps, and nausea.\"}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims such as 'miracle medications,' 'drastic amount of weight loss,' and 'double the amount of weight loss' are central to the segments, while risk content is brief, scattered through a long transcript, and often framed as hype or overstated.\"}, \"indication\": {\"statement\": \"There are seven medications that are FDA approved for weight management currently to treat individuals with obesity.\", \"missing\": [\"The cardiovascular risk-reduction indication in adults with established CV disease and obesity or overweight\", \"Limitation of the overweight indication to adults with at least one weight-related comorbid condition\", \"Limitation of the pediatric indication to patients aged 12 years and older with obesity\", \"The MASH indication (noncirrhotic, adults with moderate to advanced fibrosis, F2 to F3), which is accelerated approval\", \"The limitation of use that coadministration with other semaglutide products or any other GLP-1 receptor agonist is not recommended\"], \"message\": \"The piece gives no Wegovy-specific indication, and its generic statement that these drugs treat individuals with obesity broadens use to all people with obesity, including children. It omits the cardiovascular, MASH, and combination-use limitations.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 19638,
+  "output_tokens": 5799,
+  "cost_usd": 0.008863800000000002,
+  "duration_ms": 32059
+ }
+}

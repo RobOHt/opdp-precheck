@@ -1,0 +1,17 @@
+{
+ "key": "7364da38f4af4cf5dbb507b796fa8d59fa266e2413c94de24e5d1c502b22c83e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:32+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 10220,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Nilotinib prolongs the QT interval.\"}, {\"passage\": \"P1\", \"quote\": \"Avoid use of concomitant drugs known to prolong the QT interval and strong CYP3A4 inhibitors [see Drug Interactions (7.1, 7.2)].\"}], \"message\": \"The summary matches the Boxed Warning in P1: QT prolongation, sudden deaths, electrolyte monitoring, ECGs at baseline, 7 days after initiation, periodically and after dose adjustment, the contraindications, and avoidance of QT-prolonging drugs and strong CYP3A4 inhibitors.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7365,
+  "output_tokens": 1379,
+  "cost_usd": 0.00224136,
+  "duration_ms": 6854
+ }
+}

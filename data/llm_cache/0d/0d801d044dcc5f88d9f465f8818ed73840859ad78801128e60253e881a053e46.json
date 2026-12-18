@@ -1,0 +1,17 @@
+{
+ "key": "0d801d044dcc5f88d9f465f8818ed73840859ad78801128e60253e881a053e46",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:09+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7609,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"ZEPBOUND is injected under the skin (subcutaneously) of your stomach (abdomen), thigh, or upper arm.\"}, {\"passage\": \"P6\", \"quote\": \"Change (rotate) your injection site each week.\"}, {\"passage\": \"P8\", \"quote\": \"ZEPBOUND dosages were escalated over a period of up to 20 weeks to a maximum tolerated dosage (MTD) of 10 mg or 15 mg subcutaneous once weekly.\"}], \"message\": \"The injection sites, once-weekly dosing, site rotation and use with diet and exercise are supported by the passages. The statement that Zepbound can be taken at any time of day, with or without meals, does not appear in any listed PI passage, so it needs the full Dosage and Administration section to confirm.\", \"suggestion\": \"Zepbound is injected under the skin of your stomach area (abdomen), thigh, or upper arm once a week, rotating the injection site with each dose. It is used together with a reduced-calorie diet and increased physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6287,
+  "output_tokens": 1802,
+  "cost_usd": 0.00221646,
+  "duration_ms": 9547
+ }
+}

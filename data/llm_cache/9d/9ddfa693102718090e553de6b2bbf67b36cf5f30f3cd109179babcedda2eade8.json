@@ -1,0 +1,17 @@
+{
+ "key": "9ddfa693102718090e553de6b2bbf67b36cf5f30f3cd109179babcedda2eade8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4205,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P4\", \"quote\": \"TAS-120-101 (NCT02052778), a multicenter, open-label, single-arm trial, evaluated the efficacy of LYTGOBI in 103 patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma.\"}], \"message\": \"The PI reports an ORR of 42% (95% CI: 32, 52) in TAS-120-101 and describes the trial as single-arm, so the claim matches the PI and discloses the study design. The claim names no population, but it does not broaden the indication or imply complete responses.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5169,
+  "output_tokens": 310,
+  "cost_usd": 0.014682299999999999,
+  "duration_ms": 5778
+ }
+}

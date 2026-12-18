@@ -1,0 +1,17 @@
+{
+ "key": "1c6822969dde44d60737d7647efad330b1d990d2a636f91d9a229704426b7554",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:13+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5476,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Study 1 | Treatment Group: Cotempla XR-ODT (17.3-51.8 mg/day) | Baseline Score at Randomization (SD): 21.1 (9.56) | Pre-dose Score on Classroom Day (SD): 26.8 (11.52) | LS Mean (SE): 14.3 (1.07) | Placebo-subtracted Difference (95% CI): -11.0 (-13.9, -8.2)\"}, {\"passage\": \"P5\", \"quote\": \"Study 1 | Treatment Group: Placebo | Baseline Score at Randomization (SD): 20.4 (9.09) | Pre-dose Score on Classroom Day (SD): 19.1 (11.04) | LS Mean (SE): 25.3 (1.16) | Placebo-subtracted Difference (95% CI): --\"}], \"message\": \"The PI (Table 3) reports SKAMP-Combined least-squares mean scores of 14.3 with Cotempla XR-ODT and 25.3 with placebo in the 87-patient laboratory classroom study, ages 6 to 12, with a placebo-subtracted difference of -11.0. The open-label element is only the dose-optimization phase; the comparison was double-blind and randomized.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5208,
+  "output_tokens": 2044,
+  "cost_usd": 0.00217972,
+  "duration_ms": 9456
+ }
+}

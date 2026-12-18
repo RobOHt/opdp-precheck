@@ -1,0 +1,17 @@
+{
+ "key": "ff5f18867c26028b8ae29e8ec3de42749ec8c89b201541c5d456354179975d52",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3675,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"An FDA-approved companion diagnostic for the detection of PD-L1 in patients with unresectable or metastatic HER2-negative gastric or gastroesophageal junction adenocarcinoma (G/GEJ) is not available.\"}, {\"passage\": \"P5\", \"quote\": \"Previously Untreated, Unresectable, or Metastatic HER2-Negative Gastric or Gastroesophageal Junction (G/GEJ) Adenocarcinoma in Patients Whose Tumors Express PD-L1 (≥1)\"}], \"message\": \"The claim lists the three indications accurately but drops the PI's limits: the ESCC first-line indication is restricted to platinum-containing chemotherapy combinations, the previously treated ESCC indication applies only after prior chemotherapy that did not include a PD-(L)1 inhibitor, and the gastric indication requires PD-L1 expression (≥1) and HER2-negative disease, with no FDA-approved companion diagnostic available for the PD-L1 test. The claim's wording otherwise matches the PI's population and line-of-therapy terms, but the summary omits the required testing context for the gastric indication.\", \"suggestion\": \"APPROVED IN CERTAIN UPPER GI CANCERS: TEVIMBRA is indicated in combination with platinum-containing chemotherapy for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) whose tumors express PD-L1 (≥1); as a single agent for adults with unresectable or metastatic ESCC after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor; and in combination with platinum and fluoropyrimidine-based chemotherapy for the first-line treatment of adults with unresectable or metastatic HER2-negative gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (≥1). No FDA-approved companion diagnostic is available for PD-L1 testing in gastric or GEJ adenocarcinoma.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4843,
+  "output_tokens": 763,
+  "cost_usd": 0.00132616,
+  "duration_ms": 4548
+ }
+}

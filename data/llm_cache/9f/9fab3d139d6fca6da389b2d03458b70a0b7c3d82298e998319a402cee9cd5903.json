@@ -1,0 +1,17 @@
+{
+ "key": "9fab3d139d6fca6da389b2d03458b70a0b7c3d82298e998319a402cee9cd5903",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:35:00+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 22442,
+ "text": "{\"claims\": [{\"text\": \"KRAS G12C in NSCLC\", \"kind\": \"indication\"}, {\"text\": \"REGISTRATIONAL PHASE 2 COHORT\", \"kind\": \"efficacy\"}, {\"text\": \"DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*\", \"kind\": \"efficacy\"}, {\"text\": \"Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.\", \"kind\": \"efficacy\"}, {\"text\": \"Median follow-uptime was 12.9 months*\", \"kind\": \"efficacy\"}, {\"text\": \"75% OF RESPONDERS ACHIEVED A >50% RESPONSE33\", \"kind\": \"efficacy\"}, {\"text\": \"PATIENTS WITH MEASURABLE DISEASE AT BASELINE\", \"kind\": \"efficacy\"}, {\"text\": \"Stabie Disease 37%\", \"kind\": \"efficacy\"}, {\"text\": \"Partial Response 42%\", \"kind\": \"efficacy\"}, {\"text\": \"Complete Response\", \"kind\": \"efficacy\"}, {\"text\": \"Progressive Disease\", \"kind\": \"efficacy\"}, {\"text\": \"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.\", \"kind\": \"other\"}, {\"text\": \"33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES³1\", \"kind\": \"efficacy\"}, {\"text\": \"INTRACRANIAL 33% ORR*\", \"kind\": \"efficacy\"}, {\"text\": \"(n-33; 95% Cl: 18.0-51.8)\", \"kind\": \"efficacy\"}, {\"text\": \"Post hoc subgroup analysis of KRAS G12C-mutatedNSCLC patients with stable, adequately treated brain metastases (n=42).*\", \"kind\": \"efficacy\"}, {\"text\": \"Median follow-uptime was 15.4 months.\", \"kind\": \"efficacy\"}, {\"text\": \"INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33: 95% CF 68–95)23\", \"kind\": \"efficacy\"}, {\"text\": \"INTRACRANIAL ORR AND DCR CANNOT BE ATTRIBUTED TO KRAZATI ALONE, GIVEN BRAIN METASTASES WERE PREVIOUSLY TREATED, SOME WITH RECENT PRIOR RADIATION. THESE RESULTS SHOULD BE INTERPRETED WITH CAUTION.\", \"kind\": \"efficacy\"}, {\"text\": \"CATEGORY 2A NCCN RECOMMENDED\", \"kind\": \"other\"}, {\"text\": \"MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS32\", \"kind\": \"efficacy\"}, {\"text\": \"14.1 MONTHS (N=132: 95% CI: 9.2-19.2)\", \"kind\": \"efficacy\"}, {\"text\": \"Median follow-up time was 15.9 months.\", \"kind\": \"efficacy\"}, {\"text\": \"Single-arm trials do not adequately characterize time-to-eventendpoints such as OS. Thus, these data from KRY STAL-1 cannot be interpreted as having OS benefit.\", \"kind\": \"efficacy\"}, {\"text\": \"MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS32\", \"kind\": \"efficacy\"}, {\"text\": \"6.9 MONTHS (n=128: 95% CI: 5.4-8.7)\", \"kind\": \"efficacy\"}, {\"text\": \"Single-armtrials do nct adequstely characterize time-to-event endpoints such as PFS. Thus, these data fromKRYSTAL-1 cannot be interpreted as having PFS benefit.\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 12046,
+  "output_tokens": 8815,
+  "cost_usd": 0.00789438,
+  "duration_ms": 36697
+ }
+}

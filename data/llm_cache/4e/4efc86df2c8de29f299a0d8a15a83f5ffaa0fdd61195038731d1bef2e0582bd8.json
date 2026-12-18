@@ -1,0 +1,17 @@
+{
+ "key": "4efc86df2c8de29f299a0d8a15a83f5ffaa0fdd61195038731d1bef2e0582bd8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:56+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3533,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"• swelling of the face, lips, or tongue • trouble breathing • rash\"}, {\"passage\": \"P1\", \"quote\": \"Serious allergic reactions can happen when you take QULIPTA or days after.\"}], \"message\": \"The claim adds Raynaud's phenomenon and itching or hives, which none of the provided PI passages report; the PI's listed warning symptoms are swelling of the face, lips, or tongue, trouble breathing, and rash. The allergic reaction timing, the high blood pressure warning, the right-away instruction, and the 4%-and-placebo common adverse reactions are supported.\", \"suggestion\": \"Stop taking Qulipta and get emergency medical help right away if you have swelling of the face, lips, or tongue, trouble breathing, or rash. New or worsening high blood pressure can happen when you take Qulipta. The most common side effects (in at least 4% of people and more often than with placebo) are nausea, constipation, and tiredness or sleepiness.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4669,
+  "output_tokens": 2399,
+  "cost_usd": 0.00203776,
+  "duration_ms": 13618
+ }
+}

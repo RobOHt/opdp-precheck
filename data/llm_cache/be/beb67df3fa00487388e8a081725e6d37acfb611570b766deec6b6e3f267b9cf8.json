@@ -1,0 +1,17 @@
+{
+ "key": "beb67df3fa00487388e8a081725e6d37acfb611570b766deec6b6e3f267b9cf8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:07+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2489,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy figure (ORR 43%) and contains no risk information, so no risk content is presented against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication is omitted: no statement of the NSCLC indication or the CRC indication in combination with cetuximab\", \"No adult population statement and no KRAS G12C-mutation or FDA-approved test requirement for either indication\", \"No prior-therapy requirement: at least one prior systemic therapy for NSCLC, and prior fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy for CRC\", \"No statement that both indications are granted under accelerated approval, with continued approval contingent on confirmatory trial results\"], \"message\": \"The piece makes no indication statement, so readers are not told what KRAZATI is approved to treat, for whom, or after what prior therapy. The only population reference is the ORR data heading for previously treated patients, which does not substitute for an indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2413,
+  "output_tokens": 1118,
+  "cost_usd": 0.0013855,
+  "duration_ms": 6700
+ }
+}

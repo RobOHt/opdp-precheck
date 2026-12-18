@@ -1,0 +1,17 @@
+{
+ "key": "622f7c49358452c0bf277ada292e0c6e905940980086696fbac23c44c32b36b3",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:39+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 32190,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"Because of the risk of hepatotoxicity, FILSPARI is available only through a restricted program called the FILSPARI REMS.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"Elevations in ALT or AST of at least 3-fold ULN have been observed in up to 3.5% of FILSPARI-treated patients, including cases confirmed with rechallenge.\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"Due to the risk of hepatotoxicity, FILSPARI is available only through a restricted program called the FILSPARI REMS.\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"Based on data from animal reproduction studies, FILSPARI may cause fetal harm when administered to a pregnant patient and is contraindicated during pregnancy.\"},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"Hypotension has been observed in patients treated with ARBs and ERAs and was observed in FILSPARI clinical studies.\"},{\"risk\":\"R6\",\"present\":true,\"piece_quote\":\"Monitor kidney function periodically.\"},{\"risk\":\"R7\",\"present\":true,\"piece_quote\":\"Monitor serum potassium periodically and treat appropriately.\"},{\"risk\":\"R8\",\"present\":true,\"piece_quote\":\"Fluid retention may occur with ERAs and has been observed in clinical studies with FILSPARI.\"}],\"prominence\":{\"comparable\":false,\"note\":\"Benefit claims ('Proven superiority', 'Proven to achieve rapid, superior, and sustained proteinuria reduction', 'well tolerated') appear as large headlines while risk information is relegated to a dense, small-text ISI block at the bottom of each page (with the boxed warning only on the first page) and a link-style 'ISI' tab, and the safety slide frames FILSPARI as 'well tolerated' with 'low' discontinuation rates, undercutting the risk presentation.\"},\"indication\":{\"statement\":\"FILSPARI# (sparsentan) is indicated to slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression.\",\"missing\":[\"The FSGS indication is omitted: reduction of proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulosclerosis (FSGS) without nephrotic syndrome\"],\"message\":\"The IgAN indication is stated completely and accurately (adults, primary IgAN, at risk for disease progression), but the piece omits the second PI indication for FSGS in adults and pediatric patients aged 8 and older without nephrotic syndrome.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 15067,
+  "output_tokens": 908,
+  "cost_usd": 0.0689498,
+  "duration_ms": 8308
+ }
+}

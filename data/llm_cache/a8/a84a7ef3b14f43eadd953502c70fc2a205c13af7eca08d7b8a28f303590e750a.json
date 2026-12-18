@@ -1,0 +1,17 @@
+{
+ "key": "a84a7ef3b14f43eadd953502c70fc2a205c13af7eca08d7b8a28f303590e750a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:39+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3892,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"This single arm multicenter, clinical trial was conducted in the U.S.\"}, {\"passage\": \"P1\", \"quote\": \"The efficacy population consisted of 953 females ≤ 35 years of age with 5,547 evaluable cycles.\"}, {\"passage\": \"P1\", \"quote\": \"During these cycles, a total of 17 (1.8%) females reported pregnancy, leading to a Pearl Index (95% CI) of 4.0 (2.3, 6.4).\"}], \"message\": \"The PI reports the same single-arm U.S. study, the same population of 953 females 35 years or younger, 5,547 evaluable cycles, 17 (1.8%) pregnancies, and a Pearl Index of 4.0 (95% CI 2.3, 6.4), so the claim is faithful and discloses the single-arm design. The age limit in the claim describes the study population, not a broader indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5096,
+  "output_tokens": 1204,
+  "cost_usd": 0.00158576,
+  "duration_ms": 7210
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "letter": {
+  "letter_id": "2023-10-31_REXULTI_173730",
+  "date": "2023-10-31",
+  "letter_type": "untitled",
+  "company": "Otsuka Pharmaceutical Development and Commercialization, Inc",
+  "brand": "REXULTI",
+  "generic": "brexpiprazole",
+  "letter_url": "https://www.fda.gov/media/173730/download",
+  "material_type": "TV ad + display banner",
+  "material_description": "DTC TV ad \"REXULTI MDD 2023-B TV Ad - See the Signs\" (11US22EBC0039) and DTC banner \"2023 MDD Consumer Campaign Desktop Display Banners A\" (11US23EBC0168).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/173731/download",
+   "https://www.fda.gov/media/173732/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2023-10-31_REXULTI_173730/exhibit-1.pdf",
+   "data/cases/2023-10-31_REXULTI_173730/exhibit-2.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "2d301358-6291-4ec1-bd87-37b4ad9bd850",
+   "version": 21,
+   "published_date": "2023-05-23",
+   "effective_date": "20230515",
+   "path": "data/raw/labels/2d301358-6291-4ec1-bd87-37b4ad9bd850/v21.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibits are a TV ad storyboard and a banner frame set, both PDFs with no text layer (OCR only).",
+  "categories": [
+   "EFF",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2023-10-31_REXULTI_173730#r1",
+   "letter_id": "2023-10-31_REXULTI_173730",
+   "record_kind": "claim",
+   "claim_text": "When added to an antidepressant, REXULTI was proven to reduce depression symptoms 62% more than the antidepressant alone.",
+   "location": "TV ad, voiceover, frames 8-9",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.",
+   "fda_quote": "These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"
+   ],
+   "label_section_ids": [
+    "S14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-10-31_REXULTI_173730#r2",
+   "letter_id": "2023-10-31_REXULTI_173730",
+   "record_kind": "claim",
+   "claim_text": "When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms",
+   "location": "banner, frame 3",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.",
+   "fda_quote": "These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"
+   ],
+   "label_section_ids": [
+    "S14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-10-31_REXULTI_173730#r3",
+   "letter_id": "2023-10-31_REXULTI_173730",
+   "record_kind": "claim",
+   "claim_text": "When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms vs. the antidepressant alone.",
+   "location": "banner, frame 4",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.",
+   "fda_quote": "These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"
+   ],
+   "label_section_ids": [
+    "S14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/2d301358-6291-4ec1-bd87-37b4ad9bd850/v21.xml"
+}

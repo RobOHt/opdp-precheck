@@ -1,0 +1,17 @@
+{
+ "key": "d7d3e6a88f2c8e0f8dfcc1a1e08f016be76a68227c3509752e96687fcab32d12",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:13:39+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4805,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Serious hypersensitivity reactions have been reported lollowing Beyforus administration.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Minjectons, Beyforu shoulb gve w cuon toinfan and chlren w thromboytoa, an coaulton disoder ort indivduals on anticogulation theragy\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risk information appears only in a small, largely garbled Important Safety Information block near the end of the email, after the benefit claims and the 'ORDER NOW' call to action, with no visible headline or emphasis.\"}, \"indication\": {\"statement\": \"Beyfortus is indicated for the prevention of respiatory syncytial virus (RSV) lower respiratory tract dsease in: ... disease through their second RSV season.\", \"missing\": [\"The first-season population (neonates and infants born during or entering their first RSV season) is not legible in the piece.\", \"The age limit of children up to 24 months of age is not stated.\", \"The condition that second-season children must remain vulnerable to severe RSV disease is not stated.\", \"The headline and body say 'prevent RSV disease' rather than the labeled 'RSV lower respiratory tract disease', which broadens the indication.\"], \"message\": \"The visible indication text is truncated and garbled, so the population, the 24-month age limit, and the second-season vulnerability requirement are not communicated. The headline and body also broaden the claim from RSV lower respiratory tract disease to RSV disease generally.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3383,
+  "output_tokens": 3033,
+  "cost_usd": 0.00211218,
+  "duration_ms": 15510
+ }
+}

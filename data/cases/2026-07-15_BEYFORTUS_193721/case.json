@@ -1,0 +1,142 @@
+{
+ "letter": {
+  "letter_id": "2026-07-15_BEYFORTUS_193721",
+  "date": "2026-07-15",
+  "letter_type": "untitled",
+  "company": "Sanofi Vaccines US Inc.",
+  "brand": "BEYFORTUS",
+  "generic": "nirsevimab-alip",
+  "letter_url": "https://www.fda.gov/media/193721/download",
+  "material_type": "professional emails",
+  "material_description": "Professional emails (MAT-US2514195-1 and MAT-US-2514837-1)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/193720/download",
+   "https://www.fda.gov/media/193719/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-07-15_BEYFORTUS_193721/exhibit-1.pdf",
+   "data/cases/2026-07-15_BEYFORTUS_193721/exhibit-2.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "version": 27,
+   "published_date": "2026-07-13",
+   "effective_date": "20260626",
+   "path": "data/raw/labels/2f08fa60-f674-432d-801b-1f9514bd9b39/v27.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Two emails supplied as two PDFs; the first has no text layer (OCR only).",
+  "categories": [
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-07-15_BEYFORTUS_193721#r1",
+   "letter_id": "2026-07-15_BEYFORTUS_193721",
+   "record_kind": "claim",
+   "claim_text": "HELP PREVENT RSV DISEASE IN INFANTS WITH BEYFORTUS® AND SEE HOW YOU CAN AFFECT POPULATION HEALTH",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Suggests Beyfortus for general prevention of RSV disease, upper and lower respiratory tract, while it is indicated only for prevention of RSV lower respiratory tract disease; the full indication and RSV-LRTI claims further down do not cure this.",
+   "fda_quote": "Specifically, they suggest the use of Beyfortus for the general prevention of Respiratory Syncytial Virus (RSV), including both upper and lower respiratory tract disease, when this is not the case.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-15_BEYFORTUS_193721#r2",
+   "letter_id": "2026-07-15_BEYFORTUS_193721",
+   "record_kind": "claim",
+   "claim_text": "As you may know, immunizing infants to help protect against the risk of RSV disease remains important through the entirety of the RSV season.",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Suggests Beyfortus for general prevention of RSV disease, upper and lower respiratory tract, while it is indicated only for prevention of RSV lower respiratory tract disease; the full indication and RSV-LRTI claims further down do not cure this.",
+   "fda_quote": "Specifically, they suggest the use of Beyfortus for the general prevention of Respiratory Syncytial Virus (RSV), including both upper and lower respiratory tract disease, when this is not the case.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-15_BEYFORTUS_193721#r3",
+   "letter_id": "2026-07-15_BEYFORTUS_193721",
+   "record_kind": "claim",
+   "claim_text": "Beyfortus is a monoclonal antibody that helps prevent RSV disease starting from Day 1 after injection.",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Suggests Beyfortus for general prevention of RSV disease, upper and lower respiratory tract, while it is indicated only for prevention of RSV lower respiratory tract disease; the full indication and RSV-LRTI claims further down do not cure this.",
+   "fda_quote": "Specifically, they suggest the use of Beyfortus for the general prevention of Respiratory Syncytial Virus (RSV), including both upper and lower respiratory tract disease, when this is not the case.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-15_BEYFORTUS_193721#r4",
+   "letter_id": "2026-07-15_BEYFORTUS_193721",
+   "record_kind": "claim",
+   "claim_text": "Your efforts in immunizing infants against RSV disease can impact the population health burden in your community.",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Suggests Beyfortus for general prevention of RSV disease, upper and lower respiratory tract, while it is indicated only for prevention of RSV lower respiratory tract disease; the full indication and RSV-LRTI claims further down do not cure this.",
+   "fda_quote": "Specifically, they suggest the use of Beyfortus for the general prevention of Respiratory Syncytial Virus (RSV), including both upper and lower respiratory tract disease, when this is not the case.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/2f08fa60-f674-432d-801b-1f9514bd9b39/v27.xml"
+}

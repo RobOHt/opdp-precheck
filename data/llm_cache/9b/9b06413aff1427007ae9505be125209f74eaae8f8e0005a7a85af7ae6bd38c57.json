@@ -1,0 +1,17 @@
+{
+ "key": "9b06413aff1427007ae9505be125209f74eaae8f8e0005a7a85af7ae6bd38c57",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:16+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4820,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"FIGHT-202 (NCT02924376), a multicenter open-label single-arm trial, evaluated the efficacy of PEMAZYRE in 107 patients\"}], \"message\": \"The 36% ORR (95% CI 27-45) matches the PI, but the claim omits that FIGHT-202 was an open-label, single-arm trial with no comparator, and that the ORR is the basis for accelerated approval. The claim also leaves out that the response is partial in nearly all cases (complete response 2.8%, partial response 33%).\", \"suggestion\": \"36% overall response rate (95% CI 27-45) in FIGHT-202, an open-label, single-arm trial of 107 adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with an FGFR2 fusion or rearrangement; complete response 2.8%, partial response 33%. Approval was accelerated based on this result.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5380,
+  "output_tokens": 383,
+  "cost_usd": 0.00124976,
+  "duration_ms": 9304
+ }
+}

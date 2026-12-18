@@ -1,0 +1,17 @@
+{
+ "key": "8689f42927d49e4c777b602a9fddaa686cb83eb42f348c96718bc4445c1ee012",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:54:19+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3070,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"It is not known if AUVI-Q is safe and effective in children who weigh less than 16.5 pounds (7.5 kg).\"}], \"message\": \"The three weight bands and strengths match P1 to P3, but the claim presents the dosing as covering body weights generally, while P5 states that safety and effectiveness are not known below 16.5 pounds (7.5 kg). The statement that each device holds a single dose does not appear in the cited passages.\", \"suggestion\": \"Auvi-Q is available in three strengths for patients weighing 7.5 kg (16.5 pounds) or more: 0.1 mg for 7.5 to 15 kg, 0.15 mg for 15 to 30 kg, and 0.3 mg for 30 kg or more. It is not known if Auvi-Q is safe and effective in children who weigh less than 16.5 pounds (7.5 kg). Each Auvi-Q is injected into the outer thigh, through clothing if needed.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4239,
+  "output_tokens": 2330,
+  "cost_usd": 0.00196642,
+  "duration_ms": 11324
+ }
+}

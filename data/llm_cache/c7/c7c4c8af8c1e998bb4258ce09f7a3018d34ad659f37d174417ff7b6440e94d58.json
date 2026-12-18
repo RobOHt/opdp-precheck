@@ -1,0 +1,17 @@
+{
+ "key": "c7c4c8af8c1e998bb4258ce09f7a3018d34ad659f37d174417ff7b6440e94d58",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:10+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5372,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}], \"message\": \"The PI reports that 37% of CAMZYOS patients and 17% of placebo patients met the primary endpoint at Week 30, a placebo-controlled comparison in the same population. The Table 2 rows define the endpoint as a combination of change in pVO2 and NYHA class, which matches the claim's description. The 251 figure is the trial population; the 37% and 17% are of the 123 and 128 patients in each arm, and the claim does not attribute them to all 251.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5693,
+  "output_tokens": 2072,
+  "cost_usd": 0.00221026,
+  "duration_ms": 11267
+ }
+}

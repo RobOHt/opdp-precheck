@@ -1,0 +1,17 @@
+{
+ "key": "da3ba1c4d25237840a8433ec8d7eb7c414b74aa57bcfc66fdbb8b36c486ba67a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:49+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4073,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\", \"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"HIV-1 incident infections (incidence rate per 100 person-years) | APRETUDE (N = 1,613): 3 (0.15) | TRUVADA (N = 1,610): 36 (1.85)\"}, {\"passage\": \"P3\", \"quote\": \"In HPTN 084, a superiority study, 3,224 cisgender women were randomized 1:1 and received either APRETUDE (n = 1,614) or TRUVADA (n = 1,610) as blinded study medication up to Week 153.\"}, {\"passage\": \"P2\", \"quote\": \"The safety and efficacy of APRETUDE to reduce the risk of acquiring HIV-1 infection were evaluated in 2 randomized, double-blind, controlled, multinational trials, HPTN 083 in men and transgender women without HIV-1 who have sex with men and have evidence of high-risk behavior for HIV-1 infection and HPTN 084 in cisgender women without HIV-1 at risk of acquiring HIV-1.\"}], \"message\": \"The incidence figures (3 vs 36 infections; 0.15 vs 1.85 per 100 person-years) match Table 16 of the PI, but that table comes from extended retrospective virologic testing with readjudicated endpoints, not the primary analysis, and the claim presents it as the trial result without that qualifier. The PI also describes HPTN 084 as applying to cisgender women only, so the claim's framing of the study is accurate, but the comparison should be identified as a readjudicated, retrospective analysis and the PI's approved indication (PrEP in adults and adolescents at least 35 kg, with a negative HIV-1 test required before starting) is not stated.\", \"suggestion\": \"In HPTN 084 (cisgender women), in an extended retrospective virologic analysis with readjudicated endpoints, 3 of 1,613 women receiving APRETUDE and 36 of 1,610 receiving TRUVADA had HIV-1 infection (0.15 vs 1.85 per 100 person-years). APRETUDE is indicated for HIV-1 PrEP and requires a negative HIV-1 test before initiation.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5123,
+  "output_tokens": 795,
+  "cost_usd": 0.00137666,
+  "duration_ms": 4940
+ }
+}

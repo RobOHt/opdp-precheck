@@ -1,0 +1,17 @@
+{
+ "key": "6e6211b4255a85fa1337108cbb63009ce22e1059f7e26415df2881a2ae16feef",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7108,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Most common adverse reactions in patients with IgAN (≥5%) are hyperkalemia, hypotension (including orthostatic hypotension), peripheral edema, dizziness, anemia, and acute kidney injury (6.1).\"}, {\"passage\": \"P3\", \"quote\": \"Table 3: Adverse Reactions Reported in 2% or More of Subjects with IgAN Treated with FILSPARI (PROTECT)\"}], \"message\": \"The PI lists the same six adverse reactions (hyperkalemia, hypotension, peripheral edema, dizziness, anemia, acute kidney injury) as most common at ≥5% in IgAN, and Table 3 reports them from PROTECT in adults. The claim matches the PI for population, trial and threshold.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6272,
+  "output_tokens": 328,
+  "cost_usd": 0.0193284,
+  "duration_ms": 3932
+ }
+}

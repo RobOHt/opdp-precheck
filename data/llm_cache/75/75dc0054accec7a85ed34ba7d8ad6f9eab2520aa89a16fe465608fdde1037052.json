@@ -1,0 +1,17 @@
+{
+ "key": "75dc0054accec7a85ed34ba7d8ad6f9eab2520aa89a16fe465608fdde1037052",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:02:09+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4546,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"The original hazard ratio (95% CI) from the primary analysis is 0.12 (0.05, 0.31).\"}, {\"passage\": \"P1\", \"quote\": \"HIV-1 incident infections (incidence rate per 100 person-years) | APRETUDE (N = 1,613): 3 (0.15) | TRUVADA (N = 1,610): 36 (1.85)\"}], \"message\": \"The counts and rates match the PI, but the claim omits that these are from extended retrospective virologic testing with readjudicated endpoints, which reclassified one infection in the Apretude arm as prevalent, and that the randomized comparison was a superiority study in cisgender women only. The PI reports the original primary-analysis hazard ratio of 0.12 (0.05, 0.31), so the claim should not present the readjudicated figures as the trial's standard result without that context.\", \"suggestion\": \"In HPTN 084, a randomized, double-blind superiority study of 3,224 cisgender women, 3 of 1,613 (0.15 per 100 person-years) women receiving Apretude and 36 of 1,610 (1.85 per 100 person-years) receiving daily oral Truvada acquired HIV-1 in extended retrospective virologic testing with readjudicated endpoints.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4901,
+  "output_tokens": 487,
+  "cost_usd": 0.0012740199999999998,
+  "duration_ms": 3550
+ }
+}

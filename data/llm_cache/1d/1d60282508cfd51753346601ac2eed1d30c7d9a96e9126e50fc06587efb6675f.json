@@ -1,0 +1,17 @@
+{
+ "key": "1d60282508cfd51753346601ac2eed1d30c7d9a96e9126e50fc06587efb6675f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:46+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8780,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P2\", \"quote\": \"In Studies 1 and 2, REXULTI (plus ADT) 2 mg once daily and 3 mg once daily were superior to placebo plus ADT in reducing mean MADRS total scores.\"}], \"message\": \"The PI supports this claim: in Study 1 (6 weeks, 2 mg), the LS mean MADRS change was -8.4 with Rexulti versus -5.2 with placebo plus ADT, from a mean baseline of about 27 on the 0-60 MADRS scale. The claim is specific to one study and one dose, so it does not overstate the Study 2 results.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6946,
+  "output_tokens": 1989,
+  "cost_usd": 0.00250401,
+  "duration_ms": 10420
+ }
+}

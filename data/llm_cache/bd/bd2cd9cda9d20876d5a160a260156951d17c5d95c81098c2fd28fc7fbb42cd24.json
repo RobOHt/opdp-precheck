@@ -1,0 +1,17 @@
+{
+ "key": "bd2cd9cda9d20876d5a160a260156951d17c5d95c81098c2fd28fc7fbb42cd24",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:51:16+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4838,
+ "text": "{\"claims\": [{\"text\": \"RYSTIGGO is the first FDA-approved targeted treatment for adults with either anti-AChR antibody-positive or anti-MuSK antibody-positive generalized myasthenia gravis (gMG)'\", \"kind\": \"comparative\"}, {\"text\": \"RAPID EFFICACY IN ACTION for a broad population of adults with gMG'²*\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study, RYSTIGGO demonstrated statistically significant improvements vs placebo in MG-ADL total score at Week 6 (-3.4 vs -0.8; P<0.001), with improvements observed as early as Week 1.\", \"kind\": \"efficacy\"}, {\"text\": \"Rapid efficacy in action for a broad population of adults with gMG1,2*\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study, RYSTIGGO demonstrated statistically significant improvements vs placebo in MG-ADL total score at Week 6 (-3.4 vs -0.8; P<0.001), with improvements observed as early as Week 1.\", \"kind\": \"efficacy\"}, {\"text\": \"*The clinical study included adults who were anti-AChR Ab+ and anti-MuSK Ab+, and who had MGFA Class II-IVa disease, an MG-ADL score of ≥3 (with ≥3 points from non-ocular symptorns). serum IgG levels ≥5.5 g/L, and who were on a stable dose of MG therapy prior to screening.'\", \"kind\": \"other\"}, {\"text\": \"Adults with anti-AChR Ab+ and anti-MuSK Ab+ gMG participated in the RYSTIGGO Phase 3 MycarinG clinical trial and in two extension studies1,2\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4152,
+  "output_tokens": 3350,
+  "cost_usd": 0.00281638,
+  "duration_ms": 17022
+ }
+}

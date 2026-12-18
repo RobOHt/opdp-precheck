@@ -1,0 +1,17 @@
+{
+ "key": "1faf993c201f19c06b61480d78f1ffcf97a544bc7bf302d04da7abd0681ec7df",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:45:57+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 7169,
+ "text": "{\"claims\": [{\"text\": \"MY TIME MY WAY\", \"kind\": \"quality_of_life\"}, {\"text\": \"TAKING KESIMPTA FOR RMS\", \"kind\": \"indication\"}, {\"text\": \"I'm more than relapsing MS,...and I want to spend my time, my way.\", \"kind\": \"quality_of_life\"}, {\"text\": \"I chose KESIMPTA because it works for me and my busy life.\", \"kind\": \"quality_of_life\"}, {\"text\": \"B-CELL TREATMENT gives you the POWER OF PROVEN RESULTS\", \"kind\": \"efficacy\"}, {\"text\": \"In 2 studies vs teriflunomide. KESIMPTA is for adults only.\", \"kind\": \"comparative\"}, {\"text\": \"In 2 studies vs teriflunomide, KESIMPTA is for adults only.\", \"kind\": \"comparative\"}, {\"text\": \"Reduced RELAPSES\", \"kind\": \"efficacy\"}, {\"text\": \"KESIMPTA is a B-cell treatment that gives you the power of proven results...\", \"kind\": \"efficacy\"}, {\"text\": \"..for reduced relapses...\", \"kind\": \"efficacy\"}, {\"text\": \"Slowed DISABILITY PROGRESSION\", \"kind\": \"efficacy\"}, {\"text\": \"Once monthly after 3 weekly starter doses. Typical administration time when ready to inject.\", \"kind\": \"dosing\"}, {\"text\": \"Take it at home\", \"kind\": \"administration\"}, {\"text\": \"1 MINUTE A MONTH\", \"kind\": \"administration\"}, {\"text\": \"...and slowed disability progression.\", \"kind\": \"efficacy\"}, {\"text\": \"When ready, I take it at home in one minute a month.\", \"kind\": \"administration\"}, {\"text\": \"Serious side effects, including fatal infections can happen, especially taken before or after other medicines that weaken the immune system.\", \"kind\": \"safety\"}, {\"text\": \"GET STARTED FOR AS LITTLE AS $O\", \"kind\": \"other\"}, {\"text\": \"Ask your doctor about starting with KESIMPTA for RMS.\", \"kind\": \"indication\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5366,
+  "output_tokens": 6586,
+  "cost_usd": 0.00487658,
+  "duration_ms": 28326
+ }
+}

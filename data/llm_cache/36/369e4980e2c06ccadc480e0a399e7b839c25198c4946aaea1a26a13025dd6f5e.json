@@ -1,0 +1,17 @@
+{
+ "key": "369e4980e2c06ccadc480e0a399e7b839c25198c4946aaea1a26a13025dd6f5e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:11:48+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2975,
+ "text": "{\"judgments\": [{\"claim_id\": \"c89\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The tagline implies Nextstellis is a newer or more advanced option than existing birth control, but the PI contains no comparison or novelty information to support that. None of the listed passages bear on how the product compares with other methods.\", \"suggestion\": \"NEXTSTELLIS (drospirenone and estetrol) is an oral contraceptive indicated for use by females of reproductive potential to prevent pregnancy. It may be less effective in females with a BMI of 30 kg/m2 or greater.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4526,
+  "output_tokens": 1013,
+  "cost_usd": 0.00132831,
+  "duration_ms": 6793
+ }
+}

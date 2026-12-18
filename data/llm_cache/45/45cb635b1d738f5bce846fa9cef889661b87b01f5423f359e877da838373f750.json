@@ -1,0 +1,17 @@
+{
+ "key": "45cb635b1d738f5bce846fa9cef889661b87b01f5423f359e877da838373f750",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5332,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"a brain infection called progressive multifocal leukoencephalopathy (PML), caused by the JC virus, that can lead to death\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"a brain infection called progressive multifocal leukoencephalopathy (PML), caused by the JC virus, that can lead to death\"}, {\"risk\": \"R11\", \"present\": true, \"piece_quote\": \"Adcetris must not be used with bleomycin because of lung toxicity.\"}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The piece contains no benefit claims to compare against, and its risk statement appears in the opening sentence, but it covers only two of the fifteen listed risks, so its coverage of risk is incomplete.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what the drug is for appears anywhere in the piece\", \"Diseases treated: classical Hodgkin lymphoma, systemic anaplastic large cell lymphoma, other CD30-expressing PTCL, primary cutaneous ALCL, CD30-expressing mycosis fungoides, and relapsed or refractory large B-cell lymphoma\", \"Disease stage and setting: Stage III or IV, previously untreated, high risk of relapse as consolidation after auto-HSCT, and failure after auto-HSCT or multiple chemotherapy regimens\", \"Required combinations: doxorubicin, vinblastine, and dacarbazine; doxorubicin, vincristine, etoposide, prednisone, and cyclophosphamide; cyclophosphamide, doxorubicin, and prednisone; lenalidomide plus a rituximab product\", \"Line-of-therapy and eligibility limits: two or more prior lines for LBCL, ineligibility for auto-HSCT or CAR T-cell therapy, and prior systemic therapy for pcALCL or CD30-expressing MF\", \"Pediatric population: patients 2 years and older with previously untreated high-risk cHL\"], \"message\": \"The piece never states an indication, so readers cannot tell which lymphomas or T-cell cancers Adcetris treats or under what conditions. The indication must be stated accurately, and this omission is a material gap.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3539,
+  "output_tokens": 3133,
+  "cost_usd": 0.0026598,
+  "duration_ms": 14307
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "90d2e320b3dc9acece380f9c88006ce2182e0d35054275cc4226ffdddbd5c4a7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:10+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2669,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Severe hypersensitivity reactions, including wheezing, rash, and pruritis, have been reported with administration of Sucraid.\"}, {\"passage\": \"P2\", \"quote\": \"Sucraid is contraindicated in patients known to be hypersensitive to yeast, yeast products, glycerin (glycerol), or papain (see WARNINGS).\"}, {\"passage\": \"P3\", \"quote\": \"Sucraid enables the products of sucrose hydrolysis, glucose and fructose, to be absorbed and may increase blood glucose concentrations.\"}, {\"passage\": \"P1\", \"quote\": \"Consider dietary starch restriction in addition to Sucraid, especially in patients in whom symptoms are not adequately controlled by Sucraid.\"}], \"message\": \"Each statement in the claim matches a PI warning, contraindication or precaution, and the claim presents the hypersensitivity risk as the PI does, without minimizing it. The word \\\"severe\\\" describes the reported reactions (WARNINGS), not the patient population, so the population flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3952,
+  "output_tokens": 1590,
+  "cost_usd": 0.0015318200000000001,
+  "duration_ms": 8078
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d5a0e6e1c0257ce8b1bfc83b67dcff4126524614c06418c7ceeccabb4be7cc05",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:51:02+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4252,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The study enrolled females of reproductive potential 18 to 35 years of age with regular menstrual cycles (21 to 35 days).\"}, {\"passage\": \"P1\", \"quote\": \"Subjects self-administered a 5 gram dose of PHEXXI intravaginally up to one hour before each episode of intercourse for up to 7 cycles.\"}, {\"passage\": \"P2\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 days or >35 days in length and cycles in which no intercourse was reported.\"}], \"message\": \"The PI supports the population (ages 18 to 35, regular cycles), the dosing timing, the single-arm open-label design, and the 13.7% 7-cycle typical-use cumulative pregnancy rate among 1,183 subjects. The claim omits the 95% CI (10.0%, 17.5%) and the Pearl Index of 27.5, which the PI also reports.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4603,
+  "output_tokens": 1968,
+  "cost_usd": 0.00194512,
+  "duration_ms": 10061
+ }
+}

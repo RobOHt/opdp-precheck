@@ -1,0 +1,17 @@
+{
+ "key": "226720ff91fb25cf5f331cf1657075119ad69d3030b28cfc56d986d6e222f096",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:46+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5030,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Administer the recommended dosage as a subcutaneous infusion using an infusion pump at a rate of up to 20 mL/hour once weekly for 6 weeks.\"}, {\"passage\": \"P3\", \"quote\": \"50 kg to less than 100 kg | Dose: 560 mg | Volume to be Infused: 4 mL\"}, {\"passage\": \"P2\", \"quote\": \"The safety of initiating subsequent cycles sooner than 63 days from the start of the previous treatment cycle has not been established.\"}], \"message\": \"The PI supports the dosing, infusion-pump rate, once-weekly 6-week schedule, weight-based doses, and the 63-day cycle safety statement as written. The PI passages do not state who administers the drug, so the healthcare-provider detail is not verified here.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5505,
+  "output_tokens": 1602,
+  "cost_usd": 0.00187651,
+  "duration_ms": 8786
+ }
+}

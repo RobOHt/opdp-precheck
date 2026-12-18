@@ -1,0 +1,17 @@
+{
+ "key": "43e3a1b5e33556bfaad860f13d700aeccf0c746a805636562134da152b4d0760",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:55:00+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5490,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}, {\"passage\": \"P1\", \"quote\": \"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1.\"}], \"message\": \"The ORR of 43% (34, 53), CR 0.9%, PR 42%, and median DOR of 8.5 months (6.2, 13.8) in 112 patients match Table 9, and the platinum-plus-immunotherapy eligibility, single-arm open-label design, and BICR assessment match Section 14.1. The population described is the trial population, not the indication, so the claim is accurate as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5153,
+  "output_tokens": 1590,
+  "cost_usd": 0.00188992,
+  "duration_ms": 9110
+ }
+}

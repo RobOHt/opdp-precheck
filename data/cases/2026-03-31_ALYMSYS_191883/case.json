@@ -1,0 +1,197 @@
+{
+ "letter": {
+  "letter_id": "2026-03-31_ALYMSYS_191883",
+  "date": "2026-03-31",
+  "letter_type": "untitled",
+  "company": "Amneal Pharmaceuticals LLC",
+  "brand": "ALYMSYS",
+  "generic": "bevacizumab-maly",
+  "letter_url": "https://www.fda.gov/media/191883/download",
+  "material_type": "patient brochure",
+  "material_description": "DTC patient brochure (PP-PAT-ALYMS-US-0003)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/191882/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-03-31_ALYMSYS_191883/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "6b4040a2-a5c5-4ff0-ab45-935d7e49cf78",
+   "version": 9,
+   "published_date": "2026-03-24",
+   "effective_date": "20260323",
+   "path": "data/raw/labels/6b4040a2-a5c5-4ff0-ab45-935d7e49cf78/v9.xml"
+  },
+  "in_scope": true,
+  "scope_note": "FDA also concludes that the omissions and minimization imply Alymsys is safer or more effective than the reference product Avastin; that conclusion has no separate claim and is not recorded. The indication omission is recorded with omitted_risks naming INDICATIONS AND USAGE.",
+  "categories": [
+   "RISK",
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r1",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "throughout; page one; page two under “What Is ALYMSYS® (bevacizumab-maly)?”; limitation of use only on page four",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "The indication presentations leave out the specific patient populations and the required combination chemotherapy, implying general or single-agent use across cancer types, and the limitation of use appears only on page four; the small-font indications in the ISI do not cure this.",
+   "fda_quote": "The patient brochure is misleading because it fails to provide material information regarding Alymsys’s full FDA-approved indications from the INDICATIONS AND USAGE section of the Alymsys Prescribing Information (PI).",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "LINK_48a0e91b-f312-4b7b-8793-a4243b21b18a"
+   ],
+   "omitted_risks": [
+    "1 INDICATIONS AND USAGE"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r2",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "page four (administration by intravenous infusion)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The administration page omits that bevacizumab products can cause infusion-related reactions and implies the infusion “will be administered” regardless, while the PI gives discontinuation, interruption and rate-reduction rules for such reactions.",
+   "fda_quote": "For example, page four of the patient brochure includes a presentation regarding the administration of Alymsys by intravenous infusion, but fails to disclose any material information that bevacizumab products, including Alymsys, can cause infusion-related reactions (IRR), including hypertension, hypertensive crises associated with neurologic signs and symptoms, wheezing, oxygen desaturation, Grade 3 hypersensitivity, chest pain, headaches, rigors, and diaphoresis.",
+   "label_sections_cited": [
+    "DOSAGE AND ADMINISTRATION"
+   ],
+   "label_section_ids": [
+    "LINK_1ac300b1-ede1-4e26-9636-5af2ec1aa9c9"
+   ],
+   "omitted_risks": [
+    "5.9 Infusion-Related Reactions"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r3",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "page five (“Before receiving your ALYMSYS® treatment, tell your doctor if you” list)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The pregnancy and breastfeeding prompts omit that bevacizumab products may cause fetal harm, that contraception and no breastfeeding are needed during treatment and for 6 months after the last dose, and the risks of ovarian failure and impaired fertility.",
+   "fda_quote": "However, these claims fail to disclose that bevacizumab products, including Alymsys, may cause fetal harm when administered to pregnant women, that females of reproductive potential should use effective contraception during treatment with Alymsys and for 6 months after the last dose, and that women should not breastfeed during treatment with Alymsys and for 6 months after the last dose because of the potential for serious adverse reactions in breastfed infants.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "5.10 Embryo-Fetal Toxicity",
+    "5.11 Ovarian Failure",
+    "8.2 Lactation",
+    "8.3 Females and Males of Reproductive Potential"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r4",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "page five (risk presentation)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Page five names some warnings but omits material details, such as withholding Alymsys for at least 28 days before elective surgery, and omits other serious risks such as arterial thromboembolic events; an ISI that lists only the warning headings does not cure this.",
+   "fda_quote": "By omitting risks associated with Alymsys, the patient brochure fails to provide material information about the consequences that may result from the use of the drug and creates a misleading impression about the drug’s safety.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "LINK_4e1684e1-bdaa-4046-ac6f-e2816f5fb48e"
+   ],
+   "omitted_risks": [
+    "5.2 Surgery and Wound Healing Complications",
+    "5.4 Arterial Thromboembolic Events"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r5",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "claim",
+   "claim_text": "It’s likely that you will experience side effects from your ALYMSYS® treatment. This is normal, and most side effects will resolve over time.",
+   "location": "page five, with the most common and serious side effects",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Suggests all patients can expect side effects to resolve, while Alymsys carries serious and sometimes fatal risks and bevacizumab was discontinued for adverse reactions in 8% to 22% of patients; the cited general reference on targeted therapy is not specific to Alymsys.",
+   "fda_quote": "This presentation misleadingly minimizes the risks associated with Alymsys by suggesting that all patients can expect that their side effects will resolve over time, when this is not the case.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS"
+   ],
+   "label_section_ids": [
+    "LINK_9440e503-baf7-441c-991f-439bc85d32c3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-03-31_ALYMSYS_191883#r6",
+   "letter_id": "2026-03-31_ALYMSYS_191883",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "risk presentation, pages one, five and seven",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information is not ordered by severity, lacks prominence comparable to the effectiveness information, and on pages one and seven uses complex medical terms consumers are unlikely to understand.",
+   "fda_quote": "The patient brochure further minimizes the risks associated with Alymsys by not presenting risk information in a sequence that discloses risk information in the order of severity and failing to disclose much of the information relating to warnings, precautions, and adverse reactions for Alymsys with a prominence and readability reasonably comparable with the presentation of information relating to the effectiveness of Alymsys.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/6b4040a2-a5c5-4ff0-ab45-935d7e49cf78/v9.xml"
+}

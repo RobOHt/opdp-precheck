@@ -1,0 +1,17 @@
+{
+ "key": "88ff3214cd21b9c967758e8bc50054e6c62b3aafd7cb74bc9b01479327832110",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6638,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)\"}, {\"passage\": \"P1\", \"quote\": \"In patients who achieved response, no death or new systemic therapy initiation occurred in 60% (95% CI: 43, 74) of patients for at least 12 months since response.\"}], \"message\": \"The figures (median time to first response 1.5 months, range 0.9 to 5.1; median duration of response 1.9 months) match the PI. But the claim omits that the overall response rate was 75%, all partial responses with 0% complete response, and it describes \\\"partial responses\\\" with \\\"may offer\\\" language that still claims a benefit. The PI shows a short median duration of response (1.9 months) and describes AGAVE-201 as a randomized, open-label study, which the claim does not convey.\", \"suggestion\": \"In AGAVE-201, the overall response rate through Cycle 7 Day 1 was 75% (59/79; 95% CI: 64, 84), all partial responses (0% complete response). The median time to first response was 1.5 months (range, 0.9 to 5.1 months) and the median duration of response was 1.9 months (95% CI: 1.6, 3.5).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6305,
+  "output_tokens": 494,
+  "cost_usd": 0.0210276,
+  "duration_ms": 4561
+ }
+}

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Trimmed from the NIKTIMVO SPL, set bb6dba23-e7a6-4765-a1e6-b9e277ce0381 version 5, for parser tests. -->
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <id root="fa4bffb4-d6af-4a71-9e0f-686dcca75a24"/>
+   <code code="34391-3" displayName="HUMAN PRESCRIPTION DRUG LABEL" codeSystem="2.16.840.1.113883.6.1"/>
+   <title>
+      <content styleCode="bold">These highlights do not include all the information needed to use NIKTIMVO safely and effectively.</content>
+      <br/>
+      <content styleCode="bold">NIKTIMVO™ (axatilimab-csfr) injection, for intravenous use<br/>Initial U.S. Approval: 2024</content>
+   </title>
+   <effectiveTime value="20250116"/>
+   <setId root="bb6dba23-e7a6-4765-a1e6-b9e277ce0381"/>
+   <versionNumber value="5"/>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="6793ac0f-ba73-478d-884f-f0710fdefaf6"/>
+               <code code="48780-1" displayName="SPL listing data elements section" codeSystem="2.16.840.1.113883.6.1"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <name>NIKTIMVO</name>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>axatilimab-csfr</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                     </manufacturedProduct>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_rmc">
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <title/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Dosage and Administration (2.3) 1/2025</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_iu">
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.</paragraph>
+               </text>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>NIKTIMVO is a colony stimulating factor-1 receptor (CSF-1R)-blocking antibody indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg. (<linkHtml href="#LINK_iu">1</linkHtml>)</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_da">
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <component>
+                  <section>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.  2 Dosage Modifications for Adverse Reactions</title>
+                     <text>
+                        <table width="631px">
+                           <caption>Table 1: Recommended NIKTIMVO Dosage Modifications for Adverse Reactions</caption>
+                           <tbody>
+                              <tr>
+                                 <td><content styleCode="bold">Adverse Reaction</content></td>
+                                 <td><content styleCode="bold">Severity<footnote ID="F1">Graded per NCI CTCAE v5.</footnote></content></td>
+                                 <td><content styleCode="bold">Dosage Modification</content></td>
+                              </tr>
+                              <tr>
+                                 <td rowspan="2">Infusion-related reactions</td>
+                                 <td>Grade 1 or 2</td>
+                                 <td>Temporarily interrupt the infusion until resolution or decrease infusion rate by 50%.</td>
+                              </tr>
+                              <tr>
+                                 <td>Grade 3 or 4</td>
+                                 <td>Permanently discontinue NIKTIMVO.</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_wp">
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <component>
+                  <section ID="LINK_wp1">
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1 Infusion-Related Reactions</title>
+                     <text>
+                        <paragraph>NIKTIMVO can cause infusion-related reactions. Infusion-related reactions, including hypersensitivity reactions, occurred in 18% of patients who received NIKTIMVO in AGAVE-201, with Grade 3 or 4 in 1.3%.</paragraph>
+                     </text>
+                  </section>
+               </component>
+               <component>
+                  <section ID="LINK_wp2">
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2 Embryo-Fetal Toxicity</title>
+                     <text>
+                        <paragraph>Based on its mechanism of action, NIKTIMVO may cause fetal harm when administered to a pregnant woman.</paragraph>
+                        <list listType="unordered">
+                           <item>Advise females of reproductive potential to use effective contraception during treatment and for 30 days after the last dose.</item>
+                        </list>
+                     </text>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_cs">
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <text>
+                  <paragraph>The efficacy of NIKTIMVO was evaluated in AGAVE-201, a randomized, open-label, multicenter study.<br/>
+                     <br/>
+Patients with platelet count ≥ 50 × 10<sup>9</sup>/L were eligible.</paragraph>
+                  <table width="692.4px">
+                     <caption>Table 4: Demographics and Baseline Characteristics of Patients With cGVHD</caption>
+                     <tbody>
+                        <tr>
+                           <td/>
+                           <td><content styleCode="bold">NIKTIMVO<br/>0.3 mg/kg every 2 weeks<br/>(N = 79)</content></td>
+                        </tr>
+                        <tr>
+                           <td><paragraph> Median age, years (range)</paragraph></td>
+                           <td>50 (7, 76)</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2"><paragraph> Race, n (%)</paragraph></td>
+                        </tr>
+                        <tr>
+                           <td><paragraph>        White</paragraph></td>
+                           <td>67 (85)</td>
+                        </tr>
+                        <tr>
+                           <td><paragraph>&#160; Median (range) number of prior lines of therapy</paragraph></td>
+                           <td>4 (2, 12)</td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>The efficacy of NIKTIMVO was based on overall response rate (ORR) through Cycle 7 Day 1. The median time to first response was 1.5 months (range, 0.9 to 5.1 months). The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5). In patients who achieved response, no death or new systemic therapy initiation occurred in 60% (95% CI: 43, 74) of patients for at least 12 months since response.</paragraph>
+                  <table width="630.64px">
+                     <caption>Table 5: Efficacy Results From AGAVE-201</caption>
+                     <tfoot>
+                        <tr>
+                           <td colspan="2">CI = confidence interval.</td>
+                        </tr>
+                     </tfoot>
+                     <tbody>
+                        <tr>
+                           <td><paragraph><content styleCode="bold">Endpoint</content></paragraph></td>
+                           <td><content styleCode="bold">NIKTIMVO<br/>0.3 mg/kg every 2 weeks<br/>(N = 79)</content></td>
+                        </tr>
+                        <tr>
+                           <td><paragraph><content styleCode="bold">Overall response rate, n (%)</content><br/>95% CI<br/>Complete response, n (%)<br/>Partial response, n (%)</paragraph></td>
+                           <td><paragraph>59 (75%)<br/>64, 84<br/>0 (0%)<br/>59 (75%)</paragraph></td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients.</paragraph>
+               </text>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_ppi">
+               <code code="42230-3" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PATIENT PACKAGE INSERT SECTION"/>
+               <title/>
+               <text>
+                  <paragraph><content styleCode="bold">What are the possible side effects of NIKTIMVO?</content> NIKTIMVO may cause serious side effects, including infusion-related reactions.</paragraph>
+               </text>
+            </section>
+         </component>
+         <component>
+            <section ID="LINK_pkg">
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>NIKTIMVO 50 MG/ML CARTON</title>
+               <text>
+                  <paragraph>NDC 50881-012-01 Rx only</paragraph>
+               </text>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

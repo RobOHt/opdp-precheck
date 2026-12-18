@@ -1,0 +1,17 @@
+{
+ "key": "6a9521441698917b22c51d223f11d576716ea4703982e380e7f89eb4a17a425f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:12:13+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6091,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"increased risk of infection\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"drug-induced aseptic meningitis\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"hypersensitivity reactions\"}], \"prominence\": {\"comparable\": false, \"note\": \"Each risk appears only as a single summary sentence in the Important Safety Information block below the efficacy claims, with no description of the risks, while the benefit claims ('first FDA-approved targeted treatment', 'Rapid efficacy in action') are the headlines.\"}, \"indication\": {\"statement\": \"RYSTIGGO (rozanolixizumab-noli) is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) or anti-muscle-specific tyrosine kinase (MuSK) antibody positive.\", \"missing\": [\"The homepage headline 'Rapid efficacy in action for a broad population of adults with gMG' has no footnote and broadens the clinical study population, which was limited to MGFA Class II-IVa disease, MG-ADL score of 3 or more with at least 3 non-ocular points, serum IgG of 5.5 g/L or more, and a stable dose of MG therapy; those limits appear only in a footnote on the clinical trial page.\"], \"message\": \"The indication statement matches the PI exactly. The 'broad population' efficacy headline overstates the breadth of patients studied, although the PI indication itself does not impose those trial limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4204,
+  "output_tokens": 2838,
+  "cost_usd": 0.0027136,
+  "duration_ms": 14273
+ }
+}

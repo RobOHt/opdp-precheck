@@ -1,0 +1,17 @@
+{
+ "key": "eea9036f361d6cec245f5c056f3272924bca5add61c80a66354634483c488dcf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:21:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1750,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so none of the PI risks is presented, let alone with prominence comparable to any benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece never states that Qelbree is indicated for treating ADHD\", \"The piece gives adult dosing only and does not state the pediatric population (6 years and older)\"], \"message\": \"The piece does not state what Qelbree is for. Its only content is adult dosing, so a reader cannot tell the indication or the patient populations it covers.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2106,
+  "output_tokens": 628,
+  "cost_usd": 0.0009682000000000001,
+  "duration_ms": 5856
+ }
+}

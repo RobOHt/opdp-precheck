@@ -1,0 +1,17 @@
+{
+ "key": "f0a927b15740614c69f055fb7cf849541de8486575d67fd87fa1af03313f085b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:55+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3261,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"along with antidepressant medicines to treat major depressive disorder (MDD) in adults\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if REXULTI is safe and effective in children with MDD.\"}], \"message\": \"The PI supports both sentences: Rexulti is indicated as adjunctive treatment of MDD in adults, and the Medication Guide states it is not known whether Rexulti is safe and effective in children with MDD.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4517,
+  "output_tokens": 591,
+  "cost_usd": 0.00111576,
+  "duration_ms": 3888
+ }
+}

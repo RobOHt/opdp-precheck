@@ -1,0 +1,17 @@
+{
+ "key": "8b763a2ca5dee34f368853292efccaad558cbc1b3d7c885538ccb2b38b4cdf3b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:25:03+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2323,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result (overall response rate, complete responses, duration of response) and contains no risk information, so risks are not presented at all, let alone with comparable prominence.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what the drug is for; the piece gives only trial results in R/R follicular lymphoma.\", \"Omits the epithelioid sarcoma indication for adults and pediatric patients aged 16 years and older with metastatic or locally advanced disease not eligible for complete resection.\", \"Omits that the indications are approved under accelerated approval and that continued approval may depend on confirmatory trial results.\", \"Omits the second follicular lymphoma indication for adults with R/R FL who have no satisfactory alternative treatment options.\"], \"message\": \"The piece makes no indication statement and does not mention the epithelioid sarcoma indication or the accelerated approval basis. Its results describe only the EZH2-mutant R/R follicular lymphoma population after at least 2 prior systemic therapies.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2223,
+  "output_tokens": 1099,
+  "cost_usd": 0.0012065,
+  "duration_ms": 8567
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "91573c88be7284301956039e5c18d0b898f36889ddaa8ec7a9116412fb55f5cc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:30:17+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5748,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The efficacy of ZEPBOUND for weight reduction in conjunction with a reduced-calorie diet and increased physical activity was studied in two randomized, double-blind, placebo-controlled fixed-dosage trials (Study 1 and Study 2) in adults aged 18 years and older.\"}, {\"passage\": \"P1\", \"quote\": \"In both trials, weight reduction was assessed after 72 weeks of treatment (at least 52 weeks at maintenance dose).\"}], \"message\": \"The linked passages confirm a 72-week, placebo-controlled design with lifestyle counseling for all participants, but they do not contain the 20.9% or 3.1% weight-reduction figures. Those figures must be checked against the PI's Studies 1 and 2 weight-reduction results for the 15 mg and placebo arms, including whether the 20.9% is a mean percent change from baseline.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5098,
+  "output_tokens": 2610,
+  "cost_usd": 0.0023951199999999997,
+  "duration_ms": 12494
+ }
+}

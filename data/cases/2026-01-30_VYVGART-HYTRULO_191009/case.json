@@ -1,0 +1,270 @@
+{
+ "letter": {
+  "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+  "date": "2026-01-30",
+  "letter_type": "untitled",
+  "company": "argenx US, Inc.",
+  "brand": "VYVGART HYTRULO",
+  "generic": "efgartigimod alfa and hyaluronidase-qvfc",
+  "letter_url": "https://www.fda.gov/media/191009/download",
+  "material_type": "TV ad",
+  "material_description": "DTC television advertisement (US-VYV_HYT-25-00032)",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "7104d9e5-9910-47f5-9a93-741ac50f43b6",
+   "version": 9,
+   "published_date": "2025-12-05",
+   "effective_date": "20251202",
+   "path": "data/raw/labels/7104d9e5-9910-47f5-9a93-741ac50f43b6/v9.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached.",
+  "categories": [
+   "RISK",
+   "MS",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r1",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "It’s my treatment, my way",
+   "location": "man in coffee shop (audio)",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r2",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "VYVGART Hytrulo self-injection for treatment MY way",
+   "location": "SUPER",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r3",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "Vyvgart Hytrulo, for weekend-away Steve.",
+   "location": "barista (audio), coffee cup labeled “WEEKEND AWAY Steve”",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r4",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "It’s travel ready, and can go where I go",
+   "location": "man on a mountain walkway (audio)",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r5",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "VYVGART Hytrulo self-injection can go where I go.",
+   "location": "SUPER",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r6",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "Self-injection fits my plans",
+   "location": "woman in coffee shop (audio)",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r7",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "claim",
+   "claim_text": "VYVGART Hytrulo A self-injection that can fit MY plans",
+   "location": "SUPER, before a stadium tailgating scene",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of travel and tailgating, these claims suggest self-injection can be done easily anywhere, oversimplifying an administration process that the Instructions for Use set out in detailed steps (30 minutes to reach room temperature, gathering supplies, hand washing, abdominal injection, sharps disposal). The small SUPER pointing to the Instructions for Use does not cure this.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that the administration of Vyvgart Hytrulo can be easily completed while traveling or attending an outdoor sporting event, thereby oversimplifying the administration process.",
+   "label_sections_cited": [
+    "Instructions for Use"
+   ],
+   "label_section_ids": [
+    "IFU"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r8",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The major statement omits the hypersensitivity and infusion or injection-related reaction warnings, including the symptoms the Patient Information tells patients to act on.",
+   "fda_quote": "The TV ad is also misleading because it includes claims and presentations about the uses and benefits of Vyvgart Hytrulo but omits material risk information pertaining to the warning and precautions for hypersensitivity reactions and infusion/injection-related reactions.",
+   "label_sections_cited": [
+    "Patient Information, What are the possible side effects of VYVGART HYTRULO?",
+    "warning and precautions for hypersensitivity reactions and infusion/injection-related reactions"
+   ],
+   "label_section_ids": [
+    "PPI",
+    "S5.2",
+    "S5.3"
+   ],
+   "omitted_risks": [
+    "5.2 Hypersensitivity Reactions",
+    "5.3 Infusion/Injection-Related Reactions"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r9",
+   "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals during the major statement (a zoom onto food on a grill, tailgating, a robotic arm, a family on a mountain path taking a selfie) interfere with comprehension of the risks.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., zooming effect into a close-up of food cooking on a grill followed by a woman at a tailgating event in a stadium parking lot with friends, a woman looking at a robotic arm with several other people, a man walking with his family and then taking a selfie on a path on top of a mountain range) during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/7104d9e5-9910-47f5-9a93-741ac50f43b6/v9.xml"
+}

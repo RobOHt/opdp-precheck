@@ -1,0 +1,17 @@
+{
+ "key": "9707531882bc60a73863136a61144d3aa822c59fb8eff92eb25dcd14995bca58",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:22+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2807,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Therefore, patients may still experience symptoms of CSID while taking Sucraid.\"}], \"message\": \"The indication statement is accurate, but the question implies Sucraid addresses gas, bloating, diarrhea and nausea. The PI reports no symptom results and says patients may still experience symptoms of CSID while taking Sucraid.\", \"suggestion\": \"Sucraid is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older. Sucraid does not replace isomaltase, and patients may still experience symptoms of CSID while taking it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4013,
+  "output_tokens": 1343,
+  "cost_usd": 0.00144702,
+  "duration_ms": 6900
+ }
+}

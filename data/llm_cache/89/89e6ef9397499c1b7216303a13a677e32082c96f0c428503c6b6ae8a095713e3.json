@@ -1,0 +1,17 @@
+{
+ "key": "89e6ef9397499c1b7216303a13a677e32082c96f0c428503c6b6ae8a095713e3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:00+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2707,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The initial dosing is 20 mg of KESIMPTA given by subcutaneous injection at Weeks 0, 1, and 2.\"}, {\"passage\": \"P1\", \"quote\": \"Starting at Week 4 and then every month, the recommended dose is 20 mg of KESIMPTA administered by subcutaneous injection.\"}, {\"passage\": \"P2\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional [see Warnings and Precautions (5.2)].\"}], \"message\": \"The PI supports the Weeks 0, 1, and 2 loading doses, the monthly schedule from Week 4, and the first injection under healthcare professional guidance. The PI passages provided do not address home administration, so the 'take it at home' and 'when ready' convenience language needs a reference such as the patient instructions for use or training materials.\", \"suggestion\": \"Once monthly after starting doses at Weeks 0, 1, and 2. The first injection should be given under the guidance of a healthcare professional. [Add home self-administration wording only if the approved patient instructions for use or training materials support it.]\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4361,
+  "output_tokens": 1268,
+  "cost_usd": 0.00138006,
+  "duration_ms": 8004
+ }
+}

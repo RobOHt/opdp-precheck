@@ -1,0 +1,17 @@
+{
+ "key": "b2e89791261e58846a6ba43c2ad2525430bd339d2edb4b2317a7cad5480322c9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:54:07+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 8988,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [], \"message\": \"The PI contains no pricing information, so the $349 low-dose and $499 per month figures cannot be checked against it, and the \\\"1 month\\\" timing is unverified. Confirmation would require the current LillyDirect self-pay price list and terms.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"BOXED WARNING\", \"quote\": \"In rats, tirzepatide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures.\"}], \"message\": \"Calling the medication \\\"safe\\\" without qualification omits the boxed warning for thyroid C-cell tumors, including MTC, and the contraindication in patients with a personal or family history of MTC or MEN 2. The passages listed for this claim are patient injection instructions and do not address safety. The access and indication statements are not separately verified here.\", \"suggestion\": \"This is the self-pay option through LillyDirect for eligible adults with obesity, or with overweight and at least one weight-related condition, who have a valid prescription. Zepbound carries a boxed warning for risk of thyroid C-cell tumors and is contraindicated in patients with a personal or family history of medullary thyroid carcinoma or MEN 2.\"}, {\"claim_id\": \"c11\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [], \"message\": \"None of the listed passages address whether a prescription is required to obtain Zepbound through LillyDirect; they cover injection, sharps disposal and breastfeeding. The statement would need to be checked against the Rx-only labeling and the LillyDirect program terms.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Read this Instructions for Use before you start taking ZEPBOUND and each time you get a new vial.\"}], \"message\": \"The PI shows that Zepbound is supplied in vials (P7), but it does not say that LillyDirect is a source for them. Whether LillyDirect provides vials needs confirmation from the program terms. The PI also states that the syringe and needle are supplied separately (P18), which the claim does not mention but does not contradict.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6358,
+  "output_tokens": 4011,
+  "cost_usd": 0.0034446200000000002,
+  "duration_ms": 19716
+ }
+}

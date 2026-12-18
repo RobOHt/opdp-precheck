@@ -1,0 +1,17 @@
+{
+ "key": "aaa822ae60e123b51606793400f1429229dc09bb660430a0ceb08da2438c0660",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3847,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"IND\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Based on clinical data, the duration of protection offered by a single dose of BEYFORTUS extends through 5 months.\"}, {\"passage\": \"P3\", \"quote\": \"BEYFORTUS is indicated for the prevention of Respiratory Syncytial Virus (RSV) lower respiratory tract disease in:\"}], \"message\": \"The 5-month duration of protection from a single dose matches PI section 12.2, and the monoclonal antibody description is consistent with the PI. However, the claim states prevention of RSV lower respiratory tract disease without the population the PI limits it to: neonates and infants born during or entering their first RSV season, and children up to 24 months who remain vulnerable through their second season.\", \"suggestion\": \"Beyfortus is a monoclonal antibody indicated for the prevention of RSV lower respiratory tract disease in neonates and infants born during or entering their first RSV season, and in children up to 24 months of age who remain vulnerable to severe RSV disease through their second RSV season. Based on clinical data, the duration of protection from a single dose extends through 5 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4880,
+  "output_tokens": 429,
+  "cost_usd": 0.0146162,
+  "duration_ms": 4185
+ }
+}

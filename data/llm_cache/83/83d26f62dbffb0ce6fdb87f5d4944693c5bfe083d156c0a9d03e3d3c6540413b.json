@@ -1,0 +1,17 @@
+{
+ "key": "83d26f62dbffb0ce6fdb87f5d4944693c5bfe083d156c0a9d03e3d3c6540413b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:49:57+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 5306,
+ "text": "{\"claims\": [{\"text\": \"Before preventing migraine with QULIPTA, it was hard keeping plans.\", \"kind\": \"quality_of_life\"}, {\"text\": \"And look at me now! [pause} You'll never truly,\", \"kind\": \"quality_of_life\"}, {\"text\": \"... forget migraine, but QULIPTA reduces attacks, making more zero-migraine days possible.\", \"kind\": \"efficacy\"}, {\"text\": \"In 3-month studies, QULIPTA helped significantly reduce monthly migraine days.\", \"kind\": \"efficacy\"}, {\"text\": \"QULIPTA® MORE ZERO-MIGRAINE DAYS POSSIBLE\", \"kind\": \"efficacy\"}, {\"text\": \"Available in 10 mg, 30 mg, and 60 mg tablets.\", \"kind\": \"dosing\"}, {\"text\": \"LEARN HOW ABBVIE COULD HELP YOU SAVE ON QULIPTA\", \"kind\": \"other\"}, {\"text\": \"IF ELIGIBLE, YOU COULD PAY AS LITTLE AS $O A MONTH\", \"kind\": \"other\"}, {\"text\": \"Learn how AbbVie could help you save.\", \"kind\": \"other\"}, {\"text\": \"THE FORGET-YOU-GET MIGRAINE MEDICINE\", \"kind\": \"other\"}, {\"text\": \"QULIPTA—the forget-you-get migraine medicine.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4443,
+  "output_tokens": 2518,
+  "cost_usd": 0.0025010799999999997,
+  "duration_ms": 15045
+ }
+}

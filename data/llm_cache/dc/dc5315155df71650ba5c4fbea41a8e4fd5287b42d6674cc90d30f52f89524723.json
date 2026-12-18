@@ -1,0 +1,17 @@
+{
+ "key": "dc5315155df71650ba5c4fbea41a8e4fd5287b42d6674cc90d30f52f89524723",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:04+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6074,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Trial PsA-2 – anti-TNFα experienced BIMZELX 160 mg Q4W N=267 n (%): 116 (43.4)\"}, {\"passage\": \"P7\", \"quote\": \"Trial PsA-2 – anti-TNFα experienced Placebo N=133 n (%): 9 (6.8)\"}], \"message\": \"The ACR50 rates at Week 16 in Trial PsA-2 (anti-TNFα experienced, placebo-controlled) are 43.4% with Bimzelx and 6.8% with placebo, matching the claim. The claim's description of the population as having an inadequate response to or intolerance of a TNF blocker is a plain-language rendering of \\\"anti-TNFα experienced\\\" and is faithful to the trial.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6224,
+  "output_tokens": 1367,
+  "cost_usd": 0.0020113600000000002,
+  "duration_ms": 8215
+ }
+}

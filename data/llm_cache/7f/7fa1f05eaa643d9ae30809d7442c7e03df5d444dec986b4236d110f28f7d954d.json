@@ -1,0 +1,17 @@
+{
+ "key": "7fa1f05eaa643d9ae30809d7442c7e03df5d444dec986b4236d110f28f7d954d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:14:51+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3843,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"RISK\", \"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Serious, including life-threatening or fatal, bacterial, fungal, and new or reactivated viral infections have been observed during and following completion of treatment with anti-CD20 B-cell depleting therapies.\"}, {\"passage\": \"P4\", \"quote\": \"HBV screening should be performed in all patients before initiation of treatment with KESIMPTA.\"}], \"message\": \"The PI supports the statement that serious infections have occurred with anti-CD20 therapies (P1) and that hepatitis B screening should be done before starting KESIMPTA (P4). The PI does not say to delay the KESIMPTA dose for an active infection until it resolves, so that instruction is unsupported and implies the infection risk is managed by a simple dose hold.\", \"suggestion\": \"Serious infections, including life-threatening or fatal bacterial, fungal, and new or reactivated viral infections, have been observed during and following treatment with anti-CD20 B-cell depleting therapies, including KESIMPTA. Your healthcare provider should screen you for hepatitis B before you start KESIMPTA, and KESIMPTA is contraindicated in patients with active hepatitis B disease.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4298,
+  "output_tokens": 2278,
+  "cost_usd": 0.00203662,
+  "duration_ms": 12030
+ }
+}

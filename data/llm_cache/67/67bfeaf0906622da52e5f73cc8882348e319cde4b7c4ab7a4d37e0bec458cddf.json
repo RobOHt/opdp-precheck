@@ -1,0 +1,17 @@
+{
+ "key": "67bfeaf0906622da52e5f73cc8882348e319cde4b7c4ab7a4d37e0bec458cddf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3791,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"BEYFORTUS is contraindicated in infants and children with a history of serious hypersensitivity reactions, including anaphylaxis, to nirsevimab-alip or to any of the excipients.\"}], \"message\": \"The hypersensitivity and bleeding-disorder statements match the PI (P1, P2, P3), but the claim omits the contraindication for infants and children with a history of serious hypersensitivity reactions, including anaphylaxis, to nirsevimab-alip or any excipient (P4). Without it, the safety language reads as if the risk is managed by treatment alone.\", \"suggestion\": \"Serious hypersensitivity reactions, including urticaria, dyspnea, cyanosis, and/or hypotonia, have been reported following BEYFORTUS administration. BEYFORTUS is contraindicated in infants and children with a history of serious hypersensitivity reactions, including anaphylaxis, to nirsevimab-alip or to any of the excipients. Anaphylaxis has been observed with human IgG1 monoclonal antibodies; if signs and symptoms of anaphylaxis or other clinically significant hypersensitivity reactions occur, initiate appropriate treatment. As with other IM injections, give BEYFORTUS with caution to infants and children with thrombocytopenia, any coagulation disorder, or on anticoagulation therapy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4873,
+  "output_tokens": 1587,
+  "cost_usd": 0.0017403100000000001,
+  "duration_ms": 13570
+ }
+}

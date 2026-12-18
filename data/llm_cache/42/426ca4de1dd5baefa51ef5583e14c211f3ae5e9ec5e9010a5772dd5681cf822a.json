@@ -1,0 +1,17 @@
+{
+ "key": "426ca4de1dd5baefa51ef5583e14c211f3ae5e9ec5e9010a5772dd5681cf822a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:04+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 22246,
+ "text": "{\"claims\": [{\"text\": \"OPTIC trial: Optimize ICLUSIG [ponatinib] efficacy with a response-based dosing strategy1\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG achieved and maintained a clinically meaningful depth of response with a 45 mg 15 mg dose reduction upon achievement of s1% CR:ABL1 In patients with CP-CML\", \"kind\": \"efficacy\"}, {\"text\": \"OPTIC TRIAL DESIGN: Utilizing a response-based dosing strategy with ICLUSIG\", \"kind\": \"dosing\"}, {\"text\": \"PATIENT CHARACTERISTICS REVEAL HIGH TKI RESISTANCE AND MUTATIONS\", \"kind\": \"other\"}, {\"text\": \"98% of participants were resistant to their prior therapy²\", \"kind\": \"other\"}, {\"text\": \"99% were heavily pretreated with TKIs2\", \"kind\": \"other\"}, {\"text\": \"44% of participants had mutations in BCR::ABL2\", \"kind\": \"other\"}, {\"text\": \"ICLUSIG 45 mg→ 15 mg: The path to maximizing benefit and mitigating risk1\", \"kind\": \"dosing\"}, {\"text\": \"IKLUSIG demonstrated response rates (≤1% BCR:ABL1°) at 12 months, irrespective of mutation status2\", \"kind\": \"efficacy\"}, {\"text\": \"Results from OPTiC demonstrate a benefi in a highil esistant CP-CMI, population across dosing cohorts.\", \"kind\": \"efficacy\"}, {\"text\": \"However, optimal benefitrisk outcomes occurred in the cohort with a 45 mg starting dose that reduced to 15 mg upon achievement of ≤1% BCR:ABL10\", \"kind\": \"comparative\"}, {\"text\": \"The recommended starting dose is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR:ABL1,\", \"kind\": \"dosing\"}, {\"text\": \"Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dose of 30 mg or 45 mg orally once daly.:\", \"kind\": \"dosing\"}, {\"text\": \"44%a (95% Cl: 32, 57)\", \"kind\": \"efficacy\"}, {\"text\": \"44%ab (95% CI: 24,65)\", \"kind\": \"efficacy\"}, {\"text\": \"DURABLE RESPONSE WAS OBSERVED AT A REDUCED DOSE OF 15 mg²\", \"kind\": \"efficacy\"}, {\"text\": \"Median duration of follow up in the 45 mg-15 mg arm was 27.0 months2\", \"kind\": \"other\"}, {\"text\": \"62% of patients (n=28/45) maintained response at a reduced dose of 15 mg2\", \"kind\": \"efficacy\"}, {\"text\": \"100% of patients (n=28/28) who maintained ≤1% BCR-ABL1 at 15 mg did so for ≥90 days²\", \"kind\": \"efficacy\"}, {\"text\": \"ESTIMATED OS AND PFS DATA FOR OPTIC WITH A RESPONSE-BASED DOSING STRATEGY1\", \"kind\": \"efficacy\"}, {\"text\": \"In PACE, ICLUSIG demonstrated durable efficacy in CML\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 11909,
+  "output_tokens": 1161,
+  "cost_usd": 0.0566043,
+  "duration_ms": 7942
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "949c198a128ac02ac5ffa848a89b8f74b5495a96f9938e2358de793288472fd9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:06+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6511,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"CAMZYOS may improve your symptoms and your ability to be active.\"}], \"message\": \"The 37% vs 17% figures match the PI's primary endpoint at Week 30, but the testimonial presents a personal symptom and activity benefit as typical, while the PI says only that CAMZYOS may improve symptoms and activity ability. The PI does not report a patient-reported symptom result at Week 30.\", \"suggestion\": \"In the EXPLORER-HCM study, 37% of patients taking CAMZYOS and 17% taking placebo met the primary endpoint at Week 30, a combined measure of exercise capacity and NYHA class. CAMZYOS may improve symptoms and the ability to be active.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6338,
+  "output_tokens": 1912,
+  "cost_usd": 0.00228891,
+  "duration_ms": 10343
+ }
+}

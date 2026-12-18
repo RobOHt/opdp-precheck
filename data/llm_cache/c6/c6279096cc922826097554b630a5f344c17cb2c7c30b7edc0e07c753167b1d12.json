@@ -1,0 +1,17 @@
+{
+ "key": "c6279096cc922826097554b630a5f344c17cb2c7c30b7edc0e07c753167b1d12",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5236,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Table 7: Efficacy Results in FIGHT-202 | ORR (95% CI) | PEMAZYRE N = 107: 36% (27, 45)\"}, {\"passage\": \"P2\", \"quote\": \"a multicenter open-label single-arm trial, evaluated the efficacy of PEMAZYRE in 107 patients with locally advanced unresectable or metastatic cholangiocarcinoma whose disease had progressed on or after at least 1 prior therapy\"}], \"message\": \"The PI reports an ORR of 36% (95% CI 27, 45) in 107 previously treated patients with an FGFR2 fusion or rearrangement in FIGHT-202, and the claim identifies the trial as single-arm, so the design limit is disclosed and the claim matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5549,
+  "output_tokens": 333,
+  "cost_usd": 0.0164389,
+  "duration_ms": 4406
+ }
+}

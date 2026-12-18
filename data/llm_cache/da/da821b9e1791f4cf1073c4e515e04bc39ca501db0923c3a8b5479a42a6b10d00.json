@@ -1,0 +1,17 @@
+{
+ "key": "da821b9e1791f4cf1073c4e515e04bc39ca501db0923c3a8b5479a42a6b10d00",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:44+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4461,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Trial EV-001 | N=246 68% | N=84 1%\"}], \"message\": \"The PI reports ≥2-grade improvement at Day 30 on the composite investigator and subject assessment at maximum frown: 68% (EV-001) and 70% (EV-002) for JEUVEAU versus 1% for placebo, and the claim states these figures for the same population, endpoint, time point and comparator. The 'compared with' language is a direct comparison to placebo that the PI reports, not a head-to-head or active-comparator claim, so it does not require outside reference.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5292,
+  "output_tokens": 258,
+  "cost_usd": 0.00072816,
+  "duration_ms": 3902
+ }
+}

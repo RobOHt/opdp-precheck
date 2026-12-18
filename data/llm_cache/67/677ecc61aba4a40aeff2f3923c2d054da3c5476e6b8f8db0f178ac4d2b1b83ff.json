@@ -1,0 +1,17 @@
+{
+ "key": "677ecc61aba4a40aeff2f3923c2d054da3c5476e6b8f8db0f178ac4d2b1b83ff",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:26+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2407,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Place the whole tablet on the tongue and allow it to disintegrate without chewing or crushing.\"}, {\"passage\": \"P3\", \"quote\": \"No liquid is needed to take the tablet.\"}, {\"passage\": \"P5\", \"quote\": \"Take COTEMPLA XR-ODT right after opening the blister pack.\"}], \"message\": \"The passages provided support the instructions to place the whole tablet on the tongue without chewing or crushing, to take it without liquid, and to take it right after opening the blister pack. None of the provided passages states once-daily morning dosing or the with-food or without-food instruction, so those parts need confirmation against the full Dosage and Administration section (2) of the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4261,
+  "output_tokens": 1174,
+  "cost_usd": 0.0013036599999999999,
+  "duration_ms": 7364
+ }
+}

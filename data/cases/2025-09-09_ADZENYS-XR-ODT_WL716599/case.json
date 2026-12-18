@@ -1,0 +1,101 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ADZENYS-XR-ODT_WL716599",
+  "date": "2025-09-09",
+  "letter_type": "warning",
+  "company": "Aytu Biopharma",
+  "brand": "ADZENYS XR-ODT",
+  "generic": "amphetamine",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aytu-biopharma-716599-09092025",
+  "material_type": "sponsored links (search ads)",
+  "material_description": "Aytu Biopharma's sponsored links (Google search ads) for ADZENYS XR-ODT (amphetamine) extended-release orally disintegrating tablets, CII",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188772/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ADZENYS-XR-ODT_WL716599/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "c1179269-00b5-48ea-972d-31e614e99b7e",
+   "version": 13,
+   "published_date": "2025-04-14",
+   "effective_date": "20250402",
+   "path": "data/raw/labels/c1179269-00b5-48ea-972d-31e614e99b7e/v13.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Warning letter about Google sponsored links. The exhibit is the Promotional Material PDF linked from the warning letter page (media 188772), which the curated row does not list. The missing established name is recorded as a presentation record (a labeling format requirement, not a label risk). The Form FDA-2253 submission failure is procedural and not recorded.",
+  "categories": [
+   "RISK",
+   "OTHER"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ADZENYS-XR-ODT_WL716599#r1",
+   "letter_id": "2025-09-09_ADZENYS-XR-ODT_WL716599",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "sponsored links in search results (for example “Adzenys XR-ODT for ADHD.”)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The sponsored links make efficacy representations such as “Adzenys XR-ODT for ADHD.” but communicate no risk information at all for a Schedule II stimulant with a boxed warning for abuse, misuse and addiction. Link text such as “Medication Guide”, “Important Safety Info” or “Side Effects” does not cure the omission.",
+   "fda_quote": "The sponsored links are misleading because they include representations about the efficacy of Adzenys XR-ODT but fail to communicate any risk information.",
+   "label_sections_cited": [
+    "boxed warning",
+    "contraindications",
+    "warnings and precautions"
+   ],
+   "label_section_ids": [
+    "LINK_eccf353d-16cb-4adc-b791-b55642ef4195",
+    "LINK_60745078-f3ba-4a24-afba-c096ec295f44",
+    "LINK_62f6ef5f-23ac-48ad-aa8f-8a2eb876dc61"
+   ],
+   "omitted_risks": [
+    "WARNING: ABUSE, MISUSE AND ADDICTION",
+    "4. CONTRAINDICATIONS",
+    "5.1 Abuse, Misuse, and Addiction",
+    "5.2 Risks to Patients with Serious Cardiac Disease",
+    "5.3 Increased Blood Pressure and Heart Rate",
+    "5.4 Psychiatric Adverse Reactions",
+    "5.5 Long-Term Suppression of Growth in Pediatric Patients",
+    "5.6 Peripheral Vasculopathy, including Raynaud's Phenomenon",
+    "5.7 Serotonin Syndrome",
+    "5.8 Motor and Verbal Tics, and Worsening of Tourette’s Syndrome",
+    "5.9 Potential for Overdose Due to Medication Errors"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ADZENYS-XR-ODT_WL716599#r2",
+   "letter_id": "2025-09-09_ADZENYS-XR-ODT_WL716599",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "sponsored links",
+   "categories": [
+    "OTHER"
+   ],
+   "fda_reasoning": "The sponsored links do not present the established name (amphetamine) prominently and in direct conjunction with the proprietary name, as required.",
+   "fda_quote": "The sponsored links fail to present the established name for Adzenys XR-ODT, thereby misbranding the product.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/c1179269-00b5-48ea-972d-31e614e99b7e/v13.xml"
+}

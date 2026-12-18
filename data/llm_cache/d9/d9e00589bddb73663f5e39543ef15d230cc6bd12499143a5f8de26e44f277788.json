@@ -1,0 +1,17 @@
+{
+ "key": "d9e00589bddb73663f5e39543ef15d230cc6bd12499143a5f8de26e44f277788",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5802,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"ADM\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"WARNING: SUICIDAL THOUGHTS AND BEHAVIORS\"}, {\"passage\": \"P1\", \"quote\": \"Bupropion has caused some people to have suicidal thoughts or actions or unusual changes in behavior, whether or not they are taking medicines used to treat depression.\"}], \"message\": \"The claim presents suicidal thoughts as a serious side effect and tells patients to stop and call right away, but it omits the boxed warning's core message that CONTRAVE is not approved for depression or other psychiatric disorders, and that antidepressants increase suicidal thoughts and behavior in children, adolescents and young adults, with close monitoring needed in all patients started on CONTRAVE. The PI does not describe any onset time, so the 'right away' wording reflects a clinical instruction rather than a timing claim, but the omission of the boxed warning context and the age-specific risk understates the risk.\", \"suggestion\": \"CONTRAVE can cause suicidal thoughts or actions, which is a boxed warning. CONTRAVE is not approved for depression or other psychiatric disorders. Children, teenagers and young adults have an increased risk of suicidal thoughts or behavior, especially in the first few months of treatment. Your healthcare provider should monitor you closely from the start of treatment. Stop taking CONTRAVE and call your healthcare provider right away if you notice suicidal thoughts, new or worsening depression or anxiety, or other unusual changes in mood or behavior.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5559,
+  "output_tokens": 570,
+  "cost_usd": 0.00140301,
+  "duration_ms": 4041
+ }
+}

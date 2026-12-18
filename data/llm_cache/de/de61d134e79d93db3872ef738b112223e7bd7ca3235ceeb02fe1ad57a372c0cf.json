@@ -1,0 +1,17 @@
+{
+ "key": "de61d134e79d93db3872ef738b112223e7bd7ca3235ceeb02fe1ad57a372c0cf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:05:58+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 8034,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Heart failure, a condition where the heart cannot pump with enough force.\"}, {\"passage\": \"P1\", \"quote\": \"Heart failure is a serious condition that can lead to death.\"}, {\"passage\": \"P5\", \"quote\": \"Because of the risk of heart failure due to systolic dysfunction, CAMZYOS is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS) called CAMZYOS REMS PROGRAM [see Warnings and Precautions (5.3)].\"}, {\"passage\": \"P6\", \"quote\": \"CAMZYOS may cause fetal toxicity when administered to a pregnant female, based on findings in animal studies.\"}, {\"passage\": \"P6\", \"quote\": \"Confirm absence of pregnancy in females of reproductive potential prior to treatment and advise patients to use effective contraception during treatment with CAMZYOS and for 4 months after the last dose.\"}], \"message\": \"The claim accurately states the PI's heart failure risk, echocardiogram monitoring, REMS restriction, and animal-based fetal toxicity and contraception advice (P1, P5, P6). The \\\"4 months\\\" is a contraception period from P6, not a treatment-response or durability claim, so the timing flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5691,
+  "output_tokens": 2097,
+  "cost_usd": 0.00232032,
+  "duration_ms": 11121
+ }
+}

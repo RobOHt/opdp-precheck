@@ -1,0 +1,17 @@
+{
+ "key": "dce3ea6429384eabcd7383fe4aed04eebba2fcf6b5bb4dfba95980f222736ad7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:06:34+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"In HCM patients, myosin inhibition with mavacamten reduces dynamic LVOT obstruction and improves cardiac filling pressures.\"}, {\"passage\": \"P4\", \"quote\": \"The treatment effects of CAMZYOS on LVOT obstruction, functional capacity, and health status were assessed by change from baseline through Week 16 in post-exercise LVOT gradient\"}], \"message\": \"The mechanism (selective, reversible cardiac myosin inhibition) and the reduction in dynamic LVOT obstruction are described in the PI, but the claim presents the LVOT effect as a general benefit without the context the PI requires. The PI's LVOT results come from a Week 16 change-from-baseline endpoint in a population limited to NYHA class II-III obstructive HCM, and the boxed warning on LVEF reduction and heart failure is not mentioned.\", \"suggestion\": \"CAMZYOS is a selective, reversible cardiac myosin inhibitor. In adults with symptomatic NYHA class II-III obstructive HCM, it reduces dynamic LVOT obstruction; this reduction was measured as change from baseline through Week 16. CAMZYOS can reduce LVEF and cause heart failure, so LVEF must be monitored by echocardiogram.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4472,
+  "output_tokens": 494,
+  "cost_usd": 0.00105192,
+  "duration_ms": 4467
+ }
+}

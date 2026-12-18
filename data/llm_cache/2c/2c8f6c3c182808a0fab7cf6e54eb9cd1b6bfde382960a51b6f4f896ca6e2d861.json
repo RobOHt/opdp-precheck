@@ -1,0 +1,17 @@
+{
+ "key": "2c8f6c3c182808a0fab7cf6e54eb9cd1b6bfde382960a51b6f4f896ca6e2d861",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:39:58+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 9779,
+ "text": "{\"claims\": [{\"text\": \"Morgan Freeman does not live with ATTR-cardiac amyloidosis.\", \"kind\": \"quality_of_life\"}, {\"text\": \"So, why would life with ATTR-CM define you?\", \"kind\": \"quality_of_life\"}, {\"text\": \"You have the power of choice.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Attruby is an oral medicine used to treat—\", \"kind\": \"administration\"}, {\"text\": \"Attruby is a prescription medicine used to treat adults with a disease that affects the heart muscle called cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM), to reduce death and hospitalization related to heart problems.\", \"kind\": \"indication\"}, {\"text\": \"IMPACT ON HEALTH-RELATED QUALITY OF LIFE\", \"kind\": \"quality_of_life\"}, {\"text\": \"People taking Attruby saw an impact on health-related—\", \"kind\": \"quality_of_life\"}, {\"text\": \"At the end of the 30-month study of adults with ATTR-CM, on average, people taking and not taking Attruby experienced a decline in their KCCQ-OS, a measure of health-related quality of life.\", \"kind\": \"quality_of_life\"}, {\"text\": \"50% LESS LIKELY TO BE HOSPITALIZED FOR HEART ISSUES (0.3 VS 0.6 VISITS PER YEAR)\", \"kind\": \"efficacy\"}, {\"text\": \"In a 30-month study of adults with ATTR-CM, people taking Attruby were, on average, 50% less likely to be hospitalized due to heart issues than people who were not taking Attruby (0.3 vs 0.6 visits per year).\", \"kind\": \"efficacy\"}, {\"text\": \"In a 30-month study of adults with ATTR-CM, people taking Attruby were on average 50% less likely to be hospitalized due to heart issues than people who were not taking Attruby (0.3 vs 0.6 visits per year).\", \"kind\": \"efficacy\"}, {\"text\": \"50% less likely to be hospitalized for heart issues (0.3 vs 0.6 visits per year)\", \"kind\": \"efficacy\"}, {\"text\": \"50% less likely to be hospitalized—\", \"kind\": \"efficacy\"}, {\"text\": \"—for heart issues, giving you more chances to do—\", \"kind\": \"quality_of_life\"}, {\"text\": \"—what you love with who you love.\", \"kind\": \"quality_of_life\"}, {\"text\": \"The most common side effects were mild and included diarrhea and abdominal pain.\", \"kind\": \"safety\"}, {\"text\": \"AS LITTLE AS $O COPAY*\", \"kind\": \"other\"}, {\"text\": \"If you have ATTR-cardiac amyloidosis, ask your cardiologist if Attruby is right for you.\", \"kind\": \"indication\"}, {\"text\": \"It's time to get busy livin’.\", \"kind\": \"quality_of_life\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6082,
+  "output_tokens": 6855,
+  "cost_usd": 0.00509568,
+  "duration_ms": 28746
+ }
+}

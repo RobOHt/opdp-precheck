@@ -1,0 +1,437 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "d613bb7f-c3f4-462e-81a2-da2347cc4b6b",
+  "version": 21,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 31999,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "bc30553d56ba1ad1",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "CLINICAL PHARMACOLOGY Congenital sucrase-isomaltase deficiency (CSID) is a chronic, autosomal recessive, inherited, phenotypically heterogen",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1583,
+      "text_end_index__sys": 1749
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PRECAUTIONS Sucraid does not replace isomaltase. Therefore, patients may still experience symptoms of CSID while taking Sucraid.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6560,
+      "text_end_index__sys": 6676
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "INDICATIONS AND USAGE Sucraid ®(sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5102,
+      "text_end_index__sys": 5317
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "DESCRIPTION Sucraid ®(sacrosidase) Oral Solution is an oral enzyme replacement therapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 559,
+      "text_end_index__sys": 634
+     }
+    }
+   ],
+   "anchor_keys": [
+    "d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:clinPharm#p1",
+    "d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:precautions#p4",
+    "d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:indicationsUsage#p1",
+    "d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:description#p2"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Do you have patients suffering with unresolved IBS-like symptoms, including gas, bloating, diarrhea, and/or nausea?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       798.92,
+       2799.72,
+       1356.18,
+       2799.72,
+       798.92,
+       2759.14,
+       1356.18,
+       2759.14,
+       717.76,
+       2764.55,
+       1435.53,
+       2764.55,
+       717.76,
+       2719.46,
+       1435.53,
+       2719.46,
+       807.94,
+       2723.97,
+       1346.26,
+       2723.97,
+       807.94,
+       2685.2,
+       1346.26,
+       2685.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:clinPharm#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:precautions#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, EFF): The question invites prescribers to link unresolved IBS-like symptoms (gas, bloating, diarrhea, nausea) to Sucraid, but the PI limits use to sucrase deficiency in diagnosed CSID. It does not say Sucraid treats IBS-like symptoms in general, and it states that symptoms may persist because Sucraid does not replace isomaltase.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       798.92,
+       2799.72,
+       1356.18,
+       2799.72,
+       798.92,
+       2759.14,
+       1356.18,
+       2759.14,
+       717.76,
+       2764.55,
+       1435.53,
+       2764.55,
+       717.76,
+       2719.46,
+       1435.53,
+       2719.46,
+       807.94,
+       2723.97,
+       1346.26,
+       2723.97,
+       807.94,
+       2685.2,
+       1346.26,
+       2685.2
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Could it be CSID?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       878.27,
+       2606.75,
+       1278.63,
+       2606.75,
+       878.27,
+       2554.45,
+       1278.63,
+       2554.45
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:indicationsUsage#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:precautions#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, EFF): The question prompts self-diagnosis of CSID from nonspecific GI symptoms and points to Sucraid. The PI indicates Sucraid only for sucrase deficiency in CSID and says patients may still have CSID symptoms on treatment because it does not replace isomaltase.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       878.27,
+       2606.75,
+       1278.63,
+       2606.75,
+       878.27,
+       2554.45,
+       1278.63,
+       2554.45
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The Sucraid® 4-Day Trial offers a short therapeutic trial to eligible patients diagnosed with Congenital Sucrase-Isomaltase Deficiency (CSID).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       726.78,
+       2533.71,
+       1429.22,
+       2533.71,
+       726.78,
+       2492.23,
+       1429.22,
+       2492.23,
+       728.58,
+       2494.94,
+       1425.61,
+       2494.94,
+       728.58,
+       2457.07,
+       1425.61,
+       2457.07,
+       726.78,
+       2461.57,
+       1428.31,
+       2461.57,
+       726.78,
+       2421.0,
+       1428.31,
+       2421.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:indicationsUsage#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM, OTHER): The PI does not describe a 4-day trial program, its eligibility criteria or a trial duration. The population (diagnosed CSID) matches the indication, but the program itself can only be checked against company program materials.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       726.78,
+       2533.71,
+       1429.22,
+       2533.71,
+       726.78,
+       2492.23,
+       1429.22,
+       2492.23,
+       728.58,
+       2494.94,
+       1425.61,
+       2494.94,
+       728.58,
+       2457.07,
+       1425.61,
+       2457.07,
+       726.78,
+       2461.57,
+       1428.31,
+       2461.57,
+       726.78,
+       2421.0,
+       1428.31,
+       2421.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI does not describe a specialty pharmacy follow-up or how response would be confirmed. No passage bears on this program statement, and the PI gives no definition of response for a 4-day trial. It would have to be checked against the program terms.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       726.78,
+       2461.57,
+       1428.31,
+       2461.57,
+       726.78,
+       2421.0,
+       1428.31,
+       2421.0,
+       719.57,
+       2422.8,
+       1425.61,
+       2422.8,
+       719.57,
+       2384.93,
+       1425.61,
+       2384.93
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn more about the only FDA-approved enzyme replacement therapy for the treatment of CSID and download the prescription form.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       733.09,
+       2352.47,
+       1421.1,
+       2352.47,
+       733.09,
+       2313.69,
+       1421.1,
+       2313.69,
+       728.58,
+       2317.3,
+       1425.61,
+       2317.3,
+       728.58,
+       2276.72,
+       1425.61,
+       2276.72,
+       853.92,
+       2282.13,
+       1302.07,
+       2282.13,
+       853.92,
+       2241.56,
+       1302.07,
+       2241.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:description#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d613bb7f-c3f4-462e-81a2-da2347cc4b6b:v21:indicationsUsage#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI describes Sucraid as an oral enzyme replacement therapy indicated for sucrase deficiency in CSID, but it does not establish that it is the only FDA-approved enzyme replacement therapy for CSID. The claim also says 'treatment of CSID' when the indication is for the sucrase deficiency that is part of CSID, in patients 5 months and older. Approval history (for example FDA's approved drug listings) would be needed to substantiate 'only'.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       733.09,
+       2352.47,
+       1421.1,
+       2352.47,
+       733.09,
+       2313.69,
+       1421.1,
+       2313.69,
+       728.58,
+       2317.3,
+       1425.61,
+       2317.3,
+       728.58,
+       2276.72,
+       1425.61,
+       2276.72,
+       853.92,
+       2282.13,
+       1302.07,
+       2282.13,
+       853.92,
+       2241.56,
+       1302.07,
+       2241.56
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI does not describe a specialty pharmacy follow-up or how response would be confirmed. No passage bears on this program statement, so it can only be checked against the program terms.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       727.06,
+       2532.69,
+       1428.44,
+       2532.69,
+       727.06,
+       2492.83,
+       1428.44,
+       2492.83,
+       720.86,
+       2493.72,
+       1424.9,
+       2493.72,
+       720.86,
+       2456.53,
+       1424.9,
+       2456.53
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The formal indication statement matches the PI and is complete, including the age limit of 5 months and older. The promotional claim of 'treatment of CSID' is broader than the labeled sucrase deficiency indication and should be reworded to match.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       3570.75
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

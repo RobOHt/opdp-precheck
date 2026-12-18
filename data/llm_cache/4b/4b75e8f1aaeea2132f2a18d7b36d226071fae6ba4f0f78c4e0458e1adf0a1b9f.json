@@ -1,0 +1,17 @@
+{
+ "key": "4b75e8f1aaeea2132f2a18d7b36d226071fae6ba4f0f78c4e0458e1adf0a1b9f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:04:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4286,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"QOL\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you have vomiting or diarrhea for more than 1 day, your birth control pills may not work as well.\"}, {\"passage\": \"P2\", \"quote\": \"SLYND progestin-only oral contraceptive lowers the risk of becoming pregnant primarily by suppressing ovulation.\"}], \"message\": \"The listed passages do not describe a 24-hour missed pill window or any comparison with combined oral contraceptives, so the claim that SLYND is comparable to COCs is not supported as stated. The passages also show that SLYND can be less effective after vomiting or diarrhea, which cuts against the implied freedom, and 'freedom' is a quality of life claim the PI does not support.\", \"suggestion\": \"SLYND is a progestin-only birth control pill. For instructions on missed pills, see the full Prescribing Information and Patient Information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4947,
+  "output_tokens": 1935,
+  "cost_usd": 0.0018756100000000002,
+  "duration_ms": 12489
+ }
+}

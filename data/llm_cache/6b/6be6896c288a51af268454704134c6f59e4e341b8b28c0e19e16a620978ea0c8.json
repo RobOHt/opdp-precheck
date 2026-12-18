@@ -1,0 +1,17 @@
+{
+ "key": "6be6896c288a51af268454704134c6f59e4e341b8b28c0e19e16a620978ea0c8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:52:09+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4461,
+ "text": "{\"claims\": [{\"text\": \"Social media is ﬂooded with advertisements for popular obesity medications, but how do adults with obesity looking to lose weight avoid those online scams for selling knock oﬀ versions that may not be safe and eﬀective.\", \"kind\": \"safety\"}, {\"text\": \"A lot of them are noise around online scams and knock oﬀs and they may pose a risk to health.\", \"kind\": \"safety\"}, {\"text\": \"I counsel my patients to deﬁnitely look out for FDA-approved safe and authentic medicines if they are already on treatment for obesity and to avoid those unapproved ones\", \"kind\": \"safety\"}, {\"text\": \"the diﬀerences are that FDA-approved medicines undergo rigorous testing to ensure they’re safe, eﬀective, and that they’re manufactured with the highest quality.\", \"kind\": \"safety\"}, {\"text\": \"Often times, however, that’s not enough so you may be discussing um additional options such as pharmacotherapy, for obesity for example, with your in consultation with your healthcare provider, and that’s what I would recommend uh to adults living with obesity.\", \"kind\": \"indication\"}, {\"text\": \"That they need to speak with their healthcare provider and make sure that medicines they’re getting are FDA-approved and safe.\", \"kind\": \"safety\"}, {\"text\": \"One of the options for treatment is Zepbound, which is now available at LillyDirect which is our self-pay pharmacy solution.\", \"kind\": \"other\"}, {\"text\": \"This provides an option to patients to get access to safe and eﬀective authentic medicine.\", \"kind\": \"efficacy\"}, {\"text\": \"We now have all vial doses available starting at our low dose for $349, all the way up to our high dose for $499 per month with a valid prescription.\", \"kind\": \"administration\"}, {\"text\": \"And those are amazing prices. $399 and $499. Very aﬀordable.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3522,
+  "output_tokens": 3575,
+  "cost_usd": 0.00272428,
+  "duration_ms": 15656
+ }
+}

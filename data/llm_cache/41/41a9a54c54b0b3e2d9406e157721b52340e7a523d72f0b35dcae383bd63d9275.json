@@ -1,0 +1,17 @@
+{
+ "key": "41a9a54c54b0b3e2d9406e157721b52340e7a523d72f0b35dcae383bd63d9275",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:41:45+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2607,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"hypotension (including orthostatic hypotension)\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"acute kidney injury\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"hyperkalemia\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"peripheral edema\"}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes no benefit claim to weigh the risks against, and its only safety content is one sentence listing adverse reactions with no boxed warning or hepatotoxicity information, so comparable prominence cannot be shown.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece states no indication at all.\", \"IgAN indication: to slow kidney function decline in adults with primary IgA nephropathy who are at risk for disease progression.\", \"FSGS indication: to reduce proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulosclerosis without nephrotic syndrome.\", \"Population, age, and disease-stage limits for both indications.\"], \"message\": \"The piece does not state what FILSPARI is indicated for, so both the IgAN and FSGS indications, including their population and age limits, are absent. Readers cannot tell from the piece which patients the drug is for.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2473,
+  "output_tokens": 2081,
+  "cost_usd": 0.0018146999999999998,
+  "duration_ms": 10043
+ }
+}

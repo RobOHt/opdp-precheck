@@ -1,0 +1,17 @@
+{
+ "key": "b9ff0a8dfe2bfd30d425d1b14d1609792e2502f1ac94c530320b795031d455c7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:07+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5022,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Median (months, 95% CI) | KISQALI + Letrozole N = 334: 63.9 (52.4, 71.0) | Placebo + Letrozole N = 334: 51.4 (47.2, 59.7)\"}, {\"passage\": \"P1\", \"quote\": \"MONALEESA-2 (NCT01958021) was a randomized (1:1), double-blind, placebo-controlled, multicenter clinical study of KISQALI plus letrozole vs. placebo plus letrozole conducted in postmenopausal women (N = 668) with HR-positive, HER2-negative, advanced breast cancer who received no prior therapy for advanced disease.\"}], \"message\": \"The PI reports median overall survival of 63.9 months for Kisqali plus letrozole versus 51.4 months for placebo plus letrozole in MONALEESA-2. The population, design, and comparator (placebo plus letrozole, within the same trial) match the claim, so no outside head-to-head reference is needed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5574,
+  "output_tokens": 400,
+  "cost_usd": 0.0172202,
+  "duration_ms": 4093
+ }
+}

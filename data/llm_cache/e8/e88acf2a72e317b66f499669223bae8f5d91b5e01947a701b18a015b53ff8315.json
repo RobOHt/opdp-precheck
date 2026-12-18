@@ -1,0 +1,17 @@
+{
+ "key": "e88acf2a72e317b66f499669223bae8f5d91b5e01947a701b18a015b53ff8315",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:47+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5346,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Trial EV-001 | N=246 68% | N=84 1% || Trial EV-002 | N=246 70% | N=78 1%\"}, {\"passage\": \"P5\", \"quote\": \"Two randomized, multi-center, double-blind, placebo-controlled trials (EV-001 [NCT02334423] and EV-002 [NCT02334436]) of identical design were conducted to evaluate JEUVEAU\"}, {\"passage\": \"P9\", \"quote\": \"Subjects were injected intramuscularly at five sites, one in the procerus muscle and two in each corrugator supercilii muscle, for a total dose in the active treatment groups of 20 Units.\"}], \"message\": \"The PI's Table 3 reports 68% (EV-001) and 70% (EV-002) of JEUVEAU subjects with at least a 2-grade improvement at maximum frown at Day 30 on the composite investigator and subject assessment, versus 1% with placebo in each trial. The comparison is against placebo in the two placebo-controlled trials, and the 20-Unit dose, population and endpoint match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5609,
+  "output_tokens": 433,
+  "cost_usd": 0.017672,
+  "duration_ms": 5006
+ }
+}

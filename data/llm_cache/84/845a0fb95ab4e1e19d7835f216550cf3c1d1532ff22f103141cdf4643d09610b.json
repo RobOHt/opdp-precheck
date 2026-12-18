@@ -1,0 +1,17 @@
+{
+ "key": "845a0fb95ab4e1e19d7835f216550cf3c1d1532ff22f103141cdf4643d09610b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1624,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the PI risks cannot be presented with prominence comparable to any claims in it.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The statement that BEYFORTUS is indicated for prevention of RSV lower respiratory tract disease\", \"The naming of neonates and infants born during or entering their first RSV season as the population\"], \"message\": \"The piece gives only dosing and never states what BEYFORTUS is indicated for. It omits that the drug prevents RSV lower respiratory tract disease and does not name neonates as a population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2019,
+  "output_tokens": 1312,
+  "cost_usd": 0.0013312999999999999,
+  "duration_ms": 7422
+ }
+}

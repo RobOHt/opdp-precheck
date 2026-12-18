@@ -1,0 +1,17 @@
+{
+ "key": "ab98ae383909b5dee03720be8ae5d0bb8b9efa7bac39677ecb44137c708023af",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:54+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2580,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"TEVIMBRA can cause immune-mediated adverse reactions, which may be severe or fatal, in any organ system or tissue and at any time after starting treatment, including after discontinuation.\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The text shows only a risk statement with no benefit claims to compare against, so no prominence imbalance is visible, though this judgment cannot account for layout or formatting.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece contains no indication statement, so all three PI indications are omitted.\", \"First-line ESCC: only in combination with platinum-containing chemotherapy, for adults with unresectable or metastatic disease whose tumors express PD-L1 (≥1).\", \"Previously treated ESCC: single agent only, after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor.\", \"First-line HER2-negative gastric or gastroesophageal junction adenocarcinoma: only in combination with platinum and fluoropyrimidine-based chemotherapy, for unresectable or metastatic disease whose tumors express PD-L1 (≥1).\"], \"message\": \"The piece does not state what TEVIMBRA is indicated for, so readers cannot learn the approved populations, line of therapy, or PD-L1 requirement. The indication statement needs to be added with all three indications and their limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2452,
+  "output_tokens": 1378,
+  "cost_usd": 0.0014115,
+  "duration_ms": 7580
+ }
+}

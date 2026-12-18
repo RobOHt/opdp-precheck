@@ -1,0 +1,17 @@
+{
+ "key": "9796d700cc70b46e2fc7271ae4408662d35033a75375661cf5ecd58d43bd3865",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4095,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}, {\"passage\": \"P1\", \"quote\": \"Range in months | FYARRO (N=31): 5.6, 55.5\"}, {\"passage\": \"P2\", \"quote\": \"Overall Response Rate (95% CI) | FYARRO (N=31): 39% (22%, 58%)\"}], \"message\": \"The claim reports the percentages of responders with durations of at least 6 and 12 months but omits the median duration of response, which the PI reports as not reached (95% CI 6.5 months, not estimable), and the range of 5.6 to 55.5 months. Presenting these alternative durability measures in place of the median overstates how durable the response is. The ORR, CI, sample size and single-arm design are accurately stated, and the \\\"multicenter\\\" descriptor is not in the passages provided.\", \"suggestion\": \"In AMPECT, a single-arm trial of 31 adults with locally advanced unresectable or metastatic PEComa, the overall response rate was 39% (95% CI: 22%, 58%) by blinded independent central review. Among the 12 responders, the median duration of response was not reached (95% CI: 6.5 months, not estimable), with a range of 5.6 to 55.5 months; 92% had a duration of at least 6 months and 67% had at least 12 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5132,
+  "output_tokens": 2610,
+  "cost_usd": 0.00228826,
+  "duration_ms": 13751
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "7e7df8765b1864839ff39c457b160d36c6089f595b880eb7d55c5b056c54fc2e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4698,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"LYTGOBI is indicated for the treatment of adult patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring fibroblast growth factor receptor 2 (FGFR2) gene fusions or other rearrangements\"}, {\"passage\": \"P2\", \"quote\": \"This indication is approved under accelerated approval based on overall response rate and duration of response [see Clinical Studies (14.1)].\"}, {\"passage\": \"P6\", \"quote\": \"Confirm the presence of an FGFR2 gene fusion or other rearrangement prior to initiation of treatment with LYTGOBI.\"}], \"message\": \"The claim restates the PI indication with its full population (adult, previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma with FGFR2 fusions or rearrangements), the FGFR2 confirmation requirement, and the accelerated approval basis and confirmatory trial contingency.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5109,
+  "output_tokens": 403,
+  "cost_usd": 0.0153429,
+  "duration_ms": 6976
+ }
+}

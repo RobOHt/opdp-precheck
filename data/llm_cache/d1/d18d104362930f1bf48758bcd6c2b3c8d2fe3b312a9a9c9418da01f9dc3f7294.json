@@ -1,0 +1,17 @@
+{
+ "key": "d18d104362930f1bf48758bcd6c2b3c8d2fe3b312a9a9c9418da01f9dc3f7294",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:17:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2189,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results (response rate and duration of response) and contains no risk information, so no risk content is comparable in prominence to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Adults only age limit\", \"Previously treated requirement (prior therapy) for the cholangiocarcinoma indication\", \"Requirement that the FGFR2 fusion or rearrangement be detected by an FDA-approved test\", \"Accelerated approval status and the need for confirmatory trials\", \"Second indication for relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement\"], \"message\": \"The piece does not state what PEMAZYRE is indicated for, so readers cannot tell the approved population or limits from it. Any indication statement added later would need to include the limits listed above.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2283,
+  "output_tokens": 1127,
+  "cost_usd": 0.0012674000000000001,
+  "duration_ms": 6541
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "5ef83e796ff3bd4caf1dd168ded773e3bf9ed8f1c823d8adce9e27d650e0a83e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:06:37+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6922,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During RECORLEV treatment, regularly monitor liver enzymes, with more frequent monitoring during dosage titration\"}, {\"passage\": \"P5\", \"quote\": \"Obtain a baseline QT interval measurement and regularly monitor ECG for an effect on the QT interval during RECORLEV treatment.\"}], \"message\": \"Regular testing is in the PI, but the PI ties it to serious liver injury and QT risk (boxed warning). The claim omits what is tested and why, so the reassurance could soften the warning. Name the liver and heart monitoring and the risks it addresses.\", \"suggestion\": \"While you're on Recorlev, your doctor will check your liver enzymes and heart rhythm (ECG) regularly, because Recorlev can cause serious liver injury and changes in heart rhythm.\"}, {\"claim_id\": \"c34\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Your healthcare provider will tell you how much RECORLEV to take and when to take it.\"}], \"message\": \"The PI says the healthcare provider decides the dose and timing. It does not say that patient-reported feelings are used to find the right dose, so the claim describes a dosing mechanism the PI does not show.\", \"suggestion\": \"Your healthcare provider will decide how much Recorlev to take and when to take it, and will check your liver enzymes and ECG during treatment.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6047,
+  "output_tokens": 2638,
+  "cost_usd": 0.00255651,
+  "duration_ms": 13845
+ }
+}

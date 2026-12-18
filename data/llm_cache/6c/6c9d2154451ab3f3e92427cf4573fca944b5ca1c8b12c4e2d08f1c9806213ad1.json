@@ -1,0 +1,17 @@
+{
+ "key": "6c9d2154451ab3f3e92427cf4573fca944b5ca1c8b12c4e2d08f1c9806213ad1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:55+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 21565,
+ "text": "{\"claims\": [{\"text\": \"T3151 is the most common mutation in TKl-resistant CML1-3\", \"kind\": \"other\"}, {\"text\": \"Among patients with a BCR::ABL1 mutation, the frequency of the T3151 mutation was 10-27%2\", \"kind\": \"other\"}, {\"text\": \"Development of the T315I mutation leads to resistance with first-or second-generation TKis.\", \"kind\": \"other\"}, {\"text\": \"BCR::ABL1 mutation testing helps inform TKI treatment choices\", \"kind\": \"other\"}, {\"text\": \"Prior to the approval of therapies in T315l+ CML, the overall survival of T315l+ CML patients at 5 years was 0-30%1.9,b\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG is the only third-generation pan-mutational TKI that delivers proven long- term efficacy for patients with a T315l mutation10-12\", \"kind\": \"comparative\"}, {\"text\": \"Ponatinib is the preferred treatment option for patients with a T315l mutation in any phase.\", \"kind\": \"indication\"}, {\"text\": \"It is also a treatment option for CP-CML with resistance or intolerance to at least two prior TKIs, or for patients with AP-CML or BP-CML for whom no other TKI is indicated.?\", \"kind\": \"indication\"}, {\"text\": \"66% estimated at 5 years (95% CI: 51%, 78%)\", \"kind\": \"efficacy\"}, {\"text\": \"50% estimated at 5 years (95% CI: 32%, 65%)\", \"kind\": \"efficacy\"}, {\"text\": \"70% of CP-CML patients with a T315I mutation in the PACE trial (n=64) achieved MCyR, and responses were deep and durable12\", \"kind\": \"efficacy\"}, {\"text\": \"ICLUSIG 5-year safety data in CP- CML\", \"kind\": \"safety\"}, {\"text\": \"ICLUSIG simple once-daily oral dosing\", \"kind\": \"dosing\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 10990,
+  "output_tokens": 670,
+  "cost_usd": 0.047914,
+  "duration_ms": 5101
+ }
+}

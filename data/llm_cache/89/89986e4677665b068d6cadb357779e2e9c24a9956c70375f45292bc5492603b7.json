@@ -1,0 +1,17 @@
+{
+ "key": "89986e4677665b068d6cadb357779e2e9c24a9956c70375f45292bc5492603b7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:42+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6148,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"APRETUDE is initially given as an injection into the muscle of your buttock 1 time every month for the first 2 months, then as an injection 1 time every 2 months.\"}, {\"passage\": \"P7\", \"quote\": \"APRETUDE will be given to you as an injection by your healthcare provider.\"}, {\"passage\": \"P6\", \"quote\": \"To minimize this risk, it is essential to clinically reassess individuals for risk of HIV-1 acquisition and to test before each injection to confirm HIV-1 negative status.\"}, {\"passage\": \"P8\", \"quote\": \"You must be HIV-1 negative to start APRETUDE. You must get tested to make sure that you do not already have HIV-1 infection.\"}], \"message\": \"The dosing description matches the PI: a 600-mg gluteal intramuscular injection given by a healthcare provider, two initiation injections 1 month apart, then every 2 months. The PI also supports HIV-1 testing before starting and before each injection.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5744,
+  "output_tokens": 387,
+  "cost_usd": 0.017743599999999998,
+  "duration_ms": 8630
+ }
+}

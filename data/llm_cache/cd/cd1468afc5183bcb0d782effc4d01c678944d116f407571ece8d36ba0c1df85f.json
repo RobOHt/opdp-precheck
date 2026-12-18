@@ -1,0 +1,17 @@
+{
+ "key": "cd1468afc5183bcb0d782effc4d01c678944d116f407571ece8d36ba0c1df85f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:37+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3960,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A total of 101 on-treatment pregnancies occurred in 1183 subjects contributing 4769 evaluable natural cycles.\"}, {\"passage\": \"P1\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 days or >35 days in length and cycles in which no intercourse was reported.\"}], \"message\": \"The figures match the PI, but placing the raw counts beside the rate invites readers to divide 101 by 1,183 (about 8.5%), which does not produce 13.7%. The PI reports a Kaplan-Meier life-table estimate that excludes cycles with back-up contraception, cycles outside 21 to 35 days, and cycles without reported intercourse, and the claim omits this method and these exclusions.\", \"suggestion\": \"In the single-arm, open-label clinical study, 101 on-treatment pregnancies occurred among 1,183 subjects contributing 4,769 evaluable natural cycles. The 7-cycle typical use cumulative pregnancy rate, estimated by Kaplan-Meier life-table analysis and excluding cycles with back-up contraception, cycles outside 21 to 35 days, and cycles without reported intercourse, was 13.7% (95% CI: 10.0%, 17.5%).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4989,
+  "output_tokens": 1998,
+  "cost_usd": 0.00199331,
+  "duration_ms": 10777
+ }
+}

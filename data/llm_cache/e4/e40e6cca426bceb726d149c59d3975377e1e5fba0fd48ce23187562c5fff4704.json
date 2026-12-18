@@ -1,0 +1,17 @@
+{
+ "key": "e40e6cca426bceb726d149c59d3975377e1e5fba0fd48ce23187562c5fff4704",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:57+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6180,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"It is unknown whether WEGOVY causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined\"}, {\"passage\": \"P5\", \"quote\": \"Low blood sugar in patients with type 2 diabetes who receive WEGOVY can be both a serious and common side effect.\"}, {\"passage\": \"P1\", \"quote\": \"WEGOVY may increase the chance of food getting into your lungs during surgery or other procedures.\"}], \"message\": \"The claim is a risk statement that matches the PI: the thyroid C-cell tumor language (rodent finding, unknown human relevance, including MTC) tracks the Boxed Warning, and low blood sugar in type 2 diabetes and food or liquid getting into the lungs during anesthesia or sedation are described in the Medication Guide. The flagged word \\\"severe\\\" appears in the list of side effects (severe stomach problems), not as a population term, so it does not broaden the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5711,
+  "output_tokens": 422,
+  "cost_usd": 0.017983899999999997,
+  "duration_ms": 4175
+ }
+}

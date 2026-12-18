@@ -1,0 +1,17 @@
+{
+ "key": "372eb13dfd7d26f61cc72fd663b6a388ac10a108fed9803088e11d5a19a78951",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:16:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 11218,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing information, so the $349 starting price and the $499 monthly price cannot be checked against it. Confirm both figures against current LillyDirect self-pay pricing records before submission.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"ZEPBOUND may cause serious side effects, including:\"}, {\"passage\": \"P13\", \"quote\": \"Stop using ZEPBOUND and get medical help right away if you have any symptoms of a serious allergic reaction including:\"}], \"message\": \"Calling the medication \\\"safe\\\" without qualification minimizes its risks. The PI carries a boxed warning for thyroid C-cell tumors and reports serious side effects, including serious allergic reactions, so the claim contradicts the PI's safety information.\", \"suggestion\": \"This is the option for patients living with obesity who want to get Zepbound through LillyDirect with a valid prescription. Zepbound may cause serious side effects, including a boxed warning for thyroid C-cell tumors; see the full Important Safety Information.\"}, {\"claim_id\": \"c11\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P17\", \"quote\": \"ZEPBOUND is an injectable prescription medicine that may help adults with:\"}], \"message\": \"The PI describes ZEPBOUND as a prescription medicine, which supports the statement that a valid prescription is needed. The LillyDirect access requirement itself is a program detail the PI does not address.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P27\", \"quote\": \"2.5 mg/0.5 mL single-dose vial 5 mg/0.5 mL single-dose vial 7.5 mg/0.5 mL single-dose vial 10 mg/0.5 mL single-dose vial 12.5 mg/0.5 mL single-dose vial 15 mg/0.5 mL single-dose vial\"}], \"message\": \"The PI confirms that Zepbound is available as single-dose vials at 2.5 to 15 mg. It does not say that LillyDirect is a source for those vials, so that part needs confirmation from distribution or program records.\", \"suggestion\": \"Zepbound is available as single-dose vials. Ask your healthcare provider about a prescription, and confirm how to obtain vials through LillyDirect.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7794,
+  "output_tokens": 3943,
+  "cost_usd": 0.0037408100000000007,
+  "duration_ms": 19620
+ }
+}

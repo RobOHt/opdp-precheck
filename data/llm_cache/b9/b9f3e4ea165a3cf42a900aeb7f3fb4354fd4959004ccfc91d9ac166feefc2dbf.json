@@ -1,0 +1,17 @@
+{
+ "key": "b9f3e4ea165a3cf42a900aeb7f3fb4354fd4959004ccfc91d9ac166feefc2dbf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:42:25+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2551,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Complete Response Rate (95% CI) | INLEXZO N=83: 82% (72, 90)\"}, {\"passage\": \"P4\", \"quote\": \"Based on patients (n=68) with a complete response at any time; reflects period from the time complete response was achieved.\"}], \"message\": \"The claim presents the 82% complete response rate and the 51% durability figure without the PI's definitions: the 51% applies only to the 68 patients who achieved a complete response, and durability is measured from when response was achieved, with a range of 0+ to 44+ months, so it is not a general statement of how long responses last. The results come from a single-arm trial, which the claim notes but does not explain as a limit on how strongly the results can be read.\", \"suggestion\": \"In a single-arm trial of 83 adults with BCG-unresponsive NMIBC with CIS, 82% (95% CI: 72, 90) achieved a complete response at any time. Among the 68 patients who achieved a complete response, 51% (35 patients) had a duration of response of 12 months or longer, measured from the time the complete response was achieved; durations ranged from 0+ to 44+ months, with + denoting ongoing response.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4033,
+  "output_tokens": 453,
+  "cost_usd": 0.00102232,
+  "duration_ms": 3437
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c4bf45f7e735cd0f5f9880d7fb92c484d1644025c269f78c9a2ad382857e7a87",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:05:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 10536,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [], \"message\": \"The PI does not mention KDIGO or any guideline, so the claim cannot be checked against the label. Substantiation would require the KDIGO 2025 guideline document showing FILSPARI's inclusion and its recommendation.\", \"suggestion\": null}, {\"claim_id\": \"c74\", \"verdict\": \"needs_other_reference\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The PI reports no prescribing volume or ranking, so \\\"#1 most prescribed\\\" rests only on the footnoted Komodo Claims data through January 2025, which must be checked against that source and its currency. A label cannot establish a leading or first position, so this superlative needs that outside substantiation before it can be used.\", \"suggestion\": null}, {\"claim_id\": \"c75\", \"verdict\": \"overstated\", \"categories\": [\"IND\", \"ADM\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"on a stable dose of maximally-tolerated RAS inhibitor treatment\"}, {\"passage\": \"P7\", \"quote\": \"Concomitant use of sodium-glucose cotransporter-2 (SGLT2) inhibitors, other RAS inhibitors, and aldosterone blockers were prohibited.\"}], \"message\": \"The PI does not describe replacing a patient's RAS inhibitor. The IgAN trial enrolled adults with eGFR ≥30 and UPCR ≥1.0 g/day on a stable, maximally tolerated RAS inhibitor, and concomitant RAS inhibitors were prohibited. The \\\"dual-acting\\\" description is a mechanism claim that the provided passages do not address and needs a reference.\", \"suggestion\": \"FILSPARI is indicated to slow kidney function decline in adults with primary IgAN who are at risk for disease progression; concomitant use with other RAS inhibitors was prohibited in the clinical trials.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7014,
+  "output_tokens": 3585,
+  "cost_usd": 0.00335362,
+  "duration_ms": 19102
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d50e29f108e6dff81603b9b5aad013400921b4f135ce26c90cf6690d51cce5ef",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:17:08+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2666,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes only a survival benefit claim and contains no risk information, so risks are not presented with any prominence relative to the benefit.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Disease not stated: HR-positive, HER2-negative breast cancer\", \"Setting not stated: adjuvant early breast cancer or advanced or metastatic breast cancer\", \"Line of therapy not stated: initial endocrine-based therapy, or after progression on endocrine therapy\", \"Required combination partner not stated: an aromatase inhibitor or fulvestrant\"], \"message\": \"The piece does not state what KISQALI is indicated for, so the indication is absent rather than inaccurate. It should state the full labeled indication, including the disease, setting, line of therapy, and required combination partner.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2496,
+  "output_tokens": 1486,
+  "cost_usd": 0.0014867,
+  "duration_ms": 8111
+ }
+}

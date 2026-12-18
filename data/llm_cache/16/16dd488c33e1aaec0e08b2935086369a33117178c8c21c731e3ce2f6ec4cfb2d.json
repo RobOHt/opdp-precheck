@@ -1,0 +1,17 @@
+{
+ "key": "16dd488c33e1aaec0e08b2935086369a33117178c8c21c731e3ce2f6ec4cfb2d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:23:33+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3989,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"RYSTIGGO ≈7mg/kg N = 66: -2.6 (-4.1, -1.2)\"}, {\"passage\": \"P1\", \"quote\": \"RYSTIGGO ≈10mg/kg N = 67: -2.6 (-4.0, -1.2)\"}, {\"passage\": \"P2\", \"quote\": \"RYSTIGGO ≈10mg/kg N = 67: <0.001\"}], \"message\": \"The PI reports a 2.6-point difference from placebo in MG-ADL change at Day 43 for both the ≈7 mg/kg and ≈10 mg/kg doses, with the stated 95% CIs and p<0.001. The arm sizes (66 + 67 + 67) sum to the 200 adults in the claim. The passages do not state the randomized, double-blind design, but nothing in them contradicts it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5057,
+  "output_tokens": 1609,
+  "cost_usd": 0.0018648199999999999,
+  "duration_ms": 9015
+ }
+}

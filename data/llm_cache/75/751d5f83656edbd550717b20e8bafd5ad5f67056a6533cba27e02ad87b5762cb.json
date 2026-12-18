@@ -1,0 +1,17 @@
+{
+ "key": "751d5f83656edbd550717b20e8bafd5ad5f67056a6533cba27e02ad87b5762cb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:49+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4541,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Drug-resistant HIV-1 variants have been identified with use of APRETUDE by individuals with undiagnosed HIV-1 infection.\"}], \"message\": \"The PI states that drug-resistant HIV-1 variants have been identified with use of Apretude by individuals with undiagnosed HIV-1 infection, and it requires HIV-1 testing before initiation and before each injection and transition to a complete regimen upon infection (P1, P2). The claim's statements match these requirements, so it is supported.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5147,
+  "output_tokens": 238,
+  "cost_usd": 0.00110076,
+  "duration_ms": 2821
+ }
+}

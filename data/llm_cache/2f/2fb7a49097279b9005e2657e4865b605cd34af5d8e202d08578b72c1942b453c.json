@@ -1,0 +1,17 @@
+{
+ "key": "2fb7a49097279b9005e2657e4865b605cd34af5d8e202d08578b72c1942b453c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:45+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 10278,
+ "text": "{\"claims\": [{\"text\": \"...a pill that stops cancer from growing...\", \"kind\": \"efficacy\"}, {\"text\": \"...and can help me live longer.\", \"kind\": \"efficacy\"}, {\"text\": \"Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAI alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived 58.7 months vs 47.7 months on an NSAl and goserelin alone.\", \"kind\": \"efficacy\"}, {\"text\": \"Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAl alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAl and goserelin alone.\", \"kind\": \"efficacy\"}, {\"text\": \"KISQALI with an aromatase inhibitor is for adults with HR-positive, HER2-negative metastatic breast cancer.\", \"kind\": \"indication\"}, {\"text\": \"Since then, I drove cross country...\", \"kind\": \"quality_of_life\"}, {\"text\": \"...finished a degree...\", \"kind\": \"quality_of_life\"}, {\"text\": \"...and finally saw my favorite band.\", \"kind\": \"quality_of_life\"}, {\"text\": \"I'm more than just breast cancer, and I have a lot more to go.\", \"kind\": \"quality_of_life\"}, {\"text\": \"More life for living\", \"kind\": \"efficacy\"}, {\"text\": \"Get started for as little as $0.*\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6374,
+  "output_tokens": 550,
+  "cost_usd": 0.0278505,
+  "duration_ms": 4898
+ }
+}

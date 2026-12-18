@@ -1,0 +1,17 @@
+{
+ "key": "9d8b1214672418103c33ee13b954bba2de60d9942afbdd189ea1392710897138",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:53:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4307,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and contains no risk information at all, so the boxed warning and Warnings and Precautions are not communicated, let alone with prominence comparable to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"The adult population is not stated\", \"Adjunctive use with an antidepressant is implied by the study description but not stated as an indication\", \"The schizophrenia (ages 13 and older) and dementia-related agitation indications are not mentioned\"]}, \"message\": \"The piece describes only a study of adjunctive use with an antidepressant for depression and does not state an indication. It should state the full approved indications and their population limits.\"}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3121,
+  "output_tokens": 1539,
+  "cost_usd": 0.001595,
+  "duration_ms": 8700
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e5555c763ac834b888bdc221b27625999f19cb58ad15f283b95678dba44f8ac2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:09:59+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 11729,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Get as scheduled. Missing doses increases your HIV risk. ... Does not prevent other sexually transmitted infections. Practice safer sex to reduce your risk.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Serious side effects: allergic reactions or rash, liver problems, and depression.\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"Serious side effects: allergic reactions or rash, liver problems, and depression.\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"Serious side effects: allergic reactions or rash, liver problems, and depression.\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"Don't take APRETUDE if allergic or taking medicines that may interact.\"}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims such as superior HIV protection versus daily TRUVADA and 2 months of continuous protection appear as headline supers, while the boxed warning on drug resistance is absent and the safety information appears only in short supers of about 3 to 6 seconds.\"}, \"indication\": {\"statement\": \"APRETUDE, a prescription medicine used to reduce the risk of HIV. ... For adults and adolescents at least 77 pounds.\", \"missing\": [\"Does not limit the indication to sexually acquired HIV-1; says only 'reduce the risk of HIV'\", \"Does not state that use is limited to individuals at risk for HIV-1 acquisition\", \"Weight threshold is given as 'at least 77 pounds' (about 34.9 kg), which is slightly below the PI's at least 35 kg\"], \"message\": \"The piece presents APRETUDE as a general HIV risk-reduction medicine, omitting the sexually acquired route and the at-risk population limit. The weight threshold of 77 pounds is slightly below the labeled 35 kg minimum, so the piece broadens the indication on these points.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7288,
+  "output_tokens": 4338,
+  "cost_usd": 0.004244,
+  "duration_ms": 19831
+ }
+}

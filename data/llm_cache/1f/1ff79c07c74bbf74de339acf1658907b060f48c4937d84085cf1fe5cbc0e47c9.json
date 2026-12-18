@@ -1,0 +1,17 @@
+{
+ "key": "1ff79c07c74bbf74de339acf1658907b060f48c4937d84085cf1fe5cbc0e47c9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:18:21+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3939,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result and contains no risk information at all, so risks are not presented with any prominence against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Palliation of patients with completely obstructing esophageal cancer\", \"Palliation of patients with partially obstructing esophageal cancer who cannot be satisfactorily treated with Nd:YAG laser therapy in the opinion of their healthcare provider\", \"Treatment of microinvasive endobronchial NSCLC in patients for whom surgery and radiotherapy are not indicated\", \"Reduction of obstruction and palliation of symptoms in completely or partially obstructing endobronchial NSCLC\", \"Ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy\"], \"message\": \"The piece does not state what Photofrin is indicated for. It covers only endobronchial NSCLC efficacy data and omits all four labeled indications, including the esophageal, microinvasive, and Barrett's uses.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2978,
+  "output_tokens": 1134,
+  "cost_usd": 0.0014748,
+  "duration_ms": 6730
+ }
+}

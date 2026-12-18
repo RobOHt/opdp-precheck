@@ -1,0 +1,17 @@
+{
+ "key": "184c40ba2841eb25c316e12877608faa4ce63f7a6ee4fbee59135ae4f3e0aa2c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:35:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 10259,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": false, \"note\": \"Risk information is limited to a brief pregnancy/medications statement and a mild side-effect mention (diarrhea, abdominal pain) late in the spot, while benefit claims (50% fewer hospitalizations, quality of life, celebrity-led emotional imagery) dominate; no PI risks were listed to check, so the risk content cannot be assessed against specific warnings.\"}, \"indication\": {\"statement\": \"Attruby is a prescription medicine used to treat adults with a disease that affects the heart muscle called cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM), to reduce death and hospitalization related to heart problems.\", \"missing\": [], \"message\": \"The piece's indication statement matches the PI in population (adults), disease (cardiomyopathy of wild-type or variant ATTR-CM), and purpose (reduce death and cardiovascular-related hospitalization), using consumer wording. The only minor difference is 'heart problems' for 'cardiovascular', which is wording rather than a substantive omission.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5783,
+  "output_tokens": 378,
+  "cost_usd": 0.0255222,
+  "duration_ms": 4764
+ }
+}

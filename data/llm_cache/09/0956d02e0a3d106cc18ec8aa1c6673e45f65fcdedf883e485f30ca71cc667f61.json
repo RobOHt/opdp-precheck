@@ -1,0 +1,17 @@
+{
+ "key": "0956d02e0a3d106cc18ec8aa1c6673e45f65fcdedf883e485f30ca71cc667f61",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7005,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The statement implies that treatment lets patients live well beyond their cancer and have much more life ahead, a quality of life and survival benefit. None of the listed PI passages reports patient-reported outcomes, quality of life or survival results that support this implication.\", \"suggestion\": \"Remove the implied life-extension and quality of life message, or replace it with a statement of an endpoint the PI reports (for example, the PI's reported efficacy results for the approved population).\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Severe, life-threatening, or fatal interstitial lung disease (ILD) and/or pneumonitis can occur in patients treated with KISQALI and other CDK 4/6 inhibitors.\"}], \"message\": \"\\\"More life for living\\\" implies longer survival and a better daily life, but none of the listed PI passages reports survival or quality of life results. The PI describes serious and sometimes fatal risks such as ILD/pneumonitis that this tagline does not reflect.\", \"suggestion\": \"Remove the tagline or replace it with a statement of an efficacy endpoint the PI reports, presented with the approved population and balanced risk information.\"}, {\"claim_id\": \"c11\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The co-pay offer is a financial program claim. None of the listed PI passages addresses cost or eligibility, so it cannot be checked against the PI and must be verified against the program's terms and conditions.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6241,
+  "output_tokens": 621,
+  "cost_usd": 0.0221626,
+  "duration_ms": 7100
+ }
+}

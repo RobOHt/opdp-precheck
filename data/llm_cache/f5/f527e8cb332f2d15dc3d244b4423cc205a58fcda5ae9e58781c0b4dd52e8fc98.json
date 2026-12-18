@@ -1,0 +1,17 @@
+{
+ "key": "f527e8cb332f2d15dc3d244b4423cc205a58fcda5ae9e58781c0b4dd52e8fc98",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:16:58+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9787,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing or self-pay information, so the $349 and $499 prices cannot be checked against it. The prices need to be verified against current LillyDirect pricing records before submission.\", \"suggestion\": \"Confirm the current self-pay prices and dose coverage with LillyDirect pricing records, and state the price as of a specific date with any conditions that apply.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"OTHER\"], \"evidence\": [{\"passage\": \"BOXED WARNING\", \"quote\": \"In rats, tirzepatide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures.\"}, {\"passage\": \"P15\", \"quote\": \"Stomach problems, sometimes severe, have been reported in people who use ZEPBOUND.\"}], \"message\": \"The claim calls ZEPBOUND \\\"safe\\\" without qualification, but the boxed warning reports thyroid C-cell tumors in rats, with unknown human relevance, and contraindicates use in patients with a personal or family history of MTC or MEN 2. The claim also says \\\"authentic\\\", which the PI does not address.\", \"suggestion\": \"This is an option for adults with obesity who have a valid prescription. ZEPBOUND has a boxed warning for thyroid C-cell tumors and is contraindicated in patients with a personal or family history of MTC or MEN 2; discuss its risks and benefits with your healthcare provider.\"}, {\"claim_id\": \"c11\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"ZEPBOUND is an injectable prescription medicine that may help adults with:\"}], \"message\": \"The PI identifies ZEPBOUND as a prescription medicine, which supports the statement that a valid prescription is needed.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Read this Instructions for Use before you start taking ZEPBOUND and each time you get a new vial.\"}], \"message\": \"The PI confirms that single-dose vials exist and that the product is started under a healthcare provider's care, but it does not describe LillyDirect or any dispensing channel. Access to vials through LillyDirect needs to be confirmed against distribution records.\", \"suggestion\": \"Start with your healthcare provider, who can write a prescription for ZEPBOUND. ZEPBOUND single-dose vials are available through LillyDirect, Lilly's self-pay option.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6975,
+  "output_tokens": 3578,
+  "cost_usd": 0.0033323600000000004,
+  "duration_ms": 17110
+ }
+}

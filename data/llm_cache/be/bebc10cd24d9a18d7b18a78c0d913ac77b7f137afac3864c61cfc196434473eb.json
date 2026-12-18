@@ -1,0 +1,17 @@
+{
+ "key": "bebc10cd24d9a18d7b18a78c0d913ac77b7f137afac3864c61cfc196434473eb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:58:58+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2987,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P4\", \"quote\": \"a multicenter, open-label, single-arm trial, evaluated the efficacy of LYTGOBI in 103 patients\"}], \"message\": \"The PI reports an ORR of 42% (95% CI 32, 52) from the single-arm, open-label TAS-120-101 trial in 103 patients, so the claim's figure, interval and trial design are accurate. The claim does not suggest complete responses, which the PI reports as 0%.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4220,
+  "output_tokens": 1024,
+  "cost_usd": 0.0014170200000000002,
+  "duration_ms": 6296
+ }
+}

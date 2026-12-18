@@ -1,0 +1,17 @@
+{
+ "key": "bf44057a2aa09ef2541439bb1595c6ed337ea4fa5c497b1562313bf290bf64c3",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 9481,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"medications like Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"medications like Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"Qelbree can increase heart rate and blood pressure\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"may cause manic episodes in patients with bipolar disorder.\"},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"Qelbree may cause sleepiness or fatigue, so use caution before driving or operating heavy machinery.\"}],\"prominence\":{\"comparable\":true,\"note\":\"Risks are presented in both audio voiceover and on-screen supers (the suicidality message repeated across several frames, followed by the other risks), so they are not relegated to a footer or link, though they appear after the benefit claims and in a rapid sequence.\"},\"indication\":{\"statement\":\"For people with attention-deficit/hyperactivity disorder (ADHD) ages 6 years and older.\",\"missing\":[],\"message\":\"The piece states the indication as ADHD in people ages 6 years and older, which covers the PI's adults and pediatric patients 6 and older without broadening it. The PI has no line-of-therapy, severity, or combination requirement to omit.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5704,
+  "output_tokens": 489,
+  "cost_usd": 0.0263579,
+  "duration_ms": 6117
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "2c4d7c6ed04719401e823411e9938fd3b07d8f128e17b83e29ca20c53b4db580",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:39+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4782,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"a single-arm, multicenter trial in 77 adults with BCG-unresponsive, high-risk, NMIBC with CIS with or without Ta/T1 papillary disease following transurethral resection.\"}, {\"passage\": \"P2\", \"quote\": \"Complete Response Rate (95% CI) | ANKTIVA with BCG (n=77): 62% (51, 73)\"}], \"message\": \"The PI reports a complete response rate of 62% (95% CI 51, 73) in 77 patients with BCG-unresponsive high-risk NMIBC with CIS in the single-arm QUILT-3.032 trial, and the claim states the same population, design, figure and interval. The footnote in P3 supports the phrase 'at any time' for complete response.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5347,
+  "output_tokens": 1344,
+  "cost_usd": 0.00170301,
+  "duration_ms": 7616
+ }
+}

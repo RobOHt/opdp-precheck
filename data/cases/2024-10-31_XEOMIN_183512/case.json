@@ -1,0 +1,154 @@
+{
+ "letter": {
+  "letter_id": "2024-10-31_XEOMIN_183512",
+  "date": "2024-10-31",
+  "letter_type": "untitled",
+  "company": "Merz Pharmaceuticals GmbH",
+  "brand": "XEOMIN",
+  "generic": "incobotulinumtoxinA",
+  "letter_url": "https://www.fda.gov/media/183512/download",
+  "material_type": "influencer Instagram reel",
+  "material_description": "\"Xeomin Aesthetic Social Media\" (XASM-28), an Instagram reel posted by Merz and by Nate Berkus in paid partnership.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/183513/download"
+  ],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "3f35d6e0-3450-4abc-a0da-cc7b277e7c6e",
+   "version": 23,
+   "published_date": "2024-08-22",
+   "effective_date": "20240717",
+   "path": "data/raw/labels/3f35d6e0-3450-4abc-a0da-cc7b277e7c6e/v23.xml"
+  },
+  "in_scope": false,
+  "scope_note": "The only exhibit is an MP4 video (not downloaded), so there is no readable document. The letter's second page is an image (read from the PDF). The letter refers to the September 2023 PI; the pinned version in force on the letter date (July 2024) also carries the newer upper facial lines indication.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2024-10-31_XEOMIN_183512#r1",
+   "letter_id": "2024-10-31_XEOMIN_183512",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "Instagram reel, closing scrolling text after a black screen; post caption",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information appears only after the reel seems to end, as small, fast scrolling text (about 2,640 to 5,184 words per minute) with no signal, and the caption's limited risk information requires scrolling, so the risks are minimized.",
+   "fda_quote": "The overall effect of this presentation undermines the communication of important risk information and thereby misleadingly minimizes the risks associated with the use of Xeomin.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2024-10-31_XEOMIN_183512#r2",
+   "letter_id": "2024-10-31_XEOMIN_183512",
+   "record_kind": "claim",
+   "claim_text": "Keeping my dermatologist on speed dial is my secret weapon for looking fresh. You never know when those lines might decide to make a surprise appearance. That’s why she recommended Xeomin . . . that smooths the look of frown lines",
+   "location": "Instagram reel, Nate Berkus voiceover",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The reel suggests Xeomin smooths frown lines in time for a same day event, but efficacy was assessed at Day 30 and composite treatment success was not evaluated before Day 7.",
+   "fda_quote": "This presentation misleadingly suggests that Xeomin provides faster or more rapid results than have been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2024-10-31_XEOMIN_183512#r3",
+   "letter_id": "2024-10-31_XEOMIN_183512",
+   "record_kind": "claim",
+   "claim_text": "My pro-tips for getting ready for a night out; tuxedo at the ready, fries and Xeomin (incobotulinumtoxinA) @xeominaesthetic for smoothing my frown lines",
+   "location": "post caption",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The reel suggests Xeomin smooths frown lines in time for a same day event, but efficacy was assessed at Day 30 and composite treatment success was not evaluated before Day 7.",
+   "fda_quote": "This presentation misleadingly suggests that Xeomin provides faster or more rapid results than have been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2024-10-31_XEOMIN_183512#r4",
+   "letter_id": "2024-10-31_XEOMIN_183512",
+   "record_kind": "claim",
+   "claim_text": "a double-filtered smart tox that smooths the looks of frown lines with only the ingredients that you need for treatment",
+   "location": "Instagram reel, Nate Berkus voiceover",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Xeomin's manufacturing and formulation give it benefits over other botulinum toxins, but no head to head studies support any unique or added benefit; the PI only says the neurotoxin is without accessory proteins.",
+   "fda_quote": "These claims misleadingly suggest that due to its manufacturing process and formulation, Xeomin offers benefits over other botulinum toxin products, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "DESCRIPTION"
+   ],
+   "label_section_ids": [
+    "S11"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2024-10-31_XEOMIN_183512#r5",
+   "letter_id": "2024-10-31_XEOMIN_183512",
+   "record_kind": "claim",
+   "claim_text": "#SmartTox",
+   "location": "post caption",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Xeomin's manufacturing and formulation give it benefits over other botulinum toxins, but no head to head studies support any unique or added benefit; the PI only says the neurotoxin is without accessory proteins.",
+   "fda_quote": "These claims misleadingly suggest that due to its manufacturing process and formulation, Xeomin offers benefits over other botulinum toxin products, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "DESCRIPTION"
+   ],
+   "label_section_ids": [
+    "S11"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/3f35d6e0-3450-4abc-a0da-cc7b277e7c6e/v23.xml"
+}

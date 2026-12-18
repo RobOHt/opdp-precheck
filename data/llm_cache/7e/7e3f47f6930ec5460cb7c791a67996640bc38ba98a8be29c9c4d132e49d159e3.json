@@ -1,0 +1,17 @@
+{
+ "key": "7e3f47f6930ec5460cb7c791a67996640bc38ba98a8be29c9c4d132e49d159e3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:08+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5022,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"conducted in postmenopausal women (N = 668) with HR-positive, HER2-negative, advanced breast cancer who received no prior therapy for advanced disease\"}, {\"passage\": \"P7\", \"quote\": \"Hazard Ratio (95% CI) | KISQALI + Letrozole N = 334: 0.765 (0.628, 0.932)\"}], \"message\": \"The PI supports this comparison: overall survival medians of 63.9 and 51.4 months in the intent-to-treat population, with a hazard ratio of 0.765 (0.628, 0.932) and p = 0.004, in 668 postmenopausal women with no prior therapy for advanced disease. The comparison the flag describes is reported in the table.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5590,
+  "output_tokens": 2661,
+  "cost_usd": 0.00246471,
+  "duration_ms": 12377
+ }
+}

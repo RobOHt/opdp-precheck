@@ -1,0 +1,17 @@
+{
+ "key": "c4df7243c8e73cf43cb7eb1bc774481b2ae7040d2f7e1639c03c212d6a7218a0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:01+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3686,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Starting at Week 4 and then every month, the recommended dose is 20 mg of KESIMPTA administered by subcutaneous injection.\"}, {\"passage\": \"P9\", \"quote\": \"KESIMPTA is intended for patient self-administration by subcutaneous injection.\"}, {\"passage\": \"P1\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional\"}], \"message\": \"The PI supports monthly dosing starting at Week 4 after the Week 0, 1, and 2 doses, and the first injection under healthcare professional guidance (P1, P2). Self-administration (P9) supports the at-home framing.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4771,
+  "output_tokens": 1182,
+  "cost_usd": 0.0014450100000000003,
+  "duration_ms": 6479
+ }
+}

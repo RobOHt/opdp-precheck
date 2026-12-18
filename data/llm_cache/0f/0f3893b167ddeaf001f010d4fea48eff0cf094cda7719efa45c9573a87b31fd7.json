@@ -1,0 +1,17 @@
+{
+ "key": "0f3893b167ddeaf001f010d4fea48eff0cf094cda7719efa45c9573a87b31fd7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5431,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"There was a higher frequency of gastrointestinal (GI) adverse reactions such as diarrhea 11.6% versus 7.6% and upper abdominal pain 5.5% versus 1.4% in the ATTRUBY versus placebo group, respectively.\"}, {\"passage\": \"P1\", \"quote\": \"Initiation of ATTRUBY causes an increase in serum creatinine and decrease in eGFR which generally occurs within 4 weeks of starting therapy and stabilizes.\"}], \"message\": \"The PI reports diarrhea (11.6% vs 7.6%) and upper abdominal pain (5.5% vs 1.4%) more often with ATTRUBY than placebo in the placebo-controlled trial, and a creatinine rise and eGFR decline that generally occurs within 4 weeks and stabilizes. The 'vs' comparison is against placebo, the comparator the PI reports, so the head-to-head flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5623,
+  "output_tokens": 1396,
+  "cost_usd": 0.0018230100000000001,
+  "duration_ms": 7386
+ }
+}

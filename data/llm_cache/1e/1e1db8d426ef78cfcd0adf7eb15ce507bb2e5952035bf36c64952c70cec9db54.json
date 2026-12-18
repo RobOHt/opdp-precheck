@@ -1,0 +1,17 @@
+{
+ "key": "1e1db8d426ef78cfcd0adf7eb15ce507bb2e5952035bf36c64952c70cec9db54",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:28:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5779,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Study 4 (NCT04660643) was an 88-week randomized withdrawal trial in which all patients received open-label ZEPBOUND during a 36-week lead-in period, followed by randomization to either continue ZEPBOUND or switch to placebo for 52 weeks.\"}], \"message\": \"The study design, population and lifestyle counseling in the claim match the linked passages, but those passages do not report the 5.5% additional weight loss or the 14.0% weight gain with placebo, so the figures cannot be verified here. They need to be checked against the Study 4 efficacy results in the full PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5102,
+  "output_tokens": 1707,
+  "cost_usd": 0.00195092,
+  "duration_ms": 9305
+ }
+}

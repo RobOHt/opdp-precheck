@@ -1,0 +1,17 @@
+{
+ "key": "076996b41b6fa0fd8c3f6f1a0b848df4e55918ac5d805832d8fe72fa82004891",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:39+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 8577,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Cohort T315I Cohort (N = 64): 70%\"}, {\"passage\": \"P2\", \"quote\": \"a single-arm, open-label, international, multicenter trial\"}, {\"passage\": \"P4\", \"quote\": \"Only the efficacy results for the recommended starting dose of 45 mg are described below.\"}], \"message\": \"The PI reports 70% major cytogenetic response (95% CI 58% to 81%) in the 64-patient T315I cohort of the single-arm, open-label PACE trial, but it reports 66% complete cytogenetic response only as a cohort figure without a stated 45 mg starting-dose link for that row, and it does not describe the primary endpoint as major cytogenetic response by 12 months; the PI's major efficacy measure for the 45 mg OPTIC cohort is \\u22641% BCR::ABL1 at 12 months. The claim also omits that the trial was not controlled and that the response rates come from a single-arm study.\", \"suggestion\": \"In the single-arm, open-label PACE trial (N=64, T315I-positive chronic phase CML resistant or intolerant to a prior kinase inhibitor), 70% (95% CI: 58%, 81%) achieved major cytogenetic response, and 66% achieved complete cytogenetic response. Major cytogenetic response by 12 months was not a controlled comparison and the PI does not state it as the primary endpoint.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7011,
+  "output_tokens": 543,
+  "cost_usd": 0.00179786,
+  "duration_ms": 4307
+ }
+}

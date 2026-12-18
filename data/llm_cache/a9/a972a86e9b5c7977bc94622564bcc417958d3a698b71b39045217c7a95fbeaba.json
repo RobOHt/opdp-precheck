@@ -1,0 +1,17 @@
+{
+ "key": "a972a86e9b5c7977bc94622564bcc417958d3a698b71b39045217c7a95fbeaba",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4358,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\", \"QNT\", \"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"CR3 or better† | n = 106 | n= 27\"}, {\"passage\": \"P2\", \"quote\": \"Proportion (%) 95% CI | 0.768 (76.8) | 0.386 (38.6) | <0.0001\"}], \"message\": \"The PI reports a 76.8% CR3-or-better rate versus 38.6% for omeprazole alone in the ITT population with at least 24 months follow-up, so the figures and p-value match. However, the claim does not state that the comparison is against omeprazole alone as a control for an indication limited to HGD ablation in Barrett's esophagus patients who do not undergo esophagectomy, and it adds the term 'monotherapy' and 'at any endoscopic assessment,' which the PI does not describe in these passages.\", \"suggestion\": \"In a randomized, pathology-blinded study in patients with high-grade dysplasia in Barrett's esophagus who do not undergo esophagectomy, 77% of patients treated with PHOTOFRIN PDT plus omeprazole achieved complete ablation of HGD (CR3 or better) versus 39% with omeprazole alone (ITT population, minimum 24-month follow-up; p<0.0001).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4728,
+  "output_tokens": 473,
+  "cost_usd": 0.00125062,
+  "duration_ms": 4609
+ }
+}

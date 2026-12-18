@@ -1,0 +1,17 @@
+{
+ "key": "15a237fd24ca14c8dc5d90e9a124eeef094fb1465ae335711315d07f0fb28105",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:42+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4585,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Serious allergic reactions can happen when you take QULIPTA or days after.\"}, {\"passage\": \"P5\", \"quote\": \"The most common adverse reactions (incidence at least 4% and greater than placebo) are nausea, constipation, and fatigue/somnolence.\"}, {\"passage\": \"P8\", \"quote\": \"New-onset or worsening of pre-existing Raynaud’s phenomenon may occur.\"}], \"message\": \"The safety listing matches the PI: serious allergic reactions including anaphylaxis can occur days after dosing, hypersensitivity symptoms are listed in the PI, and the most common adverse reactions are at least 4% and greater than placebo. The 'right away' wording is an instruction to seek emergency help, not a claim about speed of efficacy, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5205,
+  "output_tokens": 1202,
+  "cost_usd": 0.0016057100000000002,
+  "duration_ms": 6912
+ }
+}

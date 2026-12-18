@@ -1,0 +1,17 @@
+{
+ "key": "4d767f8b68a01618810bcfd1d275d0d2899b46910ab868712fe86faa17ded50c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6233,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W N=431 n (%): 189 (43.9) | Trial PsA-1 – bDMARD naïve Placebo N=281 n (%): 28 (10.0)\"}], \"message\": \"The PI reports an ACR50 response at Week 16 of 43.9% for BIMZELX versus 10.0% for placebo in bDMARD-naïve Trial PsA-1, matching the claim's population, endpoint, time point and placebo comparator. ACR50 is a composite measure, so 'relief of joint pain and swelling' is a fair lay summary rather than a direct pain or swelling result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6275,
+  "output_tokens": 1610,
+  "cost_usd": 0.0021276100000000003,
+  "duration_ms": 9018
+ }
+}

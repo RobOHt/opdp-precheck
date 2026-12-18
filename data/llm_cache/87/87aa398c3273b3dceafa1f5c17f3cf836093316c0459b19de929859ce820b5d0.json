@@ -1,0 +1,17 @@
+{
+ "key": "87aa398c3273b3dceafa1f5c17f3cf836093316c0459b19de929859ce820b5d0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:17+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7058,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"After open-label ZEPBOUND treatment, randomized patients (n=670) had an average body weight loss of 20.9% (Week 0 to Week 36).\"}], \"message\": \"The 20.9% figure is the average loss at Week 36 during the open-label ZEPBOUND lead-in, across all randomized patients, not the 72-week placebo-controlled result for 15 mg. The 3.1% placebo figure does not appear in the listed passages, and the PI reports that 93% of patients were on 15 mg and 7% on 10 mg.\", \"suggestion\": \"In the open-label lead-in period through Week 36, randomized adults with obesity or overweight on ZEPBOUND had an average body weight loss of 20.9%. All participants also received counseling on a reduced-calorie diet and increased physical activity. Remove the 72-week placebo comparison unless the 72-week placebo-controlled result and its source are confirmed against the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6076,
+  "output_tokens": 1625,
+  "cost_usd": 0.0020742599999999996,
+  "duration_ms": 8843
+ }
+}

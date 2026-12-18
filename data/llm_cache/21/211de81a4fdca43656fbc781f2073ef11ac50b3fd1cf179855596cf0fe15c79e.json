@@ -1,0 +1,17 @@
+{
+ "key": "211de81a4fdca43656fbc781f2073ef11ac50b3fd1cf179855596cf0fe15c79e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:03:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1121,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": true, \"note\": \"The piece contains no risk information, but the PI lists no risks to communicate, so there is no risk content to weigh against the efficacy claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Population: adults\", \"Disease: cardiomyopathy of ATTR-CM, which the piece mentions only as 'ATTR-CM' without defining it\", \"Scope: wild-type or variant transthyretin-mediated amyloidosis\", \"Stated use: to reduce cardiovascular death and cardiovascular-related hospitalization\"], \"message\": \"The piece gives trial results but never says what Attruby is indicated for, so a reader cannot tell the population or disease it treats. Add an indication statement that matches the PI's wording.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1835,
+  "output_tokens": 850,
+  "cost_usd": 0.0009558,
+  "duration_ms": 5990
+ }
+}

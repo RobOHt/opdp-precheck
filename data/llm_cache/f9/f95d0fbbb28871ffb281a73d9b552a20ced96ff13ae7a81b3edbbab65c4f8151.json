@@ -1,0 +1,17 @@
+{
+ "key": "f95d0fbbb28871ffb281a73d9b552a20ced96ff13ae7a81b3edbbab65c4f8151",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:17+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5066,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Table 9: Changes in Apnea-Hypopnea Index (AHI), Hypoxic Burden, and Body Weight at Week 52 in Study 5 and Study 6 | AHI (events/hr) | Change from baseline | -5.3 | -25.3 | -5.5 | -29.3\"}, {\"passage\": \"P2\", \"quote\": \"Table 9: Changes in Apnea-Hypopnea Index (AHI), Hypoxic Burden, and Body Weight at Week 52 in Study 5 and Study 6 | AHI (events/hr) | Baseline mean | 50.1 | 52.9 | 53.1 | 46.1\"}, {\"passage\": \"P5\", \"quote\": \"Study 5 enrolled 234 adult patients with moderate to severe OSA and obesity who were unable or unwilling to use Positive Airway Pressure (PAP) therapy.\"}], \"message\": \"The PI's Study 5 results match the claim: AHI fell by 25.3 events/hr from a baseline of 52.9 with Zepbound, versus 5.3 from 50.1 with placebo, at Week 52. The population (moderate to severe OSA with obesity, unable or unwilling to use PAP) also matches. The comparator is placebo within the same study, not a head-to-head comparison, so the comparative-language flag does not apply. The diet and activity statement is consistent with the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5420,
+  "output_tokens": 1097,
+  "cost_usd": 0.0235207,
+  "duration_ms": 8402
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "5818209e48e17a53a32d1e990c443beee8a91737892d8c201fc0ef2455ff8aec",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4922,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"TEVIMBRA, in combination with platinum-containing chemotherapy, is indicated for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) whose tumors express PD-L1 (≥1).\"}, {\"passage\": \"P5\", \"quote\": \"TEVIMBRA, as a single agent, is indicated for the treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor.\"}, {\"passage\": \"P1\", \"quote\": \"TEVIMBRA, in combination with platinum and fluoropyrimidine-based chemotherapy, is indicated for the first-line treatment of adults with unresectable or metastatic HER2-negative gastric or gastroesophageal junction adenocarcinoma (G/GEJ) whose tumors express PD-L1 (≥1).\"}], \"message\": \"The claim names all three approved indications and keeps the PI's limits: line of therapy, required chemotherapy combination, PD-L1 (≥1) expression, HER2-negative status and prior chemotherapy without a PD-(L)1 inhibitor. It matches Indications and Usage 1.1 and 1.2.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5348,
+  "output_tokens": 506,
+  "cost_usd": 0.0173337,
+  "duration_ms": 6265
+ }
+}

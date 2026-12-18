@@ -1,0 +1,116 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_JUBLIA_188749",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Bausch Health Companies Inc.",
+  "brand": "JUBLIA",
+  "generic": "efinaconazole",
+  "letter_url": "https://www.fda.gov/media/188749/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (JUB.0058.USA.24) (TV ad)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188742/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_JUBLIA_188749/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "922d4d25-c530-11e1-9b21-0800200c9a66",
+   "version": 21,
+   "published_date": "2025-08-18",
+   "effective_date": "20250701",
+   "path": "data/raw/labels/922d4d25-c530-11e1-9b21-0800200c9a66/v21.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard with a text layer. The complete cure and immediate results impressions come mostly from the visuals and are recorded as presentations; the repeated claim “don't fear the fungus” is the checkable claim.",
+  "categories": [
+   "EFF"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_JUBLIA_188749#r1",
+   "letter_id": "2025-09-09_JUBLIA_188749",
+   "record_kind": "claim",
+   "claim_text": "don’t fear the fungus",
+   "location": "repeated in the voiceover, on-screen supers and branded side panels",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With the Bigfoot foot gone after treatment, the claim minimizes onychomycosis and implies it is easily treated and cured with Jublia. The PI's Clinical Studies show complete cure in only 17.8% and 15.2% of Jublia patients versus 3.3% and 5.5% on vehicle, so treatment does not guarantee a complete cure.",
+   "fda_quote": "However, per the results stated above, treatment with Jublia does not guarantee a complete cure for onychomycosis in all patients, and claims and representations that suggest such, are unsupported and misleading.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_JUBLIA_188749#r2",
+   "letter_id": "2025-09-09_JUBLIA_188749",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "post-treatment yoga class scenes",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The man returns to yoga class with no sign of the Bigfoot foot, touching his bare feet among classmates who no longer move away, implying all treated patients can expect a complete cure; the PI's complete cure rates were 17.8% and 15.2%.",
+   "fda_quote": "The TV ad is misleading because it creates a misleading impression that all patients, once treated with Jublia, can expect a complete cure, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_JUBLIA_188749#r3",
+   "letter_id": "2025-09-09_JUBLIA_188749",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "scenes after a single application",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The ad shows the infection resolved shortly after one application, implying immediate results, while the PI assesses efficacy at week 52 after 48 weeks of once-daily treatment; the early “Apply to affected toenails for 48 weeks” super does not cure this.",
+   "fda_quote": "Additionally, the TV ad is misleading because it creates the impression that Jublia can offer immediate results treating onychomycosis, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "DOSAGE AND ADMINISTRATION"
+   ],
+   "label_section_ids": [
+    "s14",
+    "s2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/922d4d25-c530-11e1-9b21-0800200c9a66/v21.xml"
+}

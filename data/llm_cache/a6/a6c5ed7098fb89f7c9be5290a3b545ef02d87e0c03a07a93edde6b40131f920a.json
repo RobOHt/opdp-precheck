@@ -1,0 +1,17 @@
+{
+ "key": "a6c5ed7098fb89f7c9be5290a3b545ef02d87e0c03a07a93edde6b40131f920a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:37:57+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4333,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients weighing 15 kg and less:8,500 International Units (1 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P2\", \"quote\": \"Patients weighing more than 15 kg:17,000 International Units (2 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P3\", \"quote\": \"Mix Sucraid with cold or room temperature water, milk or infant formula prior to administration.\"}, {\"passage\": \"P3\", \"quote\": \"Do not mix or consume Sucraid with fruit juice.\"}, {\"passage\": \"P4\", \"quote\": \"Half of the SUCRAID dose should be taken at the beginning of each meal or snack.\"}, {\"passage\": \"P4\", \"quote\": \"Take or give the remaining SUCRAID dose during the meal or snack.\"}], \"message\": \"The dose amounts, weight thresholds, oral administration with each meal or snack, approved mixing liquids, fruit juice exclusion and half-at-start split all match the PI's Dosage and Administration and Patient Information sections. The '15 kg' hint reflects a dosing threshold rather than an indication or population limit, so it does not make the claim overstated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4575,
+  "output_tokens": 1886,
+  "cost_usd": 0.0018562200000000002,
+  "duration_ms": 9011
+ }
+}

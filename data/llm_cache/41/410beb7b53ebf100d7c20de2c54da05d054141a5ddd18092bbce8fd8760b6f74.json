@@ -1,0 +1,17 @@
+{
+ "key": "410beb7b53ebf100d7c20de2c54da05d054141a5ddd18092bbce8fd8760b6f74",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:45:04+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4216,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}, {\"passage\": \"P1\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}], \"message\": \"The claim presents a median duration as if it were a typical, established result, but the PI reports the median duration of response as not reached (NR) with a 95% CI of 6.5 to NE, from a single-arm study with 12 responders. The claim is shown as a secondary endpoint, and the PI does not report a median durability figure that the claim's wording can support.\", \"suggestion\": \"In the AMPECT single-arm study of 31 patients with PEComa, the median duration of response was not reached (95% CI: 6.5 months, not estimable); 92% of responders had responses lasting at least 6 months and 67% at least 12 months (based on 12 responders).\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"IND\", \"QNT\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Among the 34 patients who received FYARRO, 16 (47%) were exposed for 6 months or longer and 7 (21%) were exposed for greater than 1 year.\"}, {\"passage\": \"P4\", \"quote\": \"% with duration ≥24 months | FYARRO (N=31): 58%\"}], \"message\": \"The PI does not report any efficacy result of more than 4 years. The longest reported duration of response is 55.5 months (about 4.6 years) for a subset of 12 responders, and the PI reports exposure only up to greater than 1 year, so the \\\">4 YEARS\\\" claim is not supported as a general statement about treatment benefit.\", \"suggestion\": \"Among responders in the single-arm AMPECT study (n=12), 58% had a duration of response of at least 24 months, and the longest duration observed was 55.5 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4816,
+  "output_tokens": 704,
+  "cost_usd": 0.00125412,
+  "duration_ms": 7088
+ }
+}

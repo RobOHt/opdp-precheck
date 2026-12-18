@@ -1,0 +1,17 @@
+{
+ "key": "a31dd6d50a6be05169c9d4b5f1717c56fbdfba8e4f75821b06a379272347ca07",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:24:10+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1505,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Rystiggo may increase the risk of infection\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"hypersensitivity reactions\"}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and the risk content appears in body text rather than a footer, but it omits the aseptic meningitis warning entirely.\"}, \"indication\": {\"statement\": null, \"missing\": [\"A statement that RYSTIGGO is indicated for treating generalized myasthenia gravis (gMG)\", \"The adult-only population limit\", \"The requirement that patients be anti-AChR or anti-MuSK antibody positive\"], \"message\": \"The excerpt has no indication statement; it refers only to patients with gMG in an adverse-reaction list. The piece should state the indication with the adult and antibody-positive limits from the PI.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2006,
+  "output_tokens": 1481,
+  "cost_usd": 0.0013379,
+  "duration_ms": 8687
+ }
+}

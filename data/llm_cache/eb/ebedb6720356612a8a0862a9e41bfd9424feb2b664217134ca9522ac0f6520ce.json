@@ -1,0 +1,17 @@
+{
+ "key": "ebedb6720356612a8a0862a9e41bfd9424feb2b664217134ca9522ac0f6520ce",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:40:14+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4461,
+ "text": "{\"claims\": [{\"text\": \"Social media is ﬂooded with advertisements for popular obesity medications, but how do adults with obesity looking to lose weight avoid those online scams for selling knock oﬀ versions that may not be safe and eﬀective.\", \"kind\": \"safety\"}, {\"text\": \"FDA-approved medicines undergo rigorous testing to ensure they’re safe, eﬀective, and that they’re manufactured with the highest quality.\", \"kind\": \"safety\"}, {\"text\": \"obesity is a chronic, complex disease that requires and deserves a long term, comprehensive beneﬁt plan in consultation with your healthcare provider because individuals have diﬀerent needs.\", \"kind\": \"other\"}, {\"text\": \"Often times, however, that’s not enough so you may be discussing um additional options such as pharmacotherapy, for obesity for example, with your in consultation with your healthcare provider, and that’s what I would recommend uh to adults living with obesity.\", \"kind\": \"other\"}, {\"text\": \"Our next question will go to Dr. Pacheco, what are people’s options to access safe and eﬀective obesity medicines”?\", \"kind\": \"safety\"}, {\"text\": \"One of the options for treatment is Zepbound, which is now available at LillyDirect which is our self-pay pharmacy solution.\", \"kind\": \"administration\"}, {\"text\": \"This provides an option to patients to get access to safe and eﬀective authentic medicine.\", \"kind\": \"safety\"}, {\"text\": \"We now have all vial doses available starting at our low dose for $349, all the way up to our high dose for $499 per month with a valid prescription.\", \"kind\": \"dosing\"}, {\"text\": \"And those are amazing prices. $399 and $499. Very aﬀordable.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3505,
+  "output_tokens": 590,
+  "cost_usd": 0.016439999999999996,
+  "duration_ms": 5092
+ }
+}

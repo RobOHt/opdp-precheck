@@ -1,0 +1,17 @@
+{
+ "key": "28e28f26bdf0ab5f4b47b87fa000ed7dd59cee94925c9c0e4afd1423a9b068b1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:55+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4388,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"QULIPTA 60 mg N= 222: -1.7\"}, {\"passage\": \"P2\", \"quote\": \"QULIPTA 60 mg N=177: -0.7\"}, {\"passage\": \"P1\", \"quote\": \"QULIPTA 60 mg QD N= 256: -1.8\"}], \"message\": \"The episodic range of 0.7 to 1.7 fewer monthly migraine days versus placebo matches the 60 mg results in Studies 2 and 1 (P2, P3), and the chronic migraine figure of 1.8 matches the 60 mg QD result in Study 3 (P1). The claim's 12-week period, placebo comparator and adult population are also consistent with the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5172,
+  "output_tokens": 1795,
+  "cost_usd": 0.00192456,
+  "duration_ms": 9350
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "b1adfec19ca593bd0e71c800ece3dd84d248cd48c372722137f668d1e49181b2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:12:25+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 46814,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"concerns for thyroid cancer\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"concerns for thyroid cancer\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"the vast majority of which were gastro intestinal\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"gallbladder complications\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"pancreatitis\"}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information appears only in a late expert segment and is minimized (for example, 'really not been shown in human studies,' 'overhyped,' and 'mild to moderate'), while benefits are front-loaded through 'miracle medications' framing and testimonials of 92 to 160 pounds lost.\"}, \"indication\": {\"statement\": \"There are seven medications that are FDA approved for weight management currently to treat individuals with obesity.\", \"missing\": [\"The obstructive sleep apnea indication in adults with obesity is not mentioned.\", \"The population is not limited to adults, and the piece's discussion of children on weight-loss drugs is not qualified by the label.\", \"The overweight population is omitted: the label covers adults with overweight who have at least one weight-related comorbid condition.\", \"The limitation that coadministration with other tirzepatide products or any GLP-1 receptor agonist is not recommended is not stated, and a testimonial describes use of Wegovy, Mounjaro, and a semaglutide compound.\", \"Zepbound and Mounjaro are treated as interchangeable, and Mounjaro's type 2 diabetes use is referenced, although Zepbound is not indicated for type 2 diabetes.\"], \"message\": \"The piece states only a general weight-management indication for individuals with obesity and omits the sleep apnea indication, the adult and overweight-with-comorbidity population limits, and the no-GLP-1-coadministration limitation. The piece does convey that the drug is used with diet and physical activity and that adolescent use is not approved.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 19361,
+  "output_tokens": 4705,
+  "cost_usd": 0.00475226,
+  "duration_ms": 23535
+ }
+}

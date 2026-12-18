@@ -1,0 +1,17 @@
+{
+ "key": "1fc4c2fe126d077c79f3099196a3c6f033bf01301ca095aaf051a9bf1f99347b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:04:22+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2754,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"The percentage of subjects achieving ACR50 responses in Trial PsA-1 by visit through Week 16 is shown in Figure 3.\"}], \"message\": \"The linked passages confirm that ACR50 at Week 16 was measured against placebo in active psoriatic arthritis, but they do not report the 43.4% and 6.8% figures or the requirement of prior TNF blocker inadequate response or intolerance. The full PI results section, including Figure 3 and the Trial PsA-1 tables, must be checked for these figures and the study population before the claim can be verified.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3976,
+  "output_tokens": 1681,
+  "cost_usd": 0.00161002,
+  "duration_ms": 9083
+ }
+}

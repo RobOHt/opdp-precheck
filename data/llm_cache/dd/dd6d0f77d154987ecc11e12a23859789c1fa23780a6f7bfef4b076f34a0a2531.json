@@ -1,0 +1,17 @@
+{
+ "key": "dd6d0f77d154987ecc11e12a23859789c1fa23780a6f7bfef4b076f34a0a2531",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:04:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3741,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Selection of the appropriate dosage strength (AUVI-Q 0.3 mg, AUVI-Q 0.15 mg or AUVI-Q 0.1 mg) is determined according to patient body weight.\"}, {\"passage\": \"P1\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}], \"message\": \"The claim says the 0.1 mg product is for infants and toddlers, which omits its indication for emergency treatment of allergic reactions including anaphylaxis. The PI selects the 0.1 mg strength by body weight (7.5 to 15 kg, 16.5 to 33 lb), not by age, so the age-based framing is not in the PI.\", \"suggestion\": \"AUVI-Q 0.1 mg is indicated for the emergency treatment of allergic reactions (Type I), including anaphylaxis, in patients who weigh 7.5 to 15 kg (16.5 to 33 lbs). Dosage strength is selected by body weight.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4984,
+  "output_tokens": 1768,
+  "cost_usd": 0.0023351,
+  "duration_ms": 11550
+ }
+}

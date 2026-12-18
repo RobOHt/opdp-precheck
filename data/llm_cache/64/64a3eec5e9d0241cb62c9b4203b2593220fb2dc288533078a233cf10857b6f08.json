@@ -1,0 +1,17 @@
+{
+ "key": "64a3eec5e9d0241cb62c9b4203b2593220fb2dc288533078a233cf10857b6f08",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:54+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5002,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Fatal cases of JC virus infection resulting in PML have been reported in ADCETRIS-treated patients.\"}, {\"passage\": \"P6\", \"quote\": \"Concomitant use with bleomycin due to pulmonary toxicity (4).\"}], \"message\": \"The PI states that JC virus infection resulting in PML can be fatal in ADCETRIS-treated patients and lists concomitant use with bleomycin as a contraindication due to pulmonary toxicity, so both statements in the claim are supported. The claim's wording on the contraindication (\\\"must not be used with bleomycin\\\") matches the PI's contraindication, and the PML language matches the boxed warning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5381,
+  "output_tokens": 291,
+  "cost_usd": 0.00119961,
+  "duration_ms": 5642
+ }
+}

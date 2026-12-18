@@ -1,0 +1,17 @@
+{
+ "key": "7c215a11a7dbab0c31cc78c25eb9d819faa247a6cc977e91d950eca89c362571",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:40+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 646,
+ "text": "{\"claims\": [{\"text\": \"Responses That Last\", \"kind\": \"efficacy\"}, {\"text\": \"CLINICAL OUTCOMES AT STUDY-END ANALYSIS (N=31))\", \"kind\": \"efficacy\"}, {\"text\": \"39%\", \"kind\": \"efficacy\"}, {\"text\": \"DISIASE CONTROL RATE\", \"kind\": \"efficacy\"}, {\"text\": \"In AMPECT, 2 potients experienced complete responses after I1 months ond 34 months of treatment\", \"kind\": \"efficacy\"}, {\"text\": \"FYARRO goes the distance for patients with PEComa\", \"kind\": \"efficacy\"}, {\"text\": \"SECONDARY ENDPOINTS (KAPLAN-MEIER ESTIMATES)\", \"kind\": \"efficacy\"}, {\"text\": \">4 YEARS\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2183,
+  "output_tokens": 300,
+  "cost_usd": 0.0081102,
+  "duration_ms": 8861
+ }
+}

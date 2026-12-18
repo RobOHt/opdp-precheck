@@ -1,0 +1,17 @@
+{
+ "key": "418a0cfc8efb2c42dc61cecd226c9421e1027014a9c8b7e1ebed0af9ba4cbf86",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:41:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5898,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"followed by up to two non-thermal applications of 630 nm laser light.\"}, {\"passage\": \"P3\", \"quote\": \"Also, whenever possible, the BE segment selected for the first light application should include normal tissue margin of a few millimeters at the proximal and distal ends.\"}], \"message\": \"The PI describes non-thermal 630 nm light applications, but it reports no evidence that PDT attacks cancer margins. The margin language refers to including a few millimeters of normal tissue at the ends of the Barrett's esophagus segment being treated.\", \"suggestion\": \"PHOTOFRIN photodynamic therapy is a two-stage process: an intravenous injection of PHOTOFRIN at 2 mg/kg, followed by illumination with laser light 40 to 50 hours later.\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"followed by up to two non-thermal applications of 630 nm laser light.\"}, {\"passage\": \"P6\", \"quote\": \"Whenever possible, the BE segment selected for treatment should include normal tissue margins of a few millimeters at the proximal and distal ends.\"}], \"message\": \"The PI describes non-thermal 630 nm light applications, but it reports no evidence that PDT attacks cancer margins. The margin language refers to including a few millimeters of normal tissue at the ends of the Barrett's esophagus segment being treated.\", \"suggestion\": \"PHOTOFRIN photodynamic therapy is a two-stage process: an intravenous injection of PHOTOFRIN at 2 mg/kg, followed by illumination with laser light 40 to 50 hours later.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5755,
+  "output_tokens": 2556,
+  "cost_usd": 0.00247136,
+  "duration_ms": 12605
+ }
+}

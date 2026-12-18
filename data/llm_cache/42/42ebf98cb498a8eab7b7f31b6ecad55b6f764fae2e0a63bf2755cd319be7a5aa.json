@@ -1,0 +1,17 @@
+{
+ "key": "42ebf98cb498a8eab7b7f31b6ecad55b6f764fae2e0a63bf2755cd319be7a5aa",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:45+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6313,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Don't take if allergic to QULIPTA. Stop taking QULIPTA and get help right away for allergic reactions like trouble breathing, face, lip, or tongue swelling, itching, or rash.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Tell your doctor about increased blood pressure, or color changes, pain or numbness in fingers or toes.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Tell your doctor about increased blood pressure, or color changes, pain or numbness in fingers or toes.\"}], \"prominence\": {\"comparable\": false, \"note\": \"The hypertension and Raynaud's disclosures appear only as brief, transient on-screen lines in the closing frames, where the cost-savings offer dominates, while benefit claims such as 'MORE ZERO-MIGRAINE DAYS POSSIBLE' are presented as headlines with no equivalent risk headline.\"}, \"indication\": {\"statement\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\", \"missing\": [], \"message\": \"The piece states the indication with the same population and purpose as the PI (preventive treatment of migraine in adults) and adds no broader claim. No limitation or population restriction is omitted.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4375,
+  "output_tokens": 2410,
+  "cost_usd": 0.0025594,
+  "duration_ms": 12400
+ }
+}

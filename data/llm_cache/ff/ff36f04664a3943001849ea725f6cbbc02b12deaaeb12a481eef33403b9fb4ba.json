@@ -1,0 +1,17 @@
+{
+ "key": "ff36f04664a3943001849ea725f6cbbc02b12deaaeb12a481eef33403b9fb4ba",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:17+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 8698,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Fatal infections can happen, especially taken before or after other medicines that weaken the immune system.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Don't take if you've had an allergic or life-threatening reaction to KESIMPTA or have hepatitis B.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Certain antibodies may decrease and should be monitored.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information appears only in legal supers and brief on-screen text, while the benefit claims (reduced relapses, slowed disability progression, power of proven results) get headline graphic supers and voice-over emphasis, and liver injury and fetal risk are not communicated at all.\"}, \"indication\": {\"statement\": \"KESIMPTA is used to treat adults with relapsing forms of multiple sclerosis (MS) including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease.\", \"missing\": [], \"message\": \"The piece's indication matches the PI's population (adults), disease forms (CIS, RRD, active SPMS), and relapsing-forms scope without broadening it. No prior-treatment, severity, or combination-therapy limits are required by the PI and none are omitted.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5471,
+  "output_tokens": 2562,
+  "cost_usd": 0.0031108999999999998,
+  "duration_ms": 23341
+ }
+}

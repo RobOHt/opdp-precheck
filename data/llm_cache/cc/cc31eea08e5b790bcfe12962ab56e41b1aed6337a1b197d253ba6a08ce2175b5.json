@@ -1,0 +1,17 @@
+{
+ "key": "cc31eea08e5b790bcfe12962ab56e41b1aed6337a1b197d253ba6a08ce2175b5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:01:12+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3141,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Adzenys XR-ODT has a high potential for abuse and misuse, which can lead to a substance use disorder, including addiction.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Adzenys XR-ODT has a high potential for abuse and misuse\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and the risk language appears in the main body text rather than in a footer or behind a link, so prominence cannot be faulted from this text alone.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Any statement of what the drug is for, including treatment of attention deficit hyperactivity disorder (ADHD)\", \"Population limit of patients 6 years and older\"], \"message\": \"The piece does not state an indication, so readers cannot tell what Adzenys XR-ODT is approved to treat or for whom. It should state that the drug is indicated for ADHD in patients 6 years and older.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2665,
+  "output_tokens": 1356,
+  "cost_usd": 0.0015018,
+  "duration_ms": 8309
+ }
+}

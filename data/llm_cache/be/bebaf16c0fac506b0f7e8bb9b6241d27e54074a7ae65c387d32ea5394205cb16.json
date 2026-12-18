@@ -1,0 +1,17 @@
+{
+ "key": "bebaf16c0fac506b0f7e8bb9b6241d27e54074a7ae65c387d32ea5394205cb16",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4792,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Overall response rate, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)\"}, {\"passage\": \"P7\", \"quote\": \"Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)\"}, {\"passage\": \"P8\", \"quote\": \"a randomized, open-label, multicenter study in adult and pediatric patients with recurrent or refractory cGVHD who had received at least 2 lines of systemic therapy and required additional treatment.\"}], \"message\": \"The claim matches the PI: ORR was 59 (75%) of 79 patients (95% CI 64, 84) through Cycle 7 Day 1 at 0.3 mg/kg every 2 weeks, all partial responses with 0% complete response. It also discloses the open-label design and the at least 2 prior lines of therapy.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5481,
+  "output_tokens": 383,
+  "cost_usd": 0.0166571,
+  "duration_ms": 3739
+ }
+}

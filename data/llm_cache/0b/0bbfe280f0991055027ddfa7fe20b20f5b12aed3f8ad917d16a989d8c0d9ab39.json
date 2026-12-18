@@ -1,0 +1,17 @@
+{
+ "key": "0bbfe280f0991055027ddfa7fe20b20f5b12aed3f8ad917d16a989d8c0d9ab39",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:27:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 10719,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"WEGOVY may cause serious side effects, including:\"}, {\"passage\": \"P2\", \"quote\": \"increased heart rate. WEGOVY can increase your heart rate while you are at rest.\"}], \"message\": \"The PI's Medication Guide lists the serious side effects named in the claim, including pancreatitis, gallbladder problems, hypoglycemia in type 2 diabetes, vision changes, increased heart rate, depression or suicidal thoughts, and aspiration during anesthesia. The thyroid C-cell tumor statement matches the boxed warning, but the excerpted passages do not show the dehydration/kidney and serious allergic reaction items, so confirm those against the full Medication Guide.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6636,
+  "output_tokens": 1636,
+  "cost_usd": 0.0022651200000000002,
+  "duration_ms": 9181
+ }
+}

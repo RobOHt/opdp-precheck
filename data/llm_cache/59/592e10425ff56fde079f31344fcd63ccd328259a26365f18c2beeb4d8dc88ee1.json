@@ -1,0 +1,17 @@
+{
+ "key": "592e10425ff56fde079f31344fcd63ccd328259a26365f18c2beeb4d8dc88ee1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:15:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3005,
+ "text": "{\"judgments\": [{\"claim_id\": \"c14\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The listed passages do not state whether Qelbree is or is not a stimulant, and they say nothing about other ADHD medications, so the comparison \\\"unlike most ADHD medications\\\" cannot be checked against the PI. Substantiating it would require the drug's pharmacologic classification and data on the classes of ADHD medications prescribed.\", \"suggestion\": \"Qelbree is a non-stimulant ADHD medication. Substantiate the classification with the FDA-approved labeling or pharmacologic class information, and remove \\\"unlike most ADHD medications\\\" unless the comparison is supported by a reliable source.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4504,
+  "output_tokens": 1058,
+  "cost_usd": 0.00136221,
+  "duration_ms": 6290
+ }
+}

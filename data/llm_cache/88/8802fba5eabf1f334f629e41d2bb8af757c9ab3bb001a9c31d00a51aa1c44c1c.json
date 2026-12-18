@@ -1,0 +1,17 @@
+{
+ "key": "8802fba5eabf1f334f629e41d2bb8af757c9ab3bb001a9c31d00a51aa1c44c1c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 11731,
+ "text": "{\"judgments\": [{\"claim_id\": \"c12\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median DoR (months) (95% CI) | LYTGOBI N = 103: 9.7 (7.6, 17.1)\"}, {\"passage\": \"P8\", \"quote\": \"The major efficacy outcome measures were overall response rate (ORR) and duration of response (DoR) as determined by an independent review committee (IRC) according to Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.\"}], \"message\": \"The PI reports no overall survival result for LYTGOBI; the major efficacy outcomes were ORR and DoR in a single-arm trial. The median OS of 21.7 months with its confidence interval is not in the PI and cannot be supported by it.\", \"suggestion\": \"Remove the OS estimate, or present the PI efficacy results: ORR 42% (95% CI: 32, 52) and median DoR 9.7 months (95% CI: 7.6, 17.1) in a single-arm trial.\"}, {\"claim_id\": \"c13\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"The median duration of treatment was 9 months (range: 0.5 - 25 months).\"}, {\"passage\": \"P8\", \"quote\": \"The major efficacy outcome measures were overall response rate (ORR) and duration of response (DoR) as determined by an independent review committee (IRC) according to Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.\"}], \"message\": \"The PI does not report median follow-up of 17.1 months, deaths after treatment discontinuation, the 90% figure for deaths from disease progression, or any survival data. These figures cannot be checked against the PI, and the 90% figure appears nowhere in it.\", \"suggestion\": null}, {\"claim_id\": \"c15\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P2\", \"quote\": \"Median DoR (months) (95% CI) | LYTGOBI N = 103: 9.7 (7.6, 17.1)\"}], \"message\": \"The claim presents results from a nonprespecified extended follow-up (ORR 41.7%, DCR 82.5%, median DoR 9.5 months, PFS 8.9 months, OS 20.0 months) as maintained efficacy. The PI reports ORR 42% and median DoR 9.7 months and has no DCR, PFS or OS data or this later cutoff, and a post hoc analysis should not be presented as confirming the results.\", \"suggestion\": \"Limit efficacy claims to the PI results: ORR 42% (95% CI: 32, 52) and median DoR 9.7 months (95% CI: 7.6, 17.1) in a single-arm trial.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8366,
+  "output_tokens": 1066,
+  "cost_usd": 0.035198299999999995,
+  "duration_ms": 11888
+ }
+}

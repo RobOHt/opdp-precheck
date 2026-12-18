@@ -1,0 +1,17 @@
+{
+ "key": "00851c6a5bbc2bd8214fbf5dd585c8dcc64646dbff6e1b25c3b8c43571ec09e8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:48:37+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 12952,
+ "text": "{\"claims\": [{\"text\": \"CHOOSE PEMAZYRE TO TARGET CCA\", \"kind\": \"mechanism\"}, {\"text\": \"LONG-TERMDATA 4-YEAR FOLLOW-UP ANALYSIS\", \"kind\": \"efficacy\"}, {\"text\": \"PEMAZYRE targets FGFR2 fusions-a key driver of CCA1,7,12,13\", \"kind\": \"mechanism\"}, {\"text\": \"An NGS test at the time of diagnosis can help identify the best treatment options from the start6.7\", \"kind\": \"other\"}, {\"text\": \"Robust, durable responses in the Phase 2 FIGHT-202 study1,14\", \"kind\": \"efficacy\"}, {\"text\": \"36%ORR (95% Cl, 27-45)*\", \"kind\": \"efficacy\"}, {\"text\": \"9.1 months median DoR (95% Cl, 6.0-14.5)†\", \"kind\": \"efficacy\"}, {\"text\": \"2.7 months median time to response\", \"kind\": \"efficacy\"}, {\"text\": \"One pill, once daily'\", \"kind\": \"dosing\"}, {\"text\": \"Taken with or without food on a 21-day cycle—14 days on, and 7 days off\", \"kind\": \"administration\"}, {\"text\": \"A well-established safety profile'\", \"kind\": \"safety\"}, {\"text\": \"9% discontinuation due to treatment-related ARs\", \"kind\": \"safety\"}, {\"text\": \"PEMAZYRE can cause ocular toxicity, hyperphosphatemia and soft tissue mineralization, and embryo-fetal toxicity.\", \"kind\": \"safety\"}, {\"text\": \"In cholangiocarcinoma, the most common adverse reactions (incidence ≥20%)were hyperphosphatemia, alopecia, diarrhea, nail toxicity, fatigue, dysgeusia, nausea, constipation, stomatitis, dry eye, dry mouth, decreased appetite, vomiting, arthralgia, abdominal pain, hypophosphatemia, back pain, and dry skin.\", \"kind\": \"safety\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7479,
+  "output_tokens": 5469,
+  "cost_usd": 0.004851280000000001,
+  "duration_ms": 24463
+ }
+}

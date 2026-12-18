@@ -1,0 +1,17 @@
+{
+ "key": "ff74d81dc52f8f30a8e5ebd11e776a0c5964f8496eb6a959f09569b5bf84244b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4457,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and contains no risk information at all, so risk prominence cannot be comparable to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Treatment of schizophrenia in adults and pediatric patients ages 13 years and older\", \"Treatment of agitation associated with dementia due to Alzheimer's disease\", \"Limitation of use: not indicated as an as-needed (prn) treatment for agitation associated with dementia due to Alzheimer's disease\"], \"message\": \"The piece has no explicit indication statement and describes only the adjunctive MDD study context. It omits the schizophrenia and Alzheimer's agitation indications and the prn limitation, so readers would not learn the full scope of use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3184,
+  "output_tokens": 1213,
+  "cost_usd": 0.0015293,
+  "duration_ms": 6794
+ }
+}

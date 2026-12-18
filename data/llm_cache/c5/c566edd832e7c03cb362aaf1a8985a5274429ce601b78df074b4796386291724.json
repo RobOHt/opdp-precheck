@@ -1,0 +1,17 @@
+{
+ "key": "c566edd832e7c03cb362aaf1a8985a5274429ce601b78df074b4796386291724",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:44:30+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6701,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R2\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R3\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"Photosensitivity is experienced by patients in the eyes and skin\"},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"Photosensitivity is experienced by patients in the eyes and skin\"},{\"risk\":\"R6\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R7\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R8\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R9\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R10\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R11\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R12\",\"present\":false,\"piece_quote\":null}],\"prominence\":{\"comparable\":false,\"note\":\"Risk content is limited to two brief, unclear sentences (inflammation and photosensitivity) amid extensive benefit claims (selective tumor targeting, immune boosting, ablation depth), with no actual important safety information section despite the 'ISI' title.\"},\"indication\":{\"statement\":\"Photodynamic therapy with Photofrin is an FDA approved treatment indicated for obstructing esophageal cancer and high-grade dysplasia in Barrett's esophagus.\",\"missing\":[\"Esophageal cancer use is for palliation, not general treatment, which the piece broadens to 'treatment'\",\"Partially obstructing esophageal cancer is limited to patients who, in their healthcare provider's opinion, cannot be satisfactorily treated with Nd:YAG laser therapy; the piece says only 'obstructing'\",\"Barrett's esophagus HGD ablation is limited to patients who do not undergo esophagectomy\",\"The endobronchial NSCLC indications (microinvasive disease in patients for whom surgery and radiotherapy are not indicated, and reduction of obstruction and palliation of symptoms in completely or partially obstructing disease) are not mentioned\"],\"message\":\"The piece describes Photofrin as a treatment for obstructing esophageal cancer and HGD in Barrett's esophagus, which broadens the palliative indication and omits the Nd:YAG laser limitation for partial obstruction and the esophagectomy exclusion for Barrett's. It also leaves out the endobronchial NSCLC indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4013,
+  "output_tokens": 1505,
+  "cost_usd": 0.029526700000000003,
+  "duration_ms": 13574
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "7c257a16f84a755178ed8e93a54de66cf42dd389ab37662acbe5a1ea03a2f0af",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:44:15+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 12250,
+ "text": "{\"claims\": [{\"text\": \"The smallest thing... ..can mean so much when you're living with metastatic colorectal cancer.\", \"kind\": \"quality_of_life\"}, {\"text\": \"And FRUZAQLA could help you grab ahold... ...of that life you want more of.\", \"kind\": \"quality_of_life\"}, {\"text\": \"FRUZAQLA is an innovative targeted therapy\", \"kind\": \"other\"}, {\"text\": \"Because FRUZAQLA is an innovative targeted therapy. It is not chemotherapy.\", \"kind\": \"other\"}, {\"text\": \"It is NoT chemotherapy\", \"kind\": \"other\"}, {\"text\": \"It is NOT chemotherapy\", \"kind\": \"other\"}, {\"text\": \"FRUZAQLA helps block the creation of new blood vessels that tumors need to grow.\", \"kind\": \"mechanism\"}, {\"text\": \"May help people live longer\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study, people with mCRC lived a median of 7.4 months with FRUZAQLA + BSC vs 4.8 months with placebo (sugar pill) + BSC (a 2.6-month improvement).\", \"kind\": \"efficacy\"}, {\"text\": \"clinical study, people with mCRC lived a median of 7.4 months with FRUZAQLA + BSĆ vs 4.8 months with placebo (sugar pill) BSC (a 2.6-month improvement).\", \"kind\": \"efficacy\"}, {\"text\": \"That helped people in the clinical study live longer than those given placebo.\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study, people with metastatic colorectal cancer lived a median of 7.4 months with FRUZAQLA BSC vs 4.8 months with placebo (sugar pill) + BSC (a 2.6-month improvement).\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study, people with metastatic colorectal cancer lived a median of 7.4 months with FRUZAQLA + BSC vs 4.8 months with placebo (sugar pill) + BSC (a 2.6-month improvement).\", \"kind\": \"efficacy\"}, {\"text\": \"Take as prescribed.\", \"kind\": \"administration\"}, {\"text\": \"Convenient, once-daily pill\", \"kind\": \"dosing\"}, {\"text\": \"And that is a convenient, once-daily pill.\", \"kind\": \"dosing\"}, {\"text\": \"FRUZAQLA® (fruquintinib) treats adults with colorectal cancer that has spread to other parts of the body who have previously received certain anti-cancer treatments.\", \"kind\": \"indication\"}, {\"text\": \"CLAIM MORE OF YOUR LIFE WITH FRUZAQLA\", \"kind\": \"quality_of_life\"}, {\"text\": \"I'm claiming more of my life with FRUZAQLA.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Ask your doctor if it can help you claim more of yours.\", \"kind\": \"quality_of_life\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7051,
+  "output_tokens": 7052,
+  "cost_usd": 0.0056067800000000004,
+  "duration_ms": 28877
+ }
+}

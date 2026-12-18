@@ -1,0 +1,17 @@
+{
+ "key": "7d21a20d1da6a299b9aa362d7313282bb6dc026a3712ea81243dab1280318574",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7016,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Sucraid ®(sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older.\"}, {\"passage\": \"P8\", \"quote\": \"The two higher doses of sacrosidase were associated with significantly fewer total stools and higher proportions of patients having lower total symptom scores, the primary efficacy end-points.\"}, {\"passage\": \"P5\", \"quote\": \"Therefore, patients may still experience symptoms of CSID while taking Sucraid.\"}], \"message\": \"The indication statement matches the PI, including the 5-month age limit and the note that Sucraid does not replace isomaltase. However, the opening question lists gas, bloating, diarrhea and nausea, which suggests Sucraid relieves those specific symptoms. The PI reports only fewer total stools and lower total symptom scores, does not name these symptoms, and warns that patients may still have symptoms while taking Sucraid.\", \"suggestion\": \"Do you have patients with congenital sucrase-isomaltase deficiency (CSID)? Sucraid is indicated for the treatment of sucrase deficiency, which is part of CSID, in adult and pediatric patients 5 months of age and older; it does not replace isomaltase, so patients may still experience symptoms of CSID.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5950,
+  "output_tokens": 1177,
+  "cost_usd": 0.0263997,
+  "duration_ms": 8551
+ }
+}

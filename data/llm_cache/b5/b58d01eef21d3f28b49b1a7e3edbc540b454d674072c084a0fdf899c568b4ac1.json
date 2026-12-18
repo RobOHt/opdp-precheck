@@ -1,0 +1,17 @@
+{
+ "key": "b58d01eef21d3f28b49b1a7e3edbc540b454d674072c084a0fdf899c568b4ac1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8013,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall Response Rate (95% CI)* | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 69% (53%, 82%) | TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 34% (22%, 48%)\"}, {\"passage\": \"P6\", \"quote\": \"Complete Response | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 12% | TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 4%\"}, {\"passage\": \"P7\", \"quote\": \"Partial Response | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 57% | TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 30%\"}, {\"passage\": \"P8\", \"quote\": \"Median (95% CI) in months | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 10.9 (7.2, NE) | TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 13.0 (5.6, NE)\"}, {\"passage\": \"P2\", \"quote\": \"The efficacy of TAZVERIK was evaluated in two open-label, single-arm cohorts (Cohorts 4 and 5)\"}], \"message\": \"The PI reports an ORR of 34% in the EZH2 wild-type group (N=53), with 4% complete and 30% partial responses and a median DOR of 13.0 months. The claim states the open-label, single-arm design and the at least 2 prior therapies population, and the CR/PR split keeps it from implying complete responses.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6810,
+  "output_tokens": 1555,
+  "cost_usd": 0.03384569999999999,
+  "duration_ms": 10639
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "72415e6adfdee06b7cb8d5f14473b8c8f80e47ff94989f7a187449c5ca976040",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:09+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2566,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FYARRO (N=31): 39% (22%, 58%)\"}, {\"passage\": \"P2\", \"quote\": \"The major efficacy outcome measures were overall response rate (ORR) and duration of response (DOR) as assessed by blinded independent central review (BICR) using RECIST v.1.1.\"}, {\"passage\": \"P4\", \"quote\": \"All responses were initially partial responses. Two patients with partial response converted to complete response during the follow up-period.\"}], \"message\": \"The 39% ORR (95% CI 22%, 58%) from BICR in AMPECT matches the PI, and the PI identifies AMPECT as a single-arm study, so the single-arm qualifier is accurate. The claim is supported as stated, though the wording 'partial or complete response' is consistent with P4's note that responses were initially partial and two converted to complete.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4026,
+  "output_tokens": 338,
+  "cost_usd": 0.00096742,
+  "duration_ms": 3219
+ }
+}

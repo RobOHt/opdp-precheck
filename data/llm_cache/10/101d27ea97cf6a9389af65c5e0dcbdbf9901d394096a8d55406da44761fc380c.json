@@ -1,0 +1,17 @@
+{
+ "key": "101d27ea97cf6a9389af65c5e0dcbdbf9901d394096a8d55406da44761fc380c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5832,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"Common side effects of AUVI-Q include:\"}], \"message\": \"The PI patient labeling lists common side effects, and the claim's list matches the adverse reaction passages (P3, P5, P14, P15, P20). The injection-site limits (P1, P4, P16) and the infection warning (P2, P18) are also supported. \\\"Shakiness\\\" is a lay rendering of \\\"tremor\\\" in P5, which is accurate.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5607,
+  "output_tokens": 1767,
+  "cost_usd": 0.00199921,
+  "duration_ms": 9597
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "a3a34d97aa0e3af23ff50d716a5bf38f4ad38e08092d802fa9d3ca1925be40b1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:33+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4500,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P5\", \"quote\": \"Median DoR (months) (95% CI) | LYTGOBI N = 103: 9.7 (7.6, 17.1)\"}], \"message\": \"The ORR of 42% (95% CI 32, 52), partial response rate of 42%, median DoR of 9.7 months (95% CI 7.6, 17.1), the 20 mg once daily dose, and the single-arm, open-label design all match the PI. The PI passages provided do not mention IRC assessment, so that attribution needs to be confirmed against the full Clinical Studies section before submission.\", \"suggestion\": \"In TAS-120-101, a multicenter, open-label, single-arm trial of 103 patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring FGFR2 gene fusions or other rearrangements, LYTGOBI 20 mg once daily achieved an ORR of 42% (95% CI: 32, 52; partial responses 42%), with a median DoR of 9.7 months (95% CI: 7.6, 17.1). Remove \\\"IRC-assessed\\\" unless the full label confirms it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5263,
+  "output_tokens": 1941,
+  "cost_usd": 0.00200676,
+  "duration_ms": 10432
+ }
+}

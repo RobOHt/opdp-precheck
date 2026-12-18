@@ -1,0 +1,17 @@
+{
+ "key": "491c05177db936de79eb9456ec7ef8b54346dd5307d8e7a7dfc19f6fa6652bb4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:54+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 12306,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Increased risk of death in elderly people with dementia-related psychosis.\"}, {\"passage\": \"P1\", \"quote\": \"REXULTI and antidepressant medicines may increase suicidal thoughts and actions in some people 24 years of age and younger, especially within the first few months of treatment or when the dose is changed.\"}], \"message\": \"The risk statements match the PI: P1 reports increased risk of death in elderly people with dementia-related psychosis and increased suicidal thoughts and actions in people 24 years of age and younger, and the claim also keeps the not-approved limit for dementia-related psychosis without agitation. The 'older adults' population flag does not apply, since the claim uses the PI's own term 'elderly people'.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7138,
+  "output_tokens": 1688,
+  "cost_usd": 0.0025656200000000002,
+  "duration_ms": 8376
+ }
+}

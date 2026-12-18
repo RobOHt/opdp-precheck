@@ -1,0 +1,17 @@
+{
+ "key": "3df050cfaf5ed1b0b3672e32a758c74773d0617cebcbab7eb21d3ab9f7c6dd1b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:07:57+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3636,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses the Phexxi Savings Program or its pricing, so the claim that eligible women may receive their first prescription free can only be checked against the program's terms. The nearby text also says a consultation fee may apply, which the 'Get FREE Phexxi!' headline does not reflect.\", \"suggestion\": null}, {\"claim_id\": \"c34\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses refill pricing, so the claim that refills may be as little as $25 can only be checked against the savings program's terms and current pricing.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4788,
+  "output_tokens": 1253,
+  "cost_usd": 0.0014810600000000002,
+  "duration_ms": 7157
+ }
+}

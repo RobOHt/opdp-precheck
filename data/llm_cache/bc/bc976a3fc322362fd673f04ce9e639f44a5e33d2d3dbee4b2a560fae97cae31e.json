@@ -1,0 +1,17 @@
+{
+ "key": "bc976a3fc322362fd673f04ce9e639f44a5e33d2d3dbee4b2a560fae97cae31e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:36:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7862,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The tagline implies Rexulti helps patients keep moving forward in daily life, but the PI reports no quality of life or functional outcome. Its efficacy results are limited to MADRS symptom change at Week 6 in adjunctive MDD, and no passage here bears on this claim.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}], \"message\": \"The footnote's population (adults with ongoing depression still on an antidepressant) and 6-week duration match the adjunctive MDD studies described in the PI, which were 6-week studies in adults with inadequate response to prior antidepressant therapy. The generic 'individual results may vary' line does not change this.\", \"suggestion\": null}, {\"claim_id\": \"c19\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}], \"message\": \"The footnote's population (adults with ongoing depression still on an antidepressant) and 6-week duration match the adjunctive MDD studies described in the PI, which were 6-week studies in adults with inadequate response to prior antidepressant therapy. The generic 'individual results may vary' line does not change this.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6397,
+  "output_tokens": 3193,
+  "cost_usd": 0.00296896,
+  "duration_ms": 19173
+ }
+}

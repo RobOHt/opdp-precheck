@@ -1,0 +1,17 @@
+{
+ "key": "f3d9d26a91f7edaf294c03b56a496da2a9c4ddad33b1237de4ead631c86b85a2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:00:47+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3138,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes an efficacy claim about improvements in ADHD symptoms but contains no risk information at all, so risks have no presence to be compared against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The labeled indication: treatment of Attention Deficit Hyperactivity Disorder (ADHD)\", \"The labeled population: patients 6 years and older\", \"Identification of the product as a central nervous system (CNS) stimulant\"], \"message\": \"The piece does not state what Adzenys XR-ODT is indicated for or the labeled age population. Its only population reference is a 6-to-12-year-old efficacy study of a different product (MAS ER), which does not substitute for the indication statement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2674,
+  "output_tokens": 1189,
+  "cost_usd": 0.0014072000000000002,
+  "duration_ms": 7199
+ }
+}

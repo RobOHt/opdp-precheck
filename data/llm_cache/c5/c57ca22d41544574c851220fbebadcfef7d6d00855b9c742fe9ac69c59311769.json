@@ -1,0 +1,17 @@
+{
+ "key": "c57ca22d41544574c851220fbebadcfef7d6d00855b9c742fe9ac69c59311769",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5073,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Swallowing and breathing difficulties can be life threatening and there have been reports of death.\"}], \"message\": \"The PI's boxed warning for distant spread of toxin effect says the effects may spread from the injection area, that symptoms have been reported hours to weeks after injection, and that swallowing and breathing difficulties can be life threatening, with reports of death. The claim states each of these points accurately.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5152,
+  "output_tokens": 574,
+  "cost_usd": 0.00128056,
+  "duration_ms": 4770
+ }
+}

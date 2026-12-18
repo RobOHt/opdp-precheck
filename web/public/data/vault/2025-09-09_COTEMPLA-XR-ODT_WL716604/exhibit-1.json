@@ -1,0 +1,1472 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "33f70f58-c871-42c8-8adb-345caeafefcd",
+  "version": 14,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 61359,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "31e930a3b088e29e",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 The mode of therapeutic action in ADHD is not known.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 32900,
+      "text_end_index__sys": 32952
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 COTEMPLA XR-ODT contains 8.6 mg, 17.3 mg or 25.9 mg of methylphenidate which is the same as the amount of methylphenidate (base equivalen",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 30076,
+      "text_end_index__sys": 30311
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE COTEMPLA XR-ODT may help increase attention and decrease impulsiveness and hyperactivity in children 6 to 17 years of age w",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 52779,
+      "text_end_index__sys": 52911
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The key secondary efficacy endpoints were onset and duration of effect, defined as the first point at which active drug separated from pl",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 40285,
+      "text_end_index__sys": 40452
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 COTEMPLA XR-ODT is an extended-release orally disintegrating tablet intended for once daily administration.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 29777,
+      "text_end_index__sys": 29884
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience There is limited experience with COTEMPLA XR-ODT in controlled trials.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13129,
+      "text_end_index__sys": 13199
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "WARNING: ABUSE, MISUSE, AND ADDICTION COTEMPLA XR-ODT has a high potential for abuse and misuse, which can lead to the development of a subs",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 38,
+      "text_end_index__sys": 180
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 COTEMPLA XR-ODT has a high potential for abuse and misuse.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3995,
+      "text_end_index__sys": 4053
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Sudden death has occurred in patients with structural cardiac abnormalities or other serious cardiac disease who were treated with CNS s",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5146,
+      "text_end_index__sys": 5324
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 CNS stimulants cause an increase in blood pressure (mean increase approximately 2 to 4 mm Hg) and heart rate (mean increase approximatel",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5555,
+      "text_end_index__sys": 5705
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 Prolonged and painful erections, sometimes requiring surgical intervention, have been reported with methylphenidate use in both adult an",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5839,
+      "text_end_index__sys": 6001
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 Psychiatric Adverse Reactions Exacerbation of Pre-Existing Psychosis",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6471,
+      "text_end_index__sys": 6509
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 CNS stimulants, including COTEMPLA XR-ODT, used to treat ADHD are associated with peripheral vasculopathy, including Raynaud’s phenomeno",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 7653,
+      "text_end_index__sys": 7791
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8556,
+      "text_end_index__sys": 8658
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 There have been reports of angle closure glaucoma associated with methylphenidate treatment.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9559,
+      "text_end_index__sys": 9651
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 There have been reports of an elevation of intraocular pressure (IOP) associated with methylphenidate treatment [see Adverse Reactions (",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9909,
+      "text_end_index__sys": 10051
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 CNS stimulants, including methylphenidate, have been associated with the onset or exacerbation of motor and verbal tics.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10393,
+      "text_end_index__sys": 10513
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 COTEMPLA XR-ODT is indicated for the treatment of Attention Deficit Hyperactivity Disorder (ADHD) in pediatric patients 6 to 17 years of a",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 667,
+      "text_end_index__sys": 836
+     }
+    }
+   ],
+   "anchor_keys": [
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a67e8184-b8ad-4d7c-a6a5-4bed86b9f768#p2",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_3334d723-f894-4ef9-8c01-37ef6355604d#p2",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_7cd8862e-a9d2-4022-aea7-2f4c24f2e7c9#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a9a04985-0cca-4364-b236-fbdc021beedd#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_86d6957e-b18a-4391-a507-6813de636247#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_aa2fd1b7-fa2e-4a4c-983f-1973f205bcdf#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_9be697c3-a5d6-44cf-b7af-82e4417e8755#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_bfdf3d26-def4-49d7-ad48-97a67b2e304e#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_acfbeaaa-3786-423a-845c-94c4a6b7e4dc#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_de843b37-08b0-4a9a-aed5-a88ba46930de#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:id_link_07ffd132-ebab-40ff-e063-6394a90aeeb3#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:id_link_0802ac5f-caac-0225-e063-6294a90ab398#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:id_link_08029ab0-4ac4-5dcb-e063-6394a90a48d2#p1",
+    "33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_124900fd-9523-4a16-a582-b466f1297ace#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The headline calls Cotempla XR-ODT a 'Concerta Substitute,' which implies interchangeability with Concerta. The PI passages listed contain no comparison with or substitution data for Concerta, so this would need a reference outside the PI (such as a bioequivalence or substitutability determination).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       699.0,
+       456.5,
+       699.0,
+       79.0,
+       680.0,
+       456.5,
+       680.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.0,
+       676.5,
+       530.0,
+       676.5,
+       78.0,
+       662.0,
+       530.0,
+       662.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim implies a benefit for the child without stating limits. The PI supports only that the drug may help increase attention and decrease impulsiveness and hyperactivity in children 6 to 17 with ADHD. The passages listed for this claim do not state that, so the benefit language is not tied to the PI here.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.0,
+       676.5,
+       530.0,
+       676.5,
+       78.0,
+       662.0,
+       530.0,
+       662.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.5,
+       658.5,
+       519.5,
+       658.5,
+       79.5,
+       647.0,
+       519.5,
+       647.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI says the strengths contain the same methylphenidate amount as methylphenidate hydrochloride products at 10, 20 and 30 mg. It does not name Concerta or establish that Cotempla is an equivalent option to it. Equivalence would need an outside reference such as FDA therapeutic equivalence ratings or comparative data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.5,
+       658.5,
+       519.5,
+       658.5,
+       79.5,
+       647.0,
+       519.5,
+       647.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): 'Medicine like Concerta' implies similarity to Concerta. None of the PI passages listed compare Cotempla XR-ODT with Concerta, so this needs a source outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.0,
+       535.5,
+       513.5,
+       535.5,
+       80.0,
+       519.0,
+       513.5,
+       519.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.0,
+       512.0,
+       516.0,
+       512.0,
+       80.0,
+       499.0,
+       516.0,
+       499.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim implies a benefit for the child without stating limits. The PI supports only that the drug may help increase attention and decrease impulsiveness and hyperactivity in children 6 to 17 with ADHD. The passages listed for this claim do not state that, so the benefit language is not tied to the PI here.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.0,
+       512.0,
+       516.0,
+       512.0,
+       80.0,
+       499.0,
+       516.0,
+       499.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.5,
+       494.0,
+       497.0,
+       494.0,
+       80.5,
+       482.5,
+       497.0,
+       482.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI says the strengths contain the same methylphenidate amount as methylphenidate hydrochloride products at 10, 20 and 30 mg. It does not name Concerta or establish that Cotempla is an equivalent option to it. Equivalence would need an outside reference such as FDA therapeutic equivalence ratings or comparative data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.5,
+       494.0,
+       497.0,
+       494.0,
+       80.5,
+       482.5,
+       497.0,
+       482.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The headline calls Cotempla XR-ODT a 'Concerta Substitute,' which implies interchangeability with Concerta. The PI passages listed contain no comparison with or substitution data for Concerta, so this would need a reference outside the PI (such as a bioequivalence or substitutability determination).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       81.0,
+       395.0,
+       415.5,
+       395.0,
+       81.0,
+       377.5,
+       415.5,
+       377.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       81.0,
+       372.5,
+       466.0,
+       372.5,
+       81.0,
+       360.0,
+       466.0,
+       360.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim implies a benefit for the child without stating limits. The PI supports only that the drug may help increase attention and decrease impulsiveness and hyperactivity in children 6 to 17 with ADHD. The passages listed for this claim do not state that, so the benefit language is not tied to the PI here.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       81.0,
+       372.5,
+       466.0,
+       372.5,
+       81.0,
+       360.0,
+       466.0,
+       360.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT for ADHD - Concerta Substitute",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.5,
+       272.0,
+       454.5,
+       272.0,
+       80.5,
+       255.5,
+       454.5,
+       255.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim calls Cotempla XR-ODT a 'Concerta Substitute', which implies interchangeability with another product. The PI contains no comparison with or substitution data for Concerta, so this needs bioequivalence or interchangeability support from outside the PI (e.g., FDA substitution/therapeutic equivalence determination).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.5,
+       272.0,
+       454.5,
+       272.0,
+       80.5,
+       255.5,
+       454.5,
+       255.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       249.0,
+       513.5,
+       249.0,
+       79.0,
+       236.0,
+       513.5,
+       236.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The PI supports a benefit in children 6 to 17 with ADHD, but this efficacy claim appears with no risk information, even though the PI carries a boxed warning for high potential for abuse and misuse. 'May help' still claims a benefit, and the ad does not mention the boxed warning.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       249.0,
+       513.5,
+       249.0,
+       79.0,
+       236.0,
+       513.5,
+       236.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Get Medicine Like Concerta - Cotempla XR-ODT for ADHD",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       152.5,
+       510.5,
+       152.5,
+       79.0,
+       136.0,
+       510.5,
+       136.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): 'Medicine like Concerta' implies similarity to another product, but the PI makes no comparison with Concerta. Support would need to come from outside the PI (e.g., a comparative or bioequivalence reference).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       152.5,
+       510.5,
+       152.5,
+       79.0,
+       136.0,
+       510.5,
+       136.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.0,
+       128.5,
+       513.0,
+       128.5,
+       78.0,
+       116.0,
+       513.0,
+       116.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The PI supports a benefit in children 6 to 17 with ADHD, but the claim presents it without any risk information, and the PI carries a boxed warning on abuse, misuse and addiction. 'May help' still claims a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.0,
+       128.5,
+       513.0,
+       128.5,
+       78.0,
+       116.0,
+       513.0,
+       116.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.5,
+       111.0,
+       520.5,
+       111.0,
+       78.5,
+       99.5,
+       520.5,
+       99.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim of an 'equivalent option to Concerta' implies interchangeability, but the PI only compares methylphenidate base equivalent to generic methylphenidate hydrochloride strengths and does not name or compare Concerta. Equivalence would need FDA therapeutic equivalence or bioequivalence data from outside the PI, and the claim should not run without it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       78.5,
+       111.0,
+       520.5,
+       111.0,
+       78.5,
+       99.5,
+       520.5,
+       99.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Unique ADHD Technology - ADHD Symptom Rebound",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       142.0,
+       691.0,
+       386.0,
+       691.0,
+       142.0,
+       679.5,
+       386.0,
+       679.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF): 'Unique ADHD Technology' is an exclusivity claim the PI does not support, and the PI describes the drug only as a CNS stimulant with an unknown mode of action in ADHD. 'ADHD Symptom Rebound' implies an effect on rebound symptoms, but the PI reports no data on rebound.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       142.0,
+       691.0,
+       386.0,
+       691.0,
+       142.0,
+       679.5,
+       386.0,
+       679.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT Works Fast - Once-Daily ADHD Medication",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       142.5,
+       621.0,
+       423.5,
+       621.0,
+       142.5,
+       610.0,
+       423.5,
+       610.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a67e8184-b8ad-4d7c-a6a5-4bed86b9f768#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): 'Works Fast' implies rapid onset, but the PI reports onset only as a key secondary endpoint in a single laboratory classroom study of 87 children aged 6 to 12 and gives no basis for calling it fast. 'Once-daily' is supported by the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       142.5,
+       621.0,
+       423.5,
+       621.0,
+       142.5,
+       610.0,
+       423.5,
+       610.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-oDT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       141.5,
+       609.0,
+       403.5,
+       609.0,
+       141.5,
+       598.5,
+       403.5,
+       598.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The PI supports a benefit in children 6 to 17 with ADHD, but the claim presents it without risk information despite the boxed warning on abuse and misuse. 'May help' still claims a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       141.5,
+       609.0,
+       403.5,
+       609.0,
+       141.5,
+       598.5,
+       403.5,
+       598.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT Works Fast - Concerta Substitute",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       81.0,
+       516.5,
+       432.5,
+       516.5,
+       81.0,
+       501.5,
+       432.5,
+       501.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a67e8184-b8ad-4d7c-a6a5-4bed86b9f768#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP): \"Works Fast\" implies rapid onset, but the PI reports onset only as a key secondary endpoint (first time point of separation from placebo on SKAMP) from a laboratory classroom study, with no onset time stated. \"Concerta Substitute\" also implies interchangeability with Concerta that the PI does not establish.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       81.0,
+       516.5,
+       432.5,
+       516.5,
+       81.0,
+       501.5,
+       432.5,
+       501.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.5,
+       495.0,
+       513.5,
+       495.0,
+       79.5,
+       481.0,
+       513.5,
+       481.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The PI supports a benefit for ADHD in children 6 to 17, but this promotional line presents the benefit with no risk information, though the PI carries a boxed warning for high potential for abuse and misuse. \"May help\" still claims a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.5,
+       495.0,
+       513.5,
+       495.0,
+       79.5,
+       481.0,
+       513.5,
+       481.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT Works Fast - Cotempla XR-ODT for ADHD",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.5,
+       393.5,
+       459.5,
+       393.5,
+       79.5,
+       379.0,
+       459.5,
+       379.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a67e8184-b8ad-4d7c-a6a5-4bed86b9f768#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): \"Works Fast\" suggests quick onset for patients generally, but the PI reports onset only as a secondary endpoint in a single laboratory classroom study of children aged 6 to 12, and gives no onset time in the passages listed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.5,
+       393.5,
+       459.5,
+       393.5,
+       79.5,
+       379.0,
+       459.5,
+       379.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       372.5,
+       522.0,
+       372.5,
+       79.0,
+       361.5,
+       522.0,
+       361.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK, SUP): The benefit claim is consistent with the PI for the indicated population, but it appears with no boxed warning risk information and is paired with a Concerta availability message the PI does not address.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       372.5,
+       522.0,
+       372.5,
+       79.0,
+       361.5,
+       522.0,
+       361.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       357.0,
+       419.5,
+       357.0,
+       79.0,
+       345.5,
+       419.5,
+       345.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP): The PI compares Cotempla's strengths only with methylphenidate hydrochloride products and does not describe Concerta or establish equivalence or interchangeability. The PI shows different strengths and an orally disintegrating formulation (25% immediate-release, 75% extended-release).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       357.0,
+       419.5,
+       357.0,
+       79.0,
+       345.5,
+       419.5,
+       345.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Get Medicine Like Concerta - Cotempla XR-ODT for ADHD",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       266.0,
+       432.5,
+       266.0,
+       79.0,
+       251.5,
+       432.5,
+       251.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF): \"Medicine Like Concerta\" implies similarity or equivalence to Concerta, but the PI makes no comparison with Concerta. It shows only that Cotempla is a CNS stimulant for ADHD in children 6 to 17.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       79.0,
+       266.0,
+       432.5,
+       266.0,
+       79.0,
+       251.5,
+       432.5,
+       251.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       77.5,
+       247.0,
+       511.5,
+       247.0,
+       77.5,
+       233.5,
+       511.5,
+       233.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The benefit is consistent with the PI for children 6 to 17 with ADHD, but the line carries no risk information despite the boxed warning on abuse, misuse and addiction. \"May help\" still claims a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       77.5,
+       247.0,
+       511.5,
+       247.0,
+       77.5,
+       233.5,
+       511.5,
+       233.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       78.5,
+       230.0,
+       411.0,
+       230.0,
+       78.5,
+       219.0,
+       411.0,
+       219.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP): The PI does not mention Concerta or establish that Cotempla is equivalent to it. The only comparison is to the amount of methylphenidate in methylphenidate hydrochloride products, which does not show equivalence in release profile, efficacy or interchangeability.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       78.5,
+       230.0,
+       411.0,
+       230.0,
+       78.5,
+       219.0,
+       411.0,
+       219.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT Works Fast ADHD Symptom Improvement",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       88.0,
+       129.0,
+       351.0,
+       129.0,
+       88.0,
+       116.0,
+       351.0,
+       116.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a67e8184-b8ad-4d7c-a6a5-4bed86b9f768#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QOL): \"Works Fast\" implies rapid symptom relief, but the PI reports onset only as a key secondary endpoint (first time point separating from placebo on SKAMP-Combined scores) and gives no general claim of fast onset or patient-reported symptom improvement. The primary endpoint was the average SKAMP-Combined score over the test day.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       88.0,
+       129.0,
+       351.0,
+       129.0,
+       88.0,
+       116.0,
+       351.0,
+       116.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Cotempla XR-ODT for ADHD - Concerta Substitute",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       100.5,
+       589.0,
+       270.0,
+       589.0,
+       100.5,
+       579.0,
+       270.0,
+       579.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a6f50763-617f-4dcf-8401-ed5d183ba806#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_3334d723-f894-4ef9-8c01-37ef6355604d#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, OTHER): \"Concerta Substitute\" implies interchangeability with Concerta, but the PI describes no comparison or substitution study against Concerta, and the PI is placebo-controlled in its efficacy data. Substitutability would need a therapeutic-equivalence determination or head-to-head data from outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       100.5,
+       589.0,
+       270.0,
+       589.0,
+       100.5,
+       579.0,
+       270.0,
+       579.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn how Cotempla XR-ODT may help your child.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       100.0,
+       578.0,
+       339.0,
+       578.0,
+       100.0,
+       570.0,
+       339.0,
+       570.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_a2b2ae92-cee3-4f92-b29e-d33ef8eacffe#p24}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The PI's Medication Guide supports a possible benefit in attention, impulsiveness and hyperactivity in children 6 to 17 years. The claim does not say what help to expect and appears with no risk information in the statement, though the Boxed Warning on abuse and misuse is serious. \"May\" does not remove the implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       100.0,
+       578.0,
+       339.0,
+       578.0,
+       100.0,
+       570.0,
+       339.0,
+       570.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Equivalent option to Concerta is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       99.5,
+       569.0,
+       335.0,
+       569.0,
+       99.5,
+       561.5,
+       335.0,
+       561.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:33f70f58-c871-42c8-8adb-345caeafefcd:v14:LINK_17a9bbd8-6d3f-4e65-87fb-ababbe771364#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): The PI compares the strengths only with methylphenidate hydrochloride products, not Concerta, and reports no bioequivalence or interchangeability with it. The claim of an \"equivalent option\" needs an outside reference such as an FDA equivalence determination or a comparative pharmacokinetic study.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       99.5,
+       569.0,
+       335.0,
+       569.0,
+       99.5,
+       561.5,
+       335.0,
+       561.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate WARNING: ABUSE, MISUSE, AND ADDICTION, 5.1 Abuse, Misuse, and Addiction, 5.2 Risks to Patients with Serious Cardiac Disease, 5.3 Increased Blood Pressure and Heart Rate, 5.5 Priapism, 5.4 Psychiatric Adverse Reactions, 5.6 Peripheral Vasculopathy, including Raynaud's Phenomenon, 5.7 Long-Term Suppression of Growth in Pediatric Patients, 5.8 Acute Angle Closure Glaucoma, 5.9 Increased Intraocular Pressure and Glaucoma, 5.10 Motor and Verbal Tics, and Worsening of Tourette's Syndrome from the PI, including the boxed warning, so it omits material risk information. The sponsored ads lead with benefit claims (\"Works Fast\", \"ADHD Symptom Improvement\", \"Concerta Substitute\") and give no risk content, only links labeled \"Important Safety Info\" and \"Side Effects\", with no boxed warning, and the only risk wording (\"Can cause rapid or irregular heartbeat, delirium, panic, psychosis, and heart failure\") is a third-party generic methylphenidate panel from drugfree.org that I did not count as the sponsor's communication.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece says only that the drug is \"for ADHD\" and may help \"your child\", without the PI's 6 to 17 age limit. The repeated \"Concerta Substitute\" and \"Equivalent option\" wording suggests equivalence with another product, which goes beyond the PI indication.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

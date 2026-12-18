@@ -1,0 +1,17 @@
+{
+ "key": "7dcd792a3cc0833291775cec0cec390ce089afa84117708302586c3ab34d4b3d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:34+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2991,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The text makes no benefit claims and contains no risk information, so there is no benefit-versus-risk prominence comparison to make, but the absence of any risk content is a separate fair-balance gap noted under the risk findings.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The entire indication is absent: the piece never states that the drug treats attention deficit hyperactivity disorder (ADHD)\", \"Population limit of pediatric patients aged 6 to 17 years is not stated\"], \"message\": \"The piece does not state what Cotempla XR-ODT is for, so it omits the indication and its 6 to 17 year age limit. Any promotional use of this text should add the indication statement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2616,
+  "output_tokens": 1050,
+  "cost_usd": 0.0013051999999999998,
+  "duration_ms": 7073
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "03799710950d94717b2dfb8dd46460329cdfbca1dac2aa23e6e4a024c88be5fc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:33:42+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5532,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"QOL\"], \"evidence\": [], \"message\": \"The PI passages provided contain no missed-pill window, so the claimed 24-hour window and its comparability to combined oral contraceptives are not supported; the \\\"24-hour\\\" hint does not appear in these passages. The \\\"freedom\\\" language is a patient-reported quality of life claim with no supporting PRO data in the PI.\", \"suggestion\": null}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Some females miss periods on hormonal birth control, even when they are not pregnant.\"}], \"message\": \"\\\"Estrogen-free\\\" is supported because SLYND is a progestin-only pill, but \\\"periods on a schedule\\\" implies predictable bleeding, while the PI warns that some females miss periods even when not pregnant and describes bleeding irregularities and amenorrhea.\", \"suggestion\": \"Offer your patients an estrogen-free, progestin-only birth control option. Bleeding patterns can be irregular, and some patients may miss periods even when they are not pregnant.\"}, {\"claim_id\": \"c3\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"SLYND is a birth control pill (oral contraceptive) also called a POP (progestin only pill) that is used by females who can become pregnant to prevent pregnancy.\"}], \"message\": \"This call to action is supported as an invitation to consider SLYND for contraception, consistent with the PI indication to prevent pregnancy in females who can become pregnant. It does not claim fit for every patient, and the PI's warnings and conditions for a different method are not contradicted.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5350,
+  "output_tokens": 2875,
+  "cost_usd": 0.0024674600000000003,
+  "duration_ms": 15687
+ }
+}

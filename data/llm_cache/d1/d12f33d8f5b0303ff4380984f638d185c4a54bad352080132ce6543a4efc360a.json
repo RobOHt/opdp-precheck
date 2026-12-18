@@ -1,0 +1,17 @@
+{
+ "key": "d12f33d8f5b0303ff4380984f638d185c4a54bad352080132ce6543a4efc360a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3924,
+ "text": "{\"judgments\": [{\"claim_id\": \"c4\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The claim that JUBLIA is the #1 prescribed topical brand for toenail fungal infections is a market-share claim. The PI describes the indication and the vehicle-controlled trials, but it contains no prescription data and no comparison with other topical brands, so it neither supports nor contradicts the claim. Prescription audit data (for example IQVIA) covering the stated period and the topical onychomycosis class would be needed.\", \"suggestion\": \"Remove the '#1 prescribed' claim unless current, dated prescription data substantiate it and the source and time period are cited. Otherwise: 'JUBLIA is a prescription medicine used to treat fungal infections of the toenails.'\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4915,
+  "output_tokens": 289,
+  "cost_usd": 0.0134055,
+  "duration_ms": 5768
+ }
+}

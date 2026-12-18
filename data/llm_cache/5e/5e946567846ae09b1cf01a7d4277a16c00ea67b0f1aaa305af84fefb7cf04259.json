@@ -1,0 +1,17 @@
+{
+ "key": "5e946567846ae09b1cf01a7d4277a16c00ea67b0f1aaa305af84fefb7cf04259",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:45+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3277,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"QULIPTA is indicated for the preventive treatment of migraine in adults.\"}], \"message\": \"The PI indicates Qulipta for the preventive treatment of migraine in adults, which matches the claim's population and purpose. The PI's dosing passage (P5) and Study 3 description (P3) do not contradict the claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4703,
+  "output_tokens": 179,
+  "cost_usd": 0.0009339600000000001,
+  "duration_ms": 6969
+ }
+}

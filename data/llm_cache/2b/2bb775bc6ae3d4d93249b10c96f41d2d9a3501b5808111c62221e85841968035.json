@@ -1,0 +1,17 @@
+{
+ "key": "2bb775bc6ae3d4d93249b10c96f41d2d9a3501b5808111c62221e85841968035",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:22+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5657,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"SUP\", \"IND\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In WEGOVY clinical trials in adults for weight reduction, severe gastrointestinal adverse reactions were reported more frequently among patients receiving WEGOVY (4.1%) than placebo (0.9%).\"}, {\"passage\": \"P1\", \"quote\": \"In clinical trials in adults for weight reduction, 73% of WEGOVY-treated patients and 47% of patients receiving placebo reported gastrointestinal adverse reactions\"}], \"message\": \"The percentages match the PI, but the PI reports no discontinuation rate for these reactions, so the 4.3% vs 0.7% stopping figures are unsupported. The claim also uses a \\\"compared with\\\" framing that the PI does not describe as a head-to-head comparison, and it is limited to adults for weight reduction, while the claim's wording suggests broader scope.\", \"suggestion\": \"In adults in weight-reduction trials, 73% of people taking Wegovy and 47% taking placebo reported gastrointestinal side effects, and severe ones were reported in 4.1% vs 0.9%. Severe stomach side effects can occur, so talk to your healthcare provider if you have stomach problems that are severe or will not go away.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5449,
+  "output_tokens": 476,
+  "cost_usd": 0.00132786,
+  "duration_ms": 4879
+ }
+}

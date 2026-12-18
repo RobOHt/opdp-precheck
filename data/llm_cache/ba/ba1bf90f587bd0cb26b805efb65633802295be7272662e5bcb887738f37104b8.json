@@ -1,0 +1,17 @@
+{
+ "key": "ba1bf90f587bd0cb26b805efb65633802295be7272662e5bcb887738f37104b8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 12360,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"Life-threatening lung problems and abnormal heartbeats can occur.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"Life-threatening lung problems and abnormal heartbeats can occur. Your doctor should test your heart and blood before and during treatment.\"},{\"risk\":\"R4\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"},{\"risk\":\"R6\",\"present\":true,\"piece_quote\":\"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"},{\"risk\":\"R7\",\"present\":true,\"piece_quote\":\"Before taking KISQALI, tell your doctor all your medical conditions, medicines you take, and if you're breastfeeding, pregnant, or planning to be – as it can harm an unborn baby.\"}],\"prominence\":{\"comparable\":true,\"note\":\"The risk information is narrated and shown as on-screen text for about 25 seconds (00:29-00:55) in the same format as the benefit claims, so it is not hidden in a footer or behind a link, though it follows a long run of upbeat, benefit-focused visuals.\"},\"indication\":{\"statement\":\"KISQALI® (ribociclib) is a treatment for adults with HR+, HER2- metastatic breast cancer in combination with a nonsteroidal aromatase inhibitor (NSAl) as the first endocrine-based therapy.\",\"missing\":[\"The piece says only 'metastatic' and omits 'advanced' breast cancer from the PI's 'advanced or metastatic' population.\",\"The piece does not mention the fulvestrant combination (as initial endocrine-based therapy or after progression on endocrine therapy). This narrows the indication.\",\"The piece does not mention the adjuvant indication for stage II and III early breast cancer at high risk of recurrence. This narrows the indication.\",\"The narrator's 00:23-00:29 line ('KISQALI with an aromatase inhibitor is for adults with HR-positive, HER2-negative metastatic breast cancer') omits 'first endocrine-based therapy'. The on-screen statement does include it.\"],\"message\":\"The piece's indication is accurate for the first-line NSAI combination in metastatic disease and does not broaden the PI. It narrows it by omitting 'advanced', the fulvestrant combination, and the adjuvant indication, and the spoken line at 00:23-00:29 drops the first-line limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6766,
+  "output_tokens": 2299,
+  "cost_usd": 0.048824,
+  "duration_ms": 17772
+ }
+}

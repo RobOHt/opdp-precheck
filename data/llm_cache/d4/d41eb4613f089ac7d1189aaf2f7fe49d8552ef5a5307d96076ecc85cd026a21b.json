@@ -1,0 +1,17 @@
+{
+ "key": "d41eb4613f089ac7d1189aaf2f7fe49d8552ef5a5307d96076ecc85cd026a21b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:07+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7624,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The script presents benefit and access claims (Zepbound as safe, authentic, effective option available from $349-$499 per month on LillyDirect) with no Zepbound risk information at all, so risk prominence is nowhere near comparable.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement for Zepbound is given\", \"Chronic weight management indication (adults with obesity or overweight with at least one weight-related comorbidity) is not stated; overweight with comorbidity population is omitted\", \"Moderate to severe obstructive sleep apnea in adults with obesity is not mentioned\", \"Use with reduced-calorie diet and increased physical activity is only loosely referenced as lifestyle interventions, not tied to Zepbound's indication\", \"Limitation of use: not recommended with other tirzepatide-containing products or GLP-1 receptor agonists is omitted\"], \"message\": \"The piece never states what Zepbound is indicated for, only referring generally to treatment of adults with obesity and promoting Zepbound vials as an option. It omits the overweight-with-comorbidity population, the OSA indication, and the limitation of use on coadministration with other tirzepatide or GLP-1 products.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4339,
+  "output_tokens": 685,
+  "cost_usd": 0.022558699999999998,
+  "duration_ms": 5798
+ }
+}

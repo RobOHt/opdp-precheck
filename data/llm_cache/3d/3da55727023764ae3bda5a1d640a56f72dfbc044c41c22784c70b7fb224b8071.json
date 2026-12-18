@@ -1,0 +1,17 @@
+{
+ "key": "3da55727023764ae3bda5a1d640a56f72dfbc044c41c22784c70b7fb224b8071",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:22+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2456,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a median duration-of-response efficacy figure and includes no risk information, so risks cannot be judged comparably prominent to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state that KRAZATI is indicated for adult patients with KRAS G12C-mutated locally advanced or metastatic NSCLC\", \"Does not state the prior-therapy requirement (at least one prior systemic therapy) for NSCLC\", \"Does not state the KRAS G12C mutation must be determined by an FDA-approved test\", \"Does not state the colorectal cancer indication in combination with cetuximab\", \"Does not state the CRC prior-therapy requirement (fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy)\", \"Does not state that both indications are approved under accelerated approval based on objective response rate and duration of response, with continued approval possibly contingent on a confirmatory trial\"], \"message\": \"The piece contains no statement of what KRAZATI is indicated for, so readers cannot tell the population, prior-therapy requirement, or accelerated-approval status. The piece should add a complete indication statement covering both NSCLC and colorectal cancer.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2403,
+  "output_tokens": 776,
+  "cost_usd": 0.0011413,
+  "duration_ms": 5534
+ }
+}

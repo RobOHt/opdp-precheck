@@ -1,0 +1,17 @@
+{
+ "key": "9081885071720aa95f2a792b8a6985be3ac183e38d4fb19309cde5ac77a4c979",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:51+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6775,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"BEYFORTUS | N: 994 | Incidence % (n): 1.2% (12) | Efficacy (95% CI): 74.9% (50.6, 87.3)\"}, {\"passage\": \"P12\", \"quote\": \"The primary analysis population (Primary Cohort) included 1,490 term and late preterm infants (GA greater than or equal to 35 weeks).\"}, {\"passage\": \"P7\", \"quote\": \"Efficacy for MA RSV LRTI based on relative risk reduction against placebo adjusted for age at randomization.\"}], \"message\": \"The PI supports each figure in the claim: 1.2% (BEYFORTUS, n=12 of 994) vs 5.0% (placebo, n=25 of 496) through 150 days post dose, and 74.9% (95% CI 50.6, 87.3) efficacy based on relative risk reduction in the 1,490-infant Trial 04 population. The 'vs' comparison is against placebo, which is the trial's comparator, so the head-to-head flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6392,
+  "output_tokens": 1381,
+  "cost_usd": 0.00206741,
+  "duration_ms": 10012
+ }
+}

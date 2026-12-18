@@ -1,0 +1,17 @@
+{
+ "key": "a28f18f1e6ff617e715c2580d50217de084523f8621eb9b9d8725c396dd520ab",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:15+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2406,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a benefit claim (39% overall response rate) and includes no risk information, so the PI risks are absent rather than presented with less prominence.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece has no statement of what FYARRO is for, so the indication is omitted entirely.\", \"Adult population limit (adult patients only)\", \"Disease: malignant perivascular epithelioid cell tumor (PEComa)\", \"Disease setting: locally advanced unresectable or metastatic disease\"], \"message\": \"The piece does not state FYARRO's indication. Any indication statement must include adult patients, PEComa, and the locally advanced unresectable or metastatic setting.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2429,
+  "output_tokens": 1025,
+  "cost_usd": 0.0012523,
+  "duration_ms": 5804
+ }
+}

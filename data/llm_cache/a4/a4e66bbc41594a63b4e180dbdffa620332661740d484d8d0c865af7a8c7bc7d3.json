@@ -1,0 +1,17 @@
+{
+ "key": "a4e66bbc41594a63b4e180dbdffa620332661740d484d8d0c865af7a8c7bc7d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:57:23+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1015,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy percentages in a benefit headline and shows no risk information, so the hypersensitivity risk is absent rather than placed in a footer or behind a link.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication statement absent: acute treatment of migraine\", \"Adult population restriction omitted\", \"Migraine with or without aura scope omitted\", \"Limitation of use: not indicated for preventive treatment of migraine omitted\"], \"message\": \"The piece does not state what UBRELVY is indicated for, so the adult population, the with-or-without-aura scope, and the bar on preventive use are all missing. The 2-hour pain-relief claim implies acute use, but a reader cannot confirm the labeled scope from the piece.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1852,
+  "output_tokens": 1036,
+  "cost_usd": 0.0011224,
+  "duration_ms": 6939
+ }
+}

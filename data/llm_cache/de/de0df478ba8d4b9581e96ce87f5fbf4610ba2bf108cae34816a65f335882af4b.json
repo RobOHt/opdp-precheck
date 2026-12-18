@@ -1,0 +1,17 @@
+{
+ "key": "de0df478ba8d4b9581e96ce87f5fbf4610ba2bf108cae34816a65f335882af4b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4328,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"SLYND contains drospirenone, a progestin, which has anti-mineralocorticoid activity, including the potential for hyperkalemia in high-risk females, comparable to a 25 mg dose of spironolactone.\"}, {\"passage\": \"P1\", \"quote\": \"SLYND is contraindicated in females with conditions that predispose to hyperkalemia (e.g. renal impairment, hepatic impairment, and adrenal insufficiency).\"}, {\"passage\": \"P1\", \"quote\": \"Females receiving daily, long-term treatment for chronic conditions or diseases with medications that may increase serum potassium concentration should have their serum potassium concentration checked prior to starting treatment and during the first treatment cycle.\"}], \"message\": \"Each element of the claim matches P1: the anti-mineralocorticoid activity and hyperkalemia potential, the contraindication in renal, hepatic and adrenal conditions, and the potassium check before starting and during the first treatment cycle for females on daily long-term medications. The exclusivity flag is a false positive, since \\\"first treatment cycle\\\" is a monitoring time point, not a claim of being first.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4811,
+  "output_tokens": 1663,
+  "cost_usd": 0.00170686,
+  "duration_ms": 8146
+ }
+}

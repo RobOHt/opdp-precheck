@@ -1,0 +1,17 @@
+{
+ "key": "3485e71d607514c1bc260150f9d9298a05f1dbdc859d289b4ab2d01e73ac4782",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:52:58+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4060,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"available in cartons containing 4 pre-filled single-dose pens, 1 single-dose vial, or 4 single-dose vials as follows:\"}], \"message\": \"The PI contains no pricing or monthly cost information, so the $349 and $499 per-month figures cannot be checked against it and need the current LillyDirect self-pay price list. The How Supplied section lists vials only as 1 or 4 single-dose vials without naming the strengths, so \\\"all vial doses\\\" is not confirmed by the PI either.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses price, so the $399 and $499 figures and \\\"very affordable\\\" cannot be checked against the label and need the current LillyDirect self-pay price list. The $399 figure also does not match the $349 low-dose price stated in claim c9, so the two claims need to be reconciled.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4552,
+  "output_tokens": 3329,
+  "cost_usd": 0.00264382,
+  "duration_ms": 17588
+ }
+}

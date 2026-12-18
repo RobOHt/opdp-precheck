@@ -1,0 +1,17 @@
+{
+ "key": "d4fce1a7e336cf14d7cc8a36f67b0c0652e1446c7c54c3715e6f0b708fdff52c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:36:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9476,
+ "text": "{\"judgments\": [{\"claim_id\": \"c49\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}], \"message\": \"The PI reports no progression-free survival result for KRYSTAL-1, so the 6.9-month median and its n=128 denominator are not supported. The PI reports only ORR and DOR from the single-arm study, with n=112 in NSCLC.\", \"suggestion\": null}, {\"claim_id\": \"c50\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}], \"message\": \"The PI shows only an adagrasib arm with ORR and DOR and contains no PFS result, so it neither supports nor contradicts the caveat. The general statement that single-arm trials cannot characterize time-to-event endpoints needs a statistical methodology reference outside the PI.\", \"suggestion\": null}, {\"claim_id\": \"c51\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The PI reports a median duration of response of 8.5 months (95% CI 6.2 to 13.8) in NSCLC, not 12.5 months. The 12.5-month figure appears to come from a descriptive analysis that the PI does not report.\", \"suggestion\": \"In the single-arm KRYSTAL-1 study of patients with previously treated KRAS G12C-mutated NSCLC, the median duration of response was 8.5 months (95% CI: 6.2, 13.8) in 112 patients.\"}, {\"claim_id\": \"c52\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6)\"}], \"message\": \"The PI does not report a median duration of response of 12.5 months. It reports 5.8 months (95% CI 4.2 to 7.6) in CRC and 8.5 months in NSCLC, so the figure does not match either indication.\", \"suggestion\": \"In KRYSTAL-1, the median duration of response was 8.5 months (95% CI: 6.2, 13.8) in patients with KRAS G12C-mutated NSCLC and 5.8 months (95% CI: 4.2, 7.6) in patients with KRAS G12C-mutated CRC treated with KRAZATI with cetuximab.\"}, {\"claim_id\": \"c53\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The 95% CI of 7.0 to 15.6 months and the n=55 subset are not in the PI passages. The PI reports a DOR 95% CI of 6.2 to 13.8 months based on n=112 in NSCLC.\", \"suggestion\": \"In KRYSTAL-1, the median duration of response was 8.5 months (95% CI: 6.2, 13.8) in 112 patients with KRAS G12C-mutated NSCLC.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7815,
+  "output_tokens": 5522,
+  "cost_usd": 0.00454086,
+  "duration_ms": 28643
+ }
+}

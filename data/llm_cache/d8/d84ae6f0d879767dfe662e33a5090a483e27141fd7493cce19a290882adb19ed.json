@@ -1,0 +1,17 @@
+{
+ "key": "d84ae6f0d879767dfe662e33a5090a483e27141fd7493cce19a290882adb19ed",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:45+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4186,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only benefit claims and communicates none of the boxed warning or Warnings and Precautions risks, so no risk information exists to compare in prominence.\"}, \"indication\": {\"statement\": \"Rexulti is a prescription medicine used along with an antidepressant to treat major depressive disorder (MDD) in adults.\", \"missing\": [\"Treatment of schizophrenia in adults and pediatric patients ages 13 years and older\", \"Treatment of agitation associated with dementia due to Alzheimer's disease\", \"Limitation of use: not indicated as an as-needed (prn) treatment for agitation associated with dementia due to Alzheimer's disease\"], \"message\": \"The piece accurately states the MDD indication, including the adjunctive use with an antidepressant and the adult population. It omits the schizophrenia and Alzheimer's-associated agitation indications, which the PI lists.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3071,
+  "output_tokens": 1256,
+  "cost_usd": 0.0015976,
+  "duration_ms": 6537
+ }
+}

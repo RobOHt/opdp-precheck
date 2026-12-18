@@ -1,0 +1,17 @@
+{
+ "key": "98277000bc5a81b7c527f9521089adf8d6732ba779f9e2886edf82815b9f2a98",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6638,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)\"}, {\"passage\": \"P1\", \"quote\": \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\"}, {\"passage\": \"P1\", \"quote\": \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\"}], \"message\": \"The PI supports the stated partial response, median time to first response, and median duration of response figures, all reported for the 0.3 mg/kg every 2 weeks regimen. The claim is labeled comparative but makes no comparison, and nothing in the PI contradicts its impression.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6331,
+  "output_tokens": 1975,
+  "cost_usd": 0.00221881,
+  "duration_ms": 16640
+ }
+}

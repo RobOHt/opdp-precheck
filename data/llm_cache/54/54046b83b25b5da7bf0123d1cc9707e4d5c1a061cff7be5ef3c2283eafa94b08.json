@@ -1,0 +1,17 @@
+{
+ "key": "54046b83b25b5da7bf0123d1cc9707e4d5c1a061cff7be5ef3c2283eafa94b08",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6008,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A total of 26 on-treatment pregnancies occurred in 1,524 females contributing 12,763 at-risk cycles.\"}, {\"passage\": \"P9\", \"quote\": \"The efficacy of NEXTSTELLIS was evaluated in a prospective, multicenter, open-label, single-arm study in North America (NCT02817841; C302) of one-year duration that enrolled 1,674 females 16 to 35 years of age.\"}], \"message\": \"The pregnancy count, at-risk cycles, Pearl Index (2.65 per 100 woman-years), study design, duration, region, age range and the BMI trend all match P1, P2 and P9. The claim discloses the open-label, single-arm design, so the flagged evidence terms do not make it misleading.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6042,
+  "output_tokens": 1528,
+  "cost_usd": 0.00200891,
+  "duration_ms": 9234
+ }
+}

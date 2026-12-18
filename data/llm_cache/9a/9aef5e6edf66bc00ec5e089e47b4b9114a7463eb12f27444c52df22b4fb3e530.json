@@ -1,0 +1,17 @@
+{
+ "key": "9aef5e6edf66bc00ec5e089e47b4b9114a7463eb12f27444c52df22b4fb3e530",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:33+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3605,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"An FDA-approved test for detection of FGFR2 gene fusions or other rearrangements in patients with unresectable, locally advanced, or metastatic intrahepatic cholangiocarcinoma for selecting patients for treatment with LYTGOBI is not available.\"}, {\"passage\": \"P1\", \"quote\": \"This indication is approved under accelerated approval based on overall response rate and duration of response [see Clinical Studies (14.1)].\"}], \"message\": \"The indication, population, and accelerated approval language match P1 and P2, but the instruction to confirm the FGFR2 alteration before treatment implies a validated test is available. The PI states that no FDA-approved test for selecting patients for LYTGOBI is available.\", \"suggestion\": \"LYTGOBI is indicated for adult patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring FGFR2 gene fusions or other rearrangements. Select patients based on the presence of an FGFR2 gene fusion or rearrangement; an FDA-approved test for this selection is not currently available. This indication is approved under accelerated approval based on overall response rate and duration of response, and continued approval may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4671,
+  "output_tokens": 1966,
+  "cost_usd": 0.00183626,
+  "duration_ms": 9288
+ }
+}

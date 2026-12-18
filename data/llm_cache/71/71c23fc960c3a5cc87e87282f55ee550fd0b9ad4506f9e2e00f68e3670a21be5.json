@@ -1,0 +1,17 @@
+{
+ "key": "71c23fc960c3a5cc87e87282f55ee550fd0b9ad4506f9e2e00f68e3670a21be5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6675,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"with a mean of 0.4 (± 1.42) bleeding days at Cycle 1, versus a mean of 0.2 (± 0.98) bleeding days at Cycle 12.\"}], \"message\": \"The PI reports the same mean unscheduled bleeding/spotting days per cycle (Day 4 through Day 24, Study C302) at Cycle 1 (0.4) and Cycle 12 (0.2). The same passage reports that 30.3% and 17.4% of subjects had bleeding or spotting at those cycles, which the claim does not show, but the claim is accurate as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5839,
+  "output_tokens": 1347,
+  "cost_usd": 0.00185936,
+  "duration_ms": 7955
+ }
+}

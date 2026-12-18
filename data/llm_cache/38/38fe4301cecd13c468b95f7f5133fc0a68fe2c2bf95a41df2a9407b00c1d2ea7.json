@@ -1,0 +1,17 @@
+{
+ "key": "38fe4301cecd13c468b95f7f5133fc0a68fe2c2bf95a41df2a9407b00c1d2ea7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:43:39+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 13702,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Delaying cystectomy can lead to the development of muscle invasive or metastatic bladder cancer, which can be lethal.\"}], \"prominence\": {\"comparable\": false, \"note\": \"The delayed-cystectomy risk appears only in a 'Indication and Important Safety Information' section (linked or placed at the bottom of the page) while the benefit claims (71% complete response, 84% cystectomy-free, 99% survival, 53+ months) are shown as large headline statistics, and the patient-facing 'Why ANKTIVA' content, which describes the product as possibly reducing side effects, carries no risk statement in its main body.\"}, \"indication\": {\"statement\": \"ANKTIVA is an interleukin-15 (IL-15) receptor agonist indicated with Bacillus Calmette-Guérin (BCG) for the treatment of adult patients with BCG-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors.\", \"missing\": [], \"message\": \"The formal indication statement matches the PI on population (adults), BCG combination, BCG-unresponsive status, NMIBC with CIS, and papillary tumors. No omissions or broadening were found in it.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7070,
+  "output_tokens": 441,
+  "cost_usd": 0.0313193,
+  "duration_ms": 4606
+ }
+}

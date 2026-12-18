@@ -1,0 +1,17 @@
+{
+ "key": "ad98aabc15568776e353254c25c6d266a47e0a04869d56a2a33e8ee6e7d03420",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5635,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\", \"SUP\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"randomized patients (n=670) had an average body weight loss of 20.9% (Week 0 to Week 36).\"}, {\"passage\": \"P1\", \"quote\": \"In both trials, weight reduction was assessed after 72 weeks of treatment (at least 52 weeks at maintenance dose).\"}], \"message\": \"The claim presents 20.9% weight loss at 72 weeks against 3.1% on placebo, but the PI reports 20.9% as the average loss at Week 36 of an open-label lead-in, with no placebo comparison. The linked passages contain no 72-week placebo-controlled result, and the 3.1% placebo figure does not appear in them.\", \"suggestion\": \"In an open-label lead-in period of a 52-week study, adults with obesity or overweight with a weight-related comorbid condition who did not have type 2 diabetes had an average body weight loss of 20.9% at Week 36 with Zepbound 10 mg or 15 mg weekly, with a reduced-calorie diet and increased physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5533,
+  "output_tokens": 2403,
+  "cost_usd": 0.00231356,
+  "duration_ms": 12880
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c1687ceffb21af9aa8dd73d8e9e11453515b2577387fecec265687147441821b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3681,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The initial dosing is 20 mg of KESIMPTA given by subcutaneous injection at Weeks 0, 1, and 2.\"}, {\"passage\": \"P4\", \"quote\": \"subsequent dosing of 20 mg by subcutaneous injection once monthly starting at Week 4.\"}, {\"passage\": \"P2\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional [see Warnings and Precautions (5.2)].\"}, {\"passage\": \"P7\", \"quote\": \"KESIMPTA is given as an injection under your skin (subcutaneous injection), in your thigh or stomach-area (abdomen) by you or a caregiver.\"}], \"message\": \"The PI supports the claim: starting doses at Weeks 0, 1, and 2, then once monthly from Week 4, with the first injection under healthcare professional guidance. Self-administration at home is consistent with the Medication Guide.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4769,
+  "output_tokens": 382,
+  "cost_usd": 0.013746000000000001,
+  "duration_ms": 3715
+ }
+}

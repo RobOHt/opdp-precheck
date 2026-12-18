@@ -1,0 +1,17 @@
+{
+ "key": "54bb515cbffa3efe435c88dc08db3543df51b5bbda44f6008fde294894a0a1a7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4782,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Complete Response Rate (95% CI) | ANKTIVA with BCG (n=77): 62% (51, 73)\"}, {\"passage\": \"P1\", \"quote\": \"a single-arm, multicenter trial in 77 adults with BCG-unresponsive, high-risk, NMIBC with CIS with or without Ta/T1 papillary disease following transurethral resection.\"}], \"message\": \"The PI reports a complete response rate of 62% (95% CI 51, 73) in 77 adults in QUILT-3.032. The claim names the single-arm design, the population matches the indication, and it does not imply a controlled comparison or durability.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5329,
+  "output_tokens": 281,
+  "cost_usd": 0.014990600000000001,
+  "duration_ms": 4517
+ }
+}

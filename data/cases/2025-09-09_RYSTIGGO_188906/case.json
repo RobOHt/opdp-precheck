@@ -1,0 +1,114 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_RYSTIGGO_188906",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "UCB, Inc.",
+  "brand": "RYSTIGGO",
+  "generic": "rozanolixizumab-noli",
+  "letter_url": "https://www.fda.gov/media/188906/download",
+  "material_type": "HCP webpages",
+  "material_description": "Landing page and \"Efficacy\" and \"Study Design\" webpages of the healthcare provider website (US-RZ-2500157).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188896/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_RYSTIGGO_188906/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "3c0eb8c2-c042-4954-b451-3baa77f5e6d1",
+   "version": 8,
+   "published_date": "2025-07-03",
+   "effective_date": "20250627",
+   "path": "data/raw/labels/3c0eb8c2-c042-4954-b451-3baa77f5e6d1/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 3 page image PDF of the webpages (OCR only).",
+  "categories": [
+   "EFF"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_RYSTIGGO_188906#r1",
+   "letter_id": "2025-09-09_RYSTIGGO_188906",
+   "record_kind": "claim",
+   "claim_text": "RAPID EFFICACY IN ACTION",
+   "location": "landing page, with an animated man walking up a floating staircase",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Together with animations of people moving without any impairment, the claims suggest rapid and near complete resolution of gMG symptoms; in the PI's study MG-ADL improved 3.4 points with Rystiggo versus 0.8 with placebo at day 43, and the separation at day 8 in Figure 1 was minimal and not significant.",
+   "fda_quote": "Therefore, these results do not correlate with the “rapid” and near-complete resolution of gMG symptoms portrayed by the claims and presentations.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES (Figure 1)"
+   ],
+   "label_section_ids": [
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_RYSTIGGO_188906#r2",
+   "letter_id": "2025-09-09_RYSTIGGO_188906",
+   "record_kind": "claim",
+   "claim_text": "with improvements observed as early as Week 1",
+   "location": "landing page",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Together with animations of people moving without any impairment, the claims suggest rapid and near complete resolution of gMG symptoms; in the PI's study MG-ADL improved 3.4 points with Rystiggo versus 0.8 with placebo at day 43, and the separation at day 8 in Figure 1 was minimal and not significant.",
+   "fda_quote": "We acknowledge that Figure 1 in the PI shows a separation at day 8 in the mean change from baseline for the Rystiggo and placebo-treated group; however, this change was minimal and not significant at day 8.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES (Figure 1)"
+   ],
+   "label_section_ids": [
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_RYSTIGGO_188906#r3",
+   "letter_id": "2025-09-09_RYSTIGGO_188906",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "landing page (man walking up a floating staircase), \"Efficacy\" webpage (two women walking in a crosswalk), \"Study Design\" webpage (man riding a bike)",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Animated characters with a normal gait moving without impairment are not consistent with even mild gMG and suggest a greater benefit than the modest MG-ADL improvement shown in the PI.",
+   "fda_quote": "These claims and presentations, including the animated graphics of characters moving without any impairment, are not consistent with the presentation of mild generalized myasthenia gravis (gMG) symptoms and misleadingly suggest that Rystiggo provides a greater magnitude of benefit in the treatment of gMG than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/3c0eb8c2-c042-4954-b451-3baa77f5e6d1/v8.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "6d52dd40aebaa00a5099653e11371db684415db02f7607a2e336fefea2b7fba8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4294,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Hepatotoxicity can happen in people who take RECORLEV.\"}, {\"passage\": \"P1\", \"quote\": \"Some people who are treated with ketoconazole, a medicine like the active ingredient in RECORLEV, had serious liver problems that required a liver transplant or led to death.\"}, {\"passage\": \"P2\", \"quote\": \"QT prolongation can cause irregular heartbeats that can be life threatening.\"}, {\"passage\": \"P3\", \"quote\": \"Your healthcare provider will check your heart with a test called an electrocardiogram (ECG) and do blood tests to check your blood electrolyte levels before and during treatment with RECORLEV.\"}, {\"passage\": \"P4\", \"quote\": \"Your healthcare provider will do liver tests before and during treatment with RECORLEV.\"}], \"message\": \"The claim matches the Medication Guide: liver damage and QT prolongation with life-threatening irregular heartbeats are named as risks, the ketoconazole liver-transplant and death statement is quoted accurately, and liver tests and ECG monitoring before and during treatment are described. The boxed warning also states that serious hepatotoxicity has been reported with RECORLEV itself, which the claim does not repeat, but the claim is not contradicted.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4942,
+  "output_tokens": 1612,
+  "cost_usd": 0.00173156,
+  "duration_ms": 9534
+ }
+}

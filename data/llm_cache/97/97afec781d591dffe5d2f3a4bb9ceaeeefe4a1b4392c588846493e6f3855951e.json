@@ -1,0 +1,17 @@
+{
+ "key": "97afec781d591dffe5d2f3a4bb9ceaeeefe4a1b4392c588846493e6f3855951e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8799,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 69% (53%, 82%)\"}, {\"passage\": \"P5\", \"quote\": \"The efficacy of TAZVERIK was evaluated in two open-label, single-arm cohorts (Cohorts 4 and 5)\"}], \"message\": \"The PI (Table 9) reports an overall response rate of 69% (95% CI 53%, 82%) in 42 EZH2-mutant patients, with a 12% complete response rate and a median duration of response of 10.9 months. The claim discloses the open-label, single-arm design that P5 describes, and the population matches the indication in P1.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7183,
+  "output_tokens": 1394,
+  "cost_usd": 0.0022978100000000004,
+  "duration_ms": 8866
+ }
+}

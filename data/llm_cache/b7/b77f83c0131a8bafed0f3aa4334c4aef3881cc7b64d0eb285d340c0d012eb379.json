@@ -1,0 +1,17 @@
+{
+ "key": "b77f83c0131a8bafed0f3aa4334c4aef3881cc7b64d0eb285d340c0d012eb379",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6243,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"In both studies, KESIMPTA significantly lowered the ARR compared to teriflunomide.\"}, {\"passage\": \"P5\", \"quote\": \"Relative reduction | Study 1: 51% (p < 0.001) | Study 2: 58% (p < 0.001)\"}, {\"passage\": \"P1\", \"quote\": \"Annualized relapse rate (primary endpoint) | Study 1: 0.11 | Study 1: 0.22 | Study 2: 0.10 | Study 2: 0.25\"}], \"message\": \"The PI reports a 51% and 58% relative reduction in annualized relapse rate versus teriflunomide 14 mg in two randomized, double-blind, active-comparator trials, with the ARR values (0.11 vs 0.22 and 0.10 vs 0.25) matching the claim. Teriflunomide is described in the PI as 14 mg orally once daily, so \\\"once-daily pill\\\" is a faithful lay description.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5997,
+  "output_tokens": 1246,
+  "cost_usd": 0.00186791,
+  "duration_ms": 7070
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c41ea68992da49a70023cd0dc6b756a16eb006b51fe263ea06d020cdc1f76bbb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:34+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3342,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Most common adverse reactions (≥2%) were vulvovaginal burning sensation, vulvovaginal pruritus, vulvovaginal mycotic infection, urinary tract infection, vulvovaginal discomfort, bacterial vaginosis, vaginal discharge, genital discomfort, dysuria, and vulvovaginal pain.\"}, {\"passage\": \"P4\", \"quote\": \"pain while passing urine\"}, {\"passage\": \"P3\", \"quote\": \"Of these, one case of pyelonephritis was considered serious and required hospitalization.\"}, {\"passage\": \"P3\", \"quote\": \"Avoid use of PHEXXI in females of reproductive potential with a history of recurrent urinary tract infection or urinary tract abnormalities.\"}], \"message\": \"The ten listed side effects match the PI's most common adverse reactions (≥2%) in section 6.1, with lay wording for terms such as dysuria and mycotic infection. The bladder and kidney infection statements and the hospitalization for one case of pyelonephritis match section 5.1, and the advice to avoid use with recurrent UTI or urinary tract abnormalities matches the PI's warning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4655,
+  "output_tokens": 1989,
+  "cost_usd": 0.0018358099999999998,
+  "duration_ms": 10310
+ }
+}

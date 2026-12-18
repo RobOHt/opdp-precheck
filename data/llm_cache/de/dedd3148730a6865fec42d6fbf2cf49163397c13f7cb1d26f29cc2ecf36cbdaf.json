@@ -1,0 +1,17 @@
+{
+ "key": "dedd3148730a6865fec42d6fbf2cf49163397c13f7cb1d26f29cc2ecf36cbdaf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:01:22+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2926,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Based on 48 patients that achieved a complete response at any time; reflects period from the time complete response was achieved.\"}, {\"passage\": \"P2\", \"quote\": \"The efficacy of ANKTIVA was evaluated in QUILT-3.032 (NCT03022825), a single-arm, multicenter trial in 77 adults with BCG-unresponsive, high-risk, NMIBC with CIS with or without Ta/T1 papillary disease following transurethral resection.\"}], \"message\": \"The claim matches the PI: the 58% and 40% duration figures are based on the 48 patients who achieved a complete response, measured from the time of complete response, and the single-arm design is disclosed in the PI. The claim names the subset denominator, so it does not present these responder results as applying to all treated patients.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4182,
+  "output_tokens": 1413,
+  "cost_usd": 0.0015488199999999998,
+  "duration_ms": 9374
+ }
+}

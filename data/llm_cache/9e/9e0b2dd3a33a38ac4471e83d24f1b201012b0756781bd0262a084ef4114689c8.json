@@ -1,0 +1,17 @@
+{
+ "key": "9e0b2dd3a33a38ac4471e83d24f1b201012b0756781bd0262a084ef4114689c8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5207,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ADCETRIS + CHP N=226: 48.2 (35.2, NE) | CHOP N=226: 20.8 (12.7, 47.6)\"}, {\"passage\": \"P5\", \"quote\": \"ADCETRIS + CHP N=226: NE (NE, NE) | CHOP N=226: NE (54.2, NE)\"}], \"message\": \"The 48.2 and 20.8 month figures match the PI's median progression-free survival (PFS), but the claim says people \\\"lived\\\" that long, which reads as overall survival. The PI reports median overall survival as not estimable (NE) in the ADCETRIS plus CHP arm. The claim should name the endpoint as PFS and not describe it as survival.\", \"suggestion\": \"In ECHELON-2, a randomized, double-blind, actively controlled study of 452 adults with previously untreated CD30-expressing PTCL, median progression-free survival (time without the lymphoma getting worse) was 48.2 months with ADCETRIS plus CHP and 20.8 months with CHOP. Median overall survival was not estimable with ADCETRIS plus CHP.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5559,
+  "output_tokens": 2179,
+  "cost_usd": 0.0022124099999999997,
+  "duration_ms": 11828
+ }
+}

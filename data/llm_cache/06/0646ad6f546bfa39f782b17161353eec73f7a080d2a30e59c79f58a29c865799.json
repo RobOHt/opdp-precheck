@@ -1,0 +1,17 @@
+{
+ "key": "0646ad6f546bfa39f782b17161353eec73f7a080d2a30e59c79f58a29c865799",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:34+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8455,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"ORR (CR + PR), n (%) (95% CI) | PLUVICTO: 35 (49) (37, 61) | ARPI: 10 (14) (7, 24)\"}, {\"passage\": \"P12\", \"quote\": \"Complete response (CR), n (%) | PLUVICTO: 15 (21) | ARPI: 2 (2.8)\"}], \"message\": \"The PI's PSMAfore Table 9 reports an ORR of 49% (complete response 21%) with PLUVICTO versus 14% (complete response 2.8%) with ARPI in patients with measurable disease. The claim limits itself to that subset, states the complete response rates, and describes the ARPI comparator accurately. The comparison comes from the randomized PSMAfore trial in the PI, so it is not an unsupported head-to-head claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7033,
+  "output_tokens": 1325,
+  "cost_usd": 0.032462500000000005,
+  "duration_ms": 10868
+ }
+}

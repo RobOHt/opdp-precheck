@@ -1,0 +1,17 @@
+{
+ "key": "0737b6122b91ff2045ece5e8b9ccfd6850055b32d8dc96d90a676148744b843b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:12:51+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6987,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"the BE segment selected for the first light application should include normal tissue margin of a few millimeters at the proximal and distal ends.\"}], \"message\": \"The PI supports non-thermal 630 nm light, but it describes light treatment of a whole segment that should include normal tissue margins, not targeting of cancer margins. The PI does not describe a margin-targeting mechanism, so the claim overstates how precisely PDT acts.\", \"suggestion\": \"PHOTOFRIN photodynamic therapy uses non-thermal 630 nm laser light, given 40 to 50 hours after a 2 mg/kg intravenous injection, to treat the selected area.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"*Whenever possible, the BE segment selected for treatment should include normal tissue margins of a few millimeters at the proximal and distal ends.\"}], \"message\": \"The claim says PDT attacks cancer margins, but the PI describes treating a segment that should include normal tissue margins, and it does not describe margin-targeting. The claim overstates the precision of the mechanism the PI shows.\", \"suggestion\": \"PHOTOFRIN photodynamic therapy uses non-thermal 630 nm laser light, given 40 to 50 hours after a 2 mg/kg intravenous injection, to treat the selected area.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6190,
+  "output_tokens": 2314,
+  "cost_usd": 0.00243131,
+  "duration_ms": 10477
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "430d7e6327908b0037e4ccf3c84780a179b7b983d5412fad7fa9cae11611d8f1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:16:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4468,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The tagline implies that TEVIMBRA adds value over other options, but none of the listed PI passages address efficacy or comparisons. Substantiating it would require the PI's efficacy sections or comparative data.\", \"suggestion\": null}, {\"claim_id\": \"c2\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The garbled version of the tagline implies added value over other options, and none of the listed PI passages address efficacy or comparisons. Substantiating it would require the PI's efficacy sections or comparative data.\", \"suggestion\": null}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"INDICATIONS AND USAGE\", \"quote\": \"TEVIMBRA, in combination with platinum-containing chemotherapy, is indicated for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) whose tumors express PD-L1 (≥1).\"}], \"message\": \"The claim says TEVIMBRA is approved in certain upper GI cancers but does not name the indications. The PI limits approval to specific settings: ESCC with PD-L1 (≥1) in combination with platinum chemotherapy or as a single agent after prior chemotherapy without a PD-(L)1 inhibitor, and HER2-negative gastric or GEJ adenocarcinoma with PD-L1 (≥1).\", \"suggestion\": \"TEVIMBRA is approved for certain patients with esophageal squamous cell carcinoma (ESCC) or HER2-negative gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (≥1). See full Indications for details.\"}, {\"claim_id\": \"c4\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"INDICATIONS AND USAGE\", \"quote\": \"TEVIMBRA, as a single agent, is indicated for the treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor.\"}], \"message\": \"The claim says TEVIMBRA is approved in certain upper GI cancers but does not name the indications. The PI limits approval to specific settings: ESCC with PD-L1 (≥1) in combination with platinum chemotherapy or as a single agent after prior chemotherapy without a PD-(L)1 inhibitor, and HER2-negative gastric or GEJ adenocarcinoma with PD-L1 (≥1).\", \"suggestion\": \"TEVIMBRA is approved for certain patients with esophageal squamous cell carcinoma (ESCC) or HER2-negative gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (≥1). See full Indications for details.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5464,
+  "output_tokens": 4446,
+  "cost_usd": 0.0033390100000000008,
+  "duration_ms": 20539
+ }
+}

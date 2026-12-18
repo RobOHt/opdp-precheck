@@ -1,0 +1,17 @@
+{
+ "key": "62c3581549dc1c5203c8260213631cf4a11901ce1d618fbb998784bbef01a3eb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:29:38+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4489,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"ZEPBOUND is contraindicated in patients with a personal or family history of MTC or in patients with MEN 2.\"}, {\"passage\": \"P1\", \"quote\": \"It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including MTC, in humans as human relevance of tirzepatide-induced rodent thyroid C-cell tumors has not been determined.\"}], \"message\": \"The PI contraindicates ZEPBOUND in patients with a personal or family history of MTC or MEN 2, and states that human relevance of the rodent thyroid C-cell tumors is undetermined, so the claim's statements about contraindication and rat and human data are supported. The directive to 'always screen' for this history is not stated in the PI, but it does not overstate any benefit or risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4726,
+  "output_tokens": 1445,
+  "cost_usd": 0.0017114200000000002,
+  "duration_ms": 7708
+ }
+}

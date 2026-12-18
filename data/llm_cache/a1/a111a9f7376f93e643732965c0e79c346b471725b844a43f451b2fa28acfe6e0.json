@@ -1,0 +1,17 @@
+{
+ "key": "a111a9f7376f93e643732965c0e79c346b471725b844a43f451b2fa28acfe6e0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:31+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4414,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Administer one pre-filled applicator of PHEXXI (5 grams) vaginally immediately before or up to one hour before each act of vaginal intercourse.\"}, {\"passage\": \"P10\", \"quote\": \"Limitations of Use: PHEXXI is not effective for the prevention of pregnancy when administered after intercourse.\"}], \"message\": \"The claim matches the PI's dosing instruction (immediately before or up to one hour before each act of vaginal intercourse) and its limitation that Phexxi is not effective when administered after intercourse. The immediately-before timing is a dosing instruction, not a claim about onset of efficacy, so the timing flag does not change the verdict.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5147,
+  "output_tokens": 803,
+  "cost_usd": 0.00137811,
+  "duration_ms": 8015
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "79f63aa31414ce6d4bb18b5bb981bff2ca1db0a3bebc8c668d7682efe15d4825",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:19:11+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3887,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and communicates none of the listed risks, so risk information has no prominence to compare against the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"The palliation framing for completely obstructing esophageal cancer is not stated\", \"The restriction to patients for whom Nd:YAG laser therapy is not satisfactory is not stated\", \"The endobronchial NSCLC indications (microinvasive disease where surgery and radiotherapy are not indicated, and reduction of obstruction and symptom palliation) are not stated\", \"The Barrett's esophagus HGD ablation indication for patients not undergoing esophagectomy is not stated\"], \"message\": \"The piece gives a single-arm study result in completely obstructing esophageal carcinoma but never states what Photofrin is indicated for. Readers would not learn the esophageal palliation limits or the NSCLC and Barrett's indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2941,
+  "output_tokens": 1174,
+  "cost_usd": 0.0014915,
+  "duration_ms": 7317
+ }
+}

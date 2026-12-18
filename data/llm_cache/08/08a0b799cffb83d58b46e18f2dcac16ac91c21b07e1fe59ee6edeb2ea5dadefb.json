@@ -1,0 +1,17 @@
+{
+ "key": "08a0b799cffb83d58b46e18f2dcac16ac91c21b07e1fe59ee6edeb2ea5dadefb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2904,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"UBRELVY is indicated for the acute treatment of migraine with or without aura in adults.\"}, {\"passage\": \"P4\", \"quote\": \"UBRELVY is not indicated for the preventive treatment of migraine.\"}], \"message\": \"The PI supports both halves of the claim: the indication is the acute treatment of migraine with or without aura in adults, and the PI states that UBRELVY is not indicated for preventive treatment.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4524,
+  "output_tokens": 596,
+  "cost_usd": 0.00117761,
+  "duration_ms": 4141
+ }
+}

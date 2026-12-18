@@ -1,0 +1,17 @@
+{
+ "key": "63540e09a067b611fa65a45863e66956c49e826ed38596ac9b39603083e648d8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:09:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4462,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The copay offer is a commercial access term that the PI does not address, so the PI neither supports nor contradicts it. The reviewer needs the program's full terms and eligibility rules, including the conditions behind the asterisk, to confirm the $0 claim.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}, {\"passage\": \"P4\", \"quote\": \"It is not known if ATTRUBY is safe and effective in children.\"}], \"message\": \"The claim invites anyone with ATTR-cardiac amyloidosis to ask about Attruby, but the PI indicates it only for adults with ATTR-CM and states that safety and effectiveness in children are not known. The claim omits the adult limit and so broadens the population.\", \"suggestion\": \"If you are an adult with ATTR-cardiac amyloidosis (cardiomyopathy), ask your cardiologist whether ATTRUBY is right for you.\"}, {\"claim_id\": \"c19\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"to reduce death and hospitalization related to heart problems\"}], \"message\": \"The tagline implies a benefit to daily living and quality of life, but the PI reports only reductions in cardiovascular death and cardiovascular-related hospitalization. It contains no quality of life or functional outcome data.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5292,
+  "output_tokens": 3042,
+  "cost_usd": 0.00255471,
+  "duration_ms": 17934
+ }
+}

@@ -1,0 +1,640 @@
+[
+ {
+  "record_id": "2025-09-09_LINZESS_188750#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r4",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r5",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEFFY_188705#r6",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r4",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r5",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r6",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r7",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r8",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r9",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r10",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r11",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r12",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r13",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_NEMLUVIO_188706#r14",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO_188708#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO_188708#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO_188708#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO_188708#r4",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r4",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r5",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r6",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.515,
+   "page": 4,
+   "mode": "ocr",
+   "text_layer_ratio": 0.455
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r2",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.65,
+   "page": 4,
+   "mode": "ocr",
+   "text_layer_ratio": 0.65
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r3",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.486,
+   "page": 4,
+   "mode": "ocr",
+   "text_layer_ratio": 0.429
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r4",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 5,
+   "mode": "ocr",
+   "text_layer_ratio": 0.675
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r5",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.796,
+   "page": 4,
+   "mode": "ocr",
+   "text_layer_ratio": 0.755
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r6",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.745,
+   "page": 4,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r7",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.769,
+   "page": 5,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_PEMAZYRE_188903#r8",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.811,
+   "page": 5,
+   "mode": "ocr",
+   "text_layer_ratio": 0.755,
+   "override": "OCR ratio 0.81; the OS graph label 'Median OS = 17.5 months (95% CI, 14.4-22.9)' was checked by eye on PDF page 6 (sales aid page 10)"
+  }
+ },
+ {
+  "record_id": "2025-09-09_PHOTOFRIN_188904#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_PHOTOFRIN_188905#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_PLUVICTO_188710#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_PLUVICTO_188710#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_PLUVICTO_188710#r3",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188725#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188725#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188725#r3",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188727#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.542,
+   "page": 1,
+   "mode": "ocr",
+   "text_layer_ratio": 0.542
+  }
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188727#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QELBREE_188727#r3",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_QULIPTA_188729#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_QULIPTA_188729#r2",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_QULIPTA_188729#r3",
+  "claim_source": "pdf",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 1,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_QULIPTA_188729#r4",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_RELEXXII_WL716591#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_RYSTIGGO_188906#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_RYSTIGGO_188906#r2",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_RYSTIGGO_188906#r3",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r2",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 1,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r3",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.876,
+   "page": 1,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r4",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.787,
+   "page": 8,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r5",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 3,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r6",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.74,
+   "page": 3,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r7",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.725,
+   "page": 9,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_SKYRIZI_188908#r8",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 1,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_TAZVERIK_188907#r1",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_TAZVERIK_188907#r2",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.759,
+   "page": 0,
+   "mode": "ocr",
+   "text_layer_ratio": 0.0
+  }
+ },
+ {
+  "record_id": "2025-09-09_TRUQAP_188712#r1",
+  "quote_source": "pdf"
+ },
+ {
+  "record_id": "2025-09-09_TZIELD_188713#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_TZIELD_188713#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_TZIELD_188713#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_TZIELD_188713#r4",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ULTOMIRIS_188731#r1",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ULTOMIRIS_188731#r2",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ULTOMIRIS_188731#r3",
+  "claim_source": "txt",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ULTOMIRIS_188731#r4",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_VELSIPITY_188715#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_VELSIPITY_188715#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_VOQUEZNA_188754#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_VOQUEZNA_188755#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_VOQUEZNA_188756#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND_WL716462#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND_WL716462#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND_WL716475#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND_WL716475#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r3",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.935,
+   "page": 15,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r4",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.827,
+   "page": 15,
+   "mode": "ocr",
+   "text_layer_ratio": 0.827,
+   "override": "transcript page 16 reads 'So if anybody has a history specifically of medullary thyroid cancer, medullary thyroid cancer is very, very rare. ...', which the letter shortens to 'MTC ...'; match ratio 0.83 on both the text layer and the OCR, and the page was checked by eye"
+  }
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r5",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 15,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_ZEPBOUND-MOUNJARO_WL716485#r6",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r1",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r2",
+  "quote_source": "txt"
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r3",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.935,
+   "page": 15,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r4",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 0.83,
+   "page": 15,
+   "mode": "ocr",
+   "text_layer_ratio": 0.83,
+   "override": "transcript page 16 reads 'So if anybody has a history specifically of medullary thyroid cancer, medullary thyroid cancer is very, very rare. ...', which the letter shortens to 'MTC ...'; match ratio 0.83 on both the text layer and the OCR, and the page was checked by eye"
+  }
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r5",
+  "claim_source": "txt",
+  "quote_source": "txt",
+  "exhibit": {
+   "ratio": 1.0,
+   "page": 15,
+   "mode": "text_layer"
+  }
+ },
+ {
+  "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r6",
+  "quote_source": "txt"
+ }
+]

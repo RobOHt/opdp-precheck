@@ -1,0 +1,17 @@
+{
+ "key": "e9c64b14c3003053d78dd0ac12e556a80456c646bbb5d80117a372a2088ee154",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:16:58+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3679,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The tagline implies TEVIMBRA brings more benefit than other options in upper GI cancers, a comparative claim. None of the retrieved passages contains comparative efficacy data for this indication, so the claim has no support in the PI.\", \"suggestion\": \"Remove the comparative tagline, or replace it with a statement of the approved indications, for example: \\\"Indicated for certain adults with unresectable or metastatic upper GI cancers, with limits as stated in the Indications and Usage section.\\\"\"}, {\"claim_id\": \"c2\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"This is the same comparative tagline as c1 (\\\"Bringing more to the table in upper GI cancers\\\"). None of the retrieved passages supports a claim that TEVIMBRA offers more than other options.\", \"suggestion\": \"Remove the comparative tagline, or replace it with a statement of the approved indications, for example: \\\"Indicated for certain adults with unresectable or metastatic upper GI cancers, with limits as stated in the Indications and Usage section.\\\"\"}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [], \"message\": \"\\\"Approved in certain upper GI cancers\\\" omits the limits in the Indications and Usage section: approval is for ESCC (first-line with platinum-containing chemotherapy, or previously treated after chemotherapy without a PD-(L)1 inhibitor) and HER2-negative G/GEJ adenocarcinoma, and only in tumors expressing PD-L1 (≥1). The retrieved medication guide passages do not state the indications, so this judgment rests on the Indications and Usage section provided above.\", \"suggestion\": \"TEVIMBRA is indicated for certain adults with unresectable or metastatic esophageal squamous cell carcinoma or HER2-negative gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (≥1), in the settings listed in the Indications and Usage section.\"}, {\"claim_id\": \"c4\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [], \"message\": \"This repeats c3's \\\"approved in certain upper GI cancers\\\" and leaves out the same limits: the specific tumor types, the PD-L1 (≥1) requirement, and the line-of-therapy and combination conditions in the Indications and Usage section. The retrieved medication guide passages do not state the indications.\", \"suggestion\": \"TEVIMBRA is indicated for certain adults with unresectable or metastatic esophageal squamous cell carcinoma or HER2-negative gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (≥1), in the settings listed in the Indications and Usage section.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5146,
+  "output_tokens": 3318,
+  "cost_usd": 0.0026395600000000004,
+  "duration_ms": 15817
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d9b2cc9c43c5a16af6c37bf58d8c1cdb0e3f28f8522bf6c40a1575628d94ffac",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:37+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4988,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Overall Response Rate (95% CI) | FYARRO (N=31): 39% (22%, 58%)\"}, {\"passage\": \"P1\", \"quote\": \"Duration of Response (DOR) | FYARRO (N=31): (N=12)\"}, {\"passage\": \"P7\", \"quote\": \"% with duration ≥6 months | FYARRO (N=31): 92%\"}, {\"passage\": \"P6\", \"quote\": \"% with duration ≥12 months | FYARRO (N=31): 67%\"}], \"message\": \"The PI supports the claim: the ORR of 39% (95% CI 22%, 58%) is reported for the 31 treated patients, and the DOR row shows N=12 responders, with 92% at 6 months and 67% at 12 months. The claim names the single-arm design and the responder denominator, so it does not present the result as controlled or as applying to everyone treated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5550,
+  "output_tokens": 1820,
+  "cost_usd": 0.00207161,
+  "duration_ms": 21661
+ }
+}

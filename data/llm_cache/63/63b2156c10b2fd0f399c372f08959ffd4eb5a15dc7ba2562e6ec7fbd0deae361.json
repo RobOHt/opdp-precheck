@@ -1,0 +1,17 @@
+{
+ "key": "63b2156c10b2fd0f399c372f08959ffd4eb5a15dc7ba2562e6ec7fbd0deae361",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:30:58+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 23331,
+ "text": "{\"claims\": [{\"text\": \"43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE³0\", \"kind\": \"efficacy\"}, {\"text\": \"43% ORR* (n=112; 95% CI: 34-53)\", \"kind\": \"efficacy\"}, {\"text\": \"58% HAD A RESPONSE DURATION OF ≥6 MONTHS³0\", \"kind\": \"efficacy\"}, {\"text\": \"Median time to response was 1.4 months (range: 0.9-7.2)51\", \"kind\": \"efficacy\"}, {\"text\": \"At data cutoff, treatment was ongoing in 50% (24/48) of patients who experienced aresponse\", \"kind\": \"efficacy\"}, {\"text\": \"Median DOR: 8.5 months(95% CI: 6.2-13.8)30\", \"kind\": \"efficacy\"}, {\"text\": \"Median OS: 12.6 months (95% CI: 9.2-19.2)³\", \"kind\": \"efficacy\"}, {\"text\": \"Median PFS: 6.5 months (95% CI: 4.7–8.4)\", \"kind\": \"efficacy\"}, {\"text\": \"Single-arm trials do not adequately characterize time-to-event endpoints such as OS and PFS. Thus, these data from KRYSTAL-1 cannot be interpreted as having OS and PFS benefit.\", \"kind\": \"efficacy\"}, {\"text\": \"CATEGORY 2A NCCN RECOMMENDED\", \"kind\": \"other\"}, {\"text\": \"DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*\", \"kind\": \"efficacy\"}, {\"text\": \"Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.\", \"kind\": \"efficacy\"}, {\"text\": \"Median follow-uptime was 12.9 months*\", \"kind\": \"efficacy\"}, {\"text\": \"75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3\", \"kind\": \"efficacy\"}, {\"text\": \"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.\", \"kind\": \"other\"}, {\"text\": \"DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 12374,
+  "output_tokens": 803,
+  "cost_usd": 0.0549289,
+  "duration_ms": 11735
+ }
+}

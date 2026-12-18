@@ -1,0 +1,17 @@
+{
+ "key": "600bd88bf270605234fd76ba9cac12a3aa7f1fa7609ae78af4656291e207df77",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:35:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6265,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Analysis of the overall symptomatic response as a function of age indicated that in CSID pediatric patients up to 3 years of age, 86% became asymptomatic.\"}], \"message\": \"The PI does not describe any specialty pharmacy follow-up, so this process claim needs program documentation. It also uses \\\"response\\\" without a definition, while the PI measures response as becoming asymptomatic.\", \"suggestion\": \"Specialty pharmacy staff will follow up with patients during the Sucraid 4-Day Free Trial.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"SUP\"], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older.\"}], \"message\": \"The claim presents Sucraid as treatment for CSID in general, but the PI indication is limited to sucrase deficiency, which is part of CSID, in patients 5 months of age and older. The claim that it is the \\\"only\\\" FDA-approved enzyme replacement therapy for CSID is not established by the PI and needs approval history to substantiate.\", \"suggestion\": \"Learn more about an FDA-approved enzyme replacement therapy indicated for sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adults and children 5 months of age and older, and download the prescription form.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5794,
+  "output_tokens": 2833,
+  "cost_usd": 0.00258811,
+  "duration_ms": 15923
+ }
+}

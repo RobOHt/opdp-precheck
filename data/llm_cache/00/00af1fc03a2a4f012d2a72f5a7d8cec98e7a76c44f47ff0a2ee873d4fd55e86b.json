@@ -1,0 +1,17 @@
+{
+ "key": "00af1fc03a2a4f012d2a72f5a7d8cec98e7a76c44f47ff0a2ee873d4fd55e86b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:06:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9500,
+ "text": "{\"judgments\": [{\"claim_id\": \"c15\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Box of 12 units\"}, {\"passage\": \"P2\", \"quote\": \"supplied as individually wrapped 5 gram pre-filled single-dose vaginal applicators in sealed foil pouches\"}], \"message\": \"The PI supports this: the package is a box of 12 units, and each applicator is individually wrapped and single-dose.\", \"suggestion\": null}, {\"claim_id\": \"c16\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Administer one (1) pre-filled single-dose applicator of PHEXXI (5 grams) vaginally immediately before (or up to one hour before) each episode of vaginal intercourse (2.1)\"}], \"message\": \"The PI supports the timing of use (immediately before or up to 1 hour before intercourse), but it reports no onset of effectiveness, so 'is effective immediately' is an efficacy speed claim the PI does not show.\", \"suggestion\": \"Phexxi is used immediately before sex, or up to 1 hour before each act of sex.\"}, {\"claim_id\": \"c20\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P20\", \"quote\": \"In clinical studies, post-coital testing demonstrated pH < 5 in the majority of subjects, and sperm motility reduction.\"}], \"message\": \"The claim describes semen raising vaginal pH to allow sperm mobility, but the PI describes Phexxi maintaining a low vaginal pH and reducing sperm motility, which is the opposite mechanism.\", \"suggestion\": \"In clinical studies, post-coital testing showed vaginal pH below 5 in most subjects and reduced sperm motility.\"}, {\"claim_id\": \"c25\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P27\", \"quote\": \"The efficacy of PHEXXI for the prevention of pregnancy was evaluated in a multi-center, open-label, single-arm clinical trial in the United States (AMP002; NCT03243305).\"}], \"message\": \"The PI reports no per-act effectiveness figure, and its only efficacy study was open-label and single-arm, so presenting a 99% per-act result as 'Phexxi prevented pregnancy 99% of the time' is not supported by the PI.\", \"suggestion\": \"In an open-label, single-arm clinical trial, Phexxi was used before each act of sex; the prescribing information does not report a per-act effectiveness rate.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7279,
+  "output_tokens": 4014,
+  "cost_usd": 0.0036094100000000004,
+  "duration_ms": 19154
+ }
+}

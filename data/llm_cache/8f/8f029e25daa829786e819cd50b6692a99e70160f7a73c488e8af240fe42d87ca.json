@@ -1,0 +1,17 @@
+{
+ "key": "8f029e25daa829786e819cd50b6692a99e70160f7a73c488e8af240fe42d87ca",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4725,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall, the percentage of females with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13.\"}, {\"passage\": \"P1\", \"quote\": \"Similarly, the overall percentage of females with unscheduled bleeding or spotting decreased from 61% in Cycle 1 to 40% in Cycle 13.\"}, {\"passage\": \"P11\", \"quote\": \"The bleeding pattern with SLYND was assessed systematically using patient diaries in Study CF111/303 in adult females.\"}], \"message\": \"The PI reports the same figures for adult females: scheduled bleeding or spotting fell from 81% to 26% and unscheduled from 61% to 40% between Cycle 1 and Cycle 13. The claim matches the PI on population, endpoint, time points and magnitude, and it does not imply more than the PI shows.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5438,
+  "output_tokens": 360,
+  "cost_usd": 0.0162469,
+  "duration_ms": 9757
+ }
+}

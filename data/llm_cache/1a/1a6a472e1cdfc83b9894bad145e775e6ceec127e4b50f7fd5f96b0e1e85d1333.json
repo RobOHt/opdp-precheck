@@ -1,0 +1,17 @@
+{
+ "key": "1a6a472e1cdfc83b9894bad145e775e6ceec127e4b50f7fd5f96b0e1e85d1333",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:34+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3640,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P4\", \"quote\": \"a multicenter, open-label, single-arm trial\"}], \"message\": \"The 42% ORR with 95% CI 32 to 52 matches the PI for 103 patients, and P4 confirms the single-arm design the claim names. The PI does not undercut the claim as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4937,
+  "output_tokens": 1574,
+  "cost_usd": 0.0017647600000000002,
+  "duration_ms": 8591
+ }
+}

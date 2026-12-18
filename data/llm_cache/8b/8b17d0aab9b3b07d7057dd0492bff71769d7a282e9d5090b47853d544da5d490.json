@@ -1,0 +1,17 @@
+{
+ "key": "8b17d0aab9b3b07d7057dd0492bff71769d7a282e9d5090b47853d544da5d490",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:10+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4531,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PEMAZYRE N = 107: 36% (27, 45)\"}], \"message\": \"The PI reports an overall response rate of 36% (95% CI 27 to 45) in 107 patients in FIGHT-202, previously treated with an FGFR2 fusion or rearrangement. The claim discloses that the trial was single-arm and does not imply complete responses.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5315,
+  "output_tokens": 818,
+  "cost_usd": 0.0014602600000000001,
+  "duration_ms": 5263
+ }
+}

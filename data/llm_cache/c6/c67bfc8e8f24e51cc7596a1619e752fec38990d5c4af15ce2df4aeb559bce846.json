@@ -1,0 +1,17 @@
+{
+ "key": "c67bfc8e8f24e51cc7596a1619e752fec38990d5c4af15ce2df4aeb559bce846",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:08+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4673,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"In Studies 1 and 2, REXULTI (plus ADT) 2 mg once daily and 3 mg once daily were superior to placebo plus ADT in reducing mean MADRS total scores.\"}, {\"passage\": \"P1\", \"quote\": \"At randomization, the mean MADRS total score was 27.\"}, {\"passage\": \"P2\", \"quote\": \"with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The PI supports that REXULTI 2 mg plus an antidepressant was superior to placebo plus an antidepressant on MADRS, with a baseline mean of 27 on a 0 to 60 scale. The specific changes of 8.4 and 5.2 points are not in the linked passages and must be confirmed against Table 12 before the claim is submitted.\", \"suggestion\": \"In two studies, REXULTI 2 mg or 3 mg added to an antidepressant reduced MADRS depression scores more than placebo added to an antidepressant, with a mean baseline score of 27 on a 60-point scale.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5125,
+  "output_tokens": 2653,
+  "cost_usd": 0.00233116,
+  "duration_ms": 13322
+ }
+}

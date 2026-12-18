@@ -1,0 +1,17 @@
+{
+ "key": "5cc7174ab1e18c6f3f9aeac736f41a77cc2b051ee78f2a2faee8056a1485e0f5",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:12+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2852,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In patients with advanced or metastatic breast cancer, the most common (incidence ≥ 20%) adverse reactions, including laboratory abnormalities, are leukocytes decreased, neutrophils decreased, hemoglobin decreased,\"}, {\"passage\": \"P5\", \"quote\": \"• nausea • increased kidney function test • tiredness • decreased platelet counts\"}, {\"passage\": \"P4\", \"quote\": \"• cough • rash • back pain • low blood sugar level\"}], \"message\": \"The PI lists these as the most common adverse reactions (incidence ≥ 20%) in advanced or metastatic breast cancer, and the Patient Information gives the same items in lay terms. The claim's wording is faithful: tiredness for fatigue, hair loss for alopecia, and low blood sugar level for glucose serum decreased. The word 'include' makes clear the list is not exhaustive.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4410,
+  "output_tokens": 731,
+  "cost_usd": 0.0157441,
+  "duration_ms": 6806
+ }
+}

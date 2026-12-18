@@ -1,0 +1,86 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_TAZVERIK_188907",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Ipsen Biopharmaceuticals, Inc.",
+  "brand": "TAZVERIK",
+  "generic": "tazemetostat",
+  "letter_url": "https://www.fda.gov/media/188907/download",
+  "material_type": "HCP webpage",
+  "material_description": "\"Clinical Trial Results\" webpage of the Tazverik follicular lymphoma healthcare provider website (TAZ-US-000086).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188899/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_TAZVERIK_188907/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "7db07b5f-4e22-467c-9c0a-f830b08dbb1d",
+   "version": 8,
+   "published_date": "2024-08-20",
+   "effective_date": "20240815",
+   "path": "data/raw/labels/7db07b5f-4e22-467c-9c0a-f830b08dbb1d/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a one page, poster sized image PDF of the whole webpage (OCR only); a tiled OCR pass (scripts/gold_d3b_ocr_tiles.py) was added to the cache because whole page OCR missed most of the small text. The waterfall plots FDA describes carry the two percentage claims and are not recorded separately. The MT claim is on the exhibit as \"98% (n=41/42) of EZH2 MT patients had a reduction in tumor volume\" (the letter adds \"the\"), but the OCR misreads it (match ratio 0.76), so it keeps claim_in_exhibit false.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_TAZVERIK_188907#r1",
+   "letter_id": "2025-09-09_TAZVERIK_188907",
+   "record_kind": "claim",
+   "claim_text": "71% (n=34/48) of EZH2 WT patients had a reduction in tumor volume",
+   "location": "\"Clinical Trial Results\" webpage, \"Additional Data\" tab, WT cohort waterfall plot",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "The share of patients with any reduction in tumor volume is a disease control rate that includes stable disease; Tazverik was approved on ORR and duration of response from a single arm study that cannot attribute stable disease to the drug rather than the natural history of follicular lymphoma, and the 'LIMITATIONS' disclosures do not correct this.",
+   "fda_quote": "These representations of SD and DCR make this promotional communication misleading by suggesting that Tazverik improves DCR in patients with relapsed or refractory follicular lymphoma, when the study from which the presentations were drawn could not demonstrate this result.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_TAZVERIK_188907#r2",
+   "letter_id": "2025-09-09_TAZVERIK_188907",
+   "record_kind": "claim",
+   "claim_text": "98% (n=41/42) of the EZH2 MT patients had a reduction in tumor volume",
+   "location": "\"Clinical Trial Results\" webpage, \"Additional Data\" tab, MT cohort waterfall plot",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "The share of patients with any reduction in tumor volume is a disease control rate that includes stable disease; Tazverik was approved on ORR and duration of response from a single arm study that cannot attribute stable disease to the drug rather than the natural history of follicular lymphoma, and the 'LIMITATIONS' disclosures do not correct this.",
+   "fda_quote": "Consequently, the DCR calculations (i.e., the percent of patients who had a reduction in tumor volume), which are based on a composite that includes SD data, are not supported by the data cited.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/7db07b5f-4e22-467c-9c0a-f830b08dbb1d/v8.xml"
+}

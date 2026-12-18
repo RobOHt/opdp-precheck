@@ -1,0 +1,17 @@
+{
+ "key": "d3609eb998380e549fede34114bba16465e2f813910fd4ba8434f0bc1856f144",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:10+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7263,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Among 635 patients who received a starting dose of PEMAZYRE 13.5 mg across clinical trials, RPED occurred in 11% of patients, including Grade 3-4 RPED in 1.3%.\"}, {\"passage\": \"P2\", \"quote\": \"Clinical trials of PEMAZYRE did not conduct routine monitoring including optical coherence tomography (OCT) to detect asymptomatic RPED; therefore, the incidence of asymptomatic RPED with PEMAZYRE is unknown.\"}, {\"passage\": \"P4\", \"quote\": \"Perform a comprehensive ophthalmological examination including OCT prior to initiation of PEMAZYRE and every 2 months for the first 6 months and every 3 months thereafter during treatment.\"}], \"message\": \"The PI reports RPED in 11% of 635 patients starting at 13.5 mg, with Grade 3-4 RPED in 1.3%, states that trials did not routinely monitor with OCT so asymptomatic RPED incidence is unknown, and gives the same examination schedule the claim describes.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6257,
+  "output_tokens": 1144,
+  "cost_usd": 0.00191806,
+  "duration_ms": 6253
+ }
+}

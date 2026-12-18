@@ -1,0 +1,17 @@
+{
+ "key": "328cf80099783530af4a3634fd1d9069593113aef6c7c1e929bf7d1a850b883f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:58:24+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1944,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results (ORR 42%, median DoR 9.7 months) and contains no risk information, so risks have no presence to compare with the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of the indication is given; the text only describes a trial's enrolled population\", \"The adult age restriction is not stated\", \"Accelerated approval based on ORR and DoR is not disclosed\", \"The requirement that continued approval may depend on a confirmatory trial is not mentioned\", \"The FGFR2 gene fusion or rearrangement requirement is described only as trial enrollment, not as a condition of use\"], \"message\": \"The piece does not state what LYTGOBI is indicated for, so readers cannot tell the approved population or limits from it. The trial description it does give, which covers previously treated patients with FGFR2 fusions, should be paired with the full indication and its accelerated-approval status.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2193,
+  "output_tokens": 942,
+  "cost_usd": 0.0011831,
+  "duration_ms": 6898
+ }
+}

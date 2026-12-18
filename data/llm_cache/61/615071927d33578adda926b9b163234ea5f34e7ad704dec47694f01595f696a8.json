@@ -1,0 +1,17 @@
+{
+ "key": "615071927d33578adda926b9b163234ea5f34e7ad704dec47694f01595f696a8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:14:08+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 929,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy and dosing claims with no risk information, so the risks have no prominence at all relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Specifies no condition; 'the fungus' is not identified as toenail onychomycosis\", \"Omits that treatment is for toenail(s) only, not fingernails or other sites\", \"Omits the causative organisms, Trichophyton rubrum and Trichophyton mentagrophytes\"], \"message\": \"The piece never states the indication and instead broadens the product to treating 'the fungus' generally. It should name toenail onychomycosis due to T. rubrum or T. mentagrophytes.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1783,
+  "output_tokens": 770,
+  "cost_usd": 0.0009381000000000001,
+  "duration_ms": 6909
+ }
+}

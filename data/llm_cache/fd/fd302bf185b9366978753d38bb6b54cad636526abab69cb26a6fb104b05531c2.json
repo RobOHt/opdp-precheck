@@ -1,0 +1,17 @@
+{
+ "key": "fd302bf185b9366978753d38bb6b54cad636526abab69cb26a6fb104b05531c2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:54:49+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5044,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"not_assessed\", \"categories\": [], \"evidence\": [], \"message\": \"The text is a page header or layout label (campaign/option labels and a document code), not a promotional claim about the drug or its use, so it is not assessed as a drug claim. The page-level content is judged through c3 and c4.\", \"suggestion\": null}, {\"claim_id\": \"c2\", \"verdict\": \"not_assessed\", \"categories\": [], \"evidence\": [], \"message\": \"The text is a fragment of the page's layout or campaign header, not a promotional claim about the drug or its use. It is not assessed as a drug claim.\", \"suggestion\": null}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"This Medication Guide has been approved by the U.S. Food and Drug Administration.\"}], \"message\": \"The claim says TEVIMBRA is approved in 'certain upper GI cancers' without naming them, which leaves out the Indications and Usage limits: esophageal squamous cell carcinoma (first line with platinum chemotherapy and PD-L1 (≥1), or previously treated after prior chemotherapy without a PD-(L)1 inhibitor) and HER2-negative gastric or gastroesophageal junction adenocarcinoma (first line with platinum and fluoropyrimidine chemotherapy, PD-L1 (≥1)).\", \"suggestion\": \"TEVIMBRA is approved for certain upper GI cancers: unresectable or metastatic esophageal squamous cell carcinoma (first line in combination with platinum chemotherapy in PD-L1 (≥1) tumors, or as a single agent after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor) and HER2-negative gastric or gastroesophageal junction adenocarcinoma (first line in combination with platinum and fluoropyrimidine chemotherapy in PD-L1 (≥1) tumors).\"}, {\"claim_id\": \"c4\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"The most common side effects of TEVIMBRA when used in combination with platinum-containing chemotherapy include:\"}], \"message\": \"The claim states the drug is 'approved in certain upper GI cancers' without naming the indications, which omits the PI's limits on line of therapy, PD-L1 expression, and required combination with chemotherapy. The passages cited for this claim (medication guide side-effect lists) do not state the indications, so the indication content is taken from the Indications and Usage section cited in c3.\", \"suggestion\": \"TEVIMBRA is approved for certain upper GI cancers: unresectable or metastatic esophageal squamous cell carcinoma (first line in combination with platinum chemotherapy in PD-L1 (≥1) tumors, or as a single agent after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor) and HER2-negative gastric or gastroesophageal junction adenocarcinoma (first line in combination with platinum and fluoropyrimidine chemotherapy in PD-L1 (≥1) tumors).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5326,
+  "output_tokens": 1093,
+  "cost_usd": 0.0017255200000000001,
+  "duration_ms": 7267
+ }
+}

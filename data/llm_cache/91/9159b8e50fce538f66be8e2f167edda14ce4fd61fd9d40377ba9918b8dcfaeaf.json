@@ -1,0 +1,17 @@
+{
+ "key": "9159b8e50fce538f66be8e2f167edda14ce4fd61fd9d40377ba9918b8dcfaeaf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12247,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Complete (CCyR) | Overall (N = 267): 46% | Cohort R/I Cohort (N = 203): 40% | Cohort T315I Cohort (N = 64): 66%\"}, {\"passage\": \"P20\", \"quote\": \"Primary endpoint for CP-CML cohorts was MCyR by 12 months, which combines both complete (no detectable Ph+ cells) and partial (1% to 35% Ph+ cells in at least 20 metaphases) cytogenetic responses.\"}, {\"passage\": \"P8\", \"quote\": \"Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Major (MCyR) | Overall (N = 267): 55% | Cohort R/I Cohort (N = 203): 51% | Cohort T315I Cohort (N = 64): 70%\"}, {\"passage\": \"P2\", \"quote\": \"The efficacy of ICLUSIG was evaluated in PACE (NCT01207440), a single-arm, open-label, international, multicenter trial.\"}], \"message\": \"The 70% major cytogenetic response rate at 12 months matches the PI, and the claim discloses the single-arm, open-label design. The 66% complete cytogenetic response is also in the PI, but the claim gives it no time point or confidence interval, and the PI does not state when CCyR was assessed, so it could be read as a 12-month figure. The listed passages also do not tie the 45 mg starting dose to PACE specifically.\", \"suggestion\": \"In PACE, a single-arm, open-label trial, 70% (95% CI: 58%, 81%) of 64 patients with T315I-positive chronic phase CML resistant or intolerant to a prior kinase inhibitor achieved major cytogenetic response by 12 months (the primary endpoint) with ICLUSIG at a starting dose of 45 mg once daily; 66% (95% CI: 53%, 77%) achieved complete cytogenetic response.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8650,
+  "output_tokens": 4071,
+  "cost_usd": 0.004071410000000001,
+  "duration_ms": 20634
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d34ed93b25dae285317aafc0119bdceaf2fa6b9f00a03d46b74fe71e89c525d6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:59:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3408,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, only the indication statement, so the risks cannot be presented with any prominence relative to benefit claims.\"}, \"indication\": {\"statement\": \"NEXTSTELLIS (drospirenone and estetrol tablets) is indicated for use by females of reproductive potential to prevent pregnancy. Limitation of use: NEXTSTELLIS may be less effective in females with a BMI of 30 kg/m2 or higher, and in these females decreasing effectiveness may be associated with increasing BMI.\", \"missing\": [], \"message\": \"The piece's indication matches the PI, including the population (females of reproductive potential), the purpose (prevention of pregnancy), and the BMI of 30 kg/m² or higher limitation of use. Nothing is omitted or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2875,
+  "output_tokens": 1452,
+  "cost_usd": 0.0016015,
+  "duration_ms": 6904
+ }
+}

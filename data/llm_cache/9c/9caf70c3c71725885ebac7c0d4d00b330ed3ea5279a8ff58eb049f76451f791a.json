@@ -1,0 +1,17 @@
+{
+ "key": "9caf70c3c71725885ebac7c0d4d00b330ed3ea5279a8ff58eb049f76451f791a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:35:54+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4087,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"ADM\", \"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"may help some obese or overweight adults, who also have weight related medical problems, lose weight and keep the weight off.\"}], \"message\": \"The claim says Contrave reduces hunger and controls cravings, but the PI reports no hunger or craving results and describes only weight loss. Presenting these effects as the way the drug works also goes beyond the PI, which does not establish how Contrave works (the ad's own supporting text says the mechanism is not fully understood).\", \"suggestion\": \"Contrave is a prescription medicine that may help some obese or overweight adults with weight related medical problems lose weight and keep the weight off, when used with a reduced-calorie diet and increased physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4949,
+  "output_tokens": 296,
+  "cost_usd": 0.0135935,
+  "duration_ms": 3504
+ }
+}

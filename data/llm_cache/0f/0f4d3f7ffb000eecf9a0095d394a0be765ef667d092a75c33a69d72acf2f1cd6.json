@@ -1,0 +1,17 @@
+{
+ "key": "0f4d3f7ffb000eecf9a0095d394a0be765ef667d092a75c33a69d72acf2f1cd6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:10:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5297,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}], \"message\": \"The claim presents a median value for an endpoint labelled HFS, drawn from secondary Kaplan-Meier estimates, but the PI does not report any HFS endpoint. The only median reported for AMPECT is a median duration of response that was not reached (NR, 95% CI 6.5 to NE months).\", \"suggestion\": \"Remove the unlabelled HFS median. If a durability result is shown, use the PI's median duration of response: not reached (95% CI 6.5, NE months) among 12 responders.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"EFF\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Range in months | FYARRO (N=31): 5.6, 55.5\"}], \"message\": \"The claim suggests responses last more than 4 years, but the PI reports a range of 5.6 to 55.5 months for duration of response, and the median was not reached. Only a single responder's duration reached that length, and the duration results are based on 12 responders, not all 31 patients.\", \"suggestion\": \"Among 12 patients with a response in the single-arm AMPECT trial, the median duration of response was not reached (95% CI 6.5 months to not estimable), and the duration ranged from 5.6 to 55.5 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5698,
+  "output_tokens": 2526,
+  "cost_usd": 0.0024138099999999997,
+  "duration_ms": 12736
+ }
+}

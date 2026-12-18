@@ -1,0 +1,17 @@
+{
+ "key": "94c195c571eb091d5ef0f3faf3f068eed9d8e5d61a157eacfb7be8cd2b3c24bc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5963,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR::ABL1.\"}, {\"passage\": \"P1\", \"quote\": \"Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dosage of 30 mg or 45 mg orally once daily.\"}, {\"passage\": \"P4\", \"quote\": \"Consider discontinuing ICLUSIG if hematologic response has not occurred by 3 months.\"}], \"message\": \"The starting dose, dose reduction at ≤1% BCR::ABL1, re-escalation, and 3-month discontinuation guidance match P1 and P4. The food statement ('may be taken with or without food') appears in none of the listed passages and needs confirmation against the full PI Dosage and Administration section.\", \"suggestion\": \"Keep the dosing statements as written. Confirm the with-or-without-food sentence against the full PI Dosage and Administration section before submission, or remove it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5731,
+  "output_tokens": 2278,
+  "cost_usd": 0.0023042600000000002,
+  "duration_ms": 11361
+ }
+}

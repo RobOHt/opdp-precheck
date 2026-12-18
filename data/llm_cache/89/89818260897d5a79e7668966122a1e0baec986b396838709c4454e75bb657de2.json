@@ -1,0 +1,17 @@
+{
+ "key": "89818260897d5a79e7668966122a1e0baec986b396838709c4454e75bb657de2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:13:35+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2210,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Apply JUBLIA to affected toenails once daily for 48 weeks, using the integrated flow-through brush applicator.\"}, {\"passage\": \"P2\", \"quote\": \"Do not use JUBLIA in your mouth, eyes, or vagina.\"}], \"message\": \"The PI directs once-daily application to affected toenails for 48 weeks with the integrated flow-through brush applicator, requires complete coverage of the toenail, folds, bed, hyponychium and undersurface of the plate, and states that JUBLIA is not for use in the mouth, eyes or vagina.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3815,
+  "output_tokens": 919,
+  "cost_usd": 0.0011544200000000002,
+  "duration_ms": 6367
+ }
+}

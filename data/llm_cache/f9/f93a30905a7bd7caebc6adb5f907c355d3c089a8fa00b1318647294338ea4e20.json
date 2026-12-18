@@ -1,0 +1,17 @@
+{
+ "key": "f93a30905a7bd7caebc6adb5f907c355d3c089a8fa00b1318647294338ea4e20",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:43+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 51486,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"KRAZATI can cause severe gastrointestinal adverse reactions\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular tachyarrhythmias (eg, torsades de pointes) or sudden death\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and hepatitis\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal\"}], \"prominence\": {\"comparable\": false, \"note\": \"All four risks appear only in an 'Important Safety Information' block reached via a 'SAFETY' button/link at the bottom of each screen, while the prominent benefit headlines (e.g., '43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE', '75% OF RESPONDERS ACHIEVED A >50% RESPONSE') appear in the main content, so the risk information is not presented with comparable prominence.\"}, \"indication\": {\"statement\": \"KRAZATI is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test, who have received at least one prior systemic therapy. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this\", \"missing\": [\"The statement is truncated in the first appearance (ends mid-sentence at 'Continued approval for this'), though full text appears in later footers\", \"The piece's indication omits the 'as a single-agent' qualifier, though this is limited to NSCLC\", \"Colorectal cancer indication (KRAZATI in combination with cetuximab for previously treated KRAS G12C-mutated CRC) is not stated; the piece is NSCLC-only, so this is an omission rather than a broadening\"], \"message\": \"The NSCLC indication is otherwise accurately stated, including KRAS G12C mutation, FDA-approved test, adult population, locally advanced or metastatic disease, at least one prior systemic therapy, and accelerated approval. The only gaps are the 'single-agent' qualifier and the separate CRC-with-cetuximab indication, which the piece does not address.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 24543,
+  "output_tokens": 864,
+  "cost_usd": 0.1071896,
+  "duration_ms": 10053
+ }
+}

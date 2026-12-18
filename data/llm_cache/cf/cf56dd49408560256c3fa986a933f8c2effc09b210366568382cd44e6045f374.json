@@ -1,0 +1,17 @@
+{
+ "key": "cf56dd49408560256c3fa986a933f8c2effc09b210366568382cd44e6045f374",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:18:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3942,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with large, centrally located tumors, cavitating tumors, or extensive tumors extrinsic to the bronchus are at high risk for fatal massive hemoptysis.\"}, {\"passage\": \"P4\", \"quote\": \"PDT is contraindicated in patients with tumors eroding into a major blood vessel.\"}, {\"passage\": \"P3\", \"quote\": \"PHOTOFRIN followed by PDT can cause treatment-induced inflammation and obstruct the main airway.\"}, {\"passage\": \"P2\", \"quote\": \"Monitor patients closely between the laser light therapy and the mandatory debridement bronchoscopy for any evidence of respiratory distress.\"}], \"message\": \"The claim accurately restates the PI's hemoptysis risk (5.2), the PDT contraindication for tumors eroding into a major blood vessel (4), and the airway obstruction risk with monitoring (5.8). It discloses risk and does not minimize it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4367,
+  "output_tokens": 1396,
+  "cost_usd": 0.00161852,
+  "duration_ms": 6695
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "4485deeb823ab9f0510d2ec83813c4c26f0b675bfd1e781a25919901a99e222c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6223,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"The proportion of responders was significantly higher in the PHOTOFRIN PDT + OM group than in the OM Only group (77% vs. 39%, respectively; p<0.0001).\"}, {\"passage\": \"P3\", \"quote\": \"A multicenter, pathology blinded, randomized, controlled study was conducted in North America and Europe\"}], \"message\": \"The PI reports that 77% of patients on PDT plus omeprazole and 39% on omeprazole alone were responders (CR3 or better at any evaluation time point), with p<0.0001, in a multicenter, pathology-blinded, randomized, controlled study in patients with HGD in Barrett's esophagus. The claim's figures, population, comparator and definition match these results.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5873,
+  "output_tokens": 1617,
+  "cost_usd": 0.0020510100000000002,
+  "duration_ms": 10402
+ }
+}

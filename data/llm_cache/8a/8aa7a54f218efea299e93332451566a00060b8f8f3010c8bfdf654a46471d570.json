@@ -1,0 +1,17 @@
+{
+ "key": "8aa7a54f218efea299e93332451566a00060b8f8f3010c8bfdf654a46471d570",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4902,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"PLUVICTO is a radioligand therapeutic agent indicated for the treatment of adult patients with prostate-specific membrane antigen (PSMA)-positive metastatic castration-resistant prostate cancer (mCRPC) who have been treated with androgen receptor pathway inhibitor (ARPI) therapy, and\"}, {\"passage\": \"P4\", \"quote\": \"are considered appropriate to delay taxane-based chemotherapy, or\"}, {\"passage\": \"P7\", \"quote\": \"Select patients with previously treated mCRPC for treatment with PLUVICTO using LOCAMETZ or another approved PSMA positron emission tomography (PET) product based on PSMA expression in tumors.\"}], \"message\": \"The claim restates the approved indication: adults with PSMA-positive mCRPC previously treated with ARPI therapy who are either appropriate to delay taxane-based chemotherapy or have received prior taxane-based chemotherapy. The PI also directs selection of patients by PSMA PET imaging, which matches the statement about the PSMA PET scan.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5299,
+  "output_tokens": 429,
+  "cost_usd": 0.0163618,
+  "duration_ms": 3955
+ }
+}

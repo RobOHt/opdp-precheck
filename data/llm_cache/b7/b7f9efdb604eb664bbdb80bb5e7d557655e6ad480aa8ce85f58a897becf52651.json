@@ -1,0 +1,17 @@
+{
+ "key": "b7f9efdb604eb664bbdb80bb5e7d557655e6ad480aa8ce85f58a897becf52651",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:34+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3673,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common (≥30%) adverse reactions were stomatitis, fatigue, rash, infection, nausea, edema, diarrhea, musculoskeletal pain, decreased weight, decreased appetite, cough, vomiting, and dysgeusia.\"}], \"message\": \"The list matches the PI's most common adverse reactions at ≥30%, which P2 reports from the single-arm AMPECT study (lowest rate 32% for vomiting and dysgeusia). The claim does not state the population or study design, but it does not change the list's meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4925,
+  "output_tokens": 1197,
+  "cost_usd": 0.00149281,
+  "duration_ms": 15585
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0770b025038c484d1fd212b92ac48b16719486e86b803333fc003eee1cbb4b6f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:41:25+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2671,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece states the indication as a benefit claim and contains no risk information at all, so none of the PI's risks are presented, let alone with prominence comparable to the benefit.\"}, \"indication\": {\"statement\": \"FILSPARI is indicated to slow kidney function decline in adults with primary IgA nephropathy (IgAN) who are at risk for disease progression, and to reduce proteinuria in adults and children aged 8 years and older with focal segmental glomerulosclerosis (FSGS) without nephrotic syndrome.\", \"missing\": [], \"message\": \"The indication matches the PI's Indications and Usage in population, the at-risk-for-progression limit for IgAN, and the age 8+ and no-nephrotic-syndrome limits for FSGS. The piece does not broaden the indication, though its lack of any risk content is a separate fair-balance gap.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2495,
+  "output_tokens": 1302,
+  "cost_usd": 0.0014146999999999999,
+  "duration_ms": 7075
+ }
+}

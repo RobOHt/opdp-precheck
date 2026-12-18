@@ -1,0 +1,17 @@
+{
+ "key": "0a09984e761bb0c34325fbe27bce3055ea8e07e9c8bed25b71cdc793741fe617",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:12+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7441,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes repeated benefit and access claims (\\\"safe and effective authentic medicine,\\\" low vial prices of $349 to $499 per month, \\\"Very affordable\\\") but presents no risk information at all, so risk prominence is not comparable to the benefit presentation.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement for Zepbound is given; the piece never states that it is for weight reduction and long-term weight maintenance in adults with obesity or overweight with at least one weight-related comorbid condition\", \"Omits the treatment of moderate to severe obstructive sleep apnea in adults with obesity\", \"Omits use in combination with a reduced-calorie diet and increased physical activity as a requirement of the indication\", \"Omits the Limitation of Use that Zepbound should not be coadministered with other tirzepatide-containing products or GLP-1 receptor agonists\", \"Broadly promotes Zepbound as a safe and effective option for adults with obesity without the overweight-with-comorbidity or OSA qualifiers\"]  , \"message\": \"The piece promotes Zepbound as an obesity treatment option and its pricing and access, but never provides an indication statement. The population qualifiers, OSA indication, diet and exercise requirement, and coadministration limitation are all absent.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4262,
+  "output_tokens": 714,
+  "cost_usd": 0.0226402,
+  "duration_ms": 6380
+ }
+}

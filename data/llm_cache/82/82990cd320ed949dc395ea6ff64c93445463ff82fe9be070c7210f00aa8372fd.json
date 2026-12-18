@@ -1,0 +1,17 @@
+{
+ "key": "82990cd320ed949dc395ea6ff64c93445463ff82fe9be070c7210f00aa8372fd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:08:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 10743,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Antidepressants may increase suicidal thoughts and actions and worsen depression... in children and young adults.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Report fever, stiff muscles, and confusion, which can be life-threatening,...\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"...or uncontrolled muscle movements,...\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"Increased cholesterol; weight gain;...\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"Learn about uncontrolled unusual urges, read Medication Guide at REXULTI.com.\"}, {\"risk\": \"R9\", \"present\": true, \"piece_quote\": \"...high blood sugar; low white blood cells;...\"}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"dizziness on standing\"}, {\"risk\": \"R11\", \"present\": true, \"piece_quote\": \"...dizziness on standing; falls; seizures;...\"}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"...dizziness on standing; falls; seizures;...\"}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": true, \"piece_quote\": \"...trouble swallowing, or sleepiness may occur.\"}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The benefit claim '62% GREATER REDUCTION IN DEPRESSION SYMPTOMS' is a large headline frame, while most risks are spoken in rapid voiceover, shown in small supers, or listed in a footer that says 'These are not all of the side effects.'\"}, \"indication\": {\"statement\": \"When added to an antidepressant, REXULTI...\", \"missing\": [\"Schizophrenia in adults and pediatric patients ages 13 years and older is omitted entirely\", \"Agitation associated with dementia due to Alzheimer's disease is omitted, and the piece instead states 'REXULTI is not approved for dementia,' which contradicts the PI\", \"The limitation that REXULTI is not indicated as an as-needed (prn) treatment for agitation associated with dementia due to Alzheimer's disease is omitted\", \"The piece frames use as following a partial response to antidepressant therapy ('Partial response happens when your antidepressant alone isn't enough'), a prior-treatment requirement that the PI's MDD indication does not state\"], \"message\": \"The piece presents only the adjunctive MDD indication and omits the schizophrenia and Alzheimer's agitation indications. Its claim that REXULTI is not approved for dementia is inaccurate, and its partial-response framing adds a prior-treatment requirement the PI does not contain.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6685,
+  "output_tokens": 5773,
+  "cost_usd": 0.0047803,
+  "duration_ms": 26110
+ }
+}

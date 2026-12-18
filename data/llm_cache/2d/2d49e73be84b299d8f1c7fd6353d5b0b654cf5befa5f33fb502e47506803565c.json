@@ -1,0 +1,17 @@
+{
+ "key": "2d49e73be84b299d8f1c7fd6353d5b0b654cf5befa5f33fb502e47506803565c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9380,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common (≥20%) adverse reactions in patients with follicular lymphoma are fatigue, upper respiratory tract infection, musculoskeletal pain, nausea, and abdominal pain.\"}, {\"passage\": \"P1\", \"quote\": \"The risk of developing secondary malignancies is increased following treatment with TAZVERIK.\"}, {\"passage\": \"P1\", \"quote\": \"Across clinical trials of 758 adults who received TAZVERIK 800 mg twice daily as monotherapy, myelodysplastic syndrome (MDS), acute myeloid leukemia (AML), or B-cell acute lymphoblastic leukemia (B-ALL) occurred in 1.7% of patients.\"}], \"message\": \"The PI supports the follicular lymphoma adverse reaction list (P2, all at 20% or higher in Table 6) and the 1.7% MDS, AML or B-ALL rate across 758 adults given 800 mg twice daily as monotherapy (P1). The claim's adult-only figure does not cover the single pediatric T-LBL case, but it does not misstate the adult data.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7316,
+  "output_tokens": 2724,
+  "cost_usd": 0.0030482599999999997,
+  "duration_ms": 12345
+ }
+}

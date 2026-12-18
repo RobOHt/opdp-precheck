@@ -1,0 +1,17 @@
+{
+ "key": "1cf8aeced846b8f05a1012cad7af091750173974e8233aa37151e7def38d335f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4339,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FRUZAQLA can cause gastrointestinal perforation that can be serious and may lead to death.\"}, {\"passage\": \"P4\", \"quote\": \"severe stomach (abdominal) pain or stomach pain that does not go away\"}], \"message\": \"The claim is a risk statement that matches the Patient Information: gastrointestinal perforation can be serious and may lead to death, and patients should report symptoms right away. The \\\"right away\\\" and \\\"severe\\\" flags come from the PI's own warning language, not from a promotional benefit. The vomiting, fever or chills and nausea symptoms are not in the listed passages, so the reviewer should confirm them against the full symptom list in the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5150,
+  "output_tokens": 718,
+  "cost_usd": 0.0186117,
+  "duration_ms": 6415
+ }
+}

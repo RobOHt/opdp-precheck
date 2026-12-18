@@ -1,0 +1,108 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_QELBREE_188727",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Supernus Pharmaceuticals, Inc.",
+  "brand": "QELBREE",
+  "generic": "viloxazine extended-release capsules",
+  "letter_url": "https://www.fda.gov/media/188727/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement \"Flying Colors\" (TV ad), QBE.20230056.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188728/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_QELBREE_188727/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "aedf408d-0f84-418d-9416-7c39ddb0d29a",
+   "version": 11,
+   "published_date": "2025-08-18",
+   "effective_date": "20250815",
+   "path": "data/raw/labels/aedf408d-0f84-418d-9416-7c39ddb0d29a/v11.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 6 page storyboard PDF with a text layer. The before and after visuals FDA describes are part of the same objection as the audio claim and are not recorded separately. The storyboard splits the quoted line over frames 3a and 4 (\"To do lists...\" and \"More like to-done lists!\"), which the letter joins, so the matcher does not find it (ratio 0.54) and claim_in_exhibit stays false.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_QELBREE_188727#r1",
+   "letter_id": "2025-09-09_QELBREE_188727",
+   "record_kind": "claim",
+   "claim_text": "To do lists…more like to done lists!",
+   "location": "TV ad, audio, with images of the adults completing their tasks after Qelbree is introduced",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With images of the adults finishing every task once Qelbree is introduced, the line suggests complete resolution of ADHD symptoms; in the PI's adult study (Table 5) the AISRS total score fell 15.5 points with Qelbree versus 11.7 with placebo from baselines of 38.5 and 37.6, and 'helps make symptoms manageable' and 'Individual results may vary' do not mitigate this.",
+   "fda_quote": "The magnitude of improvement in AISRS scores in the clinical study does not correlate with the complete resolution of symptoms portrayed in the TV ad.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES (Table 5)"
+   ],
+   "label_section_ids": [
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_QELBREE_188727#r2",
+   "letter_id": "2025-09-09_QELBREE_188727",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Frequent scene changes during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because frequent scene changes during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_QELBREE_188727#r3",
+   "letter_id": "2025-09-09_QELBREE_188727",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, serious risk presentation with happy, smiling protagonists",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Presenting the serious risks of Qelbree alongside happy, smiling protagonists minimizes those risks.",
+   "fda_quote": "Additionally, the presentation of the serious risks associated with Qelbree juxtaposed with happy, smiling protagonists minimizes the risks of the drug.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/aedf408d-0f84-418d-9416-7c39ddb0d29a/v11.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "5397320fec6c5940e959d3990d34793939b414c98b0135516f00a8c24f1d0b74",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:28+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6964,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"the proportion of subjects reporting unscheduled bleeding or spotting per 28-day cycle decreased over time: 30.3% at Cycle 1 versus 17.4% at Cycle 12.\"}], \"message\": \"The PI reports these exact figures from Study C302 subject diaries, with unscheduled bleeding or spotting defined as Day 4 through Day 24 of a 28-day cycle, so the claim matches the PI for the same endpoint and time points.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6047,
+  "output_tokens": 1096,
+  "cost_usd": 0.00180761,
+  "duration_ms": 6367
+ }
+}

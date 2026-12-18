@@ -1,0 +1,17 @@
+{
+ "key": "227845b94f07b2adca79022804c767cb6943058bd1949753172ed32a82e84d59",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:37+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4419,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Serious allergic reactions can happen when you take QULIPTA or days after.\"}, {\"passage\": \"P9\", \"quote\": \"Hypersensitivity reactions can occur days after administration.\"}, {\"passage\": \"P2\", \"quote\": \"swelling of the face, lips, or tongue\"}, {\"passage\": \"P3\", \"quote\": \"High blood pressure or worsening of high blood pressure can happen when you take QULIPTA.\"}, {\"passage\": \"P8\", \"quote\": \"New-onset or worsening of pre-existing Raynaud’s phenomenon may occur.\"}, {\"passage\": \"P5\", \"quote\": \"The most common adverse reactions (incidence at least 4% and greater than placebo) are nausea, constipation, and fatigue/somnolence.\"}], \"message\": \"The PI supports each safety statement: serious allergic reactions including anaphylaxis, possibly days after dosing (P1, P9), the listed symptoms (P2, P9), new or worsening high blood pressure and Raynaud's phenomenon (P3, P8), and the most common adverse reactions at 4% and greater than placebo (P5). The 'right away' wording is the emergency-care instruction from P1, not a claim about speed of efficacy, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5065,
+  "output_tokens": 1706,
+  "cost_usd": 0.00187956,
+  "duration_ms": 8343
+ }
+}

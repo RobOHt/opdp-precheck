@@ -1,0 +1,17 @@
+{
+ "key": "6e586c3fc8f7904be1dd956b11328ed7858a39a6b2527c758b6aefdcabf0d80d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:31:27+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 7400,
+ "text": "{\"claims\": [{\"text\": \"ESCAPE THEMIGRAINE\", \"kind\": \"efficacy\"}, {\"text\": \"PUSH THROUGH DEBILITATING MIGRAINE SYMPTOMS?\", \"kind\": \"other\"}, {\"text\": \"RIDE IT OUT WITH THE TRADEOFFS OF TREATING?\", \"kind\": \"comparative\"}, {\"text\": \"WITH UBRELVY, THERE'S ANOTHER OPTION.\", \"kind\": \"comparative\"}, {\"text\": \"ONE DOSE WORKS FAST TO ELIMINATE MIGRAINE PAIN\", \"kind\": \"efficacy\"}, {\"text\": \"UBRELVY QUICKLY ELIMINATES MIGRAINE PAIN\", \"kind\": \"efficacy\"}, {\"text\": \"Some people had pain freedom within 2 hours.\", \"kind\": \"efficacy\"}, {\"text\": \"TREAT IT ANYTIME, ANYWHERE\", \"kind\": \"dosing\"}, {\"text\": \"WITHOUT WORRYING WHERE YOU ARE\", \"kind\": \"quality_of_life\"}, {\"text\": \"OR IF IT'S TOO LATE.\", \"kind\": \"dosing\"}, {\"text\": \"People took UBRELVY within 4 hours of a migraine attack.\", \"kind\": \"dosing\"}, {\"text\": \"Few people had side effects. Most common side effects were nausea (4%) and sleepiness (3%).\", \"kind\": \"safety\"}, {\"text\": \"MIGRAINE PAIN RELIEF STARTS WITH U\", \"kind\": \"efficacy\"}, {\"text\": \"YOU COULD PAY AS LITTLE AS $0*\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5255,
+  "output_tokens": 1820,
+  "cost_usd": 0.0359091,
+  "duration_ms": 13859
+ }
+}

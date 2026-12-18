@@ -1,0 +1,17 @@
+{
+ "key": "d212e2e50925acd7d9de23f3e8c88fdf04ed64ed0d7af2f46a168278a81baa7e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4724,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Trial EV-001 | N=246 68% | N=84 1%\"}, {\"passage\": \"P5\", \"quote\": \"Two randomized, multi-center, double-blind, placebo-controlled trials (EV-001 [NCT02334423] and EV-002 [NCT02334436])\"}], \"message\": \"The 68% and 70% responder rates at Day 30 and the 1% placebo rates match Table 3 (P1), and the placebo comparison and population are supported. The single 20-Unit dose is not stated in any of the passages provided, so it must be confirmed against the full PI Dosage and Administration section before the claim can be approved as written.\", \"suggestion\": \"Two randomized, double-blind, placebo-controlled trials in adults with moderate to severe glabellar lines: 68% and 70% of subjects treated with JEUVEAU achieved at least a 2-grade improvement from baseline at maximum frown at Day 30 (composite investigator and subject assessment), compared with 1% of placebo-treated subjects in each trial.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5383,
+  "output_tokens": 1818,
+  "cost_usd": 0.00199766,
+  "duration_ms": 9813
+ }
+}

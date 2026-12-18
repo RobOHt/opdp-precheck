@@ -1,0 +1,17 @@
+{
+ "key": "428b2e888b4dbe465ad44020bae6860f0615597e4771afb5b039159929b3fc9a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:51:39+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1612,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Bladder and kidney infections have also been reported, one of them serious enough to require hospitalization\"}], \"prominence\": {\"comparable\": true, \"note\": \"The risk appears in running body text rather than a footer or behind a link, but the excerpt contains no benefit claims, so prominence against benefits cannot be fully judged.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Statement of what the drug is indicated for (prevention of pregnancy)\", \"Population: females of reproductive potential\", \"Use as an on-demand method of contraception\", \"Limitation of use: not effective for preventing pregnancy when administered after intercourse\"], \"message\": \"The piece has no Indications section or statement of what Phexxi is for. It also omits the on-demand use and the limitation that it does not work when used after intercourse.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2011,
+  "output_tokens": 1028,
+  "cost_usd": 0.0010046,
+  "duration_ms": 6725
+ }
+}

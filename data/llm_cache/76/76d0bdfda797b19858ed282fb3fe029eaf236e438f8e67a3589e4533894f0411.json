@@ -1,0 +1,17 @@
+{
+ "key": "76d0bdfda797b19858ed282fb3fe029eaf236e438f8e67a3589e4533894f0411",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:02:15+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3435,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result from HPTN 084 and contains no risk information, so risks have no prominence at all relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Any statement of what Apretude is for, including pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection\", \"Population: adults and adolescents weighing at least 35 kg\", \"Requirement that the person be at risk for HIV-1 acquisition\", \"Requirement of a negative HIV-1 test before starting Apretude (with or without an oral cabotegravir lead-in)\"], \"message\": \"The piece makes no indication statement, so readers are not told the drug's purpose, population, or testing requirement. The HPTN 084 result describes efficacy in cisgender women only and does not substitute for the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2832,
+  "output_tokens": 1001,
+  "cost_usd": 0.0013327,
+  "duration_ms": 5995
+ }
+}

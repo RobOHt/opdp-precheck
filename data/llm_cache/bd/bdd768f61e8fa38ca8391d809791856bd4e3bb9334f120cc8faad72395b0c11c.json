@@ -1,0 +1,17 @@
+{
+ "key": "bdd768f61e8fa38ca8391d809791856bd4e3bb9334f120cc8faad72395b0c11c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:13:22+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 14732,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"gastrointestinal perforations and fistula\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"surgery and wound healing complications\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"severe and fatal hemorrhage\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"arterial and venous thromboembolic events\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"arterial and venous thromboembolic events\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"hypertension, hypertensive crisis, and hypertensive encephalopathy\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"posterior reversible encephalopathy syndrome\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"renal injury, proteinuria, and nephrotic syndrome\"}, {\"risk\": \"R9\", \"present\": true, \"piece_quote\": \"infusion related reactions\"}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"embryo fetal toxicity\"}, {\"risk\": \"R11\", \"present\": true, \"piece_quote\": \"ovarian failure\"}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"congestive heart failure\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risks appear only as a run-on list of headings inside the small-print Important Safety Information blocks, with no explanation of seriousness, while the benefit claims are headlined as indications and treatment information.\"}, \"indication\": {\"statement\": \"ALYMSYs® (bevacizumab-maly) in the U.S. is a vascular endothelial growth factor inhibitor indicated for the treatment of:\", \"missing\": [\"NSCLC: the stage qualifiers 'unresectable, locally advanced, recurrent or metastatic' are omitted; the piece says only 'First Line non squamous non small cell lung cancer'\", \"Ovarian: the 'platinum-resistant' restriction is omitted\", \"Ovarian: the 'recurrent' restriction is omitted\", \"Ovarian: the limit of no more than 2 prior chemotherapy regimens is omitted\", \"Ovarian: the pegylated liposomal doxorubicin and topotecan combination options are omitted; the piece lists only paclitaxel\"], \"message\": \"The lung and ovarian indications drop required qualifiers, so they read as broader than the label. The risk headings appear only as an unexplained list in the small-print safety blocks.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7390,
+  "output_tokens": 5467,
+  "cost_usd": 0.00386354,
+  "duration_ms": 24536
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "856bcade958c1500747caa1dce0deb0107205bd19a3a2c9d47a505069ab3a482",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6477,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Photosensitivity is experienced by patients in the eyes and skin, not for emergent patients.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Photosensitivity is experienced by patients in the eyes and skin, not for emergent patients.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Risk content is limited to two brief lines (inflammation and photosensitivity) amid extensive benefit claims (selective tumor retention, immune boosting, ablation depth), with no dedicated safety section and most serious PI risks omitted.\"}, \"indication\": {\"statement\": \"Photodynamic therapy also called PDT with Photofrin is an FDA approved treatment indicated for endobronchial non-small cell lung cancer.\", \"missing\": [\"Omits the distinct endobronchial NSCLC indications: treatment of microinvasive disease only in patients for whom surgery and radiotherapy are not indicated\", \"Omits that for obstructing endobronchial NSCLC the use is reduction of obstruction and palliation of symptoms in completely or partially obstructing tumors\", \"Broadens to all endobronchial NSCLC without stage/disease extent or prior treatment/eligibility limits\", \"Omits the palliative intent of the obstruction indication\"], \"message\": \"The piece states a generic indication for endobronchial NSCLC, broadening beyond the PI's specific microinvasive (surgery/radiotherapy not indicated) and obstructing-tumor palliation indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3942,
+  "output_tokens": 764,
+  "cost_usd": 0.0218697,
+  "duration_ms": 6613
+ }
+}

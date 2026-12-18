@@ -1,0 +1,17 @@
+{
+ "key": "3b0b49ef3e309ce13f73994ff10167411a488297be2ef3d13665f27dbd2f0294",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:45:46+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2197,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing, co-pay, or savings information, so the claim cannot be checked against it. Substantiating it requires the terms and eligibility criteria of the JubliaRx co-pay program, and the \\\"Most commercially insured patients\\\" population claim would need the same support.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The claim implies that treatment with JUBLIA removes a patient's fear or worry about the infection, but no retrieved PI passage reports any quality of life or patient-reported outcome data. The PI supports only the indication for topical treatment of onychomycosis of the toenail(s).\", \"suggestion\": \"JUBLIA is an azole antifungal indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3893,
+  "output_tokens": 1199,
+  "cost_usd": 0.00133022,
+  "duration_ms": 7536
+ }
+}

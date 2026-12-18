@@ -1,0 +1,17 @@
+{
+ "key": "7e53abb83b9d4a4ba48f92bb384ab051fd3090b276dae94d160ccddb0a5dbaee",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:12+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 992,
+ "text": "{\"claims\": [{\"text\": \"ATTACK CANCERMARGINS WITH NON-THERMAL LIGHT WITHPHOTODYNAMIC THERAPY\", \"kind\": \"mechanism\"}, {\"text\": \"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT WITH PHOTODYNAMIC THERAPY\", \"kind\": \"mechanism\"}, {\"text\": \"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT\", \"kind\": \"mechanism\"}, {\"text\": \"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT\", \"kind\": \"mechanism\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2413,
+  "output_tokens": 829,
+  "cost_usd": 0.014352400000000001,
+  "duration_ms": 9298
+ }
+}

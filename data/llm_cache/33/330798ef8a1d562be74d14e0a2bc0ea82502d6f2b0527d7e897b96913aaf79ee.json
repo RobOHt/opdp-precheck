@@ -1,0 +1,17 @@
+{
+ "key": "330798ef8a1d562be74d14e0a2bc0ea82502d6f2b0527d7e897b96913aaf79ee",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7207,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"ZEPBOUND is injected under the skin (subcutaneously) of your stomach (abdomen), thigh, or upper arm.\"}, {\"passage\": \"P3\", \"quote\": \"Use ZEPBOUND with a reduced-calorie diet and increased physical activity.\"}], \"message\": \"The injection sites and the use with a reduced-calorie diet and increased physical activity are supported by P4 and P3. The passages listed do not address once-weekly dosing timing, taking it at any time of day with or without meals, healthcare provider training, or rotating injection sites, so these need confirmation against the full Dosage and Administration section of the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6144,
+  "output_tokens": 1294,
+  "cost_usd": 0.0019124600000000002,
+  "duration_ms": 8198
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "11845980c2121fcc715ad08ea44509ddc51df7e6d43c18637adcc43ce9335381",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:46+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 15214,
+ "text": "{\"claims\": [{\"text\": \"Low rates of Grade 3 or 4 ARs with the exception of hypophosphatemia\", \"kind\": \"safety\"}, {\"text\": \"Increases in phosphate levels are a pharmacodynamic effect of PEMAZYRE\", \"kind\": \"mechanism\"}, {\"text\": \"ONE PILL, ONCE DAILY\", \"kind\": \"dosing\"}, {\"text\": \"A single tablet, once a day, with or without food\", \"kind\": \"dosing\"}, {\"text\": \"The recommended dose of PEMAZYRE is 13.5 mg taken orally once daily on a 21-day cycle: 14 on, and 7 off\", \"kind\": \"dosing\"}, {\"text\": \"PEMAZYRE can be taken WITH OR WITHOUT FOOD\", \"kind\": \"administration\"}, {\"text\": \"PEMAZYRE is available in three strengths to enable dose modifications as needed\", \"kind\": \"dosing\"}, {\"text\": \"Our mission is to help your patients start and stay on therapy by assisting with access and ongoing support.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8518,
+  "output_tokens": 1299,
+  "cost_usd": 0.044135400000000005,
+  "duration_ms": 9277
+ }
+}

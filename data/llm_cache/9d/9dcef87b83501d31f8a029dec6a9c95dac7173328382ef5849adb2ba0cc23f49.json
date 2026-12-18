@@ -1,0 +1,17 @@
+{
+ "key": "9dcef87b83501d31f8a029dec6a9c95dac7173328382ef5849adb2ba0cc23f49",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:06+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5178,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"allergic to ubrogepant or any of the ingredients in UBRELVY.\"}, {\"passage\": \"P3\", \"quote\": \"Hypersensitivity reactions can occur minutes, hours, or days after administration.\"}], \"message\": \"The PI's contraindication applies to any allergy to ubrogepant or its ingredients, but the claim limits it to a serious allergic reaction, so a patient with a non-serious allergy could wrongly conclude the drug is safe for them. The rest of the claim (the strong CYP3A4 inhibitor contraindication, the timing of allergic reactions, and the nausea and somnolence frequencies) matches the PI.\", \"suggestion\": \"Do not take UBRELVY if you are allergic to ubrogepant or any ingredient in UBRELVY, or if you take a strong CYP3A4 inhibitor such as ketoconazole, clarithromycin, or itraconazole. Allergic reactions, including anaphylaxis, trouble breathing, and swelling of the face or throat, can happen minutes, hours, or days after taking UBRELVY. The most common side effects (at least 2% and more often than with placebo) were nausea and sleepiness (somnolence).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5493,
+  "output_tokens": 2368,
+  "cost_usd": 0.00227691,
+  "duration_ms": 10986
+ }
+}

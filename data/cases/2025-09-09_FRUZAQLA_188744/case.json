@@ -1,0 +1,152 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_FRUZAQLA_188744",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Takeda Pharmaceuticals USA, Inc.",
+  "brand": "FRUZAQLA",
+  "generic": "fruquintinib",
+  "letter_url": "https://www.fda.gov/media/188744/download",
+  "material_type": "consumer webpage",
+  "material_description": "“Quality of Life” webpage (US-FRZ-0459v2.0) on the FRUZAQLA Consumer Website",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188741/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_FRUZAQLA_188744/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "186d786e-dc8a-45f2-b5e1-01ac0201879f",
+   "version": 5,
+   "published_date": "2025-03-10",
+   "effective_date": "20250306",
+   "path": "data/raw/labels/186d786e-dc8a-45f2-b5e1-01ac0201879f/v5.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Consumer webpage capture (one tall page, no text layer, OCR'd in strips with a layout-aware reading order). FDA relies on FRESCO-2 PRO design limitations that are not in the PI, so no record is checkable from the label; out of scope. Claims keep the letter's nested-bullet glyph 'o' as the letter text prints it.",
+  "categories": [
+   "SEC",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188744#r1",
+   "letter_id": "2025-09-09_FRUZAQLA_188744",
+   "record_kind": "claim",
+   "claim_text": "IN THE FRESCO-2 STUDY FRUZAQLA HELPED PRESERVE CERTAIN QUALITY OF LIFE MEASURES",
+   "location": "“Quality of Life” webpage",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The webpage suggests Fruzaqla has shown a benefit on global quality of life. The FRESCO-2 PRO endpoints were secondary with no alpha allocation, lost patients to attrition (notably in the placebo arm), were assessed too rarely with a recall period that missed on-treatment days, could be confounded by unrelated life events, and used time-to-deterioration analyses that miss patients who stopped treatment, so the data are exploratory and support no comparison between arms.",
+   "fda_quote": "The PRO data are, therefore, considered exploratory (i.e., hypothesis generating), and they do not demonstrate that “Fruzaqla helped preserve certain quality of life measures.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188744#r2",
+   "letter_id": "2025-09-09_FRUZAQLA_188744",
+   "record_kind": "claim",
+   "claim_text": "A quality of life survey taken as part of the study showed more than 70% of people living with metastatic colorectal cancer (mCRC) taking FRUZAQLA + BSC reported their symptoms staying the same or taking longer to get worse compared with people taking placebo + BSC.",
+   "location": "“Quality of Life” webpage",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The webpage suggests Fruzaqla has shown a benefit on global quality of life. The FRESCO-2 PRO endpoints were secondary with no alpha allocation, lost patients to attrition (notably in the placebo arm), were assessed too rarely with a recall period that missed on-treatment days, could be confounded by unrelated life events, and used time-to-deterioration analyses that miss patients who stopped treatment, so the data are exploratory and support no comparison between arms.",
+   "fda_quote": "Due to this attrition of patients over the course of the study, notably in the placebo arm, and the lack of multiplicity adjustments for any PRO endpoints, no comparisons between the treatment arm and the placebo arm, such as those in the webpage described above, can be made.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188744#r3",
+   "letter_id": "2025-09-09_FRUZAQLA_188744",
+   "record_kind": "claim",
+   "claim_text": "People taking FRUZAQLA completed several questionnaires that used different scales to measure well-being. o These scales measure the time it takes for symptoms of cancer to get worse o The questions cover how well people lived their lives with the disease (in terms of physical, emotional, and social functioning) and how bad their symptoms were",
+   "location": "“Quality of Life” webpage",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The webpage suggests Fruzaqla has shown a benefit on global quality of life. The FRESCO-2 PRO endpoints were secondary with no alpha allocation, lost patients to attrition (notably in the placebo arm), were assessed too rarely with a recall period that missed on-treatment days, could be confounded by unrelated life events, and used time-to-deterioration analyses that miss patients who stopped treatment, so the data are exploratory and support no comparison between arms.",
+   "fda_quote": "First, while PROs for global QoL were included in the FRESCO-2 study as secondary endpoints, there was no alpha-allocation.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188744#r4",
+   "letter_id": "2025-09-09_FRUZAQLA_188744",
+   "record_kind": "claim",
+   "claim_text": "Symptoms that took longer to get worse with FRUZAQLA + BSC vs placebo + BSC: o Emotional health o Social well-being o Tiredness (fatigue) o Nausea/vomiting o Trouble sleeping (insomnia)",
+   "location": "“Quality of Life” webpage",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The webpage suggests Fruzaqla has shown a benefit on global quality of life. The FRESCO-2 PRO endpoints were secondary with no alpha allocation, lost patients to attrition (notably in the placebo arm), were assessed too rarely with a recall period that missed on-treatment days, could be confounded by unrelated life events, and used time-to-deterioration analyses that miss patients who stopped treatment, so the data are exploratory and support no comparison between arms.",
+   "fda_quote": "Fourth, PRO outcome endpoints that use time to deterioration in the analysis (i.e., amount of time for symptoms of disease to get worse or stay the same) are difficult to interpret.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188744#r5",
+   "letter_id": "2025-09-09_FRUZAQLA_188744",
+   "record_kind": "claim",
+   "claim_text": "Symptoms that stayed the same with FRUZAQLA + BSC vs placebo + BSC: o Physical health o Brain functions (like memory or attention) o Pain",
+   "location": "“Quality of Life” webpage",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The webpage suggests Fruzaqla has shown a benefit on global quality of life. The FRESCO-2 PRO endpoints were secondary with no alpha allocation, lost patients to attrition (notably in the placebo arm), were assessed too rarely with a recall period that missed on-treatment days, could be confounded by unrelated life events, and used time-to-deterioration analyses that miss patients who stopped treatment, so the data are exploratory and support no comparison between arms.",
+   "fda_quote": "Because the study was not designed to account for these potential confounding factors, the outcome may reflect elements of a patient’s QoL that are not directly related to the condition or the treatment being studied.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/186d786e-dc8a-45f2-b5e1-01ac0201879f/v5.xml"
+}

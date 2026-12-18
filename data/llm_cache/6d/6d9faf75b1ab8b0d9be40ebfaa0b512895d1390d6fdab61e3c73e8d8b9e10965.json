@@ -1,0 +1,17 @@
+{
+ "key": "6d9faf75b1ab8b0d9be40ebfaa0b512895d1390d6fdab61e3c73e8d8b9e10965",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:37:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7909,
+ "text": "{\"judgments\": [{\"claim_id\": \"c14\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Product of Spain\"}, {\"passage\": \"P3\", \"quote\": \"Biosimilarity of ALYMSYS has been demonstrated for the condition(s) of use (e.g. indication(s), dosing regimen(s)), strength(s), dosage form(s), and route(s) of administration described in its Full Prescribing Information.\"}], \"message\": \"The PI supports that ALYMSYS is a biosimilar and that it is product of Spain (P2, P3). The passages do not name the reference product, so confirm the Avastin naming against the full PI before submission.\", \"suggestion\": null}, {\"claim_id\": \"c38\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Advise patients to immediately contact their health care provider for high fever, rigors, persistent or severe abdominal pain, severe constipation, or vomiting\"}], \"message\": \"The PI contains no information about a treatment team or support services, so the promise that 'there will always be someone there to help' has no support in the label. The PI only advises contacting the health care provider for specific symptoms.\", \"suggestion\": \"Your healthcare provider can answer your questions about ALYMSYS treatment, and the Patient Information tells you which symptoms mean you should contact them right away.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6407,
+  "output_tokens": 2538,
+  "cost_usd": 0.00268571,
+  "duration_ms": 14267
+ }
+}

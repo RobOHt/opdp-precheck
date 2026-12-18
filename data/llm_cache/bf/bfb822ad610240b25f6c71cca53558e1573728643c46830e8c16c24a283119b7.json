@@ -1,0 +1,17 @@
+{
+ "key": "bfb822ad610240b25f6c71cca53558e1573728643c46830e8c16c24a283119b7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:39+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2739,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Figure 1 : Change from Baseline in Monthly Migraine Days in Study 1\"}], \"message\": \"The claim implies that QULIPTA improves patients' ability to keep plans and daily functioning, but the PI reports only changes in monthly migraine days and contains no patient-reported or functional outcome data on keeping plans. The before-and-after impression is not supported by the PI.\", \"suggestion\": \"Remove the claim about keeping plans, or limit it to what the PI shows, for example: \\\"QULIPTA is indicated for the preventive treatment of migraine in adults.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4437,
+  "output_tokens": 271,
+  "cost_usd": 0.0111378,
+  "duration_ms": 3099
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "a51f98b8aba0603a85cd14d698eb155b7bf5d199c7dfc09569dfbf56474ceeb8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6409,
+ "text": "{\"judgments\": [{\"claim_id\": \"c25\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [], \"message\": \"The listed PI passages contain only side effect headings and reporting information; none report the rate of discontinuation due to adverse reactions. The '2%' figure appears elsewhere in the label (clinical trial adverse reaction data), which would need to be checked to confirm the exact figure, population and the 'less than 2%' wording.\", \"suggestion\": null}, {\"claim_id\": \"c26\", \"verdict\": \"not_assessed\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [], \"message\": \"This is a heading directing patients to telehealth access. It makes no claim about the drug's efficacy or safety, and the listed PI passages (instructions for use) do not bear on it.\", \"suggestion\": null}, {\"claim_id\": \"c27\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P16\", \"quote\": \"It is normal for a small amount of gel to be left in the applicator. You will still get the right dose.\"}], \"message\": \"The claim implies a convenient, discreet experience with no need to undress. The PI says Phexxi is a vaginal gel applied with a pre-filled applicator, which the claim does not mention. Delivery and prescription logistics cannot be verified from the PI and need a non-PI source.\", \"suggestion\": \"Have your prescription sent to your home.\"}, {\"claim_id\": \"c28\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The offer of free product depends on the savings program's terms and eligibility, which the PI does not address. The unqualified 'FREE' headline is not tied to eligibility in the claim itself, and the program terms would be needed to verify it.\", \"suggestion\": \"Eligible women may receive their first prescription of Phexxi free through the Phexxi Savings Program. Terms and conditions apply.\"}, {\"claim_id\": \"c29\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The savings program amounts (free first prescription, refills as little as $25) are pricing and eligibility terms that the PI does not address. They must be verified against the program's terms and conditions.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6023,
+  "output_tokens": 807,
+  "cost_usd": 0.0230701,
+  "duration_ms": 7037
+ }
+}

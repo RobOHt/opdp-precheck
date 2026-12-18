@@ -1,0 +1,17 @@
+{
+ "key": "47130ce685fc3c5dbdec760d2bea74fe448e27686d57b5f7bafaaae9a29fb438",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4680,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Table 16. HIV-1 Infection Results during Randomized Phase in HPTN 084: Extended Retrospective Virologic Testing with Readjudicated Endpoints\"}, {\"passage\": \"P1\", \"quote\": \"HIV-1 incident infections (incidence rate per 100 person-years) | APRETUDE (N = 1,613): 3 (0.15) | TRUVADA (N = 1,610): 36 (1.85)\"}, {\"passage\": \"P3\", \"quote\": \"3,224 cisgender women were randomized 1:1 and received either APRETUDE (n = 1,614) or TRUVADA (n = 1,610)\"}], \"message\": \"The 3 vs 36 infections and 0.15 vs 1.85 rates are from an extended retrospective analysis with readjudicated endpoints (Table 16), not the trial's primary result, and the claim does not say so. The claim also pairs the 3,224 randomized total with counts from analysis populations of 1,613 and 1,610, so the denominator does not match the figures shown. The randomized design, double-blind status and the comparison with Truvada are supported by the PI.\", \"suggestion\": \"In HPTN 084, a randomized, double-blind superiority study of 3,224 cisgender women, 3 of 1,613 women who received Apretude and 36 of 1,610 women who took oral Truvada had HIV-1 infection on extended retrospective virologic testing with readjudicated endpoints (0.15 vs 1.85 infections per 100 person-years).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5425,
+  "output_tokens": 2329,
+  "cost_usd": 0.0022468099999999997,
+  "duration_ms": 12257
+ }
+}

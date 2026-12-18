@@ -1,0 +1,17 @@
+{
+ "key": "4bd91d2bf3067a231331a189540cded43178236a9335f91ed50089e85d5723a3",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:26+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4253,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PLUVICTO can cause severe and life-threatening myelosuppression, including anemia, thrombocytopenia, leukopenia, and neutropenia.\"}, {\"passage\": \"P9\", \"quote\": \"PLUVICTO can cause severe renal toxicity.\"}, {\"passage\": \"P3\", \"quote\": \"Perform complete blood counts before and during treatment with PLUVICTO.\"}, {\"passage\": \"P2\", \"quote\": \"Perform kidney function laboratory tests, including serum creatinine and calculated creatinine clearance (CLcr), before and during treatment with PLUVICTO.\"}, {\"passage\": \"P5\", \"quote\": \"Advise patients to remain well hydrated and to urinate frequently before and after administration of PLUVICTO.\"}], \"message\": \"The claim matches the PI: it names severe and life-threatening myelosuppression (anemia, thrombocytopenia, leukopenia, neutropenia) and severe renal toxicity, and describes the blood count and kidney function monitoring and the hydration and urination advice. The word \\\"severe\\\" is a risk description taken from Warnings and Precautions, not a broadening of the population, so the scope flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5041,
+  "output_tokens": 462,
+  "cost_usd": 0.0157114,
+  "duration_ms": 3988
+ }
+}

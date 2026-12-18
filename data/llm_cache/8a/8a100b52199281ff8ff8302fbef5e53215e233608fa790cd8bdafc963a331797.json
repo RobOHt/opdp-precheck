@@ -1,0 +1,17 @@
+{
+ "key": "8a100b52199281ff8ff8302fbef5e53215e233608fa790cd8bdafc963a331797",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:04:02+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 964,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": true, \"note\": \"The PI lists no risks to check, so there is no risk information required to compare against the benefit claim, and the piece's benefit-only text raises no prominence issue.\"}, \"indication\": {\"statement\": \"Attruby is a prescription medicine for adults with the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM), used to reduce cardiovascular death and cardiovascular-related hospitalization.\", \"missing\": [], \"message\": \"The piece accurately states the PI indication: adults, ATTR-CM with wild-type or variant transthyretin-mediated amyloidosis, and reduction of cardiovascular death and cardiovascular-related hospitalization. No population, line-of-therapy, or other limits are omitted or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1790,
+  "output_tokens": 739,
+  "cost_usd": 0.0009247,
+  "duration_ms": 4743
+ }
+}

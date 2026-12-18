@@ -1,0 +1,17 @@
+{
+ "key": "0168f9741b987bbd1663c524897ba5b5a83736899bdb0c7f315bef4e1ddbd81a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:10:23+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2655,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Fruzaqla can cause a tear in your stomach or intestinal wall (gastrointestinal perforation)\"}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and the gastrointestinal perforation risk appears in the body text rather than in a footer or behind a link, so prominence is not shown to be deficient; the omission of the other eleven risks is a fair-balance problem addressed under risks.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Any statement of what Fruzaqla is indicated for\", \"Population: adult patients\", \"Disease: metastatic colorectal cancer (mCRC)\", \"Prior treatment with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy\", \"Prior treatment with an anti-VEGF therapy\", \"Prior anti-EGFR therapy if RAS wild-type and medically appropriate\"], \"message\": \"The piece does not state what Fruzaqla is used for, so readers cannot tell who the drug is for. Any indication statement added should cover adults with metastatic colorectal cancer previously treated with the specified chemotherapy, anti-VEGF therapy, and, when applicable, anti-EGFR therapy.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2560,
+  "output_tokens": 2203,
+  "cost_usd": 0.0018612,
+  "duration_ms": 11393
+ }
+}

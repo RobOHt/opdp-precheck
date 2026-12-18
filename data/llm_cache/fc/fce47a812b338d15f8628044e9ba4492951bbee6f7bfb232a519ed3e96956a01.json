@@ -1,0 +1,17 @@
+{
+ "key": "fce47a812b338d15f8628044e9ba4492951bbee6f7bfb232a519ed3e96956a01",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:05+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4653,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"ADM\", \"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"CONTRAVE is a prescription medicine which contains 2 medicines (naltrexone and bupropion) that may help some obese or overweight adults, who also have weight related medical problems, lose weight and keep the weight off.\"}], \"message\": \"The claim says CONTRAVE reduces hunger and controls cravings, but the PI describes only weight loss and weight maintenance in some adults. None of the listed passages reports an effect on hunger or cravings, and the on-screen text itself states the exact way CONTRAVE works is not fully understood, so the mechanism claim is not supported.\", \"suggestion\": \"CONTRAVE may help some obese or overweight adults with weight related medical problems lose weight and keep the weight off, as an adjunct to a reduced-calorie diet and increased physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5122,
+  "output_tokens": 339,
+  "cost_usd": 0.0147535,
+  "duration_ms": 3270
+ }
+}

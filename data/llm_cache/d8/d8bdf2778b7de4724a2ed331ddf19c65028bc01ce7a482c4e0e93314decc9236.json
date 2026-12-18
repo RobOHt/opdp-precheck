@@ -1,0 +1,17 @@
+{
+ "key": "d8bdf2778b7de4724a2ed331ddf19c65028bc01ce7a482c4e0e93314decc9236",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:28:22+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6931,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"In clinical trials in adults for weight reduction, 73% of WEGOVY-treated patients and 47% of patients receiving placebo reported gastrointestinal adverse reactions, including severe reactions that were reported more frequently among patients receiving WEGOVY (4.1%) than placebo (0.9%).\"}], \"message\": \"The PI passages show gastrointestinal reactions at 73% vs 47% and severe reactions at 4.1% vs 0.9%, but the 4.3% vs 0.7% discontinuation figures do not appear in any passage provided, so the claim is unsupported as stated. The placebo comparison itself is supported, and the flagged comparative language does not need a head-to-head study.\", \"suggestion\": \"In clinical trials in adults for weight reduction, 73% of people taking Wegovy and 47% taking placebo reported stomach side effects, and severe stomach side effects were reported in 4.1% vs 0.9%. Remove the discontinuation sentence unless the full PI section 6.1 is checked and confirms the 4.3% vs 0.7% figures.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5470,
+  "output_tokens": 2555,
+  "cost_usd": 0.00247272,
+  "duration_ms": 12181
+ }
+}

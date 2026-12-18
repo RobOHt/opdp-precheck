@@ -1,0 +1,17 @@
+{
+ "key": "dda814d81e022ccfda30e094b92ac40d7c6198ebdd6abb0db897d8f697604d88",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:05:20+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8184,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The claim presents a comparison of adherence between Hemady and generic dexamethasone, but none of the listed PI passages describe adherence or a comparison with generic dexamethasone. The comparison can only be checked against the retrospective study, which is not in the PI.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The p-value of 0.0002 comes from a retrospective adherence analysis that the PI does not report. The claim cannot be checked against the PI and needs the source study.\", \"suggestion\": null}, {\"claim_id\": \"c11\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The PI does not report medication possession ratio or the share of patients with MPR of 80% or more, so the 78.4% and 95.3% figures and the 80% threshold cannot be checked against the label. The figures need the source study.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The p-value of 0.007 comes from a retrospective real-world analysis that the PI does not report. The claim cannot be checked against the PI and needs the source study.\", \"suggestion\": null}, {\"claim_id\": \"c13\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SEC\"], \"evidence\": [], \"message\": \"The claim discloses that the adherence comparison is a retrospective, real-world analysis, but none of the listed PI passages describe this study. Because it is retrospective and uses real-world data, the comparison is weaker evidence than a controlled trial and should not be presented as established label-level evidence.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6996,
+  "output_tokens": 2040,
+  "cost_usd": 0.0025454099999999997,
+  "duration_ms": 10901
+ }
+}

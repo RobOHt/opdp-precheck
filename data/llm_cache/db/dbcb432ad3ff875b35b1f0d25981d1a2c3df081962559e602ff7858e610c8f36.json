@@ -1,0 +1,17 @@
+{
+ "key": "dbcb432ad3ff875b35b1f0d25981d1a2c3df081962559e602ff7858e610c8f36",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:13:42+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1036,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": true, \"note\": \"The piece makes no benefit claims and presents no risk information, and the PI lists no risks, so there is no benefit-risk prominence comparison to make.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The approved indication: topical treatment of onychomycosis of the toenail(s)\", \"The causative organisms: Trichophyton rubrum and Trichophyton mentagrophytes\", \"Restriction to toenail onychomycosis (the piece gives only dosing and application directions)\"], \"message\": \"The piece contains no statement of what Jublia is for, so it omits the indication entirely. It gives only dosing and application directions, which do not state the approved use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1803,
+  "output_tokens": 787,
+  "cost_usd": 0.0009595000000000001,
+  "duration_ms": 6930
+ }
+}

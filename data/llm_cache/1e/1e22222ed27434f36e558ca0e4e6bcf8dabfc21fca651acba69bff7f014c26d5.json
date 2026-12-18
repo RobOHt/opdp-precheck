@@ -1,0 +1,17 @@
+{
+ "key": "1e22222ed27434f36e558ca0e4e6bcf8dabfc21fca651acba69bff7f014c26d5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6941,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase. (1.1)\"}, {\"passage\": \"P3\", \"quote\": \"DANZITEN is indicated for the treatment of adult patients with chronic phase and accelerated phase Philadelphia chromosome positive chronic myelogenous leukemia (Ph+ CML) resistant or intolerant to prior therapy that included imatinib.\"}], \"message\": \"The claim matches the Indications and Usage: adults with newly diagnosed chronic phase Ph+ CML, and adults with chronic or accelerated phase Ph+ CML resistant or intolerant to prior therapy that included imatinib (P2, P3).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6039,
+  "output_tokens": 1375,
+  "cost_usd": 0.00199211,
+  "duration_ms": 6556
+ }
+}

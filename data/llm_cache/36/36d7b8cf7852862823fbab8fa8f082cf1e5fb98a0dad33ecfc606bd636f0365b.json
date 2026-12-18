@@ -1,0 +1,17 @@
+{
+ "key": "36d7b8cf7852862823fbab8fa8f082cf1e5fb98a0dad33ecfc606bd636f0365b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:33+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7579,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Across clinical studies, bevacizumab was discontinued in 8% to 22% of patients because of adverse reactions [see Clinical Studies (14)].\"}, {\"passage\": \"P4\", \"quote\": \"Serious, sometimes fatal, arterial thromboembolic events (ATE) including cerebral infarction, transient ischemic attacks, myocardial infarction, and angina, occurred at a higher incidence in patients receiving bevacizumab compared to patients receiving chemotherapy.\"}, {\"passage\": \"P2\", \"quote\": \"Serious, and sometimes fatal, gastrointestinal perforation occurred at a higher incidence in patients receiving bevacizumab products compared to patients receiving chemotherapy.\"}, {\"passage\": \"P1\", \"quote\": \"Severe or fatal hemorrhage, including hemoptysis, gastrointestinal bleeding, hematemesis, CNS hemorrhage, epistaxis, and vaginal bleeding, occurred up to 5-fold more frequently in patients receiving bevacizumab compared to patients receiving chemotherapy alone.\"}], \"message\": \"The PI supports each element: serious and sometimes fatal GI perforation, severe or fatal hemorrhage, and serious, sometimes fatal arterial thromboembolic events, with discontinuation due to adverse reactions in 8% to 22% of patients across clinical studies. The 'severe' flag is not a population broadening; it reflects PI hemorrhage language, and the claim states risk rather than benefit.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6247,
+  "output_tokens": 580,
+  "cost_usd": 0.0217813,
+  "duration_ms": 5941
+ }
+}

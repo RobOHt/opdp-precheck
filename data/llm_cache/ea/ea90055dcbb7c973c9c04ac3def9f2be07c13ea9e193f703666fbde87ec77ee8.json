@@ -1,0 +1,17 @@
+{
+ "key": "ea90055dcbb7c973c9c04ac3def9f2be07c13ea9e193f703666fbde87ec77ee8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:22+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4519,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"CONTRAVE is indicated as an adjunct to a reduced-calorie diet and increased physical activity for chronic weight management in adults with an initial body mass index (BMI) of:\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if CONTRAVE is safe and effective when taken with other prescription, over-the-counter, or herbal weight loss products.\"}], \"message\": \"The indication, adult population, BMI thresholds and comorbidity wording match P1 and P6, and the statement that safety and effectiveness with other weight loss products are not known matches P2. The cardiovascular limitation matches the Limitations of Use in the provided Indications text, though no listed passage contains it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4978,
+  "output_tokens": 1435,
+  "cost_usd": 0.0017064600000000001,
+  "duration_ms": 9310
+ }
+}

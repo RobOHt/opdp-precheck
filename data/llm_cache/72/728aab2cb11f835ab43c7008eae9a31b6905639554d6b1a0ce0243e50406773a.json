@@ -1,0 +1,17 @@
+{
+ "key": "728aab2cb11f835ab43c7008eae9a31b6905639554d6b1a0ce0243e50406773a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:41+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4169,
+ "text": "{\"claims\": [{\"text\": \"Learn About Adzenys XR-ODT - No Co-Pay is Required*\", \"kind\": \"other\"}, {\"text\": \"Having a hard time finding Adderall XR? Equivalent option to Adderall XR® is available.\", \"kind\": \"comparative\"}, {\"text\": \"Extended-Release Tablets - Save on ADHD Prescription\", \"kind\": \"other\"}, {\"text\": \"Impacted by the Adderall shortage? There is a comparable option to Adderall XR®.\", \"kind\": \"comparative\"}, {\"text\": \"Impacted by the Adderall shortage? There is a comparable option to Adderall XR®\", \"kind\": \"comparative\"}, {\"text\": \"Save on ADHD Prescription - Adzenys XR- ODT for ADHD\", \"kind\": \"other\"}, {\"text\": \"No Pre-Authorization Required - No Co-Pay is Required*\", \"kind\": \"other\"}, {\"text\": \"Save on ADHD Prescription - Adzenys XR-ODT for ADHD\", \"kind\": \"other\"}, {\"text\": \"*Valid for 30-day supply. Greater than 30-day supply subject to higher copay.\", \"kind\": \"other\"}, {\"text\": \"Extended-Release Tablets - Adzenys XR-ODT for ADHD\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3841,
+  "output_tokens": 441,
+  "cost_usd": 0.0158778,
+  "duration_ms": 11115
+ }
+}

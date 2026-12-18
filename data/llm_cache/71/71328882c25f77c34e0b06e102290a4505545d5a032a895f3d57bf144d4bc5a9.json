@@ -1,0 +1,17 @@
+{
+ "key": "71328882c25f77c34e0b06e102290a4505545d5a032a895f3d57bf144d4bc5a9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:51+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3611,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery and radiotherapy are not indicated.\"}], \"message\": \"The claim presents the indications as a single product statement that omits the PI's limits: the esophageal indication is for palliation, the endobronchial microinvasive indication applies only where surgery and radiotherapy are not indicated, and the claim's \\\"with photodynamic therapy\\\" wording is not a limit stated in the PI's indications. The claim also leaves out that Barrett's esophagus ablation applies only to patients who do not undergo esophagectomy, which is stated in P4.\", \"suggestion\": \"Photofrin (porfimer sodium) is indicated for palliation of patients with completely obstructing esophageal cancer, or with partially obstructing esophageal cancer who cannot be satisfactorily treated with Nd:YAG laser therapy; for treatment of microinvasive endobronchial NSCLC in patients for whom surgery and radiotherapy are not indicated; for reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC; and for ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4310,
+  "output_tokens": 505,
+  "cost_usd": 0.00100252,
+  "duration_ms": 4167
+ }
+}

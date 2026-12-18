@@ -1,0 +1,17 @@
+{
+ "key": "502c59a5cfe217f91d1012384bb5b0809aaead76e3210cf31eedf80c00a6f5e9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4205,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P4\", \"quote\": \"TAS-120-101 (NCT02052778), a multicenter, open-label, single-arm trial, evaluated the efficacy of LYTGOBI in 103 patients\"}], \"message\": \"The PI reports an ORR of 42% (95% CI 32, 52) in 103 patients with the indicated population, and it describes TAS-120-101 as a single-arm trial, so the claim matches the PI as stated. The claim's disclosure of the single-arm design is accurate and is not presented as a controlled result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5192,
+  "output_tokens": 1150,
+  "cost_usd": 0.00159471,
+  "duration_ms": 7183
+ }
+}

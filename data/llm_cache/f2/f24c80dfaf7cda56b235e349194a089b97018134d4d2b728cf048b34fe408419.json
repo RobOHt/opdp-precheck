@@ -1,0 +1,17 @@
+{
+ "key": "f24c80dfaf7cda56b235e349194a089b97018134d4d2b728cf048b34fe408419",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:28:49+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3769,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a weight-loss efficacy result and contains no risk information, so risk prominence cannot be comparable to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is provided; the piece describes a clinical trial rather than what the drug is for\", \"The obstructive sleep apnea indication in adults with obesity is omitted\", \"The limitation of use that coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended is omitted\"], \"message\": \"The piece gives no statement of the approved indications, so the sleep apnea indication and the coadministration limitation are not communicated. The trial description of diet and activity and the population should not be read as an indication statement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2902,
+  "output_tokens": 1301,
+  "cost_usd": 0.0015255,
+  "duration_ms": 7313
+ }
+}

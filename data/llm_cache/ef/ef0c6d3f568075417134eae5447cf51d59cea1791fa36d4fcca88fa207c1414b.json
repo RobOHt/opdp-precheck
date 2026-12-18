@@ -1,0 +1,17 @@
+{
+ "key": "ef0c6d3f568075417134eae5447cf51d59cea1791fa36d4fcca88fa207c1414b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:04:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2352,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a PsA efficacy benefit (43.4% vs 6.8% ACR50) and shows no risk information at all, so risks cannot be judged comparable in prominence to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece, so all five PI indications are omitted: moderate to severe plaque psoriasis, active psoriatic arthritis, active non-radiographic axial spondyloarthritis, active ankylosing spondylitis, and moderate to severe hidradenitis suppurativa\", \"The adult-only population limit for all indications is not stated\", \"The plaque psoriasis limit to adults who are candidates for systemic therapy or phototherapy is not stated\", \"The piece's study description (adults with PsA and inadequate response to or intolerance of a TNF blocker) describes a trial population and is not a substitute for the indication, which carries no prior-treatment requirement for PsA\"], \"message\": \"The piece makes no statement of what Bimzelx is indicated for, so it omits the required indication entirely. The efficacy statement describes a clinical study population, not an approved indication, and should not be read as one.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2300,
+  "output_tokens": 1113,
+  "cost_usd": 0.001319,
+  "duration_ms": 6567
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "036bf88822695bf91024f10ed3f5799b32f38764ea142b353970e67841574866",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:31:12+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3738,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Zepbound has a boxed warning for risk of thyroid C-cell tumors: in rats, tirzepatide caused thyroid C-cell tumors, and it is unknown whether Zepbound causes these tumors, including medullary thyroid carcinoma (MTC), in people.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Zepbound has a boxed warning for risk of thyroid C-cell tumors: in rats, tirzepatide caused thyroid C-cell tumors, and it is unknown whether Zepbound causes these tumors, including medullary thyroid carcinoma (MTC), in people.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains only risk text with no benefit claims, so prominence cannot be compared against benefits from this text alone, and the boxed warning is stated in the opening sentence.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The drug's indication is not stated: chronic weight reduction and maintenance of weight loss in adults with obesity, or adults with overweight plus at least one weight-related comorbid condition\", \"Treatment of moderate to severe obstructive sleep apnea in adults with obesity\", \"Use only in combination with a reduced-calorie diet and increased physical activity\", \"Limitation of use: coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended\"], \"message\": \"The piece does not say what Zepbound is for, so readers are not told the approved populations (adults with obesity, or overweight with a weight-related condition, and adults with obesity and moderate to severe OSA). It also omits the diet and activity requirement and the warning against combining it with other GLP-1 products.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2934,
+  "output_tokens": 2395,
+  "cost_usd": 0.0021421,
+  "duration_ms": 11559
+ }
+}

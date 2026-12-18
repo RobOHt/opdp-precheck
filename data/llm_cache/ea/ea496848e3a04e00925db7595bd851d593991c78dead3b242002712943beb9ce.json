@@ -1,0 +1,17 @@
+{
+ "key": "ea496848e3a04e00925db7595bd851d593991c78dead3b242002712943beb9ce",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:47:35+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 8401,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no information about cost, copayment, or out-of-pocket price, so it neither supports nor contradicts the $0 offer. The offer needs to be checked against the terms of the Novartis patient support program, and the asterisk footnote it refers to is not in the text provided.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5870,
+  "output_tokens": 671,
+  "cost_usd": 0.00168732,
+  "duration_ms": 6532
+ }
+}

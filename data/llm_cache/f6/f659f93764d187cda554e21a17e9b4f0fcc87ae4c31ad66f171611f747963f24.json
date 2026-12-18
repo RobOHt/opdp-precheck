@@ -1,0 +1,17 @@
+{
+ "key": "f659f93764d187cda554e21a17e9b4f0fcc87ae4c31ad66f171611f747963f24",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:24:43+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1394,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and contains no risk information, so risk information cannot be presented with prominence comparable to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Generalized myasthenia gravis (gMG) as the condition treated\", \"Adult population restriction\", \"Anti-AChR or anti-MuSK antibody positive patient restriction\", \"Entire indication is absent, so the piece does not state what the drug is for\"], \"message\": \"The piece does not state an indication. Any promotion must state that RYSTIGGO is indicated for adults with generalized myasthenia gravis who are anti-AChR or anti-MuSK antibody positive.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1982,
+  "output_tokens": 505,
+  "cost_usd": 0.0008377000000000001,
+  "duration_ms": 5005
+ }
+}

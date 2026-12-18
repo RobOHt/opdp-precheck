@@ -1,0 +1,17 @@
+{
+ "key": "3710964446ee6d3a6d1fff54ad26a1a9d4f31bc3cb34a932138b4eb20205012b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:38:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4354,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no information about cost, copay or program eligibility, so 'As little as $0 copay' cannot be checked against it. Confirm the copay program terms and eligibility, and make sure the asterisked qualifier (for eligible commercially insured patients) is clear and visible wherever the offer appears.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}], \"message\": \"The claim tells anyone with ATTR-cardiac amyloidosis to ask whether Attruby is right for them, but the indication is limited to adults with ATTR-CM and to reducing cardiovascular death and cardiovascular-related hospitalization. The claim drops the adult population and the cardiomyopathy specificity, which broadens the indication.\", \"suggestion\": \"If you are an adult with cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM), ask your cardiologist if Attruby is right for you.\"}, {\"claim_id\": \"c19\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}], \"message\": \"The tagline implies a return to an active, fuller life, but the PI reports only reductions in cardiovascular death and cardiovascular-related hospitalization. It contains no quality of life, functional or patient-reported outcome data to support an improvement in daily life.\", \"suggestion\": \"ATTRUBY is indicated to reduce cardiovascular death and cardiovascular-related hospitalization in adults with cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5186,
+  "output_tokens": 2959,
+  "cost_usd": 0.0024824599999999997,
+  "duration_ms": 14085
+ }
+}

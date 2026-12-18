@@ -1,0 +1,17 @@
+{
+ "key": "b7018004481b1415885e90b1cd932b9c65c7de8c2695579fb69fad972e0f316d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:36+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4723,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R18\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only one efficacy claim from the PACE trial and no risk information at all, so risk information cannot be presented with comparable prominence to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state the drug's indication at all; the only text is a description of a single-arm trial's efficacy results\", \"Omits Ph+ ALL indications (newly diagnosed Ph+ ALL with chemotherapy under accelerated approval, and monotherapy for T315I-positive or no-other-kinase-inhibitor-indicated Ph+ ALL)\", \"Omits CML indications for chronic phase with resistance or intolerance to at least two prior kinase inhibitors, and for accelerated or blast phase CML when no other kinase inhibitors are indicated\", \"Omits the adults-only population restriction\", \"Omits the limitation that the drug is not indicated and not recommended for newly diagnosed chronic phase CML\"], \"message\": \"The piece never tells readers what ICLUSIG is indicated for, so it leaves out the full indication, including the adult population, prior-therapy requirements, and the newly diagnosed CP-CML limitation. The trial description it does give is about T315I-positive chronic phase CML and should not be read as the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3444,
+  "output_tokens": 1464,
+  "cost_usd": 0.0018496000000000003,
+  "duration_ms": 7370
+ }
+}

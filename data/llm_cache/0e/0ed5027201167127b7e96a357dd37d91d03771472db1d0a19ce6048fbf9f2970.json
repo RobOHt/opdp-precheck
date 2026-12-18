@@ -1,0 +1,17 @@
+{
+ "key": "0ed5027201167127b7e96a357dd37d91d03771472db1d0a19ce6048fbf9f2970",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:05:26+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4436,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The efficacy of CAMZYOS was evaluated in EXPLORER-HCM (NCT-03470545) a Phase 3, double-blind, randomized, placebo-controlled, multicenter, international, parallel-group trial in 251 adults with symptomatic NYHA class II and III obstructive HCM, LVEF ≥55%, and LVOT peak gradient ≥50 mmHg at rest or with provocation.\"}, {\"passage\": \"P2\", \"quote\": \"CAMZYOS-treated patients had a median duration of exposure of 30 weeks (range: 2-40 weeks).\"}], \"message\": \"The linked passages confirm the trial design and population (251 adults, placebo-controlled) but do not report the 37% and 17% results for the main endpoint, so those figures cannot be checked here. The \\\"30-week study\\\" wording is also not supported: P2 gives 30 weeks as median drug exposure, not the study duration, so the Clinical Studies section (14) of the full PI is needed to verify the endpoint, its denominators and the study length.\", \"suggestion\": \"Verify the primary endpoint results against Clinical Studies (14) and restate them with the PI's endpoint name, denominators and time point. Describe the 30 weeks as median exposure (or the study duration only if the PI states it).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4760,
+  "output_tokens": 2536,
+  "cost_usd": 0.0022881200000000003,
+  "duration_ms": 12433
+ }
+}

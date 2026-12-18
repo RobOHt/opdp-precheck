@@ -1,0 +1,17 @@
+{
+ "key": "532b57f274b4707c730e6ff89e37fc6607a89c71759394b048c2259d9ecf5bf8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:47+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4337,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Immune-mediated adverse reactions, which may be severe or fatal, can occur in any organ system or tissue.\"}, {\"passage\": \"P2\", \"quote\": \"Immune-mediated adverse reactions can occur at any time after starting treatment with a PD-1/PD-L1 blocking antibody.\"}, {\"passage\": \"P1\", \"quote\": \"Evaluate liver enzymes, creatinine, and thyroid function at baseline and periodically during treatment.\"}, {\"passage\": \"P3\", \"quote\": \"Withhold or permanently discontinue TEVIMBRA depending on severity\"}], \"message\": \"The PI supports this safety statement: P2 states that immune-mediated reactions may be severe or fatal, can occur in any organ system, and can occur after discontinuation. P1 and P3 support the monitoring and withhold-or-discontinue instructions. The flagged term 'severe' describes adverse reactions, not the patient population, so the population flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4606,
+  "output_tokens": 1257,
+  "cost_usd": 0.0015884200000000001,
+  "duration_ms": 6403
+ }
+}

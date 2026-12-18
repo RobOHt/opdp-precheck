@@ -1,0 +1,17 @@
+{
+ "key": "0551f539a64802dc63e4a289c4b982368a4eee656451b0ca72f28d1ad8162243",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:37:05+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1440,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Infusion-related reactions are common with Niktimvo and can be serious\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and the infusion-related risk appears in body text rather than a footer or link, so this excerpt alone shows no prominence imbalance.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Indication for chronic graft-versus-host disease (cGVHD)\", \"Requirement of failure of at least two prior lines of systemic therapy\", \"Adult and pediatric patient population\", \"Weight of at least 40 kg\"], \"message\": \"The excerpt does not state what Niktimvo is indicated for, so the indication cannot be verified from this text. A reader would not learn the disease, the prior-therapy requirement, the age range, or the 40 kg weight limit.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1963,
+  "output_tokens": 1312,
+  "cost_usd": 0.0014039999999999999,
+  "duration_ms": 7117
+ }
+}

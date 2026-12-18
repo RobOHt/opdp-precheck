@@ -1,0 +1,600 @@
+{
+ "letter": {
+  "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+  "date": "2025-04-28",
+  "letter_type": "untitled",
+  "company": "Mayne Pharma LLC",
+  "brand": "NEXTSTELLIS",
+  "generic": "drospirenone and estetrol tablets",
+  "letter_url": "https://www.fda.gov/media/186470/download",
+  "material_type": "speaker deck",
+  "material_description": "A professional \"presentation for NEXTSTELLIS promotional programs with speaker notes\" (PM-US-NEX-0360).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/186471/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-04-28_NEXTSTELLIS_186470/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "c5270073-d083-4109-ae4b-156986175e0a",
+   "version": 7,
+   "published_date": "2023-08-04",
+   "effective_date": "20230511",
+   "path": "data/raw/labels/c5270073-d083-4109-ae4b-156986175e0a/v7.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 46 page deck with a text layer. The letter's second page is an image with background only. Uniqueness and p-value claims rest on pharmacology and study design facts outside the PI and are marked not checkable.",
+  "categories": [
+   "RISK",
+   "SEC",
+   "QNT",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r1",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "NEXTSTELLIS is an FDA-approved, combined oral contraceptive (COC) containing drospirenone (DRSP) and estetrol (E4)—a novel, selective action, low-impact estrogen",
+   "location": "speaker deck, slide 3",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r2",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "The native characteristics of estetrol have not required any modification for its use in a contraceptive",
+   "location": "speaker deck, slide 8",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r3",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Estetrol (E4) Has a Unique Pharmacologic Profile.",
+   "location": "speaker deck, slide 8, headline",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r4",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "The Unique Dual Role of Estetrol (E4) Results in Tissue Selective Actions",
+   "location": "speaker deck, slide 10",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r5",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Unlike other estrogens, E4 has a minimal effect on the liver.",
+   "location": "speaker deck, slide 10",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The claim minimizes liver risk: the PI contraindicates Nextstellis with hepatic adenoma, hepatocellular carcinoma, acute hepatitis or decompensated cirrhosis and warns about liver disease, liver enzyme elevations and hepatic tumors; the cited references are preclinical or reviews.",
+   "fda_quote": "The claim that estetrol has “minimal effect on the liver” misleadingly minimizes the risk to the liver associated with use of Nextstellis, including patients with liver disease.",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS",
+    "WARNINGS AND PRECAUTIONS, Section 5.6"
+   ],
+   "label_section_ids": [
+    "S4",
+    "S5.6"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r6",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Estetrol, a selective action, low-impact, native estrogen",
+   "location": "speaker deck, slide 40",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r7",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Estetrol is a low-impact estrogen",
+   "location": "speaker deck, slide 40",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r8",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "NEXTSTELLIS is the ideal pairing of estetrol and drospirenone, delivering an effective and safe combined oral contraceptive with a unique pharmacologic profile",
+   "location": "speaker deck, slide 41",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The deck presents estetrol as a unique, low impact, tissue selective estrogen and so implies Nextstellis is safer than other combined hormonal contraceptives, but estetrol acts through ER-alpha and ER-beta like all estrogens and no data show a safety advantage.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Nextstellis is “unique” and intrinsically different from other estrogens, making Nextstellis a safer form of estrogen-containing oral contraception due to its “low-impact” properties.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r9",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Minimal hepatic metabolism",
+   "location": "speaker deck, slide 8, pharmacologic profile chart",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "Contrasting minimal UGT2B7 hepatic metabolism for estetrol with extensive CYP450 metabolism for ethinyl estradiol implies Nextstellis is safer for the liver, but the contribution of UGT2B7 to estetrol metabolism is unknown and the references made no such comparison.",
+   "fda_quote": "Slide 8 of the speaker deck includes a comparison of pharmacologic profile parameters for “Ethinyl estradiol” and “Estetrol” that misleadingly suggests that estetrol has safety advantages over ethinyl estradiol as a component of a CHC because of parameters like hepatic metabolism and drug interactions, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r10",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Minimal drug interaction",
+   "location": "speaker deck, slide 8, pharmacologic profile chart",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "Drug interaction potential of a combined contraceptive cannot be judged from the estrogen alone; the drospirenone component of Nextstellis has CYP450 related interactions, so fewer interactions than ethinyl estradiol products is not shown.",
+   "fda_quote": "Slide 8 of the speaker deck includes a comparison of pharmacologic profile parameters for “Ethinyl estradiol” and “Estetrol” that misleadingly suggests that estetrol has safety advantages over ethinyl estradiol as a component of a CHC because of parameters like hepatic metabolism and drug interactions, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r11",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Endocrine Effects at Cycle 6 vs Baseline",
+   "location": "speaker deck, slide 17",
+   "categories": [
+    "QNT",
+    "SUP"
+   ],
+   "fda_reasoning": "Study MIT-Es0001-C201 did not prespecify thresholds for clinically relevant differences, so its endocrine and hemostatic data are descriptive; showing p<0.05 suggests significant differences from other CHCs that were not demonstrated and implies a safety advantage.",
+   "fda_quote": "These claims, with the associated p-values, misleadingly suggest that Nextstellis demonstrated a statistically significant difference in several observed endocrine and hemostatic parameters as compared to the two reference CHCs.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r12",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Impact on Hemostatic Parameters at Cycle 6",
+   "location": "speaker deck, slide 18",
+   "categories": [
+    "QNT",
+    "SUP"
+   ],
+   "fda_reasoning": "Study MIT-Es0001-C201 did not prespecify thresholds for clinically relevant differences, so its endocrine and hemostatic data are descriptive; showing p<0.05 suggests significant differences from other CHCs that were not demonstrated and implies a safety advantage.",
+   "fda_quote": "These claims, with the associated p-values, misleadingly suggest that Nextstellis demonstrated a statistically significant difference in several observed endocrine and hemostatic parameters as compared to the two reference CHCs.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r13",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Significant differences observed at Cycle 6",
+   "location": "speaker deck, slide 18",
+   "categories": [
+    "QNT",
+    "SUP"
+   ],
+   "fda_reasoning": "Study MIT-Es0001-C201 did not prespecify thresholds for clinically relevant differences, so its endocrine and hemostatic data are descriptive; showing p<0.05 suggests significant differences from other CHCs that were not demonstrated and implies a safety advantage.",
+   "fda_quote": "These claims, with the associated p-values, misleadingly suggest that Nextstellis demonstrated a statistically significant difference in several observed endocrine and hemostatic parameters as compared to the two reference CHCs.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r14",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "a low impact on breast tissue",
+   "location": "speaker deck, slide 10",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The breast tissue claims imply Nextstellis is safer for the breast, but it is contraindicated with current or past breast cancer and carries a warning for hormonally sensitive malignancies; the cited references are preclinical or off point.",
+   "fda_quote": "This adds to the misleading suggestion that the estrogen contained in Nextstellis is safer compared to other CHCs, and misleadingly minimizes the risk of breast related effects posed by Nextstellis.",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS",
+    "WARNINGS AND PRECAUTIONS, hormonally-sensitive malignancies"
+   ],
+   "label_section_ids": [
+    "S4",
+    "S5.5"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r15",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "[d]oes not stimulate breast tissue",
+   "location": "speaker deck, slide 40",
+   "categories": [
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "The breast tissue claims imply Nextstellis is safer for the breast, but it is contraindicated with current or past breast cancer and carries a warning for hormonally sensitive malignancies; the cited references are preclinical or off point.",
+   "fda_quote": "This adds to the misleading suggestion that the estrogen contained in Nextstellis is safer compared to other CHCs, and misleadingly minimizes the risk of breast related effects posed by Nextstellis.",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS",
+    "WARNINGS AND PRECAUTIONS, hormonally-sensitive malignancies"
+   ],
+   "label_section_ids": [
+    "S4",
+    "S5.5"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r16",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Minimal to no impact on [parameters associated with the liver]: Cholesterol … Triglycerides… Glucose… Clotting factors",
+   "location": "speaker deck, slide 11",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The claim minimizes labeled risks: liver disease and hepatic tumors (5.6), reduced glucose tolerance and hypertriglyceridemia with pancreatitis risk (5.8), and thromboembolic disorders (5.1 and the contraindications).",
+   "fda_quote": "First, these claims misleadingly represent that Nextstellis has “minimal” or “no” impact on liver parameters, even though the PI for Nextstellis states that the product has several known risks associated with the liver and liver parameters.",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS",
+    "WARNINGS AND PRECAUTIONS, Section 5.6",
+    "WARNINGS AND PRECAUTIONS, Section 5.8",
+    "WARNINGS AND PRECAUTIONS, Section 5.1"
+   ],
+   "label_section_ids": [
+    "S4",
+    "S5.6",
+    "S5.8",
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r17",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Women experienced minimal changes in cholesterol, triglycerides, glucose, and glycated hemoglobin",
+   "location": "speaker deck, slide 41",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Grouped with the liver parameter claims, this minimizes the labeled risks of decreased glucose tolerance and increased triglycerides (Section 5.8) and other liver related risks.",
+   "fda_quote": "First, these claims misleadingly represent that Nextstellis has “minimal” or “no” impact on liver parameters, even though the PI for Nextstellis states that the product has several known risks associated with the liver and liver parameters.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Section 5.8"
+   ],
+   "label_section_ids": [
+    "S5.8"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r18",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Adverse Reactions (ARs) include all Adverse Events (AEs) reported…whether drug related or not",
+   "location": "speaker deck, slide 27",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The adverse reactions in Table 4 of the PI, repeated on the slide, are reactions with a plausible causal relationship, so saying they were reported whether drug related or not downplays the drug's adverse reaction rates.",
+   "fda_quote": "Thus, the claim that the adverse reactions described in the PI are reported “whether drug related or not” misleadingly minimizes the risks associated with Nextstellis by downplaying and dissociating the adverse reactions reported by patients using Nextstellis in the Phase 3 studies.",
+   "label_sections_cited": [
+    "Table 4 of the PI"
+   ],
+   "label_section_ids": [
+    "S6.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r19",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "speaker deck, slides 34-38 (risk presentation)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The risk slides leave out material facts from the PI on hyperkalemia (contraindicated with predisposing conditions, monitoring), migraine with aura (contraindication, stroke risk) and bleeding irregularities and amenorrhea (evaluate persistent bleeding).",
+   "fda_quote": "Furthermore, the risk presentation on slides 34-38 omits material facts regarding the risks of hyperkalemia, migraine, and bleeding irregularities and amenorrhea associated with Nextstellis.",
+   "label_sections_cited": [
+    "4 CONTRAINDICATIONS",
+    "WARNINGS AND PRECAUTIONS, 5.2 Hyperkalemia",
+    "5.4 Migraine",
+    "5.11 Bleeding Irregularities and Amenorrhea"
+   ],
+   "label_section_ids": [
+    "S4",
+    "S5.2",
+    "S5.4",
+    "S5.11"
+   ],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS",
+    "5.2 Hyperkalemia",
+    "5.4 Migraine",
+    "5.11 Bleeding Irregularities and Amenorrhea"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r20",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "% of Participants with Unscheduled Bleeding/Spotting N=1,864)",
+   "location": "speaker deck, slide 24, graph title",
+   "categories": [
+    "RISK",
+    "QNT"
+   ],
+   "fda_reasoning": "The slides define unscheduled bleeding to exclude early and continued bleeding around the scheduled days, showing about 8% at Cycle 1 and 6% at Cycle 12, while the PI (Day 4 to Day 24 definition) reports 30.3% at Cycle 1 and 17.4% at Cycle 12.",
+   "fda_quote": "These claims and graphical presentations misleadingly minimize bleeding irregularities associated with Nextstellis.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Section 5.11"
+   ],
+   "label_section_ids": [
+    "S5.11"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r21",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Mean Number of Bleeding/Spotting Days per Treatment Cycle (ITT Population) (N= 1,756)",
+   "location": "speaker deck, slide 25, graph title",
+   "categories": [
+    "RISK",
+    "QNT"
+   ],
+   "fda_reasoning": "The slides define unscheduled bleeding to exclude early and continued bleeding around the scheduled days, showing about 8% at Cycle 1 and 6% at Cycle 12, while the PI (Day 4 to Day 24 definition) reports 30.3% at Cycle 1 and 17.4% at Cycle 12.",
+   "fda_quote": "These claims and graphical presentations misleadingly minimize bleeding irregularities associated with Nextstellis.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Section 5.11"
+   ],
+   "label_section_ids": [
+    "S5.11"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-04-28_NEXTSTELLIS_186470#r22",
+   "letter_id": "2025-04-28_NEXTSTELLIS_186470",
+   "record_kind": "claim",
+   "claim_text": "Demonstrates consistency of cycle patterns and the withdrawal bleed.",
+   "location": "speaker deck, slide 23, graph title",
+   "categories": [
+    "RISK",
+    "SEC"
+   ],
+   "fda_reasoning": "The claim draws a conclusion from pooled C301 and C302 data on bleeding and spotting, which were secondary endpoints without Type 1 error control, so the findings are exploratory.",
+   "fda_quote": "This claim is misleading because it is based on data that are inadequate to support such conclusions.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/c5270073-d083-4109-ae4b-156986175e0a/v7.xml"
+}

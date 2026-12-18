@@ -1,0 +1,17 @@
+{
+ "key": "1b6ba7466620416e193fb3be5371ea54219e1e31d45c56f9031991b725d2176f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6664,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The most common adverse reactions (reported in at least 10% of patients treated with RYSTIGGO) were headache, infections, diarrhea, pyrexia, hypersensitivity reactions, and nausea.\"}, {\"passage\": \"P2\", \"quote\": \"Delay RYSTIGGO administration in patients with an active infection until the infection is resolved.\"}], \"message\": \"The PI lists the same six adverse reactions as the most common at 10% or more of patients treated with RYSTIGGO. The infection warning, including delaying administration for an active infection and monitoring for infection, matches Warnings and Precautions 5.1.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6122,
+  "output_tokens": 1481,
+  "cost_usd": 0.0020367099999999997,
+  "duration_ms": 7493
+ }
+}

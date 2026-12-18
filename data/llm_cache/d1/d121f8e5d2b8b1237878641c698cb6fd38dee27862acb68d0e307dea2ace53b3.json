@@ -1,0 +1,17 @@
+{
+ "key": "d121f8e5d2b8b1237878641c698cb6fd38dee27862acb68d0e307dea2ace53b3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:15:08+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5160,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [], \"message\": \"None of the listed PI passages state vial availability by strength or any price, so the claim that all vial doses are available at $349 to $499 per month cannot be checked against the PI. The prices and vial availability need confirmation against LillyDirect's current self-pay pricing before submission. The '1 month' measurement flag is not a PI issue, because the claim's monthly framing is a pricing statement.\", \"suggestion\": \"Confirm the current LillyDirect self-pay price for each vial strength and state the price range only if verified, for example: \\\"Zepbound vials are available through LillyDirect self-pay at [verified price range] per month with a valid prescription.\\\" Note that this is a cash price and that prices may change.\"}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\", \"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing or affordability information, so the $399 and $499 prices and the 'amazing' and 'very affordable' characterization need verification outside the PI. The $399 figure also conflicts with the $349 low-dose price stated in claim c9 on the same piece, so the piece is internally inconsistent about the lowest price.\", \"suggestion\": \"Reconcile the price figures with c9 against current LillyDirect pricing and state the verified prices with the self-pay and prescription conditions. Replace \\\"amazing\\\" and \\\"very affordable\\\" with a factual statement of the price, for example: \\\"Self-pay vial prices through LillyDirect are [verified price range] per month with a valid prescription.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5420,
+  "output_tokens": 1839,
+  "cost_usd": 0.00199861,
+  "duration_ms": 10118
+ }
+}

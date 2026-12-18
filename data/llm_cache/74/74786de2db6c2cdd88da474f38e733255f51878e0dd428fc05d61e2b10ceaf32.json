@@ -1,0 +1,17 @@
+{
+ "key": "74786de2db6c2cdd88da474f38e733255f51878e0dd428fc05d61e2b10ceaf32",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"New or worsening suicidal thoughts and behavior have happened in some people treated with BIMZELX.\"}, {\"passage\": \"P3\", \"quote\": \"BIMZELX is a medicine that may lower the ability of your immune system to fight infections and may increase your risk of infections, including serious infections.\"}], \"message\": \"The Medication Guide supports the suicidal thoughts and behavior and infection risk statements as written. The \\\"right away\\\" wording is a treatment instruction, not an onset-timing claim, and the onset timing in P11 concerns liver reactions, so it does not bear on this claim. P8 notes that a causal association has not been definitively established, so the \\\"may cause\\\" hedge should be kept.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5949,
+  "output_tokens": 1278,
+  "cost_usd": 0.0018539100000000003,
+  "duration_ms": 7846
+ }
+}

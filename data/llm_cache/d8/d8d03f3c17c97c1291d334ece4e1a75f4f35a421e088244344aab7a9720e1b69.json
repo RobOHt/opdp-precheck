@@ -1,0 +1,17 @@
+{
+ "key": "d8d03f3c17c97c1291d334ece4e1a75f4f35a421e088244344aab7a9720e1b69",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:18+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7986,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Another person should give you the injection in the back of your upper arm.\"}], \"message\": \"The claim says the patient injects Zepbound in the upper arm, but the PI instructions say another person should give the injection in the back of the upper arm. The claim also says the drug can be taken at any time of day, with or without meals, and none of the listed passages address timing or meals, so that part needs the full Dosage and Administration section to check.\", \"suggestion\": \"After your healthcare provider shows you how, you can inject Zepbound under the skin of your stomach area (abdomen) or thigh once a week, rotating the injection site with each dose. Someone else can inject in the back of the upper arm. Zepbound is used together with a reduced-calorie diet and increased physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6569,
+  "output_tokens": 1613,
+  "cost_usd": 0.0022073100000000005,
+  "duration_ms": 10118
+ }
+}

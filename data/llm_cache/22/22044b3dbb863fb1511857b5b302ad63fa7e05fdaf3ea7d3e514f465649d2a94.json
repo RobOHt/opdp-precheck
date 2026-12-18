@@ -1,0 +1,17 @@
+{
+ "key": "22044b3dbb863fb1511857b5b302ad63fa7e05fdaf3ea7d3e514f465649d2a94",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:17:00+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4624,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR)\"}, {\"passage\": \"P2\", \"quote\": \"Hazard Ratio (95% CI) | KISQALI + NSAI + Goserelin N = 248: 0.699 (0.501, 0.976)\"}, {\"passage\": \"P3\", \"quote\": \"The efficacy results from a pre-specified subgroup analysis of 495 patients who had received KISQALI or placebo with NSAI plus goserelin are summarized in Table 20\"}], \"message\": \"The PI reports median overall survival not reached with KISQALI plus NSAI plus goserelin versus 40.7 months with placebo plus NSAI plus goserelin, with HR 0.699 (95% CI 0.501 to 0.976), in a pre-specified subgroup of 495 patients. The claim matches these values, population, endpoint and comparator, and it labels the result as a subgroup analysis. The measurement flags (numbers_match, comparative_without_h2h) do not hold: 40.7 months appears in P1 and P4, and the comparator is placebo, which the PI reports directly.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5019,
+  "output_tokens": 3438,
+  "cost_usd": 0.00282512,
+  "duration_ms": 15998
+ }
+}

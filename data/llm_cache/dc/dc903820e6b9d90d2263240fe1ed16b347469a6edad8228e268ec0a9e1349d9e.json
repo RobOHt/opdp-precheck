@@ -1,0 +1,17 @@
+{
+ "key": "dc903820e6b9d90d2263240fe1ed16b347469a6edad8228e268ec0a9e1349d9e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:44+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4962,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Take first white active tablet on the first day of menses.\"}, {\"passage\": \"P5\", \"quote\": \"each containing 4 mg of drospirenone\"}, {\"passage\": \"P1\", \"quote\": \"Tablets must be taken every day at about the same time of the day so that the interval between two tablets is always 24 hours.\"}], \"message\": \"The PI supports the Day 1 start and the 24 white 4 mg active tablets followed by 4 green inert tablets, taken daily at about the same time with a 24-hour interval. The PI also advises considering the possibility of ovulation and conception before starting (P2), which the claim omits but which does not change the dosing instruction.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5106,
+  "output_tokens": 980,
+  "cost_usd": 0.00136346,
+  "duration_ms": 6289
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "fd42988fe7f37d42d326e86d498e0b14981135a72562c29970807a49091842d2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:51+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2184,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\", \"QNT\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Ingrown toenail | 28 (2.3%) | 3 (0.7%)\"}], \"message\": \"The PI supports that irritation at the treated site and these events occur, but the claim lists them as the most common side effects without giving the frequencies; the PI reports only adverse reactions at 1% or more, with ingrown toenail at 2.3% versus 0.7% for vehicle, and does not rank them or show that they are the most common. The claim also omits that the PI describes the listed events as application site reactions with a vehicle comparison.\", \"suggestion\": \"Jublia may cause irritation at the treated site. Adverse reactions reported in at least 1% of patients treated for up to 48 weeks included ingrown toenail (2.3% vs 0.7% vehicle), application site dermatitis (2.2% vs 0.2%), application site vesicles (1.6% vs 0%), and application site pain (1.1% vs 0.2%).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4233,
+  "output_tokens": 381,
+  "cost_usd": 0.00095966,
+  "duration_ms": 3724
+ }
+}

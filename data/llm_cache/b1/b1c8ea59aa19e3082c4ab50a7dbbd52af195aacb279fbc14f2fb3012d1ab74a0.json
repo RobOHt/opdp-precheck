@@ -1,0 +1,17 @@
+{
+ "key": "b1c8ea59aa19e3082c4ab50a7dbbd52af195aacb279fbc14f2fb3012d1ab74a0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:01:44+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4364,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"A second induction course may be administered if complete response is not achieved at month 3.\"}, {\"passage\": \"P1\", \"quote\": \"ANKTIVA is recommended at a dose of 400 mcg administered intravesically with BCG once a week for 3 weeks at months 4, 7, 10, 13 and 19\"}, {\"passage\": \"P1\", \"quote\": \"For patients with an ongoing complete response at month 25 and later, maintenance instillations with BCG may be administered once a week for 3 weeks at months 25, 31, and 37\"}], \"message\": \"The dosing schedule matches the PI: 400 mcg weekly for 6 weeks induction, an optional second induction course at month 3, maintenance at months 4, 7, 10, 13 and 19, and optional instillations at months 25, 31 and 37 for patients with ongoing complete response. The PI describes the months 25 to 37 instillations as BCG maintenance without explicitly naming ANKTIVA, but the trial description treats them as part of the ANKTIVA regimen.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4615,
+  "output_tokens": 1986,
+  "cost_usd": 0.00195392,
+  "duration_ms": 10504
+ }
+}

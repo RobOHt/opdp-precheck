@@ -1,0 +1,17 @@
+{
+ "key": "1da6bdd9117c10d6b59d9c222a7d77cf89064e7209139481543878a8a586ee5f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:34:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5221,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Across clinical studies, bevacizumab was discontinued in 8% to 22% of patients because of adverse reactions [see Clinical Studies (14)].\"}], \"message\": \"The PI reports that bevacizumab was discontinued in 8% to 22% of patients because of adverse reactions, and the serious events named (gastrointestinal perforation, severe or fatal hemorrhage, arterial thromboembolic events) are described in P1, P2 and P4. The claim does not give incidence figures for those events, so it does not quantify the risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4917,
+  "output_tokens": 1261,
+  "cost_usd": 0.00166382,
+  "duration_ms": 6792
+ }
+}

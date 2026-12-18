@@ -1,0 +1,17 @@
+{
+ "key": "91375db3df1e0d6cc9eccc8150fbef428ec40b66ca1039877acf6d4298968883",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:10+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6180,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In rodents, semaglutide causes thyroid C-cell tumors at clinically relevant exposures.\"}, {\"passage\": \"P5\", \"quote\": \"Low blood sugar in patients with type 2 diabetes who receive WEGOVY can be both a serious and common side effect.\"}, {\"passage\": \"P1\", \"quote\": \"WEGOVY may increase the chance of food getting into your lungs during surgery or other procedures.\"}], \"message\": \"The thyroid C-cell tumor, low blood sugar, and aspiration risks in the claim match the cited passages, and the claim does not minimize them. The listed passages do not address pancreatitis, gallbladder problems, kidney effects from dehydration, stomach problems, allergic reactions, vision changes, heart rate increase, or depression and suicidal thoughts, so those items must be confirmed against the full Warnings and Precautions section. The \\\"severe\\\" flag is a false positive because the word describes a side effect, not the patient population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5732,
+  "output_tokens": 2187,
+  "cost_usd": 0.0022603099999999997,
+  "duration_ms": 12181
+ }
+}

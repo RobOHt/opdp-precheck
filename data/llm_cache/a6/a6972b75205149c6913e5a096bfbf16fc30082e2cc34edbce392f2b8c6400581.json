@@ -1,0 +1,17 @@
+{
+ "key": "a6972b75205149c6913e5a096bfbf16fc30082e2cc34edbce392f2b8c6400581",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:02+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3523,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"AUVI-Q is a prescription medicine used to treat life-threatening allergic reactions including anaphylaxis in people who are at risk for or have a history of serious allergic reactions.\"}, {\"passage\": \"P3\", \"quote\": \"AUVI-Q is for immediate self (or caregiver) administration and does not take the place of emergency medical care.\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if AUVI-Q is safe and effective in children who weigh less than 16.5 pounds (7.5 kg).\"}], \"message\": \"The PI supports each part of the claim: the product treats life-threatening allergic reactions including anaphylaxis, it is for immediate self or caregiver administration and does not replace emergency care, and safety and effectiveness in children under 16.5 pounds are not known. The timing words refer to administration, not to onset or speed of response, so they do not overstate efficacy.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4653,
+  "output_tokens": 1210,
+  "cost_usd": 0.00134466,
+  "duration_ms": 6439
+ }
+}

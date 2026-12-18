@@ -1,0 +1,17 @@
+{
+ "key": "f9ca7d95043bdb342730e9f00bebe11bf68c07bcc9493c6f6cbdd521867b3319",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:10:55+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4253,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}], \"message\": \"The claim presents a median for an endpoint labeled HFS as a secondary result, but the PI reports no HFS endpoint. The only median in Table 6 is for duration of response, which was not reached (95% CI 6.5 months to not estimable).\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Range in months | FYARRO (N=31): 5.6, 55.5\"}, {\"passage\": \"P4\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}], \"message\": \"The \">4 years\" figure matches only the upper end of the duration-of-response range (55.5 months), which is a single maximum and not a typical result. The PI reports a median duration of response that was not reached, so the claim overstates how long responses last.\", \"suggestion\": \"Among responders (N=12) in AMPECT, the median duration of response was not reached (95% CI: 6.5 months to not estimable), and 58% of responders had a duration of 24 months or more.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5232,
+  "output_tokens": 2530,
+  "cost_usd": 0.00229976,
+  "duration_ms": 15409
+ }
+}

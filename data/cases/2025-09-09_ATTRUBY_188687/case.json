@@ -1,0 +1,145 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ATTRUBY_188687",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "BridgeBio Pharma, Inc.",
+  "brand": "ATTRUBY",
+  "generic": "acoramidis",
+  "letter_url": "https://www.fda.gov/media/188687/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (MAT-US-ACO-0617) (TV ad)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188688/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ATTRUBY_188687/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "913552ef-875d-4cb7-bf05-a7d20a394c38",
+   "version": 5,
+   "published_date": "2025-09-08",
+   "effective_date": "20250822",
+   "path": "data/raw/labels/913552ef-875d-4cb7-bf05-a7d20a394c38/v5.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard with a text layer. FDA relies on the PI's Clinical Studies: PI Figures 1 and 2 (images in the SPL, checked by eye) show 6MWD and KCCQ-OS declining in both arms through month 30, less on Attruby; the PI text itself gives only the between-arm differences, so a text-only reader of the label sees less. The pinned label version was published one day before the letter. FDA stitches the first two VO quotes from lines spread over several storyboard frames and pages, so they are not contiguous on any one page (claim_in_exhibit false).",
+  "categories": [
+   "EFF",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ATTRUBY_188687#r1",
+   "letter_id": "2025-09-09_ATTRUBY_188687",
+   "record_kind": "claim",
+   "claim_text": "A diagnosis doesn’t define you. Even ATTR-cardiac amyloidosis. You’ve come a long way. Your path was never set in stone. You charged ahead. So, why would life with ATTR-CM define you? You have the power of choice.",
+   "location": "Audio voiceover (VO), 00:00-00:20",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With images of an older man retiring and traveling with family to a national park, the claims suggest Attruby lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA points to the PI's Clinical Studies, where 6MWD and KCCQ-OS kept worsening in both arms through month 30 with only a slower decline on Attruby; the “Individual results may vary” disclaimer does not cure this.",
+   "fda_quote": "ATTR-CM is a chronic and progressively debilitating disease, and while treatment with Attruby may slow the progression of symptoms or functional decline, these data do not support suggestions that treatment with Attruby will relieve patients of concerns or burdens in their daily lives related to ATTR-CM, return them to a state prior to their diagnosis with ATTR-CM, or broadly improve their overall quality of life.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s50"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_ATTRUBY_188687#r2",
+   "letter_id": "2025-09-09_ATTRUBY_188687",
+   "record_kind": "claim",
+   "claim_text": "People taking Attruby saw an impact on health-related quality of life…giving you more chances to do what you love with who you love.",
+   "location": "Audio voiceover (VO), 00:28-00:32; 00:36-00:40",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With images of an older man retiring and traveling with family to a national park, the claims suggest Attruby lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA points to the PI's Clinical Studies, where 6MWD and KCCQ-OS kept worsening in both arms through month 30 with only a slower decline on Attruby; the “Individual results may vary” disclaimer does not cure this.",
+   "fda_quote": "The totality of these claims and presentations also misleadingly suggests that treatment with Attruby will broadly improve a patient’s overall quality of life when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s50"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_ATTRUBY_188687#r3",
+   "letter_id": "2025-09-09_ATTRUBY_188687",
+   "record_kind": "claim",
+   "claim_text": "IMPACT ON HEALTH-RELATED QUALITY OF LIFE",
+   "location": "SUPER, 0:28",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With images of an older man retiring and traveling with family to a national park, the claims suggest Attruby lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA points to the PI's Clinical Studies, where 6MWD and KCCQ-OS kept worsening in both arms through month 30 with only a slower decline on Attruby; the “Individual results may vary” disclaimer does not cure this.",
+   "fda_quote": "The totality of these claims and presentations also misleadingly suggests that treatment with Attruby will broadly improve a patient’s overall quality of life when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s50"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ATTRUBY_188687#r4",
+   "letter_id": "2025-09-09_ATTRUBY_188687",
+   "record_kind": "claim",
+   "claim_text": "It’s time to get busy livin’",
+   "location": "VO, 00:58-01:00",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With images of an older man retiring and traveling with family to a national park, the claims suggest Attruby lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA points to the PI's Clinical Studies, where 6MWD and KCCQ-OS kept worsening in both arms through month 30 with only a slower decline on Attruby; the “Individual results may vary” disclaimer does not cure this.",
+   "fda_quote": "ATTR-CM is a chronic and progressively debilitating disease, and while treatment with Attruby may slow the progression of symptoms or functional decline, these data do not support suggestions that treatment with Attruby will relieve patients of concerns or burdens in their daily lives related to ATTR-CM, return them to a state prior to their diagnosis with ATTR-CM, or broadly improve their overall quality of life.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "s50"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/913552ef-875d-4cb7-bf05-a7d20a394c38/v5.xml"
+}

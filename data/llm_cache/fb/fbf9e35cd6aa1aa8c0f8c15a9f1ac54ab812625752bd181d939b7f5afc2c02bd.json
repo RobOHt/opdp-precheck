@@ -1,0 +1,17 @@
+{
+ "key": "fbf9e35cd6aa1aa8c0f8c15a9f1ac54ab812625752bd181d939b7f5afc2c02bd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:09:43+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8906,
+ "text": "{\"judgments\": [{\"claim_id\": \"c7\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"At month 30, the LS mean difference (95% CI) in change from baseline in 6MWD was 40 [21, 58] meters (p < 0.0001) and change from baseline in KCCQ-OS was 10 [6, 14] points (p < 0.0001)\"}], \"message\": \"The passages report only a between-group difference of 10 points (95% CI 6 to 14) in change from baseline in KCCQ-OS at Month 30, not the average change within each group, so the claim that both groups declined cannot be checked against the text. The arm-level values would have to be taken from Figure 2, which is not reproduced in the passages.\", \"suggestion\": \"In a 30-month placebo-controlled study of adults with ATTR-CM, the least squares mean difference between groups in change from baseline in KCCQ-OS was 10 points (95% CI 6 to 14).\"}, {\"claim_id\": \"c14\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P17\", \"quote\": \"to reduce death and hospitalization related to heart problems.\"}], \"message\": \"The PI supports reducing death and heart-related hospitalization, but the phrase \\\"giving you more chances to do\\\" implies a benefit to daily activities and life that the PI does not report. The passages contain no outcome measuring everyday activity or the freedom to do things.\", \"suggestion\": \"ATTRUBY is used to reduce death and hospitalization related to heart problems in adults with cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7075,
+  "output_tokens": 3645,
+  "cost_usd": 0.00339471,
+  "duration_ms": 18602
+ }
+}

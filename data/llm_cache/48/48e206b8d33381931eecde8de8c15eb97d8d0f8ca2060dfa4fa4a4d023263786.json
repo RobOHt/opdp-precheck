@@ -1,0 +1,17 @@
+{
+ "key": "48e206b8d33381931eecde8de8c15eb97d8d0f8ca2060dfa4fa4a4d023263786",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:27+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 9357,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"CAMZYOS may cause serious side effects, including heart failure that can lead to death; a risk that's increased with serious infection, irregular heartbeat, or with certain other medicines.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"Seek help for new or worsening heart failure symptoms.\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"a risk that's increased with serious infection, irregular heartbeat, or with certain other medicines.\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"CAMZYOS is only available through a restricted program.\"},{\"risk\":\"R5\",\"present\":false,\"piece_quote\":null}],\"prominence\":{\"comparable\":false,\"note\":\"Risk information is confined to a brief run of superimposed text and voiceover late in the spot, compressed against repeated, headline-style benefit claims (e.g., 'CAMZYOS HELPS IMPROVE SYMPTOMS', 'REDUCED OBSTRUCTION 4X MORE', 'proven to reduce obstruction'), and the embryo-fetal risk is reduced to a 'tell your doctor about... planned pregnancy' instruction with no stated harm.\"},\"indication\":{\"statement\":\"CAMZYOS is a prescription medicine used to treat adults—not children—with symptomatic obstructive hypertrophic cardiomyopathy (obstructive HCM).\",\"missing\":[\"NYHA class II-III limitation (the piece does not restrict to class II-III and so broadens to any symptomatic obstructive HCM)\",\"Stated purpose of treatment: to improve functional capacity and symptoms\"],\"message\":\"The piece correctly conveys adults only and symptomatic obstructive HCM, but omits the NYHA class II-III restriction, which broadens the population to all symptomatic patients. The improvement of functional capacity and symptoms is conveyed elsewhere in benefit claims but not in the indication statement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5737,
+  "output_tokens": 673,
+  "cost_usd": 0.028263899999999998,
+  "duration_ms": 7399
+ }
+}

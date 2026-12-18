@@ -1,0 +1,17 @@
+{
+ "key": "f2ba1cf3926d4229bc15d0a3db364f07964c437ace163e11b8bbb950da21a863",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4458,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"During the treatment period, RYSTIGGO or placebo were administered subcutaneously once a week for six weeks.\"}, {\"passage\": \"P1\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the MG-ADL total score change from baseline [-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)].\"}], \"message\": \"The claim describes once-weekly infusions, but the PI states RYSTIGGO is administered subcutaneously. The MG-ADL result itself (-3.4 vs -0.8 points, p<0.001 at Day 43) is accurately reported.\", \"suggestion\": \"In adults with generalized myasthenia gravis who are anti-AChR or anti-MuSK antibody positive, RYSTIGGO showed a statistically significant improvement in MG-ADL total score vs placebo at Day 43, after once-weekly subcutaneous administration for 6 weeks (LS mean change -3.4 points at either dose vs -0.8 points with placebo; p<0.001).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5543,
+  "output_tokens": 2098,
+  "cost_usd": 0.00221141,
+  "duration_ms": 9709
+ }
+}

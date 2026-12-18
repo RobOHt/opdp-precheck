@@ -1,0 +1,17 @@
+{
+ "key": "db06a5d69dc714d4b229e1859fbc87391d77b481ead37157637fb184633dc69c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5138,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ADCETRIS is indicated for the treatment of adult patients with previously untreated sALCL or other CD30-expressing PTCL, including angioimmunoblastic T-cell lymphoma and PTCL not otherwise specified (NOS), in combination with cyclophosphamide, doxorubicin, and prednisone.\"}], \"message\": \"The claim matches the approved indication for adults with previously untreated sALCL or other CD30-expressing PTCL, including AITL and PTCL NOS, in combination with cyclophosphamide, doxorubicin, and prednisone (CHP).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5527,
+  "output_tokens": 720,
+  "cost_usd": 0.00152811,
+  "duration_ms": 8625
+ }
+}

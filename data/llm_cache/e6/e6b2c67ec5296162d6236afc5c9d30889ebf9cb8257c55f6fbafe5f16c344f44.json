@@ -1,0 +1,17 @@
+{
+ "key": "e6b2c67ec5296162d6236afc5c9d30889ebf9cb8257c55f6fbafe5f16c344f44",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:30:59+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3464,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The post's benefit and awareness messaging dominates the text, while risk information is absent and only a brief pointer to 'Important Safety Information' at an external handle (@auviq_ISI) appears at the end, with no risk content in the piece itself.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of the indication (emergency treatment of Type I allergic reactions including anaphylaxis) is given; the piece only refers to 'severe food allergies in young children' and 'how to best respond'\", \"Does not state that the drug is epinephrine for emergency treatment of allergic reactions/anaphylaxis\", \"Does not state it is for patients determined to be at increased risk for anaphylaxis, including those with a history of anaphylactic reactions\", \"Does not state it is for immediate self-administration as emergency supportive therapy only and is not a substitute for immediate medical care\", \"Does not convey the full range of allergen triggers (insect stings/bites, drugs, diagnostic agents, idiopathic or exercise-induced anaphylaxis) and implies a food-allergy focus\", \"Weight-based dosing is only partly given (0.1 mg for 16.5-33 lbs) and is not tied to an indication statement\"], \"message\": \"The piece never states what Auvi-Q is indicated for; it frames the product around severe food allergies in young children and mentions only the 0.1 mg strength for infants and toddlers 16.5-33 lbs. It omits the emergency-treatment-of-anaphylaxis indication, the at-risk population, and the emergency-use-only limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2711,
+  "output_tokens": 663,
+  "cost_usd": 0.0178551,
+  "duration_ms": 6788
+ }
+}

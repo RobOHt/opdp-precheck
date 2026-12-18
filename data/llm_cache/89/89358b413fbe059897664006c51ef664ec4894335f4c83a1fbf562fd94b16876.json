@@ -1,0 +1,17 @@
+{
+ "key": "89358b413fbe059897664006c51ef664ec4894335f4c83a1fbf562fd94b16876",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:14+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5365,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"IND\", \"QOL\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The efficacy of UBRELVY was established by an effect on pain freedom at 2 hours post-dose and most bothersome symptom (MBS) freedom at 2 hours post-dose, compared to placebo, for Studies 1 and 2.\"}, {\"passage\": \"P4\", \"quote\": \"Study 1 UBRELVY 50 mg: 38.6 | Study 1 UBRELVY 100 mg: 37.7 | Study 1 Placebo: 27.8 | Study 2 UBRELVY 50 mg: 38.9 | Study 2 Placebo: 27.4\"}], \"message\": \"The 38.6%, 38.9%, 27.8% and 27.4% figures match the PI, but they are MBS-free responder rates from the two placebo-controlled studies, which the PI describes as secondary to pain freedom at 2 hours. The claim also omits that the studies enrolled only patients who treated a migraine with moderate to severe pain, and it presents a non-established symptom outcome as the core benefit, with 'free of' implying a patient-reported quality of life effect the PI does not show.\", \"suggestion\": \"In two placebo-controlled studies of adults treating a migraine with moderate to severe pain, a higher percentage of patients taking Ubrelvy 50 mg were free of their most bothersome symptom (photophobia, phonophobia or nausea) 2 hours after their dose than patients taking placebo (38.6% and 38.9% vs 27.8% and 27.4%). Ubrelvy is indicated for the acute treatment of migraine with or without aura in adults; it is not indicated for preventive treatment.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6056,
+  "output_tokens": 627,
+  "cost_usd": 0.00166876,
+  "duration_ms": 4257
+ }
+}

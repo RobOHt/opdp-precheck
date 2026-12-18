@@ -1,0 +1,17 @@
+{
+ "key": "d0752941d7bf93ff3e482d981f856f4e1875d140e9da0d378125fe9fda473ebe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:03:01+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3678,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Use APRETUDE for HIV-1 PrEP to reduce the risk of HIV-1 infection as part of a comprehensive prevention strategy including adherence to the administration schedule and safer sex practices, including condoms, to reduce the risk of sexually transmitted infections (STIs).\"}, {\"passage\": \"P2\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition [see Clinical Studies (14.1)].\"}], \"message\": \"The PI states that APRETUDE is used as part of a prevention strategy that includes adherence to the administration schedule and safer sex practices, including condoms, and that it is not always effective in preventing HIV-1 acquisition. The claim's limitation statement matches the PI, and the tagline does not imply a benefit beyond what the PI shows.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4350,
+  "output_tokens": 1387,
+  "cost_usd": 0.00157992,
+  "duration_ms": 7367
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "a4335685393ba74a04f1cf09591e0d3b4735404a2197dba0d4db5ff9a2899877",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4997,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The F-S test demonstrated a statistically significant reduction (p=0.018) in ACM and cumulative frequency of CVH in the ATTRUBY arm versus the placebo arm.\"}], \"message\": \"The PI reports a statistically significant reduction in the composite of all-cause mortality and cardiovascular-related hospitalization versus placebo over 30 months, in 611 adults with ATTR-CM in a randomized, double-blind, placebo-controlled study. The reported event percentages (19% vs 26% for death; 27% vs 43% for cardiovascular-related hospitalization) match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5406,
+  "output_tokens": 1041,
+  "cost_usd": 0.00158521,
+  "duration_ms": 7230
+ }
+}

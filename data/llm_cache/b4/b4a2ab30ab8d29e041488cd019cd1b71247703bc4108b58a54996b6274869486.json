@@ -1,0 +1,17 @@
+{
+ "key": "b4a2ab30ab8d29e041488cd019cd1b71247703bc4108b58a54996b6274869486",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:30+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3999,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"150 mg every 2 weeks OR 200 mg every 3 weeks OR 300 mg every 4 weeks OR 400 mg every 6 weeks\"}], \"message\": \"The PI's Table 1 lists the same four dosing regimens for ESCC and first-line gastric cancer, given until disease progression or unacceptable toxicity, so the dosing statement matches the PI as a single agent or in combination.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4675,
+  "output_tokens": 201,
+  "cost_usd": 0.00065302,
+  "duration_ms": 2442
+ }
+}

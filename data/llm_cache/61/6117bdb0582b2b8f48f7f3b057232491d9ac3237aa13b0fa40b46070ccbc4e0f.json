@@ -1,0 +1,17 @@
+{
+ "key": "6117bdb0582b2b8f48f7f3b057232491d9ac3237aa13b0fa40b46070ccbc4e0f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:49+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3111,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Cotempla XR-ODT has a high potential for abuse and misuse, which can lead to a substance use disorder, including addiction.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Cotempla XR-ODT has a high potential for abuse and misuse\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, so no risk-versus-benefit imbalance is visible, though it addresses only the abuse risk and cannot show whether the other PI risks appear elsewhere in the piece.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no statement of what the drug is for, so the ADHD indication is omitted.\", \"The piece does not state the pediatric population of 6 to 17 years of age, although 'your child' implies a child patient.\"], \"message\": \"The piece does not state the indication, so the ADHD indication and the 6 to 17 year age limit are both absent. A reader would need the full PI to learn the approved population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2657,
+  "output_tokens": 1564,
+  "cost_usd": 0.0015846,
+  "duration_ms": 8076
+ }
+}

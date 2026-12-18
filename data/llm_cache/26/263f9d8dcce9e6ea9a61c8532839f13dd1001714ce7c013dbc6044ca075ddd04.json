@@ -1,0 +1,17 @@
+{
+ "key": "263f9d8dcce9e6ea9a61c8532839f13dd1001714ce7c013dbc6044ca075ddd04",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:01:51+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1416,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The excerpt contains only dosing and schedule text, with no risk information and no benefit claims to compare against, so risk prominence cannot be judged comparable.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no indication statement at all.\", \"Population: adult patients only.\", \"Prior treatment requirement: BCG-unresponsive disease.\", \"Disease scope: nonmuscle invasive bladder cancer with carcinoma in situ, with or without papillary tumors.\", \"Required combination: used in combination with BCG.\"], \"message\": \"The piece does not state what ANKTIVA is indicated for, so the indication's population, prior-treatment requirement, disease scope, and BCG combination requirement are all absent. Readers could not tell from this text that the drug is limited to adults with BCG-unresponsive NMIBC with CIS.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1967,
+  "output_tokens": 714,
+  "cost_usd": 0.0009691000000000001,
+  "duration_ms": 6533
+ }
+}

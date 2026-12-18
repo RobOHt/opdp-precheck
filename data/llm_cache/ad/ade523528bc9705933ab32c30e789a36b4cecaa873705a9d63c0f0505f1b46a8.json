@@ -1,0 +1,17 @@
+{
+ "key": "ade523528bc9705933ab32c30e789a36b4cecaa873705a9d63c0f0505f1b46a8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:00+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2171,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Serious infections, including life-threatening or fatal bacterial, fungal, and new or reactivated viral infections, have happened during and after treatment with B-cell depleting anti-CD20 therapies like Kesimpta.\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, so the risk text is not visibly subordinated, but it covers only one of the five PI risks.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication is absent: treatment of relapsing forms of multiple sclerosis\", \"Disease scope not stated: clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease\", \"Population limit not stated: adults only\"], \"message\": \"The piece does not state what Kesimpta is indicated for, so it cannot be checked against the PI Indications and Usage. The piece should add the relapsing MS indication and the adult-only population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2215,
+  "output_tokens": 1419,
+  "cost_usd": 0.0014085,
+  "duration_ms": 8947
+ }
+}

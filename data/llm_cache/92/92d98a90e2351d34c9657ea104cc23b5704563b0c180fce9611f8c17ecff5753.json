@@ -1,0 +1,17 @@
+{
+ "key": "92d98a90e2351d34c9657ea104cc23b5704563b0c180fce9611f8c17ecff5753",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:00:09+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 3819,
+ "text": "{\"claims\": [{\"text\": \"JAre your mmunizations traling ff during RSV season?\", \"kind\": \"other\"}, {\"text\": \"IYour part in Improvhg poputation health outcomes\", \"kind\": \"other\"}, {\"text\": \"HELP PREVENT RSV DISEASE IN INFANTS WITH BEYFORTUS*\", \"kind\": \"efficacy\"}, {\"text\": \"AND SEE HOW YOU CAN AFFECT POPULATION HEALTH\", \"kind\": \"other\"}, {\"text\": \"As you nay know, immunizing infants to help protect against the risk of RSV disease\", \"kind\": \"efficacy\"}, {\"text\": \"Infant RSV: August 2004 to February 2925 Claims vs Hospitalization Rate (per 100K)3\", \"kind\": \"other\"}, {\"text\": \"MORE can be done to help protect infants this RSV season with Beyfortus\", \"kind\": \"efficacy\"}, {\"text\": \"Beyfortus is a monocloral antibody that helps prevent RSV disease starting from Day 1 after injection.\", \"kind\": \"efficacy\"}, {\"text\": \"Deyfortus has been stdied in clirical vials and realword settinga for s effectiveness against nfant RSV hositalizaton Addtionaly roalwod studos have evaluated population health irmpact.*\", \"kind\": \"efficacy\"}, {\"text\": \"Your eflorts in immunizing infans against RSV disease can impact the population health burdenin your communty.\", \"kind\": \"other\"}, {\"text\": \"It is important to keep inmunization eflorts strong throughout the RSV seasan to help protect infants from RSV-LRTI when they need it most.\", \"kind\": \"efficacy\"}, {\"text\": \"Take the opportunity to administer Beyfortus at the hospta after birth, orat the fist week wel-baby visit, to help prolect infants fromRSV-LRTI.\", \"kind\": \"administration\"}, {\"text\": \"Thank you for doing your part to help protect intants fror RSV disease tis season.\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3479,
+  "output_tokens": 4001,
+  "cost_usd": 0.00288248,
+  "duration_ms": 18010
+ }
+}

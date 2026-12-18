@@ -1,0 +1,17 @@
+{
+ "key": "79d41e49a1c60a8cb1126dfd31f9826a80d970f14d649635007f3ed233279133",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:28+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5800,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"PLUVICTO plus BSoC: 15.3 (14.2, 16.9) | BSoC: 11.3 (9.8, 13.5)\"}, {\"passage\": \"P5\", \"quote\": \"a randomized (2:1), multicenter, open-label trial of PLUVICTO plus BSoC (N = 551) versus BSoC alone (N = 280)\"}], \"message\": \"The median values of 15.3 months (Pluvicto plus BSoC) and 11.3 months (BSoC alone) match the VISION efficacy table in the PI, and the comparison is the randomized comparison in that trial. The open-label design is disclosed accurately, and the population matches the 14.2 VISION description (prior ARPI and taxane-based chemotherapy). The table row does not name the endpoint, so the reader must infer 'lived' refers to the table's median survival measure.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5656,
+  "output_tokens": 2042,
+  "cost_usd": 0.00216556,
+  "duration_ms": 11465
+ }
+}

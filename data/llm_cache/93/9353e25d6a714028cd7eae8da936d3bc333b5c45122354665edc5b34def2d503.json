@@ -1,0 +1,17 @@
+{
+ "key": "9353e25d6a714028cd7eae8da936d3bc333b5c45122354665edc5b34def2d503",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:42+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4647,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SEC\", \"SUP\", \"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall response rate (ORR) | Patients with measurable disease at baseline | PLUVICTO plus BSoC: N = 184 | BSoC: N = 64\"}, {\"passage\": \"P3\", \"quote\": \"Complete response (CR), n (%) | PLUVICTO plus BSoC: 17 (9) | BSoC: 0 (0)\"}], \"message\": \"The PI reports the response rates in patients with measurable disease from the VISION study, where the comparator was BSoC (standard of care, including ARPI or other investigator-chosen therapy), not a change to a different ARPI; the 14% figure does not appear in the PI, and the 21% complete response figure does not match the PI's 9% complete response rate (17 of 184), while the 2.8% figure is not reported. The claim also cites PSMAfore for results that the PI attributes to VISION and omits that the PI's indication is for patients who have been treated with an ARPI and are considered appropriate to delay taxane chemotherapy or have had prior taxane chemotherapy.\", \"suggestion\": \"In the VISION study of adults with PSMA-positive mCRPC previously treated with an ARPI and taxane-based chemotherapy, the overall response rate among patients with measurable disease was higher with PLUVICTO plus best supportive care than with best supportive care alone, with a complete response rate of 9% versus 0%.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5235,
+  "output_tokens": 546,
+  "cost_usd": 0.00128026,
+  "duration_ms": 9393
+ }
+}

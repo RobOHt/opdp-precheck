@@ -1,0 +1,17 @@
+{
+ "key": "73d5a6b64344021159bbac992f9d56ee0f1d4d76b1dc7520cb786f00bd47007c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6851,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Heart failure is a serious condition that can lead to death.\"}, {\"passage\": \"P3\", \"quote\": \"Because of the serious risk of heart failure, CAMZYOS is only available through a restricted program called the CAMZYOS Risk Evaluation and Mitigation Strategy (REMS) Program.\"}, {\"passage\": \"P11\", \"quote\": \"CAMZYOS may cause fetal toxicity when administered to a pregnant female, based on findings in animal studies.\"}], \"message\": \"The claim's risk statements match the PI: heart failure that can lead to death, the echocardiogram requirement, REMS-only availability, and fetal toxicity based on animal studies. The \\\"4 months\\\" figure is the contraception duration from P2 and P9, not a time to response or duration of effect, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5985,
+  "output_tokens": 1121,
+  "cost_usd": 0.0017741100000000002,
+  "duration_ms": 6437
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "8d8bc3b6bbc79d18d5d495a59dfbcadd349943b19669edd8117a4711b8fb4aec",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:02:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5435,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Drug-resistant HIV-1 variants have been identified with use of APRETUDE by individuals with undiagnosed HIV-1 infection.\"}, {\"passage\": \"P5\", \"quote\": \"Individuals must be tested for HIV-1 infection prior to initiating APRETUDE or oral cabotegravir, and with each subsequent injection of APRETUDE\"}, {\"passage\": \"P1\", \"quote\": \"Individuals who acquire HIV-1 while receiving APRETUDE for PrEP must transition to a complete HIV-1 treatment regimen\"}], \"message\": \"The PI states that drug-resistant HIV-1 variants have been identified in people with undiagnosed HIV-1 who used Apretude, that testing is required before starting and before each injection, and that people who acquire HIV-1 must move to a complete treatment regimen. The claim matches these warnings in substance.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5086,
+  "output_tokens": 355,
+  "cost_usd": 0.00127292,
+  "duration_ms": 4274
+ }
+}

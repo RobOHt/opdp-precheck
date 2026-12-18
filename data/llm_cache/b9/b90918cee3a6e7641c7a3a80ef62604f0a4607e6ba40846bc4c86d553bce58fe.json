@@ -1,0 +1,17 @@
+{
+ "key": "b90918cee3a6e7641c7a3a80ef62604f0a4607e6ba40846bc4c86d553bce58fe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:45+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7496,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"ORR (CR + PR), n (%) (95% CI) | PLUVICTO: 35 (49) (37, 61) | ARPI: 10 (14) (7, 24)\"}, {\"passage\": \"P11\", \"quote\": \"Patients with measurable disease at baseline | PLUVICTO: N = 72 | ARPI: N = 72\"}, {\"passage\": \"P11\", \"quote\": \"Excludes one patient in the PLUVICTO arm who was randomized after the data cut-off for the rPFS primary analysis.\"}], \"message\": \"The percentages match the PI, but they describe the 72-patients-per-arm measurable-disease subset, and the PI names rPFS as the primary analysis, with overall survival not statistically significant (HR 0.91, 0.72 to 1.14). The claim's lay wording that tumors \\\"disappear\\\" for complete responses, its omission of the confidence intervals and subset size, and its opening \\\"You don't give up\\\" line together imply a broader and more durable benefit than the table shows.\", \"suggestion\": \"In the PSMAfore study, among 72 patients per arm with measurable disease, 49% (35 of 72) of patients treated with PLUVICTO had a partial or complete response, compared with 14% (10 of 72) of patients who switched to another ARPI (95% CI 37% to 61% and 7% to 24%). Complete response occurred in 21% (15 of 72) versus 2.8% (2 of 72). PLUVICTO's primary result was delayed radiographic progression (median 9.3 vs 5.6 months); overall survival was not statistically significant.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6568,
+  "output_tokens": 4356,
+  "cost_usd": 0.00358406,
+  "duration_ms": 22995
+ }
+}

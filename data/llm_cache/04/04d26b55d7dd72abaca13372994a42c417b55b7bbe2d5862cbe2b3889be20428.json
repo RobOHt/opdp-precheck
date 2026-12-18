@@ -1,0 +1,17 @@
+{
+ "key": "04d26b55d7dd72abaca13372994a42c417b55b7bbe2d5862cbe2b3889be20428",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:23+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3264,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"HEMADY is indicated in combination with other anti-myeloma products for the treatment of adults with multiple myeloma (MM).\"}, {\"passage\": \"P6\", \"quote\": \"Tablets: 20 mg white, round, biconvex tablet embossed with “20” on one side.\"}], \"message\": \"The claim matches the Indications and Usage (P1), which states use in combination with other anti-myeloma products for adults with multiple myeloma, and the 20 mg tablet strength is confirmed by the Dosage Forms and Strengths (P6).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4590,
+  "output_tokens": 690,
+  "cost_usd": 0.00121936,
+  "duration_ms": 4950
+ }
+}

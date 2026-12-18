@@ -1,0 +1,17 @@
+{
+ "key": "b93b797ecd68d8c8cdb86a9c57b9f13c43d0c25febc0106d1b61fbeabf42368c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:57+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7254,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The recommended dosage in combination with chemotherapy for adult patients with previously untreated PTCL is 1.8 mg/kg up to a maximum of 180 mg every 3 weeks for 6 to 8 doses (2.1).\"}, {\"passage\": \"P9\", \"quote\": \"Administer ADCETRIS as a 30-minute intravenous infusion.\"}, {\"passage\": \"P7\", \"quote\": \"In adult patients with previously untreated PTCL who are treated with ADCETRIS + cyclophosphamide, doxorubicin, and prednisone (CHP), administer G-CSF beginning with Cycle 1.\"}], \"message\": \"The PI supports this dosing claim for adults with previously untreated systemic ALCL or other CD30-expressing PTCL in combination with CHP: 1.8 mg/kg (maximum 180 mg) every 3 weeks for 6 to 8 doses, a 30-minute infusion, and G-CSF starting with Cycle 1.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6401,
+  "output_tokens": 1806,
+  "cost_usd": 0.00226741,
+  "duration_ms": 10226
+ }
+}

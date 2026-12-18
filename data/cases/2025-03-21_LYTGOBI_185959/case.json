@@ -1,0 +1,175 @@
+{
+ "letter": {
+  "letter_id": "2025-03-21_LYTGOBI_185959",
+  "date": "2025-03-21",
+  "letter_type": "untitled",
+  "company": "Taiho Oncology, Inc.",
+  "brand": "LYTGOBI",
+  "generic": "futibatinib",
+  "letter_url": "https://www.fda.gov/media/185959/download",
+  "material_type": "HCP webpage",
+  "material_description": "The \"Efficacy Results\" webpage of the LYTGOBI healthcare provider website (FUTI-PM-US-0024 v2).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/185960/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-03-21_LYTGOBI_185959/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "0b1332a1-0581-4707-9bf6-1eccfa39bef4",
+   "version": 4,
+   "published_date": "2024-05-01",
+   "effective_date": "20240423",
+   "path": "data/raw/labels/0b1332a1-0581-4707-9bf6-1eccfa39bef4/v4.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 3 page PDF with no text layer (OCR only). The letter's second page is an image with background only.",
+  "categories": [
+   "EFF",
+   "SEC"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r1",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "Median [PFS], 9.0 mo (95% CI: 6.9, 13.1)",
+   "location": "\"Efficacy Results\" webpage, PFS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "FOENIX-CCA2 was a single arm trial, so time to event endpoints such as PFS and OS are uninterpretable; disclaimers about the design do not correct the suggestion of interpretable results.",
+   "fda_quote": "Specifically, because FOENIX-CCA2 was designed as a single-arm trial (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Lytgobi or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r2",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "Median [OS], 21.7 mo (95% CI: 14.5, Not Reached)",
+   "location": "\"Efficacy Results\" webpage, OS Kaplan-Meier graph",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "FOENIX-CCA2 was a single arm trial, so time to event endpoints such as PFS and OS are uninterpretable; disclaimers about the design do not correct the suggestion of interpretable results.",
+   "fda_quote": "Specifically, because FOENIX-CCA2 was designed as a single-arm trial (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Lytgobi or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r3",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "median PFS of 8.9 months",
+   "location": "\"Efficacy Results\" webpage, \"Supplementary results\", extended follow-up",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "FOENIX-CCA2 was a single arm trial, so time to event endpoints such as PFS and OS are uninterpretable; disclaimers about the design do not correct the suggestion of interpretable results.",
+   "fda_quote": "Specifically, because FOENIX-CCA2 was designed as a single-arm trial (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Lytgobi or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r4",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "median OS of 20.0 months",
+   "location": "\"Efficacy Results\" webpage, \"Supplementary results\", extended follow-up",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "FOENIX-CCA2 was a single arm trial, so time to event endpoints such as PFS and OS are uninterpretable; disclaimers about the design do not correct the suggestion of interpretable results.",
+   "fda_quote": "Specifically, because FOENIX-CCA2 was designed as a single-arm trial (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Lytgobi or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r5",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "83% DCR (95% CI: 74, 89)",
+   "location": "\"Efficacy Results\" webpage, DCR pie chart",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Lytgobi was approved on ORR (CR plus PR) and duration of response from the single arm FOENIX-CCA2 trial, which cannot attribute stable disease to the drug, so DCR figures that include stable disease are not supported.",
+   "fda_quote": "These presentations make these promotional communications misleading by suggesting that Lytgobi improves DCR in patients with locally advanced or metastatic iCCA based on a composite of complete response (CR), partial response (PR), and stable disease (SD) when the study from which the presentations were drawn could not demonstrate this result.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-03-21_LYTGOBI_185959#r6",
+   "letter_id": "2025-03-21_LYTGOBI_185959",
+   "record_kind": "claim",
+   "claim_text": "At a nonprespecified follow-up analysis conducted 8 months after the primary analysis (data cutoff, May 29, 2021; median follow-up, 25.0 months), efficacy in the overall study population was maintained with … DCR of 82.5%.",
+   "location": "\"Efficacy Results\" webpage, \"Supplementary results\", extended follow-up",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Lytgobi was approved on ORR (CR plus PR) and duration of response from the single arm FOENIX-CCA2 trial, which cannot attribute stable disease to the drug, so DCR figures that include stable disease are not supported.",
+   "fda_quote": "These presentations make these promotional communications misleading by suggesting that Lytgobi improves DCR in patients with locally advanced or metastatic iCCA based on a composite of complete response (CR), partial response (PR), and stable disease (SD) when the study from which the presentations were drawn could not demonstrate this result.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/0b1332a1-0581-4707-9bf6-1eccfa39bef4/v4.xml"
+}

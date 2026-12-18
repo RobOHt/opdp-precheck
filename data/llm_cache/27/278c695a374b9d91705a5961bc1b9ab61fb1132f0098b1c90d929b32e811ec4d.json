@@ -1,0 +1,17 @@
+{
+ "key": "278c695a374b9d91705a5961bc1b9ab61fb1132f0098b1c90d929b32e811ec4d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:57:35+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4603,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"needs_other_reference\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"For Studies 1 and 2, weight reduction was assessed after 72 weeks of treatment (at least 52 weeks at maintenance dose).\"}], \"message\": \"The claim says patients are currently seeing this efficacy, which is a real-world experience claim the PI cannot confirm. The PI reports only trial results for weight reduction at 72 weeks and AHI reduction in OSA, and it does not say which efficacy the claim means.\", \"suggestion\": \"In clinical trials of adults with obesity, ZEPBOUND with a reduced-calorie diet and increased physical activity reduced body weight compared with placebo. See the Clinical Studies section for the results.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4705,
+  "output_tokens": 1440,
+  "cost_usd": 0.00169882,
+  "duration_ms": 9590
+ }
+}

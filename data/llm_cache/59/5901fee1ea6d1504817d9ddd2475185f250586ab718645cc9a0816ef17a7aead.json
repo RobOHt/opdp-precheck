@@ -1,0 +1,17 @@
+{
+ "key": "5901fee1ea6d1504817d9ddd2475185f250586ab718645cc9a0816ef17a7aead",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5431,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}, {\"passage\": \"P7\", \"quote\": \"The primary efficacy analyses were conducted in patients who treated a migraine with moderate to severe pain.\"}], \"message\": \"The percentages and placebo comparators match the PI, but 'eliminated migraine pain' overstates the result: the PI reports pain freedom (no pain) at 2 hours in 19.2% and 21.8% of patients, so most treated patients still had pain. The figures also apply only to patients who treated moderate or severe pain, not to 'adults' generally.\", \"suggestion\": \"In two studies, 19.2% (Study 1) and 21.8% (Study 2) of adults who treated a migraine with moderate or severe pain with UBRELVY 50 mg were pain free at 2 hours, compared with 11.8% and 14.3% on placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6217,
+  "output_tokens": 2721,
+  "cost_usd": 0.00271656,
+  "duration_ms": 12353
+ }
+}

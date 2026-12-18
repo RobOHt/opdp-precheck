@@ -1,0 +1,17 @@
+{
+ "key": "0bc4af687d87013c1d769fe4705ac7642545a1ea80bee37ea4b0c2ed0f145973",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:21+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7197,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"the mean change in body weight was -5.4% among patients assigned to CONTRAVE 32 mg/360 mg compared with -1.3% among patients assigned to placebo (Intent-To-Treat [ITT] population)\"}, {\"passage\": \"P2\", \"quote\": \"the achievement of at least a 5% reduction in body weight from baseline occurred more frequently for patients treated with CONTRAVE 32 mg/360 mg compared with placebo (42% vs 17%; Table 6)\"}], \"message\": \"The PI reports a mean body weight change of -5.4% versus -1.3% for placebo in the 56-week COR-I trial (ITT), and 42% versus 17% achieving at least a 5% reduction, so the figures and placebo comparison match. The adult obesity or overweight-with-comorbidity population is consistent with the Indications and Usage (P1), and P4 supports the diet, counseling and activity background.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6005,
+  "output_tokens": 1751,
+  "cost_usd": 0.00211296,
+  "duration_ms": 11983
+ }
+}

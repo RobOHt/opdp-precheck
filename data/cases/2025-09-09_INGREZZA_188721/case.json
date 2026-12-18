@@ -1,0 +1,214 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_INGREZZA_188721",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Neurocrine Biosciences, Inc",
+  "brand": "INGREZZA",
+  "generic": "valbenazine",
+  "letter_url": "https://www.fda.gov/media/188721/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (TV ad) titled “TakING on TD Pool Out 1” (CP-VBZ-US-3838)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188722/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_INGREZZA_188721/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "4c970164-cafb-421f-9eb5-c226ef0a3417",
+   "version": 32,
+   "published_date": "2025-02-21",
+   "effective_date": "20250204",
+   "path": "data/raw/labels/4c970164-cafb-421f-9eb5-c226ef0a3417/v32.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad storyboard (13 pages, no text layer). The early-onset claims rest on the week 2 analysis being exploratory and the satisfaction claims on the rollover study's enrichment, neither of which the PI states (the PI shows AIMS change by visit in a figure without flagging week 2), so no claim is checkable from the label; the visual overstatement is a presentation. Out of scope.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r1",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "post-treatment segment",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "A long post-treatment segment shows the protagonists working with no noticeable involuntary movements, implying near-complete resolution of tardive dyskinesia. In the PI's Table 4 the AIMS change at week 6 was -1.8 (40 mg) and -3.1 (80 mg) relative to placebo from baselines near 10, and 40 mg was not significant after multiplicity adjustment.",
+   "fda_quote": "These presentations misleadingly suggest that Ingrezza provides a greater magnitude of benefit in the treatment of TD than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_1_Tardive_Dyskinesia"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r2",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "…quickly reducing TD movements by greater than 5 times at 2 weeks.",
+   "location": "Narrator",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims suggest patients will improve earlier than shown. The primary endpoint was at week 6; the week 2 change was an exploratory endpoint, so it may be a chance finding and cannot support conclusions.",
+   "fda_quote": "These claims misleadingly suggest that patients will experience improvement in TD symptoms earlier than was demonstrated in the clinical trial.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_1_Tardive_Dyskinesia"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r3",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "ReducING TD Movements >5X at 2 WEEKS vs placebo.",
+   "location": "Text-graphic",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims suggest patients will improve earlier than shown. The primary endpoint was at week 6; the week 2 change was an exploratory endpoint, so it may be a chance finding and cannot support conclusions.",
+   "fda_quote": "Claims that draw conclusions from exploratory endpoints are misleading.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_1_Tardive_Dyskinesia"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r4",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "In a 6-week clinical trial, reductions based on average change from baseline to Week 2 on an uncontrollable movement severity scale for INGREZZA (40 mg and 80 mg combined) -1.7 vs placebo -0.3.",
+   "location": "SUPER",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The claims suggest patients will improve earlier than shown. The primary endpoint was at week 6; the week 2 change was an exploratory endpoint, so it may be a chance finding and cannot support conclusions.",
+   "fda_quote": "The change from baseline to week 2 was included in the trial as an exploratory endpoint (i.e., hypothesis-generating), therefore, it is not known whether this result represents a false positive finding that occurred by chance alone.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_1_Tardive_Dyskinesia"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r5",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "98% of people were still satisfied with INGREZZA after 2 years.",
+   "location": "Narrator",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The claims suggest almost all patients are satisfied with Ingrezza, but the satisfaction data come from a rollover study of patients who completed the long-term KINECT 3 and 4 studies, an enriched population that leaves out patients who did not enroll or who stopped because of an unfavorable response.",
+   "fda_quote": "Therefore, it is misleading to suggest that the PSQ results from this enriched patient population represent the general experience expected in patients who take Ingrezza.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r6",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "Long-LastING Satisfaction >98% still satisfied after 2 YEARS.",
+   "location": "Text-graphic",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The claims suggest almost all patients are satisfied with Ingrezza, but the satisfaction data come from a rollover study of patients who completed the long-term KINECT 3 and 4 studies, an enriched population that leaves out patients who did not enroll or who stopped because of an unfavorable response.",
+   "fda_quote": "This claims misleadingly suggest that almost all patients who take Ingrezza are satisfied with their treatment.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_INGREZZA_188721#r7",
+   "letter_id": "2025-09-09_INGREZZA_188721",
+   "record_kind": "claim",
+   "claim_text": "55 of 56 patients in a rollover study of patients taking INGREZZA for 48 weeks after completing long-term KINECT 3 & KINECT 4 studies. Based on Patient Satisfaction Questionnaire [(PSQ)] given to patients at beginning and end of treatment.",
+   "location": "SUPER",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The claims suggest almost all patients are satisfied with Ingrezza, but the satisfaction data come from a rollover study of patients who completed the long-term KINECT 3 and 4 studies, an enriched population that leaves out patients who did not enroll or who stopped because of an unfavorable response.",
+   "fda_quote": "Also, patients who are not satisfied with their treatment during the rollover study may stop taking the drug before the end of the study.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/4c970164-cafb-421f-9eb5-c226ef0a3417/v32.xml"
+}

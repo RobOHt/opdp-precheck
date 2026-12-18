@@ -1,0 +1,17 @@
+{
+ "key": "91eeae84656e8ab396a61527a25ade0669bdcefa2883f1427e0fbbadc5f625ed",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4745,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"CONTRAVE is a combination of naltrexone, an opioid antagonist, and bupropion, an aminoketone antidepressant, indicated as an adjunct to a reduced-calorie diet and increased physical activity for chronic weight management in adults with an initial body mass index (BMI) of:\"}, {\"passage\": \"P6\", \"quote\": \"27 kg/m2 or greater (overweight) in the presence of at least one weight-related comorbid condition (e.g., hypertension, type 2 diabetes mellitus, or dyslipidemia).\"}, {\"passage\": \"P4\", \"quote\": \"The safety and effectiveness of CONTRAVE in combination with other products intended for weight loss, including prescription drugs, over-the-counter drugs, and herbal preparations, have not been established.\"}], \"message\": \"The claim restates the approved indication (adjunct to diet and activity, chronic weight management in adults with BMI of 30 or greater, or 27 or greater with a weight-related comorbidity) and the Limitations of Use on cardiovascular outcomes and combination with other weight loss products. Lay wording (high blood pressure, high cholesterol) is faithful to the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5109,
+  "output_tokens": 461,
+  "cost_usd": 0.0159524,
+  "duration_ms": 6347
+ }
+}

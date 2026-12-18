@@ -1,0 +1,17 @@
+{
+ "key": "8ce80bff90fcff016b10f19de54138fecc2e9dc0c681d871970626869df2b6fd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:34:23+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 23331,
+ "text": "{\"claims\": [{\"text\": \"43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE³0\", \"kind\": \"efficacy\"}, {\"text\": \"Primary endpoint\", \"kind\": \"efficacy\"}, {\"text\": \"43% ORR*\", \"kind\": \"efficacy\"}, {\"text\": \"(n=112; 95% CI: 34-53)\", \"kind\": \"efficacy\"}, {\"text\": \"58% HAD A RESPONSE DURATION OF ≥6 MONTHS³0\", \"kind\": \"efficacy\"}, {\"text\": \"Median time to response was 1.4 months (range: 0.9-7.2)51\", \"kind\": \"efficacy\"}, {\"text\": \"At data cutoff, treatment was ongoing in 50% (24/48) of patients who experienced aresponse\", \"kind\": \"efficacy\"}, {\"text\": \"Median DOR: 8.5 months(95% CI: 6.2-13.8)30\", \"kind\": \"efficacy\"}, {\"text\": \"Median OS: 12.6 months (95% CI: 9.2-19.2)³\", \"kind\": \"efficacy\"}, {\"text\": \"Median PFS: 6.5 months (95% CI: 4.7–8.4)\", \"kind\": \"efficacy\"}, {\"text\": \"Single-arm trials do not adequately characterize time-to-event endpoints such as OS and PFS. Thus, these data from KRYSTAL-1 cannot be interpreted as having OS and PFS benefit.\", \"kind\": \"efficacy\"}, {\"text\": \"NCCN RECOMMENDED\", \"kind\": \"other\"}, {\"text\": \"CATEGORY 2A\", \"kind\": \"other\"}, {\"text\": \"*Tumorresponse was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021 (median foll ow-up: 12.9m onths). Data cutoff for 0S: January15, 2022 (median follow-up: 15.8 months) Additional follow-up planned.\", \"kind\": \"efficacy\"}, {\"text\": \"Included inthis analysis were patientslost to fdlow-up(15%)who werenotevaluated.\", \"kind\": \"efficacy\"}, {\"text\": \"REGISTRATIONAL PHASE 2 COHORT\", \"kind\": \"efficacy\"}, {\"text\": \"DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*\", \"kind\": \"efficacy\"}, {\"text\": \"Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.\", \"kind\": \"efficacy\"}, {\"text\": \"Median follow-uptime was 12.9 months*\", \"kind\": \"efficacy\"}, {\"text\": \"75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3\", \"kind\": \"efficacy\"}, {\"text\": \"42%\", \"kind\": \"efficacy\"}, {\"text\": \"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 12383,
+  "output_tokens": 8854,
+  "cost_usd": 0.00802338,
+  "duration_ms": 37000
+ }
+}

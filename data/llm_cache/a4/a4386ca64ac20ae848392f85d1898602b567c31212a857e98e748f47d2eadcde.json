@@ -1,0 +1,17 @@
+{
+ "key": "a4386ca64ac20ae848392f85d1898602b567c31212a857e98e748f47d2eadcde",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:58:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 14855,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"unsupported\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"It is unknown whether WEGOVY causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans\"}], \"message\": \"The claim calls medullary thyroid cancer 'very, very rare,' but the PI reports no incidence for MTC and states that whether WEGOVY causes thyroid C-cell tumors, including MTC, in humans is unknown. The boxed warning is about this risk.\", \"suggestion\": \"The PI states that it is unknown whether WEGOVY causes thyroid C-cell tumors, including medullary thyroid carcinoma, in humans. WEGOVY has a boxed warning for thyroid C-cell tumors.\"}, {\"claim_id\": \"c74\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [], \"message\": \"The claim limits the MTC exclusion to a personal history of MTC, but the boxed warning section of the PI contraindicates WEGOVY in patients with a personal or family history of MTC or with MEN 2. None of the passages listed for this claim (P6 to P10) address the contraindication.\", \"suggestion\": \"WEGOVY is contraindicated in patients with a personal or family history of medullary thyroid carcinoma or with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).\"}, {\"claim_id\": \"c75\", \"verdict\": \"unsupported\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Routine monitoring of serum calcitonin or using thyroid ultrasound is of uncertain value for early detection of MTC in patients treated with WEGOVY.\"}], \"message\": \"The claim says patients must always be screened, but the PI states that routine calcitonin monitoring or thyroid ultrasound is of uncertain value and may lead to unnecessary procedures. The PI also does not describe MTC as rare.\", \"suggestion\": \"Routine calcitonin monitoring or thyroid ultrasound is of uncertain value for early detection of MTC in patients treated with WEGOVY. Patients with thyroid nodules or an elevated serum calcitonin should be further evaluated.\"}, {\"claim_id\": \"c76\", \"verdict\": \"overstated\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P15\", \"quote\": \"Efficacy determination was based on the effect of WEGOVY on resolution of steatohepatitis without worsening of liver fibrosis\"}, {\"passage\": \"P14\", \"quote\": \"Starting at Week 12 and through Week 72, there was a trend of greater reductions from baseline in average ALT and AST in the WEGOVY group as compared to the placebo group.\"}], \"message\": \"The claim suggests that treatments broadly show established efficacy. The PI reports weight reduction results and MASH results based on liver biopsy endpoints, and the MASH indication is under accelerated approval. The ALT and AST result is described only as a trend.\", \"suggestion\": \"In adults with noncirrhotic MASH and moderate to advanced fibrosis, WEGOVY improved MASH and fibrosis on liver biopsy at Week 72. This indication is approved under accelerated approval.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8471,
+  "output_tokens": 5551,
+  "cost_usd": 0.004942420000000001,
+  "duration_ms": 29551
+ }
+}

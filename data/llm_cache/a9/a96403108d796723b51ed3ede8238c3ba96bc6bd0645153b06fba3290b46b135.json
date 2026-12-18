@@ -1,0 +1,17 @@
+{
+ "key": "a96403108d796723b51ed3ede8238c3ba96bc6bd0645153b06fba3290b46b135",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:06+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1156,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents a pregnancy-rate efficacy figure but no risk information at all, so the risks are not shown alongside the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Statement that PHEXXI is indicated for the prevention of pregnancy\", \"Population: females of reproductive potential\", \"On-demand use as a method of contraception\", \"Limitation of use: not effective for preventing pregnancy when administered after intercourse\"], \"message\": \"The piece has no indication statement and does not say what PHEXXI is for, who it is for, or that it is used on demand. It also omits the limitation that PHEXXI is not effective when administered after intercourse.\"}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1863,
+  "output_tokens": 868,
+  "cost_usd": 0.0008811000000000001,
+  "duration_ms": 5848
+ }
+}

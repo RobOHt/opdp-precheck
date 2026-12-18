@@ -1,0 +1,17 @@
+{
+ "key": "27958cbad7fc3d128ff301f3008eb464ae8faf81681bb4f84befc8ec563ea2d7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:23+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5410,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}, {\"passage\": \"P7\", \"quote\": \"Pain freedom was defined as a reduction of moderate or severe headache pain to no pain\"}], \"message\": \"The PI reports 2-hour pain freedom for UBRELVY 50 mg of 19.2% (Study 1) and 21.8% (Study 2), versus 11.8% and 14.3% for placebo, and pain freedom is the primary efficacy endpoint. The numbers match the PI, and the placebo comparison is the one the PI reports; the 'free of pain' wording is the defined endpoint, not a quality of life claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6154,
+  "output_tokens": 1814,
+  "cost_usd": 0.0022382599999999997,
+  "duration_ms": 9142
+ }
+}

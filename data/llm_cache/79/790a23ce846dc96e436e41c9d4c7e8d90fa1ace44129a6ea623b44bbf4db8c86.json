@@ -1,0 +1,17 @@
+{
+ "key": "790a23ce846dc96e436e41c9d4c7e8d90fa1ace44129a6ea623b44bbf4db8c86",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:36:38+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 1791,
+ "text": "{\"claims\": [{\"text\": \"The first and only FDA-approved dexamethasone tablet specifically indicated for multiple myeloma*\", \"kind\": \"comparative\"}, {\"text\": \"HEMADY® reduces up to 80% of the number of tablets required for a therapeutic dose of dexamethasone for the treatment of adults with MM'\", \"kind\": \"dosing\"}, {\"text\": \"Hemady® is a unique strength dexamethasone tablet bioequivalent to five 4 mg tablets of dexamethasone\", \"kind\": \"dosing\"}, {\"text\": \"According to a physician survey, 76% of multiple myeloma patients are prescribed dexamethasone therapy³\", \"kind\": \"other\"}, {\"text\": \"REAL-WORLD COMPARISON OF ADHERENCE to Hemady® and generic dexamethasone among patients with MM²\", \"kind\": \"efficacy\"}, {\"text\": \"Retrospective analysis to quantify and compare adherence of Hemady and generic dexamethasone among MM patients using real-world evidence²\", \"kind\": \"efficacy\"}, {\"text\": \"Cohort 1: Dex 4 mg Only\", \"kind\": \"comparative\"}, {\"text\": \"Cohort 2: Hemady®Only\", \"kind\": \"comparative\"}, {\"text\": \"Cohort 1 vs Cohort 2\", \"kind\": \"comparative\"}, {\"text\": \"Medication Possession Ratio (MPR)\", \"kind\": \"efficacy\"}, {\"text\": \"89.5%\", \"kind\": \"efficacy\"}, {\"text\": \"(16.2%)\", \"kind\": \"efficacy\"}, {\"text\": \"89.0%\", \"kind\": \"efficacy\"}, {\"text\": \"90.0%\", \"kind\": \"efficacy\"}, {\"text\": \"97.1%\", \"kind\": \"efficacy\"}, {\"text\": \"93.4%\", \"kind\": \"efficacy\"}, {\"text\": \"(12.0%)\", \"kind\": \"efficacy\"}, {\"text\": \"100.8%\", \"kind\": \"efficacy\"}, {\"text\": \"P = 0.0002\", \"kind\": \"efficacy\"}, {\"text\": \"% of Adherent Patients (MPR ≥ 80%)\", \"kind\": \"efficacy\"}, {\"text\": \"78.4%\", \"kind\": \"efficacy\"}, {\"text\": \"95.3%\", \"kind\": \"efficacy\"}, {\"text\": \"P = 0.007\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2730,
+  "output_tokens": 4358,
+  "cost_usd": 0.0028593800000000003,
+  "duration_ms": 19384
+ }
+}

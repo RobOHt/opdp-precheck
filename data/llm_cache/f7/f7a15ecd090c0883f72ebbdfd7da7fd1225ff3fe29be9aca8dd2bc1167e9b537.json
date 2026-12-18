@@ -1,0 +1,17 @@
+{
+ "key": "f7a15ecd090c0883f72ebbdfd7da7fd1225ff3fe29be9aca8dd2bc1167e9b537",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:18+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9767,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"Body Weight | % change from Week 36 at Week 88 | Study 4 N=670: 14.0 | Study 4 N=670: -5.5\"}, {\"passage\": \"P2\", \"quote\": \"patients with type 2 diabetes mellitus were excluded\"}], \"message\": \"The PI (Study 4, Table 6) reports a -5.5% change from Week 36 to Week 88 for the ZEPBOUND MTD group and a 14.0% change for the placebo group, in patients who took ZEPBOUND for 36 weeks before randomization. The claim states the same population, time frame, and magnitudes, and it discloses the open-label lead-in.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7232,
+  "output_tokens": 2409,
+  "cost_usd": 0.00279961,
+  "duration_ms": 12825
+ }
+}

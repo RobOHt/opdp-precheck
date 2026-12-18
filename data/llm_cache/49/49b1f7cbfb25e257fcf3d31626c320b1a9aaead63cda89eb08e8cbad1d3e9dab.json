@@ -1,0 +1,17 @@
+{
+ "key": "49b1f7cbfb25e257fcf3d31626c320b1a9aaead63cda89eb08e8cbad1d3e9dab",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:36+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5692,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Selection of the appropriate dosage strength (AUVI-Q 0.3 mg, AUVI-Q 0.15 mg or AUVI-Q 0.1 mg) is determined according to patient body weight.\"}, {\"passage\": \"P11\", \"quote\": \"Patients greater than or equal to 30 kg (approximately 66 pounds or more): AUVI-Q 0.3 mg\"}, {\"passage\": \"P2\", \"quote\": \"Patients 15 to 30 kg (33 to 66 pounds): AUVI-Q 0.15 mg\"}, {\"passage\": \"P1\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}, {\"passage\": \"P10\", \"quote\": \"AUVI-Q should be injected into the middle of the outer thigh (through clothing, if necessary). Each device is a single-dose injection.\"}], \"message\": \"The PI states that the three strengths (0.3 mg, 0.15 mg, 0.1 mg) are selected by body weight using the same weight bands the claim gives, and that each device is a single-dose injection given into the outer thigh through clothing if necessary. The weight-based population terms are dosing information, not a broadening of the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5820,
+  "output_tokens": 490,
+  "cost_usd": 0.019092,
+  "duration_ms": 7141
+ }
+}

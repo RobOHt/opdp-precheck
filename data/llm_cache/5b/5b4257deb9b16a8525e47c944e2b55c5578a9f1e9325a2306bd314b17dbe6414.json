@@ -1,0 +1,17 @@
+{
+ "key": "5b4257deb9b16a8525e47c944e2b55c5578a9f1e9325a2306bd314b17dbe6414",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:34+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3022,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"FRUZAQLA is a prescription medicine used to treat adults with colon or rectal cancer that has spread to other parts of the body\"}], \"message\": \"The lay wording matches the Indications and Usage: adults with metastatic colorectal cancer previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy. The prior-treatment limits are kept, so the indication is not broadened.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4572,
+  "output_tokens": 835,
+  "cost_usd": 0.00126106,
+  "duration_ms": 5678
+ }
+}

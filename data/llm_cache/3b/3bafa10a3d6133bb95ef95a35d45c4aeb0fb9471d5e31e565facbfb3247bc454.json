@@ -1,0 +1,17 @@
+{
+ "key": "3bafa10a3d6133bb95ef95a35d45c4aeb0fb9471d5e31e565facbfb3247bc454",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:44:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12310,
+ "text": "{\"judgments\": [{\"claim_id\": \"c4\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P14\", \"quote\": \"Tumor selectivity in treatment occurs through a combination of selective retention of PHOTOFRIN and selective delivery of light.\"}], \"message\": \"The claim says PDT treats visible and non-visible tumor margins and buried lesions, but the PI reports no results for margins or buried lesions. The PI describes tumor response by endoscopic or bronchoscopic visibility and says only that tumor selectivity comes from selective retention of the drug and selective delivery of light.\", \"suggestion\": \"PDT with Photofrin is indicated for the palliation of completely or partially obstructing esophageal cancer (as specified in the PI), and for certain endobronchial NSCLC and Barrett's HGD indications.\"}, {\"claim_id\": \"c12\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Tumor death also occurs through ischemic necrosis secondary to vascular occlusion that appears to be partly mediated by thromboxane A2 release.\"}, {\"passage\": \"P14\", \"quote\": \"Tumor selectivity in treatment occurs through a combination of selective retention of PHOTOFRIN and selective delivery of light.\"}], \"message\": \"The PI describes singlet oxygen and radical reactions, but it does not report a 6 mm depth of ablation or a 1.2 cm diameter. It also attributes tumor death partly to ischemic necrosis from vascular occlusion, and it does not describe apoptosis. The claim's specific measurements and its \\\"selectively destroys\\\" wording go beyond the PI.\", \"suggestion\": \"Cellular damage with PHOTOFRIN PDT results from radical reactions, including singlet oxygen, and from ischemic necrosis secondary to vascular occlusion.\"}, {\"claim_id\": \"c15\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SUP\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"As opposed to a thermal effect, the laser treatment with porfimer sodium induces a photochemical effect.\"}], \"message\": \"The PI describes a photochemical mechanism and ischemic necrosis. It contains no data showing that PDT boosts anti-tumor immunity or improves tumor cell immunogenicity. \\\"Proven\\\" and \\\"training the body to attack the cancer\\\" are claims the PI does not support.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8191,
+  "output_tokens": 886,
+  "cost_usd": 0.0327765,
+  "duration_ms": 8545
+ }
+}

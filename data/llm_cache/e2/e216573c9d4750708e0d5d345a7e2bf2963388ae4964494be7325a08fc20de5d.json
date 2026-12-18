@@ -1,0 +1,17 @@
+{
+ "key": "e216573c9d4750708e0d5d345a7e2bf2963388ae4964494be7325a08fc20de5d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7000,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Objective tumor response rates (CR + PR), which demonstrate reduction of obstruction, were 59% for PDT and 58% for Nd:YAG at Week 1.\"}], \"message\": \"The Week 1 figures (59% PDT, n=102; 58% Nd:YAG, n=109) match the PI, which reports them from two randomized multicenter studies in partially or completely obstructing endobronchial NSCLC. The PI also reports a Month 1 or later response of 60% vs 41%, which the claim omits and which favors PDT.\", \"suggestion\": \"In two randomized, multicenter studies in patients with partially or completely obstructing endobronchial NSCLC, objective tumor response (CR + PR) at Week 1 was 59% with Photofrin PDT (n=102) and 58% with Nd:YAG laser therapy (n=109); at Month 1 or later it was 60% and 41%, respectively.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6310,
+  "output_tokens": 2074,
+  "cost_usd": 0.0023938099999999997,
+  "duration_ms": 11330
+ }
+}

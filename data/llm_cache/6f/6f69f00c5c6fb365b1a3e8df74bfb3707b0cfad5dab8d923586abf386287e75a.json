@@ -1,0 +1,17 @@
+{
+ "key": "6f69f00c5c6fb365b1a3e8df74bfb3707b0cfad5dab8d923586abf386287e75a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:29+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2704,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The line \\\"claim more of yours\\\" in a prescription drug ad implies the drug will give patients more time or more of daily life, but the PI passages listed report no survival, quality of life or daily-living benefit of this kind. No passage bears on the claim, so the implied benefit is unsupported.\", \"suggestion\": \"Remove the implied time or life benefit. If a prompt to talk to a doctor is kept, tie it to the approved indication, for example: \\\"Ask your doctor if FRUZAQLA is right for you.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4428,
+  "output_tokens": 239,
+  "cost_usd": 0.0108792,
+  "duration_ms": 5926
+ }
+}

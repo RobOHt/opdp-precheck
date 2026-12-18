@@ -1,0 +1,17 @@
+{
+ "key": "c785089d3a6d147a5516a72ed22d7fbe809c66a602b794e37ddee9e21d395863",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:18+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5210,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"RECORLEV is associated with serious hepatotoxicity.\"}, {\"passage\": \"P2\", \"quote\": \"QT prolongation can cause irregular heartbeats that can be life threatening.\"}, {\"passage\": \"P1\", \"quote\": \"Some people who are treated with ketoconazole, a medicine like the active ingredient in RECORLEV, had serious liver problems that required a liver transplant or led to death.\"}, {\"passage\": \"P4\", \"quote\": \"Your healthcare provider will do liver tests before and during treatment with RECORLEV.\"}], \"message\": \"The PI supports each risk statement: serious hepatotoxicity and QT prolongation that can be life threatening, the ketoconazole liver outcomes, and the required liver tests and ECG monitoring. The claim accurately conveys the boxed warning risks without minimizing them.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5388,
+  "output_tokens": 1405,
+  "cost_usd": 0.0017556100000000001,
+  "duration_ms": 9554
+ }
+}

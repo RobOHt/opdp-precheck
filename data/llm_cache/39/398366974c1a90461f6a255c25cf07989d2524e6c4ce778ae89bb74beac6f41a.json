@@ -1,0 +1,17 @@
+{
+ "key": "398366974c1a90461f6a255c25cf07989d2524e6c4ce778ae89bb74beac6f41a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:29:05+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3564,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so risk prominence cannot be comparable to benefit claims, though it makes few explicit benefit claims beyond the diet and activity statement.\"}, \"indication\": {\"statement\": \"Zepbound is used together with a reduced-calorie diet and increased physical activity.\", \"missing\": [\"The approved indication to reduce excess body weight and maintain long-term weight reduction\", \"The population: adults with obesity, or adults with overweight who have at least one weight-related comorbid condition\", \"The second indication: treatment of moderate to severe obstructive sleep apnea in adults with obesity\", \"The limitation of use that coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended\"], \"message\": \"The piece gives only a usage statement about diet and activity, not an indication. It omits both approved indications, their adult population, and the coadministration limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2840,
+  "output_tokens": 1227,
+  "cost_usd": 0.0014632000000000002,
+  "duration_ms": 6919
+ }
+}

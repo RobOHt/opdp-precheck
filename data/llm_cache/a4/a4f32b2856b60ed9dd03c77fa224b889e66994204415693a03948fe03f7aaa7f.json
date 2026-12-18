@@ -1,0 +1,17 @@
+{
+ "key": "a4f32b2856b60ed9dd03c77fa224b889e66994204415693a03948fe03f7aaa7f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:57+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7347,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"PLUVICTO involves contact with radioactivity, which may increase the risk for cancer\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"PLUVICTO can cause low levels of blood cell counts\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"kidney problems\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"infertility\"}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information is delivered in a rapid sequence of brief VO lines and disclaimer supers after the benefit claims, with the myelosuppression, kidney, and infertility risks compressed into one short sentence and severity (severe, life-threatening) not conveyed, so it is not clearly comparable to the benefit messaging.\"}, \"indication\": {\"statement\": \"PLUVICTO is a prescription treatment for adults with prostate-specific membrane antigen-positive metastatic castration-resistant prostate cancer (PSMA+ mCRPC) previously treated with hormone therapy.\", \"missing\": [\"Does not state that prior ARPI (androgen receptor pathway inhibitor) therapy is required; \\\"hormone therapy\\\" is broader and could include non-ARPI hormonal treatments\", \"Omits that patients must be considered appropriate to delay taxane-based chemotherapy, or have received prior taxane-based chemotherapy\", \"VO says \\\"approved after one hormone therapy and before chemotherapy,\\\" which omits the taxane-based chemotherapy-experienced population and the condition that patients are appropriate to delay taxane chemotherapy\", \"On-screen graphic \\\"For patients with PSMA+ advanced prostate cancer\\\" and super \\\"Diagnosed with metastatic prostate cancer\\\" broaden the population by omitting castration-resistant disease\"], \"message\": \"The disclaimer states adults, PSMA-positive mCRPC, and prior hormone therapy, but it replaces ARPI with the broader \\\"hormone therapy\\\" and leaves out the taxane-related criteria (appropriate to delay taxane chemotherapy or prior taxane). Other on-screen text further broadens the population to \\\"advanced\\\" or \\\"metastatic\\\" prostate cancer without castration resistance.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5010,
+  "output_tokens": 803,
+  "cost_usd": 0.0264917,
+  "duration_ms": 9651
+ }
+}

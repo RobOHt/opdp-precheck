@@ -1,0 +1,17 @@
+{
+ "key": "035d511a56264629ed02b4fd5f206a7fbc4cf988ca30f9cb7f47aa619b33af7e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:12+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3149,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"The recommended BEYFORTUS dose in neonates and infants born during or entering their first RSV season is single IM 50 mg and 100 mg dose for those who weigh <5 kg and ≥5 kg, respectively\"}, {\"passage\": \"P3\", \"quote\": \"For children up to 24 months of age, regardless of body weight, who remain at increased risk for severe RSV disease in their second RSV season, refer to Table 2 below for recommended dosage.\"}, {\"passage\": \"P1\", \"quote\": \"Recommended Dosage: 200 mg administered as two IM injections of (2 × 100 mg)\"}], \"message\": \"The PI supports the dosing as stated: a single IM dose of 50 mg (under 5 kg) or 100 mg (5 kg or more) in the first season, and 200 mg given as two 100 mg IM injections regardless of body weight for children up to 24 months at increased risk in the second season. The \\\"up to 24 months\\\" and \\\"5 kg\\\" flags concern age range and dosing thresholds, not duration or indication scope, so they do not change the verdict.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4140,
+  "output_tokens": 1338,
+  "cost_usd": 0.00148622,
+  "duration_ms": 6645
+ }
+}

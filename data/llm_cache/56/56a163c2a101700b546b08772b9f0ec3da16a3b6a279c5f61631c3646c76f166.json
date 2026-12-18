@@ -1,0 +1,17 @@
+{
+ "key": "56a163c2a101700b546b08772b9f0ec3da16a3b6a279c5f61631c3646c76f166",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:13+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4605,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans\"}, {\"passage\": \"P5\", \"quote\": \"Use of ZEPBOUND has been associated with acute kidney injury, which can result from dehydration due to gastrointestinal adverse reactions to ZEPBOUND, including nausea, vomiting, and diarrhea\"}, {\"passage\": \"P4\", \"quote\": \"Your risk for getting low blood sugar may be higher if you use ZEPBOUND with medicines that can cause low blood sugar, such as an insulin or sulfonylurea.\"}], \"message\": \"The thyroid C-cell tumor, acute kidney injury and low blood sugar statements match the PI passages, including the higher hypoglycemia risk with insulin or a sulfonylurea. The provided passages do not address gallbladder problems, acute pancreatitis, serious allergic reactions or severe stomach problems beyond nausea, vomiting and diarrhea, so those items need confirmation against the full Warnings and Precautions section.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5171,
+  "output_tokens": 2284,
+  "cost_usd": 0.00212636,
+  "duration_ms": 11350
+ }
+}

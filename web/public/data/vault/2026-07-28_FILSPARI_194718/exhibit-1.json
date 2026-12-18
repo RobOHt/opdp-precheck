@@ -1,0 +1,2790 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "d7354af1-f304-f4d9-e053-2995a90ab219",
+  "version": 7,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 71524,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "cd23945030c97bc4",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The mean eGFR slope from baseline to Week 110 was -3.0 mL/min/1.73 m2 per year for FILSPARI and -4.2 mL/min/1.73 m2 per year for irbesa",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 44462,
+      "text_end_index__sys": 44601
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE Worsening of kidney function. This is common during treatment with FILSPARI and can also be serious.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 69105,
+      "text_end_index__sys": 69205
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The interim analysis showed a 45% decrease in UPCR at Week 36 relative to baseline for patients treated with FILSPARI compared to a 15%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 42810,
+      "text_end_index__sys": 42991
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Sparsentan is a single molecule with antagonism of the endothelin type A receptor (ETAR) and the angiotensin II type 1 receptor (AT1R).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 32967,
+      "text_end_index__sys": 33102
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 on a stable dose of maximally-tolerated RAS inhibitor treatment",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41091,
+      "text_end_index__sys": 41154
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Concomitant use of sodium-glucose cotransporter-2 (SGLT2) inhibitors, other RAS inhibitors, and aldosterone blockers were prohibited.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41610,
+      "text_end_index__sys": 41743
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 To slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression (1.1, 1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 149
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 FILSPARI is indicated to slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for dis",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1932,
+      "text_end_index__sys": 2084
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 To reduce proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulosclerosis (FSGS) without nephro",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 169
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 The treatment effect on the percent reduction in UPCR at Week 108 relative to baseline was generally consistent across key subgroups de",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 56382,
+      "text_end_index__sys": 56556
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 FILSPARI is an endothelin and angiotensin II receptor antagonist indicated:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 75
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Table 3: Adverse Reactions Reported in 2% or More of Subjects with IgAN Treated with FILSPARI (PROTECT) | Acute kidney injury | FILSPARI",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 18571,
+      "text_end_index__sys": 18767
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 IgAN (Adult Patients): Initiate treatment with FILSPARI at 200 mg orally once daily. After 14 days, increase to 400 mg once daily, as tole",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 150
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "4 Use of FILSPARI is contraindicated in patients who are pregnant",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9621,
+      "text_end_index__sys": 9684
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "4 Do not co-administer FILSPARI with ARBs, ERAs, or aliskiren",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9791,
+      "text_end_index__sys": 9850
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.4 IgAN (Adult Patients) | 200 mg | 400 mg",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3825,
+      "text_end_index__sys": 3864
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The key secondary efficacy endpoint for the final analysis was the rate of change in eGFR over a 110-week period following initiation o",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41958,
+      "text_end_index__sys": 42114
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16233,
+      "text_end_index__sys": 16425
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 In clinical trials, there was a greater incidence of hypotension-associated adverse events, some serious, including dizziness, in patien",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13552,
+      "text_end_index__sys": 13735
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Hypotension (including orthostatic hypotension) | FILSPARI (N = 202) n (%): 33 (16) | Irbesartan (N = 202) n (%): 13 (6)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16927,
+      "text_end_index__sys": 17047
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 There were no treatment discontinuations due to anemia or hemoglobin decrease in the PROTECT or DUPLEX clinical studies.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 22305,
+      "text_end_index__sys": 22425
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Elevations in ALT or AST of at least 3-fold ULN have been observed in up to 3.5% of FILSPARI-treated patients, including cases confirmed",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9961,
+      "text_end_index__sys": 10114
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE Low blood pressure is common during treatment with FILSPARI and can also be serious.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 68901,
+      "text_end_index__sys": 68985
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 If hypotension develops, despite elimination or reduction of other antihypertensive medications, consider a dose reduction or dose inter",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13916,
+      "text_end_index__sys": 14072
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE slow kidney function decline in adults with a kidney disease called primary immunoglobulin A nephropathy (IgAN), who are at",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 65189,
+      "text_end_index__sys": 65350
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 22% (2%, 38%) | 29% (9%, 44%) | 3% (-54%, 39%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 53925,
+      "text_end_index__sys": 53971
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 The efficacy of FILSPARI in reducing proteinuria in patients 8 years and older with FSGS was assessed in the randomized, double-blind, ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 46038,
+      "text_end_index__sys": 46252
+     }
+    }
+   ],
+   "anchor_keys": [
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p72",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p6",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_12.1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p2",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p2",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1.1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p3",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p27",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p12",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2#p2",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_4#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_4#p2",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2.4#p3",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p3",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.4#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p6",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p29",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.1#p1",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p71",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.4#p3",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p35",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p20",
+    "d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A STRONGER FOUNDATION FOR KIDNEY PRESERVATION²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       157.5,
+       482.0,
+       280.5,
+       482.0,
+       157.5,
+       469.5,
+       280.5,
+       469.5,
+       157.0,
+       468.0,
+       291.5,
+       468.0,
+       157.0,
+       455.0,
+       291.5,
+       455.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p72}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP): \"A stronger foundation for kidney preservation\" implies superior kidney protection, but the PI shows a modest eGFR slope difference of 1.2 mL/min/1.73 m2 per year versus irbesartan and warns that worsening kidney function is common and can be serious. The PI indication is to slow kidney function decline, not to preserve kidney function.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       157.5,
+       482.0,
+       280.5,
+       482.0,
+       157.5,
+       469.5,
+       280.5,
+       469.5,
+       157.0,
+       468.0,
+       291.5,
+       468.0,
+       157.0,
+       455.0,
+       291.5,
+       455.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Consistent ne, hroprotection.*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       188.5,
+       448.0,
+       260.0,
+       448.0,
+       188.5,
+       440.0,
+       260.0,
+       440.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Consistent nephroprotection\" implies a uniform kidney-protective effect, but the PI reports a modest eGFR slope difference and no treatment benefit in patients with eGFR ≥90. Consistency across subgroups in the PI refers to the eGFR slope, and a benefit was not evident in one subgroup.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       188.5,
+       448.0,
+       260.0,
+       448.0,
+       188.5,
+       440.0,
+       260.0,
+       440.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven superiority over 2 years.2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       182.5,
+       442.5,
+       266.0,
+       442.5,
+       182.5,
+       432.0,
+       266.0,
+       432.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (SUP, EFF): \"Proven superiority\" is an absolute superlative. The PI reports a comparison with irbesartan on UPCR and a modest eGFR slope difference (lower bound of CI 0.2), which does not establish broad proven superiority, and the PI does not describe it as superiority. The linked passages (P11-P18) concern FSGS, dosing and carcinogenicity, not this comparison.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       182.5,
+       442.5,
+       266.0,
+       442.5,
+       182.5,
+       432.0,
+       266.0,
+       432.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "*FILSPARI simultaneously targets ET-1 and Ang II pathways.3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       157.5,
+       426.0,
+       263.0,
+       426.0,
+       157.5,
+       418.5,
+       263.0,
+       418.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): Inclusion in the KDIGO 2025 guideline can only be verified against the guideline itself. The listed passages (P11, P12, P16) concern the FSGS trial and do not address guideline status. Guideline inclusion also implies endorsement that the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       337.0,
+       506.5,
+       429.5,
+       506.5,
+       337.0,
+       498.0,
+       429.5,
+       498.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Replace your patients' RAS inhibitor with dual-acting FILSPARI®2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       221.0,
+       394.0,
+       391.5,
+       394.0,
+       221.0,
+       383.0,
+       391.5,
+       383.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (IND, ADM, EFF): The PI does not instruct replacing a RAS inhibitor with FILSPARI. In PROTECT, patients were on a maximally tolerated RAS inhibitor at entry, and the trial compared FILSPARI with irbesartan. The directive also omits the indicated population (adults with IgAN at risk for progression).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       221.0,
+       394.0,
+       391.5,
+       394.0,
+       221.0,
+       383.0,
+       391.5,
+       383.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Achieving complete remission of proteinuria (defined as <0.3 g/day) drives long-term nephroprotective benefits5,6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       151.5,
+       501.0,
+       387.5,
+       501.0,
+       151.5,
+       488.5,
+       387.5,
+       488.5,
+       151.0,
+       491.0,
+       310.0,
+       491.0,
+       151.0,
+       479.0,
+       310.0,
+       479.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim says complete remission of proteinuria (<0.3 g/day) drives long-term nephroprotective benefits, but none of the listed PI passages report a complete remission endpoint, a 0.3 g/day threshold, or long-term benefit tied to achieving it. The PI indication is to slow kidney function decline in at-risk adults with IgAN.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       151.5,
+       501.0,
+       387.5,
+       501.0,
+       151.5,
+       488.5,
+       387.5,
+       488.5,
+       151.0,
+       491.0,
+       310.0,
+       491.0,
+       151.0,
+       479.0,
+       310.0,
+       479.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Any amount of proteinuria above 0.3 g/d drives irreversible nephron loss and accelerates progression to kidney failures.6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       152.0,
+       469.5,
+       335.0,
+       469.5,
+       152.0,
+       461.5,
+       335.0,
+       461.5,
+       151.0,
+       464.0,
+       291.0,
+       464.0,
+       151.0,
+       455.0,
+       291.0,
+       455.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report that any proteinuria above 0.3 g/d drives irreversible nephron loss and progression to kidney failure; the 0.3 g/d threshold and the claim about irreversible loss appear nowhere in the PI. This is a disease-progression claim that needs outside literature.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       152.0,
+       469.5,
+       335.0,
+       469.5,
+       152.0,
+       461.5,
+       335.0,
+       461.5,
+       151.0,
+       464.0,
+       291.0,
+       464.0,
+       151.0,
+       455.0,
+       291.0,
+       455.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When it comes to proteinuria, don't settle for mores6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       360.5,
+       434.5,
+       433.5,
+       434.5,
+       360.5,
+       426.5,
+       433.5,
+       426.5,
+       367.5,
+       429.0,
+       427.0,
+       429.0,
+       367.5,
+       421.0,
+       427.0,
+       421.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The claim urges prescribers not to settle for \"more\" when it comes to proteinuria, implying FILSPARI achieves superior proteinuria control. The passages listed contain no comparative proteinuria data for FILSPARI in IgAN, and the PI does not support a superiority impression.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       360.5,
+       434.5,
+       433.5,
+       434.5,
+       360.5,
+       426.5,
+       433.5,
+       426.5,
+       367.5,
+       429.0,
+       427.0,
+       429.0,
+       367.5,
+       421.0,
+       427.0,
+       421.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Consistent nephroprotection. One molecule. Two targets.23",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       150.5,
+       502.0,
+       345.5,
+       502.0,
+       150.5,
+       488.5,
+       345.5,
+       488.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p27}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): \"Consistent nephroprotection\" implies a reliable kidney-protective effect. The PI reports consistency of UPCR reduction across subgroups in FSGS, and the claim appears in an IgAN context. The PI indication is to slow kidney function decline, not to establish nephroprotection as consistent.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       150.5,
+       502.0,
+       345.5,
+       502.0,
+       150.5,
+       488.5,
+       345.5,
+       488.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Simultaneously blocks the ET-1 and Ang II pathways to help protect the glomerulus2.3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       150.5,
+       488.5,
+       381.0,
+       488.5,
+       150.5,
+       478.0,
+       381.0,
+       478.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI supports dual antagonism of ETAR and AT1R, but it describes the pathways as thought to be involved in IgAN pathogenesis. It does not state that blocking them \"protects the glomerulus\", so the protective benefit is stated more firmly than the PI supports.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       150.5,
+       488.5,
+       381.0,
+       488.5,
+       150.5,
+       478.0,
+       381.0,
+       478.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ET-1 and Ang Il are 2 key pathways contributing to a cycle of kidney injury in IgANə",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       213.5,
+       470.0,
+       303.5,
+       470.0,
+       213.5,
+       462.0,
+       303.5,
+       462.0,
+       200.0,
+       465.5,
+       317.0,
+       465.5,
+       200.0,
+       454.5,
+       317.0,
+       454.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI says these pathways are \"thought to be involved\" in pathogenesis. The claim states as established fact that they are key pathways in a \"cycle of kidney injury\", which the PI does not describe.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       213.5,
+       470.0,
+       303.5,
+       470.0,
+       213.5,
+       462.0,
+       303.5,
+       462.0,
+       200.0,
+       465.5,
+       317.0,
+       465.5,
+       200.0,
+       454.5,
+       317.0,
+       454.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI* is a non- immunosuppressive Dual Endothelin Angiotensin Receptör Antagonist (DEARA))",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       390.5,
+       449.0,
+       443.5,
+       449.0,
+       390.5,
+       441.0,
+       443.5,
+       441.0,
+       389.5,
+       441.5,
+       445.5,
+       441.5,
+       389.5,
+       433.5,
+       445.5,
+       433.5,
+       393.5,
+       436.5,
+       440.5,
+       436.5,
+       393.5,
+       427.0,
+       440.5,
+       427.0,
+       400.0,
+       428.5,
+       434.5,
+       428.5,
+       400.0,
+       421.5,
+       434.5,
+       421.5,
+       388.5,
+       423.0,
+       446.0,
+       423.0,
+       388.5,
+       415.5,
+       446.0,
+       415.5,
+       402.5,
+       417.5,
+       430.5,
+       417.5,
+       402.5,
+       409.0,
+       430.5,
+       409.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI supports the description of FILSPARI as an endothelin and angiotensin II receptor antagonist. It does not use the term \"DEARA\" or describe the drug as non-immunosuppressive, so those descriptors need a source outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       390.5,
+       449.0,
+       443.5,
+       449.0,
+       390.5,
+       441.0,
+       443.5,
+       441.0,
+       389.5,
+       441.5,
+       445.5,
+       441.5,
+       389.5,
+       433.5,
+       445.5,
+       433.5,
+       393.5,
+       436.5,
+       440.5,
+       436.5,
+       393.5,
+       427.0,
+       440.5,
+       427.0,
+       400.0,
+       428.5,
+       434.5,
+       428.5,
+       400.0,
+       421.5,
+       434.5,
+       421.5,
+       388.5,
+       423.0,
+       446.0,
+       423.0,
+       388.5,
+       415.5,
+       446.0,
+       415.5,
+       402.5,
+       417.5,
+       430.5,
+       417.5,
+       402.5,
+       409.0,
+       430.5,
+       409.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PROTECT: the 2-year superiority trial that studied FILSPARI® vs maximum-labeled-dose RASi2.3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       151.0,
+       500.5,
+       363.0,
+       500.5,
+       151.0,
+       489.0,
+       363.0,
+       489.0,
+       150.0,
+       491.5,
+       272.5,
+       491.5,
+       150.0,
+       479.0,
+       272.5,
+       479.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim calls PROTECT a superiority trial against a \"maximum-labeled-dose RASi\". The PI passages listed show an irbesartan comparator in PROTECT but do not describe a superiority design or the max-labeled-dose characterization, which would need the study publication or protocol.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       151.0,
+       500.5,
+       363.0,
+       500.5,
+       151.0,
+       489.0,
+       363.0,
+       489.0,
+       150.0,
+       491.5,
+       272.5,
+       491.5,
+       150.0,
+       479.0,
+       272.5,
+       479.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Once-daily oral dosing for long-term use²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       151.5,
+       500.5,
+       299.5,
+       500.5,
+       151.5,
+       489.0,
+       299.5,
+       489.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI supports once-daily oral dosing but gives a 14-day titration and no statement about long-term use or durability. The claim also omits the REMS requirement and liver monitoring that accompany use.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       151.5,
+       500.5,
+       299.5,
+       500.5,
+       151.5,
+       489.0,
+       299.5,
+       489.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Start treatment with FILSPARI at 200 mg orally once daily",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       207.5,
+       447.0,
+       259.0,
+       447.0,
+       207.5,
+       439.0,
+       259.0,
+       439.0,
+       207.5,
+       443.0,
+       260.5,
+       443.0,
+       207.5,
+       433.0,
+       260.5,
+       433.0,
+       208.5,
+       435.5,
+       248.0,
+       435.5,
+       208.5,
+       428.5,
+       248.0,
+       428.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Per the Prescribing Information, the only treatments contraindicated with FILSPARI are ARBs, ERAs, and aliskiren2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       354.0,
+       464.0,
+       431.5,
+       464.0,
+       354.0,
+       457.5,
+       431.5,
+       457.5,
+       353.0,
+       460.0,
+       435.5,
+       460.0,
+       353.0,
+       452.0,
+       435.5,
+       452.0,
+       353.5,
+       454.5,
+       439.0,
+       454.5,
+       353.5,
+       448.0,
+       439.0,
+       448.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_4#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_4#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (SUP, RISK): The claim says the only contraindicated treatments are ARBs, ERAs and aliskiren, but the PI also contraindicates use in pregnancy, and the PI separately describes other interaction cautions. The word 'only' makes the contraindications look narrower than the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       354.0,
+       464.0,
+       431.5,
+       464.0,
+       354.0,
+       457.5,
+       431.5,
+       457.5,
+       353.0,
+       460.0,
+       435.5,
+       460.0,
+       353.0,
+       452.0,
+       435.5,
+       452.0,
+       353.5,
+       454.5,
+       439.0,
+       454.5,
+       353.5,
+       448.0,
+       439.0,
+       448.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "After 14 days, increase to the recommended dose of 400 mg orally once daily, as tolerated",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       207.5,
+       384.5,
+       261.5,
+       384.5,
+       207.5,
+       376.5,
+       261.5,
+       376.5,
+       207.5,
+       378.5,
+       260.5,
+       378.5,
+       207.5,
+       371.0,
+       260.5,
+       371.0,
+       208.0,
+       373.0,
+       261.0,
+       373.0,
+       208.0,
+       365.5,
+       261.0,
+       365.5,
+       208.0,
+       367.0,
+       262.5,
+       367.0,
+       208.0,
+       360.5,
+       262.5,
+       360.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2.4#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF, QNT): The PI contains no persistence or adherence data, so the ~98% monthly continuation figure from 'data on file' real-world use cannot be checked against it. The company's underlying data, methods and definition of 'continue on therapy' would be needed, and the claim should not imply efficacy or tolerability.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       318.0,
+       377.5,
+       346.0,
+       377.5,
+       318.0,
+       361.0,
+       346.0,
+       361.0,
+       352.5,
+       378.5,
+       404.0,
+       378.5,
+       352.5,
+       371.0,
+       404.0,
+       371.0,
+       353.5,
+       372.5,
+       401.0,
+       372.5,
+       353.5,
+       366.5,
+       401.0,
+       366.5,
+       353.0,
+       369.5,
+       405.5,
+       369.5,
+       353.0,
+       361.0,
+       405.5,
+       361.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to achieve rapid, superior, and sustained proteinuria reduction over 2 years2,3,15",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       152.0,
+       499.5,
+       365.0,
+       499.5,
+       152.0,
+       489.5,
+       365.0,
+       489.5,
+       150.0,
+       492.5,
+       247.0,
+       492.5,
+       150.0,
+       477.0,
+       247.0,
+       477.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP, SEC): The PI reports a greater UPCR reduction than irbesartan at Week 36, consistent through Week 110, but it does not describe the response as 'rapid' or 'sustained' and does not report time to response or duration. 'Proven' and 'superior' are absolute wording beyond an active-controlled comparison against irbesartan, and the claim does not name the comparator.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       152.0,
+       499.5,
+       365.0,
+       499.5,
+       152.0,
+       489.5,
+       365.0,
+       489.5,
+       150.0,
+       492.5,
+       247.0,
+       492.5,
+       150.0,
+       477.0,
+       247.0,
+       477.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI delivered consistent proteinuria reduction regardless of baseline UPCR2s*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       353.0,
+       422.0,
+       405.5,
+       422.0,
+       353.0,
+       412.5,
+       405.5,
+       412.5,
+       348.0,
+       415.0,
+       411.0,
+       415.0,
+       348.0,
+       406.5,
+       411.0,
+       406.5,
+       349.5,
+       409.0,
+       409.0,
+       409.0,
+       349.5,
+       400.0,
+       409.0,
+       400.0,
+       351.5,
+       403.5,
+       407.0,
+       403.5,
+       351.5,
+       394.5,
+       407.0,
+       394.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p27}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI reports consistency across subgroups of age, sex, race and ethnicity (in FSGS), not across baseline UPCR levels. The claim is 'regardless of baseline UPCR', which the PI does not show. The PI does report consistency in IgAN by baseline proteinuria only for eGFR slope, not for proteinuria reduction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       353.0,
+       422.0,
+       405.5,
+       422.0,
+       353.0,
+       412.5,
+       405.5,
+       412.5,
+       348.0,
+       415.0,
+       411.0,
+       415.0,
+       348.0,
+       406.5,
+       411.0,
+       406.5,
+       349.5,
+       409.0,
+       409.0,
+       409.0,
+       349.5,
+       400.0,
+       409.0,
+       400.0,
+       351.5,
+       403.5,
+       407.0,
+       403.5,
+       351.5,
+       394.5,
+       407.0,
+       394.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to drive 3x more patients to complete remission of proteinuria (<0.3 g/day)3.16*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       151.5,
+       500.0,
+       345.5,
+       500.0,
+       151.5,
+       488.5,
+       345.5,
+       488.5,
+       150.0,
+       493.0,
+       258.5,
+       493.0,
+       150.0,
+       476.0,
+       258.5,
+       476.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP, SEC): The PI does not report complete remission of proteinuria (<0.3 g/day) or a '3x' comparison; its proteinuria results are mean UPCR reductions. The claim's own footnote labels this a prespecified exploratory analysis, yet 'Proven' presents it as established, and the PI does not support it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       151.5,
+       500.0,
+       345.5,
+       500.0,
+       151.5,
+       488.5,
+       345.5,
+       488.5,
+       150.0,
+       493.0,
+       258.5,
+       493.0,
+       150.0,
+       476.0,
+       258.5,
+       476.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to achieve better kidney function preservation over 2 years²*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       151.0,
+       501.0,
+       340.0,
+       501.0,
+       151.0,
+       488.5,
+       340.0,
+       488.5,
+       151.0,
+       490.5,
+       203.0,
+       490.5,
+       151.0,
+       478.5,
+       203.0,
+       478.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP): The PI shows a modest slower eGFR decline versus irbesartan (1.2 mL/min/1.73 m2 per year) and that the benefit was not evident in patients with eGFR ≥90. 'Proven' and 'better preservation' overstate this result, which was a key secondary endpoint, and the claim does not name the comparator.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       151.0,
+       501.0,
+       340.0,
+       501.0,
+       151.0,
+       488.5,
+       340.0,
+       488.5,
+       151.0,
+       490.5,
+       203.0,
+       490.5,
+       151.0,
+       478.5,
+       203.0,
+       478.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "eGFR benefit with FILSPARI® increased over time2.\":",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       182.0,
+       471.0,
+       314.0,
+       471.0,
+       182.0,
+       463.5,
+       314.0,
+       463.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The PI reports the eGFR slope difference (1.2 mL/min/1.73 m2 per year) over Week 110 and does not report year-by-year differences of +1.9 at Year 1 and +3.8 at Year 2, so the 'increased over time' presentation cannot be confirmed from the PI. The claim also omits the comparator and the key secondary status of the endpoint, and the PI notes the benefit was not evident at eGFR ≥90.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       182.0,
+       471.0,
+       314.0,
+       471.0,
+       182.0,
+       463.5,
+       314.0,
+       463.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI achieved the slowest rate of eGFR decline in any Phase 3 IgAN trial²,\"",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       352.5,
+       426.5,
+       406.5,
+       426.5,
+       352.5,
+       418.5,
+       406.5,
+       418.5,
+       352.5,
+       421.0,
+       407.0,
+       421.0,
+       352.5,
+       412.5,
+       407.0,
+       412.5,
+       350.5,
+       414.0,
+       407.5,
+       414.0,
+       350.5,
+       406.0,
+       407.5,
+       406.0,
+       350.5,
+       408.5,
+       408.5,
+       408.5,
+       350.5,
+       400.0,
+       408.5,
+       400.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says FILSPARI had the slowest eGFR decline in any Phase 3 IgAN trial, but the PI reports only the PROTECT comparison with irbesartan (-3.0 vs -4.2 mL/min/1.73 m2 per year). Comparison with other Phase 3 IgAN trials would need those trials' published results, which the PI does not describe.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       352.5,
+       426.5,
+       406.5,
+       426.5,
+       352.5,
+       418.5,
+       406.5,
+       418.5,
+       352.5,
+       421.0,
+       407.0,
+       421.0,
+       352.5,
+       412.5,
+       407.0,
+       412.5,
+       350.5,
+       414.0,
+       407.5,
+       414.0,
+       350.5,
+       406.0,
+       407.5,
+       406.0,
+       350.5,
+       408.5,
+       408.5,
+       408.5,
+       350.5,
+       400.0,
+       408.5,
+       400.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Extrapolated data suggest FILSPARIº may provide longer term benefits for patients2.10",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       151.5,
+       500.0,
+       323.5,
+       500.0,
+       151.5,
+       488.5,
+       323.5,
+       488.5,
+       150.5,
+       492.0,
+       276.0,
+       492.0,
+       150.5,
+       477.0,
+       276.0,
+       477.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The claim says extrapolated data suggest longer term benefits, but the PI reports no extrapolation or long-term outcome projection. The PI's efficacy data are eGFR slope through Week 110, and a modeled projection beyond that is not established. \"May\" does not cure the implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       151.5,
+       500.0,
+       323.5,
+       500.0,
+       151.5,
+       488.5,
+       323.5,
+       488.5,
+       150.5,
+       492.0,
+       276.0,
+       492.0,
+       150.5,
+       477.0,
+       276.0,
+       477.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "+4.5 years vs irbesartan",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       320.5,
+       421.5,
+       376.0,
+       421.5,
+       320.5,
+       414.0,
+       376.0,
+       414.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC, QNT): The PI does not report a +4.5 years figure (or time to kidney failure). It reports only an eGFR slope difference of 1.2 mL/min/1.73 m2 per year through Week 110. The figure appears to be an extrapolated projection presented as an outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       320.5,
+       421.5,
+       376.0,
+       421.5,
+       320.5,
+       414.0,
+       376.0,
+       414.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI® was well tolerated over 2 years2.3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       150.0,
+       502.0,
+       303.0,
+       502.0,
+       150.0,
+       488.5,
+       303.0,
+       488.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.4#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The unqualified \"well tolerated\" claim downplays the PI's boxed warning for hepatotoxicity and embryo-fetal toxicity, and the greater incidence of hypotension, dizziness, anemia and acute kidney injury with FILSPARI than irbesartan.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       150.0,
+       502.0,
+       303.0,
+       502.0,
+       150.0,
+       488.5,
+       303.0,
+       488.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Comparably low incidences of TEAEs leading to discontinuation oftreatment3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       369.0,
+       462.5,
+       443.0,
+       462.5,
+       369.0,
+       456.0,
+       443.0,
+       456.0,
+       369.0,
+       457.5,
+       446.5,
+       457.5,
+       369.0,
+       451.0,
+       446.5,
+       451.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p29}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, RISK): The PI does not report overall rates of TEAEs leading to discontinuation, so \"comparably low\" cannot be checked against it. The data would need to come from the PROTECT study report or publication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       369.0,
+       462.5,
+       443.0,
+       462.5,
+       369.0,
+       456.0,
+       443.0,
+       456.0,
+       369.0,
+       457.5,
+       446.5,
+       457.5,
+       369.0,
+       451.0,
+       446.5,
+       451.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "No drug-induced liver injury following treatment with FiILSPARt Comporably low incidences ofALT/AST >3x ULN",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       368.0,
+       434.5,
+       444.0,
+       434.5,
+       368.0,
+       426.5,
+       444.0,
+       426.5,
+       368.0,
+       430.5,
+       443.0,
+       430.5,
+       368.0,
+       422.5,
+       443.0,
+       422.5,
+       369.0,
+       425.5,
+       436.0,
+       425.5,
+       369.0,
+       419.5,
+       436.0,
+       419.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.1#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The PI reports ALT/AST elevations of at least 3-fold ULN in up to 3.5% of patients, confirmed with rechallenge, and carries a boxed warning for hepatotoxicity. The PI supports no liver failure or concurrent bilirubin elevation >2x ULN in trials, but \"no drug-induced liver injury\" goes further and minimizes the risk. The comparable rate with irbesartan (4.0%) is accurate, but it does not cure the claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       368.0,
+       434.5,
+       444.0,
+       434.5,
+       368.0,
+       426.5,
+       444.0,
+       426.5,
+       368.0,
+       430.5,
+       443.0,
+       430.5,
+       368.0,
+       422.5,
+       443.0,
+       422.5,
+       369.0,
+       425.5,
+       436.0,
+       425.5,
+       369.0,
+       419.5,
+       436.0,
+       419.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "No severe cases of edema or associated discontinuations for patients on FILSPAR",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       368.5,
+       405.0,
+       429.0,
+       405.0,
+       368.5,
+       398.5,
+       429.0,
+       398.5,
+       368.5,
+       401.0,
+       428.5,
+       401.0,
+       368.5,
+       394.5,
+       428.5,
+       394.5,
+       368.0,
+       397.5,
+       420.0,
+       397.5,
+       368.0,
+       390.0,
+       420.0,
+       390.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The listed PI passages contain no data on severity of edema or edema-related discontinuations, so the claim cannot be verified against the PI. The PI does list edema among the things to monitor, and the claim could minimize that risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       368.5,
+       405.0,
+       429.0,
+       405.0,
+       368.5,
+       398.5,
+       429.0,
+       398.5,
+       368.5,
+       401.0,
+       428.5,
+       401.0,
+       368.5,
+       394.5,
+       428.5,
+       394.5,
+       368.0,
+       397.5,
+       420.0,
+       397.5,
+       368.0,
+       390.0,
+       420.0,
+       390.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Low rates of treatment discontinuation due to hypotension with FILSPARI (1%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       369.0,
+       376.5,
+       418.5,
+       376.5,
+       369.0,
+       370.5,
+       418.5,
+       370.5,
+       368.5,
+       372.5,
+       444.0,
+       372.5,
+       368.5,
+       365.0,
+       444.0,
+       365.0,
+       369.0,
+       368.0,
+       407.5,
+       368.0,
+       369.0,
+       361.5,
+       407.5,
+       361.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p71}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (RISK): The PI does not report the rate of discontinuation due to hypotension, so the 1% figure cannot be verified from it. The PI states hypotension is common and can be serious (16% vs 6% with irbesartan), so \"low rates\" may minimize the risk; the figure would need the PROTECT data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       369.0,
+       376.5,
+       418.5,
+       376.5,
+       369.0,
+       370.5,
+       418.5,
+       370.5,
+       368.5,
+       372.5,
+       444.0,
+       372.5,
+       368.5,
+       365.0,
+       444.0,
+       365.0,
+       369.0,
+       368.0,
+       407.5,
+       368.0,
+       369.0,
+       361.5,
+       407.5,
+       361.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Blood pressure remained consistent over a 2-year period and was comparable to irbesartan™o",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       151.0,
+       501.0,
+       350.0,
+       501.0,
+       151.0,
+       488.5,
+       350.0,
+       488.5,
+       150.5,
+       491.0,
+       276.5,
+       491.0,
+       150.5,
+       478.5,
+       276.5,
+       478.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p71}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_5.4#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The claim says blood pressure was consistent and comparable to irbesartan over 2 years, but the PI says hypotension is common and can be serious, and the listed passages report no blood pressure comparison with irbesartan. The claim downplays this risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       151.0,
+       501.0,
+       350.0,
+       501.0,
+       151.0,
+       488.5,
+       350.0,
+       488.5,
+       150.5,
+       491.0,
+       276.5,
+       491.0,
+       150.5,
+       478.5,
+       276.5,
+       478.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI®: a stronger foundation for kidney preservation²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       150.5,
+       485.5,
+       352.5,
+       485.5,
+       150.5,
+       473.0,
+       352.5,
+       473.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p35}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p72}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): \"A stronger foundation for kidney preservation\" implies superiority over other treatments and kidney preservation, but the PI states only that FILSPARI slows kidney function decline in at-risk adults with IgAN. It does not support a comparison, and it warns that worsening kidney function is common and can be serious.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       150.5,
+       485.5,
+       352.5,
+       485.5,
+       150.5,
+       473.0,
+       352.5,
+       473.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FILSPARI is a non-immunosuppressive Dual Endothelin Angiotensin Receptor Antagonistus",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       463.5,
+       282.0,
+       463.5,
+       181.5,
+       455.5,
+       282.0,
+       455.5,
+       182.0,
+       457.5,
+       289.0,
+       457.5,
+       182.0,
+       451.0,
+       289.0,
+       451.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_12.1#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to achieve rapid, superior, and sustained proteinuria reduction vs maximum-labeled-dose RAS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       448.5,
+       291.5,
+       448.5,
+       181.5,
+       440.5,
+       291.5,
+       440.5,
+       181.0,
+       444.0,
+       304.5,
+       444.0,
+       181.0,
+       435.0,
+       304.5,
+       435.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p20}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP): The PI reports differences in UPCR reduction versus irbesartan, but not that FILSPARI is 'proven' to achieve 'rapid' or 'sustained' reduction, and the FSGS subgroup without nephrotic syndrome shows a wide confidence interval (3% [-54%, 39%]). 'Proven', 'rapid' and 'superior' make the result look more certain, faster and broader than the PI shows; the comparator in PROTECT was irbesartan, not 'maximum-labeled-dose RAS' in general.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       448.5,
+       291.5,
+       448.5,
+       181.5,
+       440.5,
+       291.5,
+       440.5,
+       181.0,
+       444.0,
+       304.5,
+       444.0,
+       181.0,
+       435.0,
+       304.5,
+       435.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to drive 3x more patients to complete remission of proteinuriaλ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       434.0,
+       284.5,
+       434.0,
+       181.5,
+       426.0,
+       284.5,
+       426.0,
+       181.0,
+       429.0,
+       244.0,
+       429.0,
+       181.0,
+       419.0,
+       244.0,
+       419.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_14.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP, QOL): The listed passages report no complete remission of proteinuria endpoint and no \"3x\" comparison, so \"proven to drive 3x more patients\" is not supported. The only efficacy endpoint these passages describe is reduction in proteinuria.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       434.0,
+       284.5,
+       434.0,
+       181.5,
+       426.0,
+       284.5,
+       426.0,
+       181.0,
+       429.0,
+       244.0,
+       429.0,
+       181.0,
+       419.0,
+       244.0,
+       419.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven to achieve better kidney function preservation2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       182.0,
+       417.5,
+       274.5,
+       417.5,
+       182.0,
+       411.0,
+       274.5,
+       411.0,
+       181.0,
+       412.5,
+       215.5,
+       412.5,
+       181.0,
+       404.5,
+       215.5,
+       404.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_1#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p72}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SUP): The indication is to slow kidney function decline in at-risk adults with IgAN. \"Proven\" and \"better kidney function preservation\" imply a comparative and more certain benefit than the PI states, and the PI notes worsening kidney function is common.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       182.0,
+       417.5,
+       274.5,
+       417.5,
+       182.0,
+       411.0,
+       274.5,
+       411.0,
+       181.0,
+       412.5,
+       215.5,
+       412.5,
+       181.0,
+       404.5,
+       215.5,
+       404.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Well tolerated over 2 years, with discontinuations comparable to maximum-labeled-dose irbesartan23",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       402.5,
+       294.0,
+       402.5,
+       181.5,
+       394.5,
+       294.0,
+       394.5,
+       181.5,
+       397.0,
+       295.5,
+       397.0,
+       181.5,
+       389.0,
+       295.5,
+       389.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_6.1#p29}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_18#p71}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, EFF): 'Well tolerated' is an unqualified safety claim that downplays a Boxed Warning for hepatotoxicity and embryo-fetal toxicity, common and potentially serious hypotension, and a higher incidence of hemoglobin decrease than irbesartan. The listed passages do not report discontinuation rates compared with irbesartan.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       181.5,
+       402.5,
+       294.0,
+       402.5,
+       181.5,
+       394.5,
+       294.0,
+       394.5,
+       181.5,
+       397.0,
+       295.5,
+       397.0,
+       181.5,
+       389.0,
+       295.5,
+       389.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Once-daily oral dosing for long-term use²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       182.0,
+       365.0,
+       275.5,
+       365.0,
+       182.0,
+       358.5,
+       275.5,
+       358.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d7354af1-f304-f4d9-e053-2995a90ab219:v7:Section_2#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI supports once-daily oral dosing, but it starts at a lower dose and titrates after 14 days, and says nothing about the duration of use. \"Long-term use\" implies an established duration, and the dosing is described without the titration or the REMS and monitoring requirements.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       182.0,
+       365.0,
+       275.5,
+       365.0,
+       182.0,
+       358.5,
+       275.5,
+       358.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim that FILSPARI is the \"#1 most prescribed\" FDA-approved treatment for IgAN is a market-rank claim, and none of the listed PI passages contain prescription volume or ranking data. It can only be checked against the cited Komodo Claims total Rx data (through 1/2025), and the footnote does not cure the superlative's net impression of leadership or superiority.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       346.5,
+       445.0,
+       415.0,
+       445.0,
+       346.5,
+       437.0,
+       415.0,
+       437.0,
+       329.0,
+       438.0,
+       431.5,
+       438.0,
+       329.0,
+       430.0,
+       431.5,
+       430.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The IgAN indication is stated completely and accurately (adults, primary IgAN, at risk for disease progression), but the piece omits the second PI indication for FSGS in adults and pediatric patients aged 8 and older without nephrotic syndrome.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "key": "a8645fc34e84a97fc5afdfd12b38be5488649c7cff9835c5e478f1c8c70525e1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:00:20+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3282,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\", \"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"30.3% at Cycle 1 versus 17.4% at Cycle 12\"}, {\"passage\": \"P1\", \"quote\": \"with a mean of 0.4 (± 1.42) bleeding days at Cycle 1, versus a mean of 0.2 (± 0.98) bleeding days at Cycle 12\"}, {\"passage\": \"P3\", \"quote\": \"Females using NEXTSTELLIS may experience unscheduled (breakthrough or intracyclic) bleeding and spotting, especially during the first 4 months of use.\"}], \"message\": \"The claim gives only the mean number of bleeding days, which looks small and omits how common bleeding is. The PI reports that 30.3% of subjects had unscheduled bleeding or spotting in Cycle 1 and 17.4% in Cycle 12, and the standard deviation (±1.42 at Cycle 1) is larger than the mean, showing wide variability.\", \"suggestion\": \"In Study C302 (US/CA), 30.3% of subjects reported unscheduled bleeding or spotting in Cycle 1 and 17.4% in Cycle 12. The mean number of unscheduled bleeding or spotting days (Day 4 through Day 24) was 0.4 (±1.42) in Cycle 1 and 0.2 (±0.98) in Cycle 12. Unscheduled bleeding and spotting may occur, especially during the first 4 months of use.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4241,
+  "output_tokens": 2055,
+  "cost_usd": 0.0017602199999999998,
+  "duration_ms": 10730
+ }
+}

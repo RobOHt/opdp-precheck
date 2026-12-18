@@ -1,0 +1,17 @@
+{
+ "key": "600220bb7ad66be1937dfadbff247e541320238d375d6a60745c5680b685fc71",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:22:36+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3542,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"QULIPTA is indicated for the preventive treatment of migraine in adults.\"}, {\"passage\": \"P3\", \"quote\": \"QULIPTA 60 mg once daily (N = 262)\"}], \"message\": \"The PI supports the indication for preventive treatment of migraine in adults and once-daily dosing, but none of the provided passages states the dosage form, so \\\"tablet\\\" cannot be checked. The PI's Dosage Forms and Strengths section (Section 3) would be needed to confirm it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4386,
+  "output_tokens": 1226,
+  "cost_usd": 0.00153162,
+  "duration_ms": 7916
+ }
+}

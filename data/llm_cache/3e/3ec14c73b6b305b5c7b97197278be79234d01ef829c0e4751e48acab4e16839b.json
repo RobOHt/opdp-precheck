@@ -1,0 +1,17 @@
+{
+ "key": "3ec14c73b6b305b5c7b97197278be79234d01ef829c0e4751e48acab4e16839b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:21:30+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5625,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Placebo-subtracted Difference (95% CI): -3.7 (-6.2, -1.2)\"}, {\"passage\": \"P1\", \"quote\": \"Total duration of treatment was 6 weeks\"}], \"message\": \"The claim presents the Qelbree arm's 15.5-point reduction as the drug's effect, but the PI reports a placebo-subtracted difference of -3.7 points (95% CI -6.2 to -1.2), and the 11.7-point placebo improvement is substantial. The claim also calls the LS mean change an 'average,' which the PI does not state.\", \"suggestion\": \"In a 6-week, placebo-controlled study of adults with ADHD, Qelbree reduced AISRS scores by 3.7 points more than placebo (95% CI -6.2 to -1.2). Both groups improved: mean change from baseline was -15.5 with Qelbree (baseline 38.5) and -11.7 with placebo (baseline 37.6).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5187,
+  "output_tokens": 1760,
+  "cost_usd": 0.00189562,
+  "duration_ms": 10550
+ }
+}

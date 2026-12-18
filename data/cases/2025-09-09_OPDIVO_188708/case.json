@@ -1,0 +1,137 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_OPDIVO_188708",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Bristol-Myers Squibb",
+  "brand": "OPDIVO",
+  "generic": "nivolumab",
+  "letter_url": "https://www.fda.gov/media/188708/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (TV ad) for Opdivo and Yervoy, 1506-US-2400730.",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "version": 63,
+   "published_date": "2025-07-17",
+   "effective_date": "20250630",
+   "path": "data/raw/labels/f570b9c4-6846-4de2-abfa-4d0a4ae4e394/v63.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached, so there is no readable piece. The ad promotes Opdivo with Yervoy; the adverse reaction data FDA cites are in the Opdivo PI (pinned). The Yervoy label in force on the letter date (setid 2265ef30-253e-11df-8a39-0800200c9a66, version 45) is not needed for any record.",
+  "categories": [
+   "EFF",
+   "MS",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_OPDIVO_188708#r1",
+   "letter_id": "2025-09-09_OPDIVO_188708",
+   "record_kind": "claim",
+   "claim_text": "Lung cancer isn’t me. This is me",
+   "location": "TV ad, HERO, 0:00",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in treatment but are really at an amusement park, a picnic or making pizza, the claims suggest every patient on Opdivo plus Yervoy for advanced NSCLC stays active and functional and that treatment improves emotional and social functioning (HRQoL); FDA knows of no data for this, and the PI reports fatigue (44%), decreased appetite (31%), musculoskeletal pain (27%) and serious adverse reactions in 58% of patients.",
+   "fda_quote": "The totality of these representations makes the TV ad misleading by suggesting that all patients receiving Opdivo and Yervoy for advanced non-small cell lung cancer (NSCLC) can expect to engage in these activities and remain functional with little to no diminishment of or restrictions to daily activities, when this may not be the case.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Clinical Trials Experience, Metastatic Non-Small Cell Lung Cancer, First-line Treatment of Metastatic NSCLC: In Combination with Ipilimumab"
+   ],
+   "label_section_ids": [
+    "ID_9f3b8d66-c413-419e-b7d0-1062275f143d"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO_188708#r2",
+   "letter_id": "2025-09-09_OPDIVO_188708",
+   "record_kind": "claim",
+   "claim_text": "Your life comes first",
+   "location": "TV ad, voice over, 0:07",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in treatment but are really at an amusement park, a picnic or making pizza, the claims suggest every patient on Opdivo plus Yervoy for advanced NSCLC stays active and functional and that treatment improves emotional and social functioning (HRQoL); FDA knows of no data for this, and the PI reports fatigue (44%), decreased appetite (31%), musculoskeletal pain (27%) and serious adverse reactions in 58% of patients.",
+   "fda_quote": "FDA is not aware of data to support these suggestions.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Clinical Trials Experience, Metastatic Non-Small Cell Lung Cancer, First-line Treatment of Metastatic NSCLC: In Combination with Ipilimumab"
+   ],
+   "label_section_ids": [
+    "ID_9f3b8d66-c413-419e-b7d0-1062275f143d"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO_188708#r3",
+   "letter_id": "2025-09-09_OPDIVO_188708",
+   "record_kind": "claim",
+   "claim_text": "This is me",
+   "location": "TV ad, HERO, 1:06",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in treatment but are really at an amusement park, a picnic or making pizza, the claims suggest every patient on Opdivo plus Yervoy for advanced NSCLC stays active and functional and that treatment improves emotional and social functioning (HRQoL); FDA knows of no data for this, and the PI reports fatigue (44%), decreased appetite (31%), musculoskeletal pain (27%) and serious adverse reactions in 58% of patients.",
+   "fda_quote": "FDA is not aware of data to support these suggestions.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Clinical Trials Experience, Metastatic Non-Small Cell Lung Cancer, First-line Treatment of Metastatic NSCLC: In Combination with Ipilimumab"
+   ],
+   "label_section_ids": [
+    "ID_9f3b8d66-c413-419e-b7d0-1062275f143d"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO_188708#r4",
+   "letter_id": "2025-09-09_OPDIVO_188708",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals and frequent scene changes (a grandmother at an amusement park, a man playing frisbee with his dog, a family making pizza) during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is also misleading because the attention-grabbing visuals and frequent scene changes (i.e. the first “hero” spending time with her grandson at the amusement park, the second “hero” playing frisbee with his dog, the third “hero” spending time with family and making pizza) during the presentation of the major statement interfere with the comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/f570b9c4-6846-4de2-abfa-4d0a4ae4e394/v63.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "5d6038314d5c3bef1281dcc045c558994267807231664e2367e7b28c3764208d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:30+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4135,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Severe hypersensitivity reactions, including wheezing, rash, and pruritis, have been reported with administration of Sucraid.\"}, {\"passage\": \"P2\", \"quote\": \"Sucraid is contraindicated in patients known to be hypersensitive to yeast, yeast products, glycerin (glycerol), or papain (see WARNINGS).\"}, {\"passage\": \"P3\", \"quote\": \"Monitor blood glucose concentrations and adjust the diet accordingly for patients with diabetes mellitus.\"}, {\"passage\": \"P1\", \"quote\": \"Sucraid does not replace isomaltase.\"}, {\"passage\": \"P1\", \"quote\": \"Consider dietary starch restriction in addition to Sucraid, especially in patients in whom symptoms are not adequately controlled by Sucraid.\"}], \"message\": \"Each element of this safety summary matches the PI: severe hypersensitivity reactions (wheezing, rash, pruritis) are reported under WARNINGS, the contraindication and papain content are stated, blood glucose monitoring is advised for diabetes, and the PI says Sucraid does not replace isomaltase and that dietary starch restriction should be considered. The population flag on \\\"severe\\\" is a false positive because it describes the reaction type, not the patient population. The spelling difference (pruritus vs. pruritis) does not change meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4968,
+  "output_tokens": 1689,
+  "cost_usd": 0.00181281,
+  "duration_ms": 12766
+ }
+}

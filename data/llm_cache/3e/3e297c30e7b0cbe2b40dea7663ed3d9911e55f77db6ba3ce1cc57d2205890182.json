@@ -1,0 +1,17 @@
+{
+ "key": "3e297c30e7b0cbe2b40dea7663ed3d9911e55f77db6ba3ce1cc57d2205890182",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:42:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2053,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so none of the four PI risks appear with any prominence, and it shows no benefit claims for them to be weighed against.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Population: adult patients only\", \"Prior treatment requirement: BCG-unresponsive disease\", \"Disease scope: non-muscle invasive bladder cancer with carcinoma in situ, with or without papillary tumors\", \"No statement of what the drug is indicated for; the piece only gives dosing and administration\"], \"message\": \"The piece does not state an indication, so readers cannot tell who the drug is for. It mentions NMIBC only in the context of dosing duration, not as the approved use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2219,
+  "output_tokens": 850,
+  "cost_usd": 0.001094,
+  "duration_ms": 5785
+ }
+}

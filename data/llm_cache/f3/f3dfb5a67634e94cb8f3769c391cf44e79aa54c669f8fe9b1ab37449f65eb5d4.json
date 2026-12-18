@@ -1,0 +1,17 @@
+{
+ "key": "f3dfb5a67634e94cb8f3769c391cf44e79aa54c669f8fe9b1ab37449f65eb5d4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3974,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"PHEXXI is indicated for the prevention of pregnancy in females of reproductive potential for use as an on-demand method of contraception.\"}, {\"passage\": \"P2\", \"quote\": \"Administer one pre-filled applicator of PHEXXI (5 grams) vaginally immediately before or up to one hour before each act of vaginal intercourse.\"}], \"message\": \"The indication (P5) and dosing timing (P2) match the claim. \\\"Immediately\\\" describes when to apply the dose, not how fast the product works, so the timing flag does not apply. The \\\"not effective after intercourse\\\" statement matches the Limitations of Use in the Indications and Usage section.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4873,
+  "output_tokens": 1864,
+  "cost_usd": 0.0018254599999999999,
+  "duration_ms": 9807
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0994377b8507114423f05a20def108c27c5ac0bd87a9b683bcdffc773b705a04",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3342,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Most common adverse reactions (≥2%) were vulvovaginal burning sensation, vulvovaginal pruritus, vulvovaginal mycotic infection, urinary tract infection, vulvovaginal discomfort, bacterial vaginosis, vaginal discharge, genital discomfort, dysuria, and vulvovaginal pain. (6.1)\"}, {\"passage\": \"P3\", \"quote\": \"Of these, one case of pyelonephritis was considered serious and required hospitalization. Avoid use of PHEXXI in females of reproductive potential with a history of recurrent urinary tract infection or urinary tract abnormalities.\"}], \"message\": \"The claim faithfully restates the PI's most common adverse reactions (2% or more) in lay terms, and the PI reports cystitis and pyelonephritis, one serious case requiring hospitalization, and advises avoiding use with recurrent UTI or urinary tract abnormalities. The lay wording does not downplay the risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4632,
+  "output_tokens": 400,
+  "cost_usd": 0.0133283,
+  "duration_ms": 7636
+ }
+}

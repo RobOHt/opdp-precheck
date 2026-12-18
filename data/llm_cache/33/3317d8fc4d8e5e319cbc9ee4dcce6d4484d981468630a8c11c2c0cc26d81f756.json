@@ -1,0 +1,17 @@
+{
+ "key": "3317d8fc4d8e5e319cbc9ee4dcce6d4484d981468630a8c11c2c0cc26d81f756",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:40:03+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3844,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The claim implies a quality of life benefit, but none of the PI passages reviewed report quality of life or patient reported outcome data, so the claim has no support in the PI. The 7.4 versus 4.8 month figure in the nearby text does not appear in the passages provided, so it cannot be checked here and does not establish a quality of life benefit.\", \"suggestion\": \"FRUZAQLA is indicated for adult patients with metastatic colorectal cancer who have been previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy. Ask your doctor whether FRUZAQLA is right for you.\"}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The call to action implies that FRUZAQLA improves quality of life, but none of the PI passages reviewed report quality of life or patient reported outcome data. The PI also states serious risks, such as blood clots that may lead to heart attack, stroke, or death, which the claim does not mention.\", \"suggestion\": \"Ask your doctor whether FRUZAQLA is right for you if you have metastatic colorectal cancer that has been previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy and an anti-VEGF therapy. Be sure to review the Important Safety Information, including the risk of blood clots.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4878,
+  "output_tokens": 2222,
+  "cost_usd": 0.00203816,
+  "duration_ms": 12015
+ }
+}

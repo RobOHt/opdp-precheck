@@ -1,0 +1,17 @@
+{
+ "key": "1def1aa9392aeba4c2eab1bf47e51b2f2fc7f1afee02a155cad87b11f0941977",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7536,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"IND\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition\"}, {\"passage\": \"P7\", \"quote\": \"Individuals who are confirmed to have HIV-1 infection must transition to a complete HIV-1 treatment regimen.\"}], \"message\": \"The claim omits the boxed warning on drug resistance with undiagnosed HIV-1 and implies a PrEP product for all adults and adolescents at risk, while the PI states APRETUDE is not always effective and requires a negative test before each injection. The claim also says 'You must test negative' but does not state the resistance risk or the need for testing before each injection.\", \"suggestion\": \"Ask your doctor about APRETUDE, a PrEP injection for adults and adolescents who weigh at least 35 kg and are at risk for HIV-1 through sex. APRETUDE is not always effective in preventing HIV-1. Use with safer sex practices, including condoms, which do not prevent by themselves. Warning: Risk of drug resistance if you have undiagnosed HIV-1. You must test negative for HIV-1 before starting and before each injection.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6543,
+  "output_tokens": 441,
+  "cost_usd": 0.00162961,
+  "duration_ms": 3912
+ }
+}

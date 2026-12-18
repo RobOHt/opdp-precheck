@@ -1,0 +1,17 @@
+{
+ "key": "68408d3e2de6bda5a4702d5127f7abddc66a4ab49d4f5c39b6005fae65de174c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:40+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4771,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"ORR (95% CI) | LYTGOBI N = 103: 42% (32, 52)\"}, {\"passage\": \"P6\", \"quote\": \"Partial response, n (%) | LYTGOBI N = 103: 43 (42%)\"}, {\"passage\": \"P4\", \"quote\": \"Median DoR (months) (95% CI) | LYTGOBI N = 103: 9.7 (7.6, 17.1)\"}, {\"passage\": \"P2\", \"quote\": \"Patients were treated with LYTGOBI 20 mg orally once daily until disease progression or unacceptable toxicity.\"}], \"message\": \"The ORR, partial response rate, median DoR, dose and trial design all match the PI. The PI passages do not state that responses were assessed by an independent review committee (IRC), so that element needs confirmation from the study report, and the claim does not say the median DoR applies to responders only.\", \"suggestion\": \"In TAS-120-101, a single-arm, open-label trial of 103 patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring FGFR2 gene fusions or other rearrangements, LYTGOBI 20 mg once daily achieved an ORR of 42% (95% CI: 32, 52), all of which were partial responses, with a median duration of response of 9.7 months (95% CI: 7.6, 17.1).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5410,
+  "output_tokens": 2547,
+  "cost_usd": 0.00236316,
+  "duration_ms": 13164
+ }
+}

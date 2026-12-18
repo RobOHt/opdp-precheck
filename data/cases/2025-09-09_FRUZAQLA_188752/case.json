@@ -1,0 +1,87 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_FRUZAQLA_188752",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Takeda Pharmaceuticals USA, Inc.",
+  "brand": "FRUZAQLA",
+  "generic": "fruquintinib",
+  "letter_url": "https://www.fda.gov/media/188752/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (US-FRZ-0501v1.0) (TV ad)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188753/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_FRUZAQLA_188752/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "186d786e-dc8a-45f2-b5e1-01ac0201879f",
+   "version": 5,
+   "published_date": "2025-03-10",
+   "effective_date": "20250306",
+   "path": "data/raw/labels/186d786e-dc8a-45f2-b5e1-01ac0201879f/v5.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard (four pages, essentially no text layer). FDA quotes no claims; the risk omission is the graded unit.",
+  "categories": [
+   "RISK",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188752#r1",
+   "letter_id": "2025-09-09_FRUZAQLA_188752",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "TV ad (major statement)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The TV ad presents efficacy claims for Fruzaqla but does not communicate the warning and precaution for gastrointestinal perforation.",
+   "fda_quote": "The TV ad is misleading because it presents efficacy claims and representations for Fruzaqla but fails to communicate the warning and precaution of gastrointestinal perforation.",
+   "label_sections_cited": [
+    "warning and precaution of gastrointestinal perforation"
+   ],
+   "label_section_ids": [
+    "S5.4"
+   ],
+   "omitted_risks": [
+    "5.4. Gastrointestinal Perforation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FRUZAQLA_188752#r2",
+   "letter_id": "2025-09-09_FRUZAQLA_188752",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "A zoom toward and through a vase of flowers that turns into a man playing fetch with a dog, during the major statement, interferes with its comprehension.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., a zooming effect toward and through a vase of flowers transitioning to a man playing fetch with a dog) during the presentation of the major statement interferes with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/186d786e-dc8a-45f2-b5e1-01ac0201879f/v5.xml"
+}

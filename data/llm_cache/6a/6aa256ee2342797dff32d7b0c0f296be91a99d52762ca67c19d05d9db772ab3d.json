@@ -1,0 +1,17 @@
+{
+ "key": "6aa256ee2342797dff32d7b0c0f296be91a99d52762ca67c19d05d9db772ab3d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:55+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3516,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"the effects of all botulinum toxin products, including JEUVEAU, may spread from the area of injection to produce symptoms consistent with botulinum toxin effects\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"the effects of all botulinum toxin products, including JEUVEAU, may spread from the area of injection to produce symptoms consistent with botulinum toxin effects\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"Swallowing and breathing difficulties can be life threatening, and there have been reports of death.\"}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains only a boxed-warning statement and no benefit claims, so comparability with benefit headlines cannot be fully judged from this text.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication omitted: temporary improvement in the appearance of moderate to severe glabellar lines associated with corrugator and/or procerus muscle activity\", \"Adult-only population not stated\"], \"message\": \"The piece never states what JEUVEAU is indicated for, so the indication is left out entirely. A complete statement would need to give the adult population and the moderate-to-severe glabellar lines limit.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2724,
+  "output_tokens": 2279,
+  "cost_usd": 0.001941,
+  "duration_ms": 12096
+ }
+}

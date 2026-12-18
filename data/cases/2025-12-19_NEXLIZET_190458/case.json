@@ -1,0 +1,125 @@
+{
+ "letter": {
+  "letter_id": "2025-12-19_NEXLIZET_190458",
+  "date": "2025-12-19",
+  "letter_type": "untitled",
+  "company": "Esperion Therapeutics, Inc.",
+  "brand": "NEXLIZET",
+  "generic": "bempedoic acid and ezetimibe",
+  "letter_url": "https://www.fda.gov/media/190458/download",
+  "material_type": "connected TV ad",
+  "material_description": "DTC connected TV broadcast advertisement (US-NXZT-250004 1-1) for NEXLIZET tablets.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/190464/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-12-19_NEXLIZET_190458/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "3fa2108c-0300-47b8-9d34-f762af7c93c6",
+   "version": 21,
+   "published_date": "2025-12-08",
+   "effective_date": "20251126",
+   "path": "data/raw/labels/3fa2108c-0300-47b8-9d34-f762af7c93c6/v21.xml"
+  },
+  "in_scope": false,
+  "scope_note": "The only nonstatin claims are false because of other products' approvals (PCSK9 inhibitors), which the Nexlizet PI cannot show, and the other finding is about visuals during the major statement; nothing is checkable from the PI alone. The letter text is an OCR transcript with spacing errors.",
+  "categories": [
+   "MS",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-12-19_NEXLIZET_190458#r1",
+   "letter_id": "2025-12-19_NEXLIZET_190458",
+   "record_kind": "claim",
+   "claim_text": "NEXLIZET may help. It contains the only nonstatin FDA approved",
+   "location": "TV ad, voiceover, frame 6",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Certain PCSK9 inhibitors are also FDA approved to lower LDL cholesterol and reduce the risk of major adverse cardiovascular events such as heart attack, with indications not limited by statin tolerance, so the only nonstatin claims are false.",
+   "fda_quote": "These claims and presentations misleadingly suggest that bempedoic acid, a component of Nexlizet, is the only nonstatin \"FDA approved to lower bad cholesterol and reduce the risk of heart attack in statin intolerant patients\" and \"proven to reduce the risk of heart attack in patients who are unable to take recommended statin treatment,\" when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-12-19_NEXLIZET_190458#r2",
+   "letter_id": "2025-12-19_NEXLIZET_190458",
+   "record_kind": "claim",
+   "claim_text": "The bempedoic acid ingredient of NEXLIZET is the only nonstatin proven to reduce the risk of heart attack",
+   "location": "TV ad, SUPER, frames 7 and 8",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Certain PCSK9 inhibitors are also FDA approved to lower LDL cholesterol and reduce the risk of major adverse cardiovascular events such as heart attack, with indications not limited by statin tolerance, so the only nonstatin claims are false.",
+   "fda_quote": "These claims and presentations misleadingly suggest that bempedoic acid, a component of Nexlizet, is the only nonstatin \"FDA approved to lower bad cholesterol and reduce the risk of heart attack in statin intolerant patients\" and \"proven to reduce the risk of heart attack in patients who are unable to take recommended statin treatment,\" when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-12-19_NEXLIZET_190458#r3",
+   "letter_id": "2025-12-19_NEXLIZET_190458",
+   "record_kind": "claim",
+   "claim_text": "Can't take a statin? Make NEXLIZET happen.",
+   "location": "TV ad, voiceover and SUPER, frame 16",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Certain PCSK9 inhibitors are also FDA approved to lower LDL cholesterol and reduce the risk of major adverse cardiovascular events such as heart attack, with indications not limited by statin tolerance, so the only nonstatin claims are false.",
+   "fda_quote": "These claims and presentations misleadingly suggest that bempedoic acid, a component of Nexlizet, is the only nonstatin \"FDA approved to lower bad cholesterol and reduce the risk of heart attack in statin intolerant patients\" and \"proven to reduce the risk of heart attack in patients who are unable to take recommended statin treatment,\" when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-12-19_NEXLIZET_190458#r4",
+   "letter_id": "2025-12-19_NEXLIZET_190458",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Cartoon lipid lurkers swim, dive, flip, stick to artery walls and talk during the major statement, which interferes with its comprehension.",
+   "fda_quote": "In addition, the TV ad is misleading because of the compelling and attention-grabbing visuals (e.g., the numerous cartoon-like “lipid lurkers” entering and exiting the various scenes in an artery while swimming around and towards the viewer, diving, doing flips, collecting and sticking to arterial walls, and talking to one another in the “arterial environment” where blood is constantly flowing) during the presentation of the major statement, which interfere with the comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/3fa2108c-0300-47b8-9d34-f762af7c93c6/v21.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "19b9a2876ea85b7bc1dda6942386210dd4b469df66980bc5ee476287dad80783",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6238,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Most Bothersome Symptom Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 38.6 | Study 1 UBRELVY 100 mg: 37.7 | Study 1 Placebo: 27.8 | Study 2 UBRELVY 50 mg: 38.9 | Study 2 Placebo: 27.4\"}, {\"passage\": \"P1\", \"quote\": \"MBS freedom was defined as the absence of the self-identified MBS (i.e., photophobia, phonophobia, or nausea).\"}, {\"passage\": \"P6\", \"quote\": \"In all studies, patients were instructed to treat a migraine with moderate to severe headache pain intensity.\"}], \"message\": \"The PI reports MBS freedom at 2 hours of 38.6% and 38.9% with UBRELVY 50 mg versus 27.8% and 27.4% with placebo in two randomized, placebo-controlled studies. The claim matches the PI on population, endpoint, time point, dose and comparator. MBS freedom is a primary efficacy endpoint, not an exploratory PRO, and the comparison is to placebo within the studies, so the flags do not change the result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6413,
+  "output_tokens": 468,
+  "cost_usd": 0.021385499999999998,
+  "duration_ms": 9894
+ }
+}

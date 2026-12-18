@@ -1,0 +1,17 @@
+{
+ "key": "fd0c62233b0b1294bd3845cdda5411203725eb759229addaa5a7d9b9c91bbc97",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7021,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}], \"message\": \"The median DOR of 8.5 months (95% CI 6.2, 13.8) matches the PI, and DOR is measured among responders, so the 'who responded' qualifier is accurate. The indication covers patients with at least one prior systemic therapy, so 'previously treated' is within the labeled population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6337,
+  "output_tokens": 1835,
+  "cost_usd": 0.00223801,
+  "duration_ms": 9717
+ }
+}

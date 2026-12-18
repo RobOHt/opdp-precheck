@@ -1,0 +1,17 @@
+{
+ "key": "3d9b24a950d7d1d4dd59f9b0174ccd2ad6ccb40174b9d300d225e60c935286e1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:07:22+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4231,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the benefit-related indication text is not balanced by any presentation of risks.\"}, \"indication\": {\"statement\": \"Contrave is a prescription medicine used with a reduced-calorie diet and increased physical activity for chronic weight management in adults with a body mass index (BMI) of 30 or greater (obesity), or a BMI of 27 or greater (overweight) with at least one weight-related condition such as high blood pressure, type 2 diabetes, or high cholesterol (dyslipidemia).\", \"missing\": [], \"message\": \"The piece's indication matches the PI's population (adults with BMI of 30 or greater, or 27 or greater with a weight-related comorbidity) and includes the required diet and activity adjunct. It also covers both Limitations of Use, so nothing is omitted or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3030,
+  "output_tokens": 1154,
+  "cost_usd": 0.0013732999999999998,
+  "duration_ms": 8084
+ }
+}

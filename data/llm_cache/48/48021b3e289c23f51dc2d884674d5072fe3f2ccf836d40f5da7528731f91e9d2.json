@@ -1,0 +1,17 @@
+{
+ "key": "48021b3e289c23f51dc2d884674d5072fe3f2ccf836d40f5da7528731f91e9d2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9674,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Patients with and without cardiovascular risk factors, including patients age 50 years or younger, experienced these events.\"}, {\"passage\": \"P4\", \"quote\": \"Heart failure, including fatalities, occurred in ICLUSIG-treated patients.\"}, {\"passage\": \"P5\", \"quote\": \"Hepatotoxicity, liver failure and death have occurred in ICLUSIG-treated patients.\"}], \"message\": \"The claim restates the Boxed Warning: AOEs including fatalities in patients with and without cardiovascular risk factors and age 50 or younger, heart failure and hepatotoxicity with fatal outcomes, and the monitoring and interrupt or discontinue instructions. The 'age 50' flag refers to the risk statement in the boxed warning, not a population outside the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7423,
+  "output_tokens": 334,
+  "cost_usd": 0.0241136,
+  "duration_ms": 4122
+ }
+}

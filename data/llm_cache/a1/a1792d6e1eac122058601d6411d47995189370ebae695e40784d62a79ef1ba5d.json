@@ -1,0 +1,17 @@
+{
+ "key": "a1792d6e1eac122058601d6411d47995189370ebae695e40784d62a79ef1ba5d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:20+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6970,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"The pooled safety population described in the WARNINGS AND PRECAUTIONS reflect exposure to adagrasib as a single agent at 600 mg orally twice daily in 366 patients with NSCLC and other solid tumors enrolled in KRYSTAL-1 and KRYSTAL-12 (NCT04685135), respectively.\"}, {\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 57% of patients who received adagrasib.\"}], \"message\": \"The 57% serious and 11% fatal adverse reaction figures come from the pooled safety population of 366 patients with NSCLC and other solid tumors across KRYSTAL-1 and KRYSTAL-12, not from KRYSTAL-1 NSCLC patients (n=116), and the PI does not report figures for that subset. The adverse reaction list also reflects the pooled population.\", \"suggestion\": \"In the pooled safety population of 366 patients with NSCLC and other solid tumors who received single-agent KRAZATI 600 mg orally twice daily (KRYSTAL-1 and KRYSTAL-12), serious adverse reactions occurred in 57% of patients and fatal adverse reactions in 11%. The most common adverse reactions (≥20%) were diarrhea, nausea, fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema, decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc interval prolongation.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6198,
+  "output_tokens": 3289,
+  "cost_usd": 0.00295016,
+  "duration_ms": 14428
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "45058f933445468503ea1f791e84d6b06322db1b438731d62ccf77318f91c50e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:17+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1958,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so risks cannot be presented with prominence comparable to any benefit claims, and it describes only dosing and administration.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no statement of what KESIMPTA is for, so the disease treated (relapsing forms of multiple sclerosis) is absent.\", \"Disease subtypes covered (clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease) are not named.\", \"The adult population limit is not stated.\"], \"message\": \"The piece does not state an indication, so readers cannot tell what condition KESIMPTA treats or who it is for. The dosing information it gives is not a substitute for the indication statement.\"}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2146,
+  "output_tokens": 749,
+  "cost_usd": 0.0009069000000000001,
+  "duration_ms": 6152
+ }
+}

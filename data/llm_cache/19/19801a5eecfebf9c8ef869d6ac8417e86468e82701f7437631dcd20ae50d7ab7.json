@@ -1,0 +1,17 @@
+{
+ "key": "19801a5eecfebf9c8ef869d6ac8417e86468e82701f7437631dcd20ae50d7ab7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:42:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 13398,
+ "text": "{\"judgments\": [{\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [], \"message\": \"The claim contrasts the mechanism of targeted therapy with chemotherapy killing existing cancer cells. The listed PI passages do not describe Alymsys's mechanism in these terms or characterize how chemotherapy works, so this needs a reference outside the PI (for example, the Clinical Pharmacology section or a published oncology source).\", \"suggestion\": null}, {\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"OTHER\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"Proteinuria did not resolve in 40% of patients after median follow-up of 11.2 months and required discontinuation of bevacizumab in 30% of the patients who developed proteinuria\"}, {\"passage\": \"P11\", \"quote\": \"After discontinuing bevacizumab, recovery of ovarian function at all time points during the post-treatment period was demonstrated in 22% of women receiving bevacizumab.\"}], \"message\": \"The claim tells patients side effects are normal and most will resolve over time, which minimizes risk. The PI shows some serious effects do not resolve, such as proteinuria that did not resolve in 40% of patients and ovarian function that recovered in only 22% of women, and it contains no data that most side effects resolve.\", \"suggestion\": \"Side effects can occur with ALYMSYS treatment, and some can be serious or may not resolve. Talk with your healthcare provider about what to watch for and report any new symptoms right away.\"}, {\"claim_id\": \"c19\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The statement that there will 'always be someone there to help' is a general assurance about care support, not a clinical claim the PI addresses. No listed passage bears on the availability of a treatment team or support, so it can only be checked against program or service documentation outside the PI. It also implies a benefit to the patient experience that the PI does not substantiate.\", \"suggestion\": \"Treating cancer is a team effort. Talk with your healthcare provider and treatment team about any questions you have about ALYMSYS.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8609,
+  "output_tokens": 775,
+  "cost_usd": 0.0333868,
+  "duration_ms": 7965
+ }
+}

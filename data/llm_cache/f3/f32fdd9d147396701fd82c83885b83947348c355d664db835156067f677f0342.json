@@ -1,0 +1,17 @@
+{
+ "key": "f32fdd9d147396701fd82c83885b83947348c355d664db835156067f677f0342",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1017,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only the indication and symptom-based appeal with no risk information at all, so risk prominence cannot be considered comparable to the benefit claims.\"}, \"indication\": {\"statement\": \"Sucraid is indicated for the treatment of sucrase deficiency, which is part of CSID, in patients 5 months of age and older; it does not replace isomaltase.\", \"missing\": [\"The piece does not state that the product is an oral solution.\", \"The piece omits that Sucraid is for sucrase deficiency as part of CSID and does not treat isomaltase deficiency, though it does state this in part; the PI's pediatric/adult scope (adult and pediatric patients 5 months and older) is broadened only in wording, not in population.\"], \"message\": \"The piece's indication matches the PI's population (patients 5 months and older) and disease (sucrase deficiency within CSID) without broadening. The piece's indication statement is otherwise complete and does not add any unsupported use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1805,
+  "output_tokens": 361,
+  "cost_usd": 0.000721,
+  "duration_ms": 3672
+ }
+}

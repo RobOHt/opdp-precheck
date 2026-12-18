@@ -1,0 +1,17 @@
+{
+ "key": "5ee1336e3d6ab8c4644342da47c9dd4415aa72498b3fba716fa9065ac0dd6ae8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:39:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3952,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Tumor death also occurs through ischemic necrosis secondary to vascular occlusion that appears to be partly mediated by thromboxane A2 release.\"}, {\"passage\": \"P1\", \"quote\": \"Cellular damage caused by PDT with PHOTOFRIN is a consequence of the propagation of radical reactions.\"}], \"message\": \"The claim presents radical reactions as the mechanism of cellular damage, but the PI also attributes tumor death to ischemic necrosis from vascular occlusion. The singlet oxygen, radical reaction and tumor selectivity statements themselves match P1 and P2.\", \"suggestion\": \"Photodynamic therapy with Photofrin may generate singlet oxygen through spin transfer to molecular oxygen, and subsequent radical reactions can damage cells. Tumor death also occurs through ischemic necrosis secondary to vascular occlusion. Tumor selectivity occurs through a combination of selective retention of Photofrin and selective delivery of light.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4385,
+  "output_tokens": 1622,
+  "cost_usd": 0.00168512,
+  "duration_ms": 8434
+ }
+}

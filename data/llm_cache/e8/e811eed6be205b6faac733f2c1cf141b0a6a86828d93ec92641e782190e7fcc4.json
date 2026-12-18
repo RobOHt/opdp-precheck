@@ -1,0 +1,17 @@
+{
+ "key": "e811eed6be205b6faac733f2c1cf141b0a6a86828d93ec92641e782190e7fcc4",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:40:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3206,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim calls the $399 and $499 vial prices \\\"amazing\\\" and \\\"very affordable,\\\" but the PI passages listed (Medication Guide text on side effects) contain no pricing or cost information, so they neither support nor contradict it. Checking the prices requires current LillyDirect pricing and self-pay program terms. The promotional framing also gives benefit-style emphasis with no risk information alongside it, and the PI's boxed warning on thyroid C-cell tumors is not presented with it.\", \"suggestion\": \"State the self-pay prices factually with their eligibility terms and dosing strengths as listed by LillyDirect, drop \\\"amazing\\\" and \\\"very affordable,\\\" and present the important safety information, including the boxed warning, with the claim.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4620,
+  "output_tokens": 313,
+  "cost_usd": 0.0124073,
+  "duration_ms": 4656
+ }
+}

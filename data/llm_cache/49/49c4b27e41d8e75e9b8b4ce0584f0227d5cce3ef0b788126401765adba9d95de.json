@@ -1,0 +1,17 @@
+{
+ "key": "49c4b27e41d8e75e9b8b4ce0584f0227d5cce3ef0b788126401765adba9d95de",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:57+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5367,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the MG-ADL total score change from baseline [-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)].\"}], \"message\": \"The PI reports a statistically significant MG-ADL change at Day 43 of -3.4 points with RYSTIGGO at either dose vs -0.8 points with placebo (p<0.001), after once-weekly subcutaneous dosing for 6 weeks, so the claim matches the PI for the same population, endpoint, time point and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5891,
+  "output_tokens": 928,
+  "cost_usd": 0.00170311,
+  "duration_ms": 5222
+ }
+}

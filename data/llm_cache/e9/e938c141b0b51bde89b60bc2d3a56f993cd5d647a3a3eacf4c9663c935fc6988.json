@@ -1,0 +1,17 @@
+{
+ "key": "e938c141b0b51bde89b60bc2d3a56f993cd5d647a3a3eacf4c9663c935fc6988",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:19+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4740,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QOL\", \"QNT\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Change from baseline pVO2 ≥1.5 mL/kg/min and decreased NYHA\"}], \"message\": \"The 37% and 17% figures and the Week 30 timing match the PI, and the composite is described reasonably as a combined measure. However, the opening testimonial presents one patient's experience as the expected result, and the PI reports only the composite responder rate, not individual symptom or activity outcomes.\", \"suggestion\": \"In the EXPLORER-HCM study, 37% of patients taking CAMZYOS and 17% taking placebo met the primary endpoint at Week 30, a combined measure of a at least 1.5 mL/kg/min improvement in peak oxygen consumption (pVO2) with a decrease in NYHA class. Individual results vary.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5432,
+  "output_tokens": 2440,
+  "cost_usd": 0.00235536,
+  "duration_ms": 13156
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "7e13db21122d02e3ba03d760100d8d44cf1c2848c629f83d348724714abf7d0d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:41:30+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 7992,
+ "text": "{\"claims\": [{\"text\": \"Back to the game I love.\", \"kind\": \"quality_of_life\"}, {\"text\": \"SYMPTOMATIC OBSTRUCTIVE HCM\", \"kind\": \"indication\"}, {\"text\": \"It's great to be able to keep up with the guys again.\", \"kind\": \"quality_of_life\"}, {\"text\": \"It's why I wanted more for my symptomatic obstructive HCM—\", \"kind\": \"quality_of_life\"}, {\"text\": \"CAMZYOS HELPS IMPROVE SYMPTOMS\", \"kind\": \"efficacy\"}, {\"text\": \"With CAMZYOS my symptoms have improved...\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study comparing CAMZYOS vs placebo, 251 adults were studied for 30 weeks.\", \"kind\": \"efficacy\"}, {\"text\": \"CAMZYOS improved symptoms and the ability to be active for 37% vs 17% with placebo.\", \"kind\": \"efficacy\"}, {\"text\": \"AND YOUR ABILITY TO BE ACTIVE\", \"kind\": \"quality_of_life\"}, {\"text\": \"...and I can be more active now.\", \"kind\": \"quality_of_life\"}, {\"text\": \"It's a difference I can feel...\", \"kind\": \"quality_of_life\"}, {\"text\": \"...and they can see.\", \"kind\": \"quality_of_life\"}, {\"text\": \"And she can too.\", \"kind\": \"quality_of_life\"}, {\"text\": \"CAMZYOS works by targeting what's causing oHCM.\", \"kind\": \"mechanism\"}, {\"text\": \"REDUCED OBSTRUCTION 4X MORE VERSUS THOSE WHO DID NOT TAKE CAMZYOS\", \"kind\": \"efficacy\"}, {\"text\": \"In a clinical study comparing CAMZYOS vs placebo, for 30 weeks, obstruction (measured by post-exercise LVOT gradient) decreased on average 47 mm Hg for CAMZYOS vs 10 mm Hg for placebo.\", \"kind\": \"efficacy\"}, {\"text\": \"And it's proven to reduce obstruction in the heart 4 times more.\", \"kind\": \"efficacy\"}, {\"text\": \"CAMZYOS is only available through a restricted program.\", \"kind\": \"administration\"}, {\"text\": \"FIRST-IN-CLASS\", \"kind\": \"comparative\"}, {\"text\": \"CAMZYOS is a cardiac myosin inhibitor.\", \"kind\": \"mechanism\"}, {\"text\": \"CAMZYOS – first in its class to treat symptomatic oHCM.\", \"kind\": \"comparative\"}, {\"text\": \"It's great to be playing again.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Eligible commercially insured patients may pay as little as $10 per month*\", \"kind\": \"other\"}, {\"text\": \"Eligible commercially insured patients may pay as little as $10 PER MONTH*\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5659,
+  "output_tokens": 5295,
+  "cost_usd": 0.00420208,
+  "duration_ms": 22868
+ }
+}

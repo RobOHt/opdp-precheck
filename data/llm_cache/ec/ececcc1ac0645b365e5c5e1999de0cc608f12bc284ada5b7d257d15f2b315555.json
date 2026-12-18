@@ -1,0 +1,17 @@
+{
+ "key": "ececcc1ac0645b365e5c5e1999de0cc608f12bc284ada5b7d257d15f2b315555",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:11:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4590,
+ "text": "{\"judgments\": [{\"claim_id\": \"c5\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"RISK\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"FRUZAQLA is a kinase inhibitor indicated for the treatment of adult patients with metastatic colorectal cancer (mCRC)\"}, {\"passage\": \"P5\", \"quote\": \"adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug\"}], \"message\": \"The PI classifies FRUZAQLA as a kinase inhibitor, so 'not chemotherapy' is accurate, but the PI contains no comparison with chemotherapy and does not support 'innovative' or an implied tolerability advantage. The PI also warns that adverse reaction rates cannot be compared across trials of different drugs.\", \"suggestion\": \"FRUZAQLA is a kinase inhibitor indicated for adult patients with metastatic colorectal cancer previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5248,
+  "output_tokens": 2184,
+  "cost_usd": 0.0021680099999999997,
+  "duration_ms": 10106
+ }
+}

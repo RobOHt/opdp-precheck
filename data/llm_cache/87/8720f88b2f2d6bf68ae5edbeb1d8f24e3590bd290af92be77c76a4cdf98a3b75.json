@@ -1,0 +1,17 @@
+{
+ "key": "8720f88b2f2d6bf68ae5edbeb1d8f24e3590bd290af92be77c76a4cdf98a3b75",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4255,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Fatal cases of JC virus infection resulting in PML have been reported in ADCETRIS-treated patients.\"}], \"message\": \"The PML sentence is supported by P1 and P2, which report fatal JC virus infection resulting in PML. The bleomycin sentence has no support in the provided passages, which do not mention bleomycin or lung toxicity, and 'must not be used' states a contraindication more absolutely than any cited text.\", \"suggestion\": \"Adcetris can cause serious side effects, including a brain infection called progressive multifocal leukoencephalopathy (PML), caused by the JC virus, that can lead to death.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4564,
+  "output_tokens": 1552,
+  "cost_usd": 0.00160552,
+  "duration_ms": 7885
+ }
+}

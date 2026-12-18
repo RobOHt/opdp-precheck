@@ -1,0 +1,17 @@
+{
+ "key": "9c322e09e39070eb8088edc571c0033ea6ef86f253d7be66a3f13a88fc4d3dcf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:40+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3960,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"This risk increases with age, particularly in females over 35 years of age, and with the number of cigarettes smoked.\"}, {\"passage\": \"P1\", \"quote\": \"For this reason, CHCs, including NEXTSTELLIS, are contraindicated in females who are over 35 years of age and smoke.\"}], \"message\": \"The claim restates the boxed warning: cigarette smoking increases serious cardiovascular event risk, the risk rises with age and cigarette count, and NEXTSTELLIS is contraindicated in females over 35 who smoke. The timing flag refers to the age threshold, not a time to response or duration, so it does not bear on the claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4877,
+  "output_tokens": 284,
+  "cost_usd": 0.00101576,
+  "duration_ms": 4152
+ }
+}

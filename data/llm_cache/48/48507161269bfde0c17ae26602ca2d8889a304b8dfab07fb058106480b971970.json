@@ -1,0 +1,17 @@
+{
+ "key": "48507161269bfde0c17ae26602ca2d8889a304b8dfab07fb058106480b971970",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:33:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3308,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}], \"message\": \"The claim presents AUVI-Q 0.1 mg as for infants and toddlers, but the PI's Indications and Usage section names no age group and states the indication as emergency treatment of allergic reactions including anaphylaxis. The PI gives only a weight-based dose for 7.5 to 15 kg (16.5 to 33 pounds).\", \"suggestion\": \"AUVI-Q 0.1 mg is indicated for the emergency treatment of allergic reactions, including anaphylaxis, and is dosed for patients 7.5 to 15 kg (16.5 to 33 pounds). It is emergency supportive therapy only and is not a substitute for immediate medical care.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4372,
+  "output_tokens": 1054,
+  "cost_usd": 0.00144492,
+  "duration_ms": 7512
+ }
+}

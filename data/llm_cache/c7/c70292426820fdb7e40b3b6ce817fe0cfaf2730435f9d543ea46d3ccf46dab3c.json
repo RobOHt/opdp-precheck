@@ -1,0 +1,17 @@
+{
+ "key": "c70292426820fdb7e40b3b6ce817fe0cfaf2730435f9d543ea46d3ccf46dab3c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:42:21+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2660,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Elevations in ALT or AST of at least 3-times ULN, including cases confirmed with rechallenge, have occurred in up to 3.5% of patients following treatment with Filspari.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Elevations in ALT or AST of at least 3-times ULN, including cases confirmed with rechallenge, have occurred in up to 3.5% of patients following treatment with Filspari.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The excerpt contains no benefit claims to compare against, and its only risk content is one hepatotoxicity sentence, so comparable prominence cannot be established from this text.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The IgAN indication is absent: slowing kidney function decline in adults with primary IgA nephropathy who are at risk for disease progression.\", \"The FSGS indication is absent: reducing proteinuria in adult and pediatric patients aged 8 years and older with FSGS without nephrotic syndrome.\"], \"message\": \"The piece gives no statement of what Filspari is indicated for. It should state both the IgAN indication and the FSGS indication, including the age limit and the 'without nephrotic syndrome' limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2477,
+  "output_tokens": 2377,
+  "cost_usd": 0.0019286,
+  "duration_ms": 11285
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "95139728eeee8f2f88fda48a1f4b4db84cd66b2ef2e0fcf064413981aedae3be",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:10:11+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 9357,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"CAMZYOS may cause serious side effects, including heart failure that can lead to death\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"CAMZYOS may cause serious side effects, including heart failure that can lead to death\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"a risk that's increased with serious infection, irregular heartbeat, or with certain other medicines\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"CAMZYOS is only available through a restricted program.\"}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The risk information appears only in brief on-screen supers and voiceover late in the spot, after the benefit headlines (\\\"CAMZYOS HELPS IMPROVE SYMPTOMS,\\\" \\\"REDUCED OBSTRUCTION 4X MORE\\\") have run, and the boxed-warning content is not shown in a headline or sustained treatment comparable to those claims.\"}, \"indication\": {\"statement\": \"CAMZYOS® is a prescription medicine used to treat adults—not children—with symptomatic obstructive hypertrophic cardiomyopathy (obstructive HCM).\", \"missing\": [\"NYHA class II-III severity limitation (the piece omits that the indication is limited to NYHA class II-III symptoms)\"], \"message\": \"The piece correctly states the adult population and symptomatic obstructive HCM but omits the NYHA class II-III restriction, so the indication is broadened in terms of disease severity. Note that the piece's \\\"improve symptoms and ability to be active\\\" claims are not a broadening of the indication itself.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5758,
+  "output_tokens": 2365,
+  "cost_usd": 0.0029536,
+  "duration_ms": 12427
+ }
+}

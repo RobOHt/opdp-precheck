@@ -1,0 +1,17 @@
+{
+ "key": "915526315c2f4d467c496a92dd9f3305e9e4e91c794bb252efc8d968aaa279c9",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5029,
+ "text": "{\"judgments\": [{\"claim_id\": \"c12\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"NDC 69751-100-12 | Box of 12 units\"}, {\"passage\": \"P2\", \"quote\": \"supplied as individually wrapped 5 gram pre-filled single-dose vaginal applicators in sealed foil pouches along with a plunger\"}], \"message\": \"The PI states that Phexxi is supplied as individually wrapped single-dose pre-filled applicators in a box of 12 units, which supports the claim.\", \"suggestion\": null}, {\"claim_id\": \"c22\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"PHEXXI is indicated for the prevention of pregnancy in females of reproductive potential for use as an on-demand method of contraception.\"}], \"message\": \"The PI passages listed contain no per-act effectiveness analysis from the clinical trial and report no per-act figure. Presenting a separate, post hoc per-act analysis as showing that Phexxi prevented pregnancy 99% of the time implies a level of protection the PI does not establish.\", \"suggestion\": \"Remove the per-act claim, or limit effectiveness statements to the pregnancy rate with typical use reported in the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5388,
+  "output_tokens": 478,
+  "cost_usd": 0.017210000000000003,
+  "duration_ms": 5033
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "bc567da95c2474b9e54abce0b87d71e86cae467e352632f1994b3b9dcecbce2b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:46+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5927,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"IND\", \"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Eligible patients had CP-CML whose disease was considered to be resistant or resistant/intolerant to at least 2 prior kinase inhibitors or who have the T315I mutation.\"}, {\"passage\": \"P1\", \"quote\": \"The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR::ABL1.\"}], \"message\": \"The claim applies the dosing to all CP-CML, but the PI limits use to CP-CML with resistance or intolerance to at least two prior kinase inhibitors or T315I-positive disease, and the PI has no information on taking ICLUSIG with or without food. The dosing and the 3-month discontinuation guidance are supported only within that population.\", \"suggestion\": \"In adults with chronic phase CML with resistance or intolerance to at least two prior kinase inhibitors, or with T315I-positive CML, the recommended starting dosage of ICLUSIG is 45 mg orally once daily, reduced to 15 mg once daily upon achievement of ≤1% BCR::ABL1. Consider discontinuing ICLUSIG if hematologic response has not occurred by 3 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5310,
+  "output_tokens": 1832,
+  "cost_usd": 0.00209582,
+  "duration_ms": 8937
+ }
+}

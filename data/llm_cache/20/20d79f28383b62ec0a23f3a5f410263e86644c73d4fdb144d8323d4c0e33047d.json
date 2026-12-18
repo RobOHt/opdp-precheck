@@ -1,0 +1,17 @@
+{
+ "key": "20d79f28383b62ec0a23f3a5f410263e86644c73d4fdb144d8323d4c0e33047d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:17+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4733,
+ "text": "{\"judgments\": [{\"claim_id\": \"c41\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The claim that FILSPARI is the \\\"#1 most prescribed\\\" FDA-approved treatment for IgAN is a market-rank claim, and none of the listed PI passages contain prescription volume or ranking data. It can only be checked against the cited Komodo Claims total Rx data (through 1/2025), and the footnote does not cure the superlative's net impression of leadership or superiority.\", \"suggestion\": \"If the Komodo data are substantiated, state the basis in the claim itself (for example, the specific measure, population and time period). Otherwise remove the ranking claim and use the indication: \\\"FILSPARI is indicated to slow kidney function decline in adults with primary IgAN who are at risk for disease progression.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5258,
+  "output_tokens": 301,
+  "cost_usd": 0.014977200000000001,
+  "duration_ms": 6145
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "letter": {
+  "letter_id": "2026-07-28_FILSPARI_194718",
+  "date": "2026-07-28",
+  "letter_type": "untitled",
+  "company": "Travere Therapeutics, Inc.",
+  "brand": "FILSPARI",
+  "generic": "sparsentan",
+  "letter_url": "https://www.fda.gov/media/194718/download",
+  "material_type": "professional visual aid",
+  "material_description": "Professional visual aid (05/2026 SPA0981 v2)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/194719/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-07-28_FILSPARI_194718/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "d7354af1-f304-f4d9-e053-2995a90ab219",
+   "version": 7,
+   "published_date": "2026-04-17",
+   "effective_date": "20260409",
+   "path": "data/raw/labels/d7354af1-f304-f4d9-e053-2995a90ab219/v7.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The complete remission claims rely on an exploratory endpoint that the PI does not report, so they need an outside reference.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r1",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "A STRONGER FOUNDATION FOR KIDNEY PRESERVATION",
+   "location": "page 1",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r2",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Consistent nephroprotection",
+   "location": "pages 1 and 3",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r3",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Achieving complete remission of proteinuria (defined as <0.3 g/d) drives long-term nephroprotective benefits",
+   "location": "page 2",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r4",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Kidney Function Preservation",
+   "location": "page 3",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r5",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Nephroprotection",
+   "location": "page 3",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r6",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Proven to achieve better kidney function preservation over 2 years",
+   "location": "page 8",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r7",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "FILSPARI®: a stronger foundation for kidney preservation",
+   "location": "page 13",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r8",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Proven to achieve better kidney function preservation",
+   "location": "page 13",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests Filspari preserves kidney function or protects the kidneys, but it is indicated to slow kidney function decline, and in the trial eGFR still fell (slope -3.0 versus -4.2 mL/min/1.73 m2 per year with irbesartan).",
+   "fda_quote": "Therefore, claims suggesting that treatment with Filspari will result in kidney preservation, kidney function preservation, or nephroprotection are misleading.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "Section_1.1",
+    "Section_14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r9",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Proven to drive 3x more patients to complete remission of proteinuria (<0.3 g/day)",
+   "location": "page 7, bar graph heading",
+   "categories": [
+    "SEC",
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Complete remission of proteinuria was an exploratory endpoint with no alpha allocated, so the threefold result may be due to chance and cannot support a “proven” claim; the exploratory-analysis disclaimer does not cure this.",
+   "fda_quote": "Therefore, these exploratory data do not support conclusory claims that Filspari is proven to drive complete remission of proteinuria.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r10",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Proven to drive 3x more patients to complete remission of proteinuria",
+   "location": "page 13",
+   "categories": [
+    "SEC",
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Complete remission of proteinuria was an exploratory endpoint with no alpha allocated, so the threefold result may be due to chance and cannot support a “proven” claim; the exploratory-analysis disclaimer does not cure this.",
+   "fda_quote": "Therefore, these exploratory data do not support conclusory claims that Filspari is proven to drive complete remission of proteinuria.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r11",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "FILSPARI was well tolerated over 2 years",
+   "location": "page 10 headline",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Minimizes serious risks: Filspari carries boxed warnings for hepatotoxicity and embryo-fetal toxicity and is available only through a REMS because of the liver risk.",
+   "fda_quote": "This claim misleadingly minimizes the risks associated with Filspari.",
+   "label_sections_cited": [
+    "Boxed Warnings (hepatotoxicity, embryo-fetal toxicity)",
+    "FILSPARI REMS"
+   ],
+   "label_section_ids": [
+    "L79f88e3d-3149-415c-a12b-11d45c39a53c",
+    "Section_5.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r12",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "No drug-induced liver injury following treatment with Filspari",
+   "location": "page 10, with an image of a liver",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Contradicts the hepatotoxicity risk: there were cases of drug-induced liver injury with hepatocellular patterns, and regular liver monitoring is required under the REMS.",
+   "fda_quote": "The minimization of the serious risk of hepatotoxicity is further exacerbated by the claim on page 10, “No drug-induced liver injury following treatment with Filspari” in conjunction with an image of a liver (emphasis original).",
+   "label_sections_cited": [
+    "Boxed Warning (hepatotoxicity)"
+   ],
+   "label_section_ids": [
+    "L79f88e3d-3149-415c-a12b-11d45c39a53c"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-07-28_FILSPARI_194718#r13",
+   "letter_id": "2026-07-28_FILSPARI_194718",
+   "record_kind": "claim",
+   "claim_text": "Blood pressure remained consistent over a 2-year period and was comparable to irbesartan",
+   "location": "page 11 headline, with a blood pressure graph",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Suggests Filspari will not affect blood pressure, but the PI reports more hypotension-associated adverse events, some serious, with Filspari than with irbesartan.",
+   "fda_quote": "This claim and presentation also misleadingly minimize the risks associated with Filspari by suggesting that treatment with Filspari will not adversely affect a patient’s blood pressure.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Hypotension"
+   ],
+   "label_section_ids": [
+    "Section_5.4"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/d7354af1-f304-f4d9-e053-2995a90ab219/v7.xml"
+}

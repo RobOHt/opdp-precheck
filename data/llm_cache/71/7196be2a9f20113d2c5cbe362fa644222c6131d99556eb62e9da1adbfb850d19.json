@@ -1,0 +1,17 @@
+{
+ "key": "7196be2a9f20113d2c5cbe362fa644222c6131d99556eb62e9da1adbfb850d19",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:31+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7064,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The mean number of unscheduled bleeding/spotting days per cycle also gradually decreased over time, with a mean of 0.4 (± 1.42) bleeding days at Cycle 1, versus a mean of 0.2 (± 0.98) bleeding days at Cycle 12.\"}], \"message\": \"The PI reports mean unscheduled bleeding/spotting days of 0.4 at Cycle 1 and 0.2 at Cycle 12 in study C302, using the Day 4 through Day 24 definition, so the figures match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6058,
+  "output_tokens": 1375,
+  "cost_usd": 0.00191631,
+  "duration_ms": 8615
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "81cf1a06103715ae80921ba54010329e7b710c80477d63644b00248366bbdb66",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:53:18+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4561,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P5\", \"quote\": \"Change in MADRS from Baseline at Week 6 in Adult Patients for Adjunctive Treatment of MDD (Study 1 and Study 2)\"}], \"message\": \"The claim's superiority over placebo matches the PI, but it presents raw changes of 8.4 and 5.2 points from a single \\\"6-week study.\\\" The PI reports a placebo-subtracted difference of -3.2 points (95% CI -4.9 to -1.5) across Studies 1 and 2, and it does not state the 5.2-point placebo change.\", \"suggestion\": \"When added to an antidepressant, REXULTI 2 mg was superior to antidepressant plus placebo in reducing depression symptoms in adults with MDD. Across Studies 1 and 2 at Week 6, the placebo-subtracted difference in MADRS total score was 3.2 points (95% CI -4.9 to -1.5) from a mean baseline of 27 on a 60-point scale.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4738,
+  "output_tokens": 1921,
+  "cost_usd": 0.0019426200000000002,
+  "duration_ms": 9911
+ }
+}

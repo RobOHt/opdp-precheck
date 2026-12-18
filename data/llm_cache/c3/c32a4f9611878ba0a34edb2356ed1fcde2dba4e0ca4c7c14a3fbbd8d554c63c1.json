@@ -1,0 +1,17 @@
+{
+ "key": "c32a4f9611878ba0a34edb2356ed1fcde2dba4e0ca4c7c14a3fbbd8d554c63c1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:02+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6862,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R2\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R3\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R4\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R5\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R6\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R7\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R8\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R9\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R10\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R11\",\"present\":false,\"piece_quote\":null}],\"prominence\":{\"comparable\":false,\"note\":\"The sponsored ads lead with benefit claims (\\\"Works Fast\\\", \\\"ADHD Symptom Improvement\\\", \\\"Concerta Substitute\\\") and give no risk content, only links labeled \\\"Important Safety Info\\\" and \\\"Side Effects\\\", with no boxed warning, and the only risk wording (\\\"Can cause rapid or irregular heartbeat, delirium, panic, psychosis, and heart failure\\\") is a third-party generic methylphenidate panel from drugfree.org that I did not count as the sponsor's communication.\"},\"indication\":{\"statement\":\"Cotempla XR-ODT for ADHD\",\"missing\":[\"Age range of 6 to 17 years is not stated (only \\\"your child\\\")\",\"Claims that Cotempla XR-ODT is a \\\"Concerta Substitute\\\" and an \\\"Equivalent option to Concerta\\\" imply interchangeability that the PI indication does not support\"],\"message\":\"The piece says only that the drug is \\\"for ADHD\\\" and may help \\\"your child\\\", without the PI's 6 to 17 age limit. The repeated \\\"Concerta Substitute\\\" and \\\"Equivalent option\\\" wording suggests equivalence with another product, which goes beyond the PI indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4508,
+  "output_tokens": 1635,
+  "cost_usd": 0.032891100000000006,
+  "duration_ms": 13202
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c463e42d58764dd4411fb6e51b8bfb2644d753d61f1f30af0bd290c441e9348b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:02:36+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3439,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk statement, only dosing instructions and a testing requirement, so it cannot present risk information with prominence comparable to any benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no indication: it does not say Apretude is for pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection.\", \"Population limit: adults and adolescents weighing at least 35 kg.\", \"At-risk requirement: the drug is for individuals at risk for HIV-1 acquisition.\", \"Negative HIV-1 test required before initiating, with or without an oral cabotegravir lead-in; the piece mentions testing but not a negative result or the lead-in option.\"], \"message\": \"The piece does not state what Apretude is indicated for, so it omits the PrEP indication and its population limits. Its testing sentence is not a substitute, and the piece should state the indication and the weight and at-risk limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2825,
+  "output_tokens": 1510,
+  "cost_usd": 0.0016009,
+  "duration_ms": 9169
+ }
+}

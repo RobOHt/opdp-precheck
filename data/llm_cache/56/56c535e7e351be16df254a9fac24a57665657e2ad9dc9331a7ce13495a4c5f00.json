@@ -1,0 +1,17 @@
+{
+ "key": "56c535e7e351be16df254a9fac24a57665657e2ad9dc9331a7ce13495a4c5f00",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:47+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5078,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"APRETUDE is indicated for pre‑exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection in adults and adolescents weighing at least 35 kg who are at risk for HIV-1 acquisition.\"}, {\"passage\": \"P5\", \"quote\": \"Use APRETUDE for HIV-1 PrEP to reduce the risk of HIV-1 infection as part of a comprehensive prevention strategy including adherence to the administration schedule and safer sex practices, including condoms, to reduce the risk of sexually transmitted infections (STIs).\"}], \"message\": \"The statement matches the PI's indication: PrEP to reduce the risk of sexually acquired HIV-1 in adults and adolescents weighing at least 35 kg who are at risk, used with safer sex practices including condoms, and with a negative HIV-1 test required before starting. The tagline 'You bring your A-game to everything you do' is a lifestyle line that does not by itself imply a specific efficacy benefit in this context.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5443,
+  "output_tokens": 419,
+  "cost_usd": 0.0168468,
+  "duration_ms": 5579
+ }
+}

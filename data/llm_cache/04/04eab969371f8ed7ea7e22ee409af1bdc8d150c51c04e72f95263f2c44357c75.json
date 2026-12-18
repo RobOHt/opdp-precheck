@@ -1,0 +1,17 @@
+{
+ "key": "04eab969371f8ed7ea7e22ee409af1bdc8d150c51c04e72f95263f2c44357c75",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:54+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5965,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Among 1,414 subjects treated with prabotulinumtoxinA-xvfs, 2 subjects were found to have pre-existing antibodies and 2 subjects had treatment-emergent antibodies.\"}, {\"passage\": \"P2\", \"quote\": \"As with all therapeutic proteins, there is a potential for immunogenicity.\"}], \"message\": \"The PI reports that among 1,414 subjects treated with prabotulinumtoxinA-xvfs, 2 had pre-existing antibodies and 2 had treatment-emergent antibodies. It also cautions that comparing antibody incidence across studies or products may be misleading, so the claim matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5703,
+  "output_tokens": 291,
+  "cost_usd": 0.0166344,
+  "duration_ms": 3358
+ }
+}

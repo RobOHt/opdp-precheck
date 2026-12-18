@@ -1,0 +1,17 @@
+{
+ "key": "0cdcb05580c82984bbd05b9a88739130d220b8d938fcdfcbf3f1f2827c8f10b3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:20:54+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4639,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In both studies, the primary efficacy parameters were mean percent change in body weight and the percentage of patients achieving ≥5% weight reduction from baseline to Week 72 (see Table 2).\"}], \"message\": \"The claim implies that patients generally are seeing this efficacy in practice, and it does not name the product or the efficacy measure. The PI reports only controlled clinical trial results for weight reduction and AHI reduction, and it contains no data on what patients see outside those trials, so real-world patient outcome data would be needed to support this statement.\", \"suggestion\": \"In clinical trials, adults with obesity who took ZEPBOUND with a reduced-calorie diet and increased physical activity lost weight compared with placebo at Week 72.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5125,
+  "output_tokens": 1492,
+  "cost_usd": 0.00175356,
+  "duration_ms": 8697
+ }
+}

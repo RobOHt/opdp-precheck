@@ -1,0 +1,17 @@
+{
+ "key": "4becd5e7d7d66de74026987f999dfdeb75932a8b9c5fe28dc24cdfe0ed47bc9f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3602,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A total of 101 on-treatment pregnancies occurred in 1183 subjects contributing 4769 evaluable natural cycles.\"}, {\"passage\": \"P1\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%)\"}], \"message\": \"The PI reports 101 pregnancies in 1,183 subjects over 4,769 evaluable natural cycles, with a 7-cycle typical use cumulative pregnancy rate of 13.7%, so the claim matches the efficacy result. The claim uses the word \\\"women\\\" where the PI says \\\"subjects\\\" and does not state the study design; both are immaterial to the figures.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4795,
+  "output_tokens": 306,
+  "cost_usd": 0.0010958600000000001,
+  "duration_ms": 2980
+ }
+}

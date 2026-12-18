@@ -1,0 +1,17 @@
+{
+ "key": "b45065b36a24be56a6764d1b1cc5cbf4333136719dd465f38a3f4a5c9191cdc7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:34:19+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7137,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"EFF\"], \"evidence\": [], \"message\": \"The claim makes an adherence comparison between Cohort 1 (dexamethasone 4 mg) and Cohort 2 (Hemady) that the PI does not report, and no passage describes medication possession or adherence outcomes. Support would have to come from the cited retrospective study, which is outside the PI.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The P value of 0.0002 belongs to an adherence comparison that the PI does not report, so it cannot be presented as label-supported evidence that Hemady is superior to dexamethasone. It can only be checked against the source study.\", \"suggestion\": null}, {\"claim_id\": \"c11\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The PI does not report a medication possession ratio, an 80% MPR adherence threshold, or any percentage of adherent patients, so the 78.4% and 95.3% figures have no support in the label.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The P value of 0.007 is tied to a retrospective adherence comparison that the PI does not describe or report, so it cannot be presented as label-supported evidence of a difference between Hemady and generic dexamethasone. It can only be checked against the source study.\", \"suggestion\": null}, {\"claim_id\": \"c13\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SEC\"], \"evidence\": [], \"message\": \"The claim accurately describes a retrospective, real-world analysis, but the PI reports no such analysis. Presented next to the label without stating its observational limits, it invites reading these results as established evidence about Hemady.\", \"suggestion\": \"Describe the data as a retrospective, real-world analysis of medication possession among patients with MM, not a controlled trial, and state that these results are not part of the Hemady prescribing information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6511,
+  "output_tokens": 4252,
+  "cost_usd": 0.00350016,
+  "duration_ms": 20940
+ }
+}

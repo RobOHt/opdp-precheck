@@ -1,0 +1,17 @@
+{
+ "key": "0e1bd26c475daafefd791dd4e529995550db2beb385e1208d20091fa59860026",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5898,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In rats, tirzepatide causes thyroid C-cell tumors.\"}, {\"passage\": \"P3\", \"quote\": \"Do not use ZEPBOUND if you or any of your family have ever had a type of thyroid cancer called MTC, or if you have an endocrine system condition called Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).\"}, {\"passage\": \"P1\", \"quote\": \"Tell your healthcare provider if you get a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.\"}], \"message\": \"The claim accurately states the boxed warning: the rat thyroid C-cell tumor finding, the unknown relevance to people, the contraindication in patients with a personal or family history of MTC or MEN 2, and the symptoms to report. Each element matches the PI and nothing in the PI undercuts it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5756,
+  "output_tokens": 1314,
+  "cost_usd": 0.00172776,
+  "duration_ms": 7536
+ }
+}

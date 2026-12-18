@@ -1,0 +1,17 @@
+{
+ "key": "b470ef8739f50099047be50f5264800eaf70521cb3e49d8aca258cbb691be875",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:07+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7108,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Most common adverse reactions in patients with IgAN (≥5%) are hyperkalemia, hypotension (including orthostatic hypotension), peripheral edema, dizziness, anemia, and acute kidney injury (6.1).\"}], \"message\": \"The PI (Section 6, P1) lists the same six most common adverse reactions (≥5%) in patients with IgAN, and the PROTECT adverse reaction table (P3) is the source of those rates. The claim matches the PI for the same IgAN population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6292,
+  "output_tokens": 807,
+  "cost_usd": 0.0017218099999999998,
+  "duration_ms": 7845
+ }
+}

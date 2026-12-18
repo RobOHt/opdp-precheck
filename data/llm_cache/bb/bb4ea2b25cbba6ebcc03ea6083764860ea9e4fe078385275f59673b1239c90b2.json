@@ -1,0 +1,17 @@
+{
+ "key": "bb4ea2b25cbba6ebcc03ea6083764860ea9e4fe078385275f59673b1239c90b2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:21+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5513,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Rare cases (0.36%) of bladder and kidney infection have been reported. If you have a history of urinary tract problems that keep coming back, you should not use Phexxi.\"}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information is confined to short 'Important Safety Information' blocks interspersed between benefit claims (e.g., 'ZERO. ZILCH. NADA. NONE.', 'Proven safe and effective', free-prescription offers), with the urinary tract risk minimized as 'Rare' and the piece asserting 'Proven safe' and 'puts you in control', so risk presentation is not reasonably comparable to the benefit claims.\"}, \"indication\": {\"statement\": \"Phexxi is an on-demand method of birth control used to prevent pregnancy. Phexxi is not effective when used after sex.\", \"missing\": [\"Population: the PI limits use to females of reproductive potential, which the piece does not state in the indication\"], \"message\": \"The piece conveys the on-demand use and the limitation that Phexxi is not effective after sex, but omits that it is indicated for females of reproductive potential.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3667,
+  "output_tokens": 398,
+  "cost_usd": 0.0170572,
+  "duration_ms": 5626
+ }
+}

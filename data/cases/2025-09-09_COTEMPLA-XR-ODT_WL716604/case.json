@@ -1,0 +1,150 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604",
+  "date": "2025-09-09",
+  "letter_type": "warning",
+  "company": "Aytu Biopharma",
+  "brand": "COTEMPLA XR-ODT",
+  "generic": "methylphenidate",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aytu-biopharma-716604-09092025",
+  "material_type": "sponsored links (search ads)",
+  "material_description": "Aytu Biopharma's sponsored links (Google search ads) for COTEMPLA XR-ODT (methylphenidate extended-release orally disintegrating tablets), CII",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188771/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_COTEMPLA-XR-ODT_WL716604/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "33f70f58-c871-42c8-8adb-345caeafefcd",
+   "version": 14,
+   "published_date": "2025-08-25",
+   "effective_date": "20250821",
+   "path": "data/raw/labels/33f70f58-c871-42c8-8adb-345caeafefcd/v14.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Warning letter about Google sponsored links. The exhibit is the Promotional Material PDF linked from the warning letter page (media 188771), which the curated row does not list. The Concerta substitution claims need Concerta's own PI, which is outside the pinned label. The missing established name is recorded as a presentation record; the Form FDA-2253 submission failure is procedural and not recorded.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "SUP",
+   "OTHER"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604#r1",
+   "letter_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "sponsored links in search results (for example “Cotempla XR-ODT for ADHD” and “Cotempla XR-ODT Works Fast - Once-Daily ADHD Medication”)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The sponsored links make efficacy representations, such as “Cotempla XR-ODT for ADHD” and “Works Fast - Once-Daily ADHD Medication”, but communicate no risk information for a Schedule II stimulant with a boxed warning for abuse, misuse and addiction. Link text such as “Medication Guide” or “Important Safety Info” does not cure the omission.",
+   "fda_quote": "The sponsored links are misleading because they include representations about the efficacy of Cotempla XR-ODT but fail to communicate any risk information.",
+   "label_sections_cited": [
+    "boxed warning",
+    "contraindications",
+    "warnings and precautions"
+   ],
+   "label_section_ids": [
+    "LINK_7cd8862e-a9d2-4022-aea7-2f4c24f2e7c9",
+    "LINK_106b8aa9-0212-4f2b-8a47-bc010d09fa00",
+    "LINK_bead33ab-41a8-4120-a56d-0d82ebb15088"
+   ],
+   "omitted_risks": [
+    "WARNING: ABUSE, MISUSE, AND ADDICTION",
+    "4 CONTRAINDICATIONS",
+    "5.1 Abuse, Misuse, and Addiction",
+    "5.2 Risks to Patients with Serious Cardiac Disease",
+    "5.3 Increased Blood Pressure and Heart Rate",
+    "5.4 Psychiatric Adverse Reactions",
+    "5.5 Priapism",
+    "5.6 Peripheral Vasculopathy, including Raynaud's Phenomenon",
+    "5.7 Long-Term Suppression of Growth in Pediatric Patients",
+    "5.8 Acute Angle Closure Glaucoma",
+    "5.9 Increased Intraocular Pressure and Glaucoma",
+    "5.10 Motor and Verbal Tics, and Worsening of Tourette's Syndrome"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604#r2",
+   "letter_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604",
+   "record_kind": "claim",
+   "claim_text": "Cotempla XR-ODT for ADHD – Concerta Substitute",
+   "location": "sponsored link headline",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "Calling Cotempla XR-ODT a Concerta “substitute” or “equivalent” suggests the two are therapeutically equivalent and interchangeable, which has not been shown. FDA compares the Cotempla XR-ODT PI with Concerta's PI: dosage form, strengths and maximum daily dose all differ, so the drugs are not substitutable.",
+   "fda_quote": "The representation that Cotempla XR-ODT is a “substitute” for or is “equivalent” to Concerta® is misleading because it suggests that Cotempla XR-ODT is therapeutically equivalent to, and therefore substitutable for, Concerta, when that has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604#r3",
+   "letter_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604",
+   "record_kind": "claim",
+   "claim_text": "Equivalent option to Concerta is available.",
+   "location": "sponsored link text",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "Calling Cotempla XR-ODT a Concerta “substitute” or “equivalent” suggests the two are therapeutically equivalent and interchangeable, which has not been shown. FDA compares the Cotempla XR-ODT PI with Concerta's PI: dosage form, strengths and maximum daily dose all differ, so the drugs are not substitutable.",
+   "fda_quote": "Given Cotempla XR-ODT’s differences from Concerta in dosage form, dosage strengths, and maximum daily dosage, the drugs are not substitutable and representations suggesting the drugs are “equivalent” are misleading.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604#r4",
+   "letter_id": "2025-09-09_COTEMPLA-XR-ODT_WL716604",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "sponsored links",
+   "categories": [
+    "OTHER"
+   ],
+   "fda_reasoning": "The sponsored links do not present the established name (methylphenidate) prominently and in direct conjunction with the proprietary name, as required.",
+   "fda_quote": "The sponsored links fail to present the established name for Cotempla XR-ODT, thereby misbranding the product.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/33f70f58-c871-42c8-8adb-345caeafefcd/v14.xml"
+}

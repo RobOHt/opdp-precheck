@@ -1,0 +1,17 @@
+{
+ "key": "55833f63a1dd593771c28ff3fe75d9a0dd58ab4ddd181f3e56f6eebcb6526ce7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:54:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3743,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Common adverse reactions to systemically administered epinephrine include anxiety; apprehensiveness; restlessness; tremor; weakness; dizziness; sweating; palpitations; pallor; nausea and vomiting; headache; and/or respiratory difficulties.\"}, {\"passage\": \"P2\", \"quote\": \"Rarely, patients who use AUVI-Q may develop infections at the injection site within a few days of an injection.\"}], \"message\": \"The PI supports the listed common side effects (P5), the rare but possibly serious injection-site infections (P2), and the outer-thigh-only injection instruction (P4). The 'right away' wording refers to the instruction to go to an emergency room after an accidental injection, not to how fast the drug acts, so it makes no speed claim about the product.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4295,
+  "output_tokens": 2579,
+  "cost_usd": 0.00214642,
+  "duration_ms": 12813
+ }
+}

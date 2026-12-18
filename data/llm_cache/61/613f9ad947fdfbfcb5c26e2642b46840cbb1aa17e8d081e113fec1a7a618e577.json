@@ -1,0 +1,17 @@
+{
+ "key": "613f9ad947fdfbfcb5c26e2642b46840cbb1aa17e8d081e113fec1a7a618e577",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:54+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6070,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Placebo N=8,801: 701 (8%)\"}, {\"passage\": \"P5\", \"quote\": \"All patients were 45 years or older, with an initial BMI of 27 kg/m2 or greater and established CV disease\"}, {\"passage\": \"P5\", \"quote\": \"Patients with a history of type 1 or type 2 diabetes were excluded.\"}, {\"passage\": \"P7\", \"quote\": \"The median follow-up duration was 41.8 months.\"}], \"message\": \"The PI supports the population (adults 45 and older with established CV disease and BMI of 27 or greater, excluding diabetes), the placebo comparison (8% vs 6.5% of composite events; N=8,801 and 8,803 sum to 17,604), and the 41.8-month median follow-up. The claim's raw event percentages match the PI, and it does not claim a relative risk reduction.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5624,
+  "output_tokens": 1496,
+  "cost_usd": 0.0018893599999999999,
+  "duration_ms": 8956
+ }
+}

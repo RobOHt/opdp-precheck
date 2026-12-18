@@ -1,0 +1,17 @@
+{
+ "key": "8582e8aba1605c3dca22ff6ffae75fa433d873d03cf46ea326c318c1d6024fa2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:41+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3740,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common adverse reactions, reported in ≥5% of patients treated with ZEPBOUND are: nausea, diarrhea, vomiting, constipation, abdominal pain, dyspepsia, injection site reactions, fatigue, hypersensitivity reactions, eructation, hair loss, gastroesophageal reflux disease. (6.1)\"}], \"message\": \"The claim matches P1, which lists the same adverse reactions reported in at least 5% of patients treated with ZEPBOUND, with plain-language terms for the medical names. The claim does not characterize these reactions as minor or safe.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4845,
+  "output_tokens": 1043,
+  "cost_usd": 0.00138441,
+  "duration_ms": 6461
+ }
+}

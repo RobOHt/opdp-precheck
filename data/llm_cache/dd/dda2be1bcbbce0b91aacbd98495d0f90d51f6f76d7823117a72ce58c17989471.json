@@ -1,0 +1,17 @@
+{
+ "key": "dda2be1bcbbce0b91aacbd98495d0f90d51f6f76d7823117a72ce58c17989471",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:42:54+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3729,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"IND\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.\"}], \"message\": \"The question invites any patient with cGVHD to consider Niktimvo and implies it will free them from limits on daily life, but the PI reports no patient-reported or quality of life benefit. The PI limits use to cGVHD after failure of at least two prior lines of systemic therapy in patients weighing at least 40 kg, and the question does not state this.\", \"suggestion\": \"Is your chronic GVHD still not controlled after at least two prior lines of systemic therapy? Niktimvo is indicated for adults and pediatric patients weighing at least 40 kg.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4826,
+  "output_tokens": 341,
+  "cost_usd": 0.013434300000000001,
+  "duration_ms": 3946
+ }
+}

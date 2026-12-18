@@ -1,0 +1,17 @@
+{
+ "key": "22fe699ac173442a32e24c126b46e5a343be18398fba447a5957351832cfcdc6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:36:42+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1310,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents the 75% response rate as a benefit claim and includes no risk information, so the risks are absent rather than understated.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The indication itself: treatment of chronic graft-versus-host disease (cGVHD)\", \"The prior-treatment requirement: failure of at least two prior lines of systemic therapy\", \"The population: adult and pediatric patients weighing at least 40 kg\"], \"message\": \"The piece never states what NIKTIMVO is indicated for. Its study-population sentence mentions prior therapy, but that describes trial participants, not the approved indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1937,
+  "output_tokens": 881,
+  "cost_usd": 0.0011057,
+  "duration_ms": 5819
+ }
+}

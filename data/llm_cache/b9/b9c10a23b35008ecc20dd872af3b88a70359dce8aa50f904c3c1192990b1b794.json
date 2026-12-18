@@ -1,0 +1,17 @@
+{
+ "key": "b9c10a23b35008ecc20dd872af3b88a70359dce8aa50f904c3c1192990b1b794",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2658,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common adverse reactions (incidence >1%) were ingrown toenails, application site dermatitis, application site vesicles, and application site pain.\"}, {\"passage\": \"P1\", \"quote\": \"The most common side effects include: ingrown toenail, redness, itching, swelling, burning or stinging, blisters, and pain.\"}], \"message\": \"The claim's list of 'most common' side effects follows the patient information, but the clinical labeling defines the most common reactions as those at or above 1% in trials. That list is ingrown toenail, application site dermatitis, application site vesicles and application site pain, and redness, itching, swelling and burning are not reported at that level. The claim should use the PI's definition.\", \"suggestion\": \"JUBLIA may cause irritation at the treated site. In clinical trials, the most common adverse reactions (reported in more than 1% of patients) were ingrown toenail, application site dermatitis, application site blisters (vesicles) and application site pain.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4480,
+  "output_tokens": 1775,
+  "cost_usd": 0.0017235100000000001,
+  "duration_ms": 10026
+ }
+}

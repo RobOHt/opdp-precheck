@@ -1,0 +1,17 @@
+{
+ "key": "431a0881dfd01823a3261d913cc6f98017e2458df69e16254b7a6f089578eaec",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:54+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2954,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%)\"}], \"message\": \"The PI reports a 7-cycle typical use cumulative pregnancy rate of 13.7%, so the claim's figure and time frame match the PI. The claim does not describe the study as controlled, so the single-arm, open-label design (P5) does not undercut it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4511,
+  "output_tokens": 930,
+  "cost_usd": 0.0012688600000000001,
+  "duration_ms": 8357
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "894f334fe76bca9427c562b4ec011f682bdd52c469320515efe2931d5c90dfdf",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5871,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Trial PsA-2 – anti-TNFα experienced BIMZELX 160 mg Q4W N=267 n (%): 116 (43.4)\"}, {\"passage\": \"P6\", \"quote\": \"Trial PsA-2 – anti-TNFα experienced Placebo N=133 n (%): 9 (6.8)\"}], \"message\": \"Table 4 reports ACR50 at Week 16 in Trial PsA-2 (anti-TNFα experienced) of 43.4% with BIMZELX versus 6.8% with placebo, matching the claim's figures, endpoint, time point and placebo comparator. The comparison is to placebo within the trial, not a head-to-head claim, so the comparative flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6136,
+  "output_tokens": 756,
+  "cost_usd": 0.0230442,
+  "duration_ms": 10523
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "f498933a0ba499705ba9a74fe38a796724ceb9b381fdb44fe77583b087d63b0d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:31+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7694,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Study 4 (Adults) | Treatment Group: Qelbree (200 mg to 600 mg) | n: 175 | Mean Baseline Score (SD): 38.5 (6.56) | LS Mean Change from Baseline (SE): -15.5 (0.91) | Placebo-subtracted Difference (95% CI): -3.7 (-6.2, -1.2)\"}, {\"passage\": \"P5\", \"quote\": \"Study 4 (Adults) | Treatment Group: Placebo | n: 179 | Mean Baseline Score (SD): 37.6 (6.62) | LS Mean Change from Baseline (SE): -11.7 (0.90) | Placebo-subtracted Difference (95% CI): --\"}, {\"passage\": \"P1\", \"quote\": \"Total duration of treatment was 6 weeks, starting at 200 mg once daily Week 1 and titrating up 400 mg once daily Week 2.\"}], \"message\": \"The PI's Study 4 (adults, 6 weeks, randomized, double-blind, placebo-controlled) reports an AISRS LS mean change of -15.5 from a baseline of 38.5 for Qelbree and -11.7 from 37.6 for placebo. The comparison is against placebo within the same trial, not a head-to-head comparison, so the claim matches the PI's population, endpoint, time point and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6438,
+  "output_tokens": 960,
+  "cost_usd": 0.026328900000000002,
+  "duration_ms": 7249
+ }
+}

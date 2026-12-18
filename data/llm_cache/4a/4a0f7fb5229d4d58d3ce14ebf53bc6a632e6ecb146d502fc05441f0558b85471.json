@@ -1,0 +1,17 @@
+{
+ "key": "4a0f7fb5229d4d58d3ce14ebf53bc6a632e6ecb146d502fc05441f0558b85471",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:11:55+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4995,
+ "text": "{\"judgments\": [{\"claim_id\": \"c38\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Monitor all COTEMPLA XR-ODT-treated patients for hypertension and tachycardia.\"}, {\"passage\": \"P2\", \"quote\": \"Exacerbation of Pre-Existing Psychosis\"}, {\"passage\": \"P3\", \"quote\": \"Anxiety, psychosis, hostility, aggression, and suicidal or homicidal ideation have also been observed with CNS stimulants abuse and/or misuse.\"}], \"message\": \"The PI supports tachycardia and psychosis (as exacerbation of pre-existing psychosis, and with misuse or abuse), but it does not report delirium, panic, heart failure or irregular heartbeat. The claim presents these as effects the drug can cause, which the PI does not show.\", \"suggestion\": \"Can increase blood pressure and heart rate, including tachycardia, and can worsen pre-existing psychosis. Misuse or abuse may cause anxiety, psychosis, hostility, aggression and suicidal or homicidal ideation.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5368,
+  "output_tokens": 1899,
+  "cost_usd": 0.0019703100000000003,
+  "duration_ms": 8944
+ }
+}

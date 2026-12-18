@@ -1,0 +1,17 @@
+{
+ "key": "907b809f0c92a70857caabc9ad8eba1a28c363b56fc465f87909f375710e387e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6238,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Most Bothersome Symptom Free at 2 hours | N | Study 1 UBRELVY 50 mg: 420 | Study 1 UBRELVY 100 mg: 448\"}, {\"passage\": \"P1\", \"quote\": \"Among patients who selected an MBS, the most commonly selected was photophobia (56%), followed by phonophobia (24%), and nausea (19%).\"}], \"message\": \"The percentages are accurate and match the PI's most bothersome symptom (MBS) freedom results, but the PI reports them among patients who selected an MBS (N=420 for Study 1, 50 mg), not among all people who took Ubrelvy 50 mg. The claim should name that denominator. The MBS endpoint is a primary efficacy endpoint in the PI, so this is not a quality of life claim.\", \"suggestion\": \"In two placebo-controlled studies of adults treating a migraine with moderate to severe pain, 38.6% and 38.9% of patients who selected a most bothersome symptom (sensitivity to light, sensitivity to sound, or nausea) were free of that symptom 2 hours after taking Ubrelvy 50 mg, compared with 27.8% and 27.4% of patients who took placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6434,
+  "output_tokens": 3749,
+  "cost_usd": 0.00326631,
+  "duration_ms": 17707
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "fb9ce0b84d91a02382e5b045bd45ec441261691c010c0ee91edf0cd911998b0e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:53:22+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4644,
+ "text": "{\"claims\": [{\"text\": \"those online scams selling the knock oﬀ versions that may not be really safe or even eﬀective.\", \"kind\": \"safety\"}, {\"text\": \"there has been a recent surge in social media touting online scams and knockoﬀs and those may come with health risks.\", \"kind\": \"safety\"}, {\"text\": \"I counsel them to making sure they have access to deﬁnitely look out for safe, FDA-approved, authentic obesity medicines to be used in conjunction with lifestyle interventions founded in healthy nutrition and regular physical activities.\", \"kind\": \"safety\"}, {\"text\": \"And if pharmacotherapy is indicated that they make sure they have access to the FDA-approved and authentic and safe medicines.\", \"kind\": \"safety\"}, {\"text\": \"There are eﬀective tools out there\", \"kind\": \"efficacy\"}, {\"text\": \"So, it's important that you talk with your healthcare providers to making sure that you come up with a plan that's sustainable and healthful, that will set you up for success so that you can eﬀectively treat obesity and live a long healthful, fulﬁlling life.\", \"kind\": \"quality_of_life\"}, {\"text\": \"We know diﬀerent patients have diﬀerent needs and we have access to is Zepbound on LillyDirect.\", \"kind\": \"administration\"}, {\"text\": \"You can go to Lilly Direct, it's our self-pay option.\", \"kind\": \"administration\"}, {\"text\": \"We have all doses available starting at $349 for the low dose, and then $499 per month all the way up to our high doses.\", \"kind\": \"other\"}, {\"text\": \"This is the option for patients living with obesity that have a way to get that access to that safe and authentic medication Dr. Lee is talking about.\", \"kind\": \"indication\"}, {\"text\": \"You need a valid prescription.\", \"kind\": \"administration\"}, {\"text\": \"So again, start with your healthcare provider and then go to LillyDirect where you have access to Zepbound vials.\", \"kind\": \"administration\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3608,
+  "output_tokens": 4132,
+  "cost_usd": 0.0029884800000000004,
+  "duration_ms": 20580
+ }
+}

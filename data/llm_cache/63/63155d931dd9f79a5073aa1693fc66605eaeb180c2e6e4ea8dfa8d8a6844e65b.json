@@ -1,0 +1,17 @@
+{
+ "key": "63155d931dd9f79a5073aa1693fc66605eaeb180c2e6e4ea8dfa8d8a6844e65b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:40+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1048,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents no risk information at all, so it cannot match the prominence of its indication statement, and it does not communicate the hypersensitivity risk anywhere.\"}, \"indication\": {\"statement\": \"Ubrelvy is a prescription medicine for the acute treatment of migraine, with or without aura, in adults. Ubrelvy is not for the preventive treatment of migraine.\", \"missing\": [], \"message\": \"The piece accurately states the acute treatment indication, the adult population, and the limitation against preventive use, matching the PI. Nothing is omitted or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1816,
+  "output_tokens": 591,
+  "cost_usd": 0.0008546000000000001,
+  "duration_ms": 4689
+ }
+}

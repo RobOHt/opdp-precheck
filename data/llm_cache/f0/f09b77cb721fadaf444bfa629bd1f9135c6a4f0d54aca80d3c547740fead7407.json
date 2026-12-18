@@ -1,0 +1,17 @@
+{
+ "key": "f09b77cb721fadaf444bfa629bd1f9135c6a4f0d54aca80d3c547740fead7407",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:37:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1250,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": true, \"note\": \"The piece contains no risk information, but the PI lists no risks, so there is no risk content whose prominence relative to the efficacy claims could fall short.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Statement of what the drug is for: treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID)\", \"Population: adult and pediatric patients are not mentioned; the piece discusses only a pediatric trial\", \"Age limit: use in patients 5 months of age and older is not stated\"], \"message\": \"The piece never states what Sucraid is indicated for or who it is for. It only describes a pediatric trial, which may leave readers unclear on the treatment purpose or wrongly believe the drug is for children only.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1868,
+  "output_tokens": 1324,
+  "cost_usd": 0.0012504,
+  "duration_ms": 8907
+ }
+}

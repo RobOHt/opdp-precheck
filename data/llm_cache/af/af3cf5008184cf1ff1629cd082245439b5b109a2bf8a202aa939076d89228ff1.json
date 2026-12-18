@@ -1,0 +1,17 @@
+{
+ "key": "af3cf5008184cf1ff1629cd082245439b5b109a2bf8a202aa939076d89228ff1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:08+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4708,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"FILSPARI is indicated to slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression [see Clinical Pharmacology (12.1), Clinical Studies (14.1)].\"}, {\"passage\": \"P2\", \"quote\": \"FILSPARI is indicated to reduce proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulosclerosis (FSGS) without nephrotic syndrome [see Clinical Pharmacology (12.1), Clinical Studies (14.2)].\"}], \"message\": \"Both indications match the PI: slowing kidney function decline in adults with primary IgAN at risk for progression (P5), and reducing proteinuria in patients aged 8 years and older with FSGS without nephrotic syndrome (P2). \\\"Children\\\" is a plain-language rendering of \\\"pediatric\\\" and matches the Medication Guide (P3).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5239,
+  "output_tokens": 1199,
+  "cost_usd": 0.00162661,
+  "duration_ms": 9778
+ }
+}

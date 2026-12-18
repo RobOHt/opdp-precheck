@@ -1,0 +1,17 @@
+{
+ "key": "bba5f393ed0e4f514d5fc2a15faaaac9bfa2fe17e1dfdd6bf7de67eba57cce73",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:31+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2559,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"®(sacrosidase) Oral Solution is indicated for the treatment of sucrase deficiency, which is part of congenital sucrase-isomaltase deficiency (CSID), in adult and pediatric patients 5 months of age and older.\"}], \"message\": \"The claim matches the Indications and Usage: treatment of sucrase deficiency, part of CSID, in adult and pediatric patients 5 months of age and older. The PI's pediatric use section (P2) supports safety and effectiveness in pediatric patients aged 5 months and older.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3907,
+  "output_tokens": 729,
+  "cost_usd": 0.00099482,
+  "duration_ms": 4476
+ }
+}

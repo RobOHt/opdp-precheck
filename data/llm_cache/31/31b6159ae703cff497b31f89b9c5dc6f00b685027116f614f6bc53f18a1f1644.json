@@ -1,0 +1,17 @@
+{
+ "key": "31b6159ae703cff497b31f89b9c5dc6f00b685027116f614f6bc53f18a1f1644",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:09+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4617,
+ "text": "{\"risks\": [], \"prominence\": {\"comparable\": false, \"note\": \"Side effects and the irritation warning appear in one brief voiceover and on-screen line, while benefit claims such as '#1 prescribed topical brand' and the 'Don't fear the fungus' tagline are repeated and headlined, and the full safety information is deferred to a website and phone number.\"}, \"indication\": {\"statement\": \"JUBLIA is a prescription medicine used to treat fungal infections on toenails in patients 6 years & older.\", \"missing\": [\"Limits the indication to onychomycosis of the toenail(s) caused by Trichophyton rubrum and Trichophyton mentagrophytes; the piece names neither organism\", \"Broadens the indication from onychomycosis to any 'fungal infections on toenails'\"], \"message\": \"The piece's indication statement is broader than the PI because it omits the onychomycosis diagnosis and the two causative organisms, so it implies coverage of any toenail fungal infection. The 6-years-and-older population is stated, but the PI indication text provided does not include an age limit to compare against.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3458,
+  "output_tokens": 1710,
+  "cost_usd": 0.0019151999999999997,
+  "duration_ms": 17228
+ }
+}

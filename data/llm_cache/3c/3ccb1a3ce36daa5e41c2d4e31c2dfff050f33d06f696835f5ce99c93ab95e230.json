@@ -1,0 +1,17 @@
+{
+ "key": "3ccb1a3ce36daa5e41c2d4e31c2dfff050f33d06f696835f5ce99c93ab95e230",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:41:55+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6086,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"FILSPARI is indicated to slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression [see Clinical Pharmacology (12.1), Clinical Studies (14.1)].\"}, {\"passage\": \"P5\", \"quote\": \"in adults with biopsy-proven primary IgAN, eGFR ≥30 mL/min/1.73 m, and total urine protein ≥1.0 g/day on a stable dose of maximally-tolerated RAS inhibitor treatment.\"}], \"message\": \"The PROTECT slope figures match the PI, but the claim describes the population as all adults with IgAN, while the indication is limited to adults with primary IgAN who are at risk for disease progression, and PROTECT enrolled only patients with eGFR ≥30 and proteinuria ≥1.0 g/day on maximally tolerated RAS inhibitor therapy.\", \"suggestion\": \"In adults with primary IgAN who are at risk for disease progression, FILSPARI slowed kidney function decline vs irbesartan over 110 weeks in PROTECT (mean eGFR slope -3.0 vs -4.2 mL/min/1.73 m per year).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5403,
+  "output_tokens": 2288,
+  "cost_usd": 0.0023528200000000003,
+  "duration_ms": 10515
+ }
+}

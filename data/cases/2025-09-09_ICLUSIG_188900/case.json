@@ -1,0 +1,335 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ICLUSIG_188900",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Takeda Pharmaceuticals America, Inc.",
+  "brand": "ICLUSIG",
+  "generic": "ponatinib",
+  "letter_url": "https://www.fda.gov/media/188900/download",
+  "material_type": "HCP webpages",
+  "material_description": "“T315I Mutation”, “CML OPTIC Trial Efficacy” and “CML PACE Trial Efficacy” webpages on the ICLUSIG Healthcare Provider Branded Website (USO-ICL-0558v4.0)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188909/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ICLUSIG_188900/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "16d804b6-4957-43ee-b18c-3b36ec37c5ac",
+   "version": 17,
+   "published_date": "2024-12-23",
+   "effective_date": "20241219",
+   "path": "data/raw/labels/16d804b6-4957-43ee-b18c-3b36ec37c5ac/v17.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Three HCP webpage captures (tall pages, no text layer, OCR'd in strips with a layout-aware reading order). The PI (14) describes PACE as single-arm and OPTIC as a dose-optimization trial, neither with a comparator arm, so the PFS and OS problems are visible from the PI. The NCCN claims rest on the current guideline version, which is outside the PI. Kaplan-Meier graphs and the sub-headings “Estimated OS at 5 years” and “Estimated PFS at 5 years” are kept in the location of the claims they frame.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r1",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "OS 66% estimated at 5 years (95% CI: 51%, 78%)",
+   "location": "“T315I Mutation” webpage, inside a pie chart",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r2",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "PFS 50% estimated at 5 years (95% CI: 32%, 65%)",
+   "location": "“T315I Mutation” webpage, inside a pie chart",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r3",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "ESTIMATED OS AND PFS DATA FOR OPTIC WITH A RESPONSE-BASED DOSING STRATEGY",
+   "location": "“CML OPTIC Trial Efficacy” webpage, “Estimated OS/PFS” tab, above Kaplan-Meier graphs of OS and PFS",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r4",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "CONSISTENT ESTIMATED OS/PFS THROUGH YEAR 5, EVEN IN PATIENTS WITH A T315I MUTATION",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated OS/PFS” tab, above Kaplan-Meier graphs of OS and PFS",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r5",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Total CP-CML patient population: 73% (95% CI: 66, 79)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated OS at 5 years”, next to a pie chart",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r6",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Resistant/intolerant: 76% (95% CI: 68, 82)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated OS at 5 years”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r7",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "T315I: 66% (95% CI: 51, 78)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated OS at 5 years”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r8",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Total CP-CML patient population: 53% (95% CI: 45, 60)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated PFS at 5 years”, next to a pie chart",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r9",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Resistant/intolerant: 52% (95% CI: 46, 62)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated PFS at 5 years”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r10",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "T315I: 50% (95% CI: 32, 65)",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated PFS at 5 years”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r11",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Median OS and PFS were not reached",
+   "location": "“CML PACE Trial Efficacy” webpage, “Estimated OS/PFS” tab",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpages present 5-year PFS and OS estimates from PACE and OPTIC. Neither trial had a comparator arm, and PFS and OS are time-to-event endpoints, so the results are uninterpretable and cannot be attributed to Iclusig rather than the natural history of the disease.",
+   "fda_quote": "Specifically, because PACE and OPTIC were designed as single-arm trials (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent of an appropriate comparator, it is not possible to determine if the observed effect is attributable to Iclusig or to other factors, such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r12",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "NCCN CATEGORY 2A PREFERRED RECOMMENDATION",
+   "location": "“T315I Mutation” webpage",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Citing NCCN Guidelines V.2.2024, the claims say ponatinib is the preferred option for patients with a T315I mutation in any phase, but the current version (V.3.2025) calls it a treatment option, preferred only for AP-CML or BP-CML, so the claims misrepresent current guidelines.",
+   "fda_quote": "These claims misleadingly represent that the current NCCN Guidelines® state that Iclusig is the preferred treatment option for the treatment of CML in patients with a T315I mutation in any phase when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ICLUSIG_188900#r13",
+   "letter_id": "2025-09-09_ICLUSIG_188900",
+   "record_kind": "claim",
+   "claim_text": "Ponatinib is the preferred treatment option for patients with a T315I mutation in any phase.",
+   "location": "“T315I Mutation” webpage",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Citing NCCN Guidelines V.2.2024, the claims say ponatinib is the preferred option for patients with a T315I mutation in any phase, but the current version (V.3.2025) calls it a treatment option, preferred only for AP-CML or BP-CML, so the claims misrepresent current guidelines.",
+   "fda_quote": "These claims misleadingly represent that the current NCCN Guidelines® state that Iclusig is the preferred treatment option for the treatment of CML in patients with a T315I mutation in any phase when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/16d804b6-4957-43ee-b18c-3b36ec37c5ac/v17.xml"
+}

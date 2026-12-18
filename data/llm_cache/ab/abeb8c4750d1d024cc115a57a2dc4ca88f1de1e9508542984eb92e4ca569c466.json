@@ -1,0 +1,17 @@
+{
+ "key": "abeb8c4750d1d024cc115a57a2dc4ca88f1de1e9508542984eb92e4ca569c466",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:39:46+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3887,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the PI's risks receive no prominence relative to its mechanism-of-action text.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of indication is given\", \"Palliation of completely obstructing esophageal cancer, or of partially obstructing esophageal cancer when Nd:YAG laser therapy cannot satisfactorily treat it\", \"Treatment of microinvasive endobronchial non-small-cell lung cancer in patients for whom surgery and radiotherapy are not indicated\", \"Reduction of obstruction and palliation of symptoms in completely or partially obstructing endobronchial NSCLC\", \"Ablation of high-grade dysplasia in Barrett's esophagus in patients who do not undergo esophagectomy\"], \"message\": \"The piece does not state what Photofrin is indicated for, so none of the four labeled indications or their population limits are communicated. A reader would have no basis to know the drug's approved uses or limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2927,
+  "output_tokens": 1250,
+  "cost_usd": 0.0013909,
+  "duration_ms": 6938
+ }
+}

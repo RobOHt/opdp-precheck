@@ -1,0 +1,17 @@
+{
+ "key": "a0225cdb1564700a90f6e12c8cc3984523e9b8062c8d3e1b8ece1927437f2c02",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:48+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7579,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Across clinical studies, bevacizumab was discontinued in 8% to 22% of patients because of adverse reactions\"}, {\"passage\": \"P2\", \"quote\": \"Serious, and sometimes fatal, gastrointestinal perforation occurred at a higher incidence in patients receiving bevacizumab products compared to patients receiving chemotherapy\"}], \"message\": \"The PI supports the claim: it reports that bevacizumab was discontinued in 8% to 22% of patients across clinical studies because of adverse reactions, and it describes serious, sometimes fatal GI perforation, severe or fatal hemorrhage, and arterial thromboembolic events. The 'severe' wording matches the PI's own description of severe or fatal hemorrhage.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6270,
+  "output_tokens": 1417,
+  "cost_usd": 0.0020598100000000005,
+  "duration_ms": 7982
+ }
+}

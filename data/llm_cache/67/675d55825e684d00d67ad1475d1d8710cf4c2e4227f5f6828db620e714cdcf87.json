@@ -1,0 +1,17 @@
+{
+ "key": "675d55825e684d00d67ad1475d1d8710cf4c2e4227f5f6828db620e714cdcf87",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5531,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Difference from placebo | QULIPTA 10 mg N=92: -1.1 | QULIPTA 30 mg N=182: -0.9 | QULIPTA 60 mg N=177: -0.7\"}, {\"passage\": \"P3\", \"quote\": \"Difference from placebo | QULIPTA 10 mg N= 214: -1.2 | QULIPTA 30 mg N= 223: -1.4 | QULIPTA 60 mg N= 222: -1.7\"}, {\"passage\": \"P1\", \"quote\": \"Difference from placebo | QULIPTA 60 mg QD N= 256: -1.8\"}], \"message\": \"The PI reports placebo-adjusted reductions in monthly migraine days across 12 weeks of -0.7 to -1.7 days in the episodic migraine studies (Studies 1 and 2, all doses) and -1.8 days in the chronic migraine study (Study 3, 60 mg). The claim matches the endpoint, time point, comparator and adult population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5614,
+  "output_tokens": 871,
+  "cost_usd": 0.0220764,
+  "duration_ms": 6646
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "954aa5c1cae25ef697ccccad2c8ff560d72a5b82de725ae86edc3cfccce14c7f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:12+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5207,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}, {\"passage\": \"P1\", \"quote\": \"a Phase 3, double-blind, randomized, placebo-controlled, multicenter, international, parallel-group trial in 251 adults with symptomatic NYHA class II and III obstructive HCM\"}, {\"passage\": \"P7\", \"quote\": \"Total responders | CAMZYOS n (%) N = 123: 45 (37%) | Placebo n (%) N = 128: 22 (17%)\"}], \"message\": \"The PI reports 37% vs. 17% meeting the primary endpoint at Week 30 in a placebo-controlled trial of 251 adults with symptomatic NYHA class II-III obstructive HCM, and Table 2 defines the endpoint through pVO2 and NYHA class change. The comparator is placebo, so the comparative flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5619,
+  "output_tokens": 2013,
+  "cost_usd": 0.0021975600000000003,
+  "duration_ms": 10719
+ }
+}

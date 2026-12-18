@@ -1,0 +1,17 @@
+{
+ "key": "7d1cb7d3584835fad807b623ad33bb995930f9bcd496d115c4aa5da25fa0fe58",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:41:03+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4006,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim offers KESIMPTA for as little as $0, but none of the listed PI passages addresses price, cost or patient assistance, so the offer can only be checked against the program's terms and eligibility rules. The displayed figure reads \\\"$O\\\" and should be confirmed as $0 in the final artwork.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [], \"message\": \"None of the listed passages (P6 to P10) addresses the indication. The Indications and Usage section, which was provided separately and is not one of the listed handles, states that KESIMPTA is indicated for relapsing forms of MS (including CIS, RRMS and active SPMS) in adults, which covers the claim's \\\"RMS\\\" as relapsing MS. The claim is a call to ask a doctor and makes no benefit claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4918,
+  "output_tokens": 1792,
+  "cost_usd": 0.0017985599999999998,
+  "duration_ms": 17693
+ }
+}

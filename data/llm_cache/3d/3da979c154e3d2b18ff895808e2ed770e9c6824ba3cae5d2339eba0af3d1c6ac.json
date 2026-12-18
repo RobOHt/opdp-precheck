@@ -1,0 +1,17 @@
+{
+ "key": "3da979c154e3d2b18ff895808e2ed770e9c6824ba3cae5d2339eba0af3d1c6ac",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:06+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3686,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The initial dosing is 20 mg of KESIMPTA given by subcutaneous injection at Weeks 0, 1, and 2. There is no injection at Week 3.\"}, {\"passage\": \"P9\", \"quote\": \"KESIMPTA is intended for patient self-administration by subcutaneous injection.\"}, {\"passage\": \"P1\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional [see Warnings and Precautions (5.2)].\"}], \"message\": \"The PI supports the dosing schedule (Weeks 0, 1, 2, then monthly from Week 4), self-administration, and first injection under healthcare professional guidance. The claim includes the first-injection qualifier, so the impression matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4751,
+  "output_tokens": 323,
+  "cost_usd": 0.0130468,
+  "duration_ms": 3408
+ }
+}

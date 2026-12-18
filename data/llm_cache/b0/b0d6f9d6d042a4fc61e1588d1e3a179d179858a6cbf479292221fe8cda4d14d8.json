@@ -1,0 +1,17 @@
+{
+ "key": "b0d6f9d6d042a4fc61e1588d1e3a179d179858a6cbf479292221fe8cda4d14d8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5071,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In rats, tirzepatide caused a dose-dependent and treatment-duration-dependent increase in the incidence of thyroid C-cell tumors (adenomas and carcinomas) in a 2-year study at clinically relevant plasma exposures [see Nonclinical Toxicology (13.1)].\"}, {\"passage\": \"P4\", \"quote\": \"Your risk for getting low blood sugar may be higher if you use ZEPBOUND with medicines that can cause low blood sugar, such as an insulin or sulfonylurea.\"}, {\"passage\": \"P5\", \"quote\": \"Use of ZEPBOUND has been associated with acute kidney injury, which can result from dehydration due to gastrointestinal adverse reactions to ZEPBOUND, including nausea, vomiting, and diarrhea [see Adverse Reactions (6.1)].\"}], \"message\": \"The thyroid C-cell tumor, acute kidney injury and low blood sugar statements match the PI passages, including the higher risk with insulin or a sulfonylurea. The passages provided do not mention gallbladder problems, acute pancreatitis, serious allergic reactions or severe stomach problems, so those items need checking against the full PI Warnings and Precautions section before the claim can be passed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5420,
+  "output_tokens": 1987,
+  "cost_usd": 0.0020689099999999998,
+  "duration_ms": 10447
+ }
+}

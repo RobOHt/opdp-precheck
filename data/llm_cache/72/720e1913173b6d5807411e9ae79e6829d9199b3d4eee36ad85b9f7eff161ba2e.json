@@ -1,0 +1,17 @@
+{
+ "key": "720e1913173b6d5807411e9ae79e6829d9199b3d4eee36ad85b9f7eff161ba2e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:48:51+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5991,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Normalization of mUFC was defined as mUFC at or below the ULN based on central laboratory result without requiring a dose increase during the maintenance phase.\"}, {\"passage\": \"P5\", \"quote\": \"Supportive evidence of efficacy was obtained from Study 2 which was a multicenter, single-arm, open-label study\"}], \"message\": \"The claim says patients had normal cortisol levels, but the PI defines the endpoint as normalization of modified urinary free cortisol (mUFC) at or below the ULN. The PI also describes this single-arm, open-label Study 2 as supportive evidence of efficacy, not a controlled result.\", \"suggestion\": \"In a single-arm, open-label study with no placebo group, 29 of 94 adults (30.9%) had modified urinary free cortisol (mUFC) at or below the upper limit of normal at the end of the 6-month maintenance phase without a dose increase. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5169,
+  "output_tokens": 3194,
+  "cost_usd": 0.00270422,
+  "duration_ms": 14977
+ }
+}

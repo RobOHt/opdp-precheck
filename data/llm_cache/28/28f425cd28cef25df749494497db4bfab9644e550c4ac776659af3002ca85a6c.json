@@ -1,0 +1,17 @@
+{
+ "key": "28f425cd28cef25df749494497db4bfab9644e550c4ac776659af3002ca85a6c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:05:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1929,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only a benefit-oriented trial result with no risk information anywhere in the text shown, so risks are not presented with any prominence against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what CAMZYOS is indicated for\", \"Restriction to adults\", \"Obstructive HCM as the disease type\", \"Symptomatic disease requirement\", \"NYHA class II-III severity limit\", \"Purpose of improving functional capacity and symptoms\"], \"message\": \"The piece gives no indication statement; the trial description mentions the population but does not state what the drug is indicated to treat. A reader could not tell the approved use from this text alone.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2195,
+  "output_tokens": 1058,
+  "cost_usd": 0.0012392,
+  "duration_ms": 7585
+ }
+}

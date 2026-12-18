@@ -1,0 +1,17 @@
+{
+ "key": "ec185eda1c75c2941ba47ea2dd842f1835f7b0b24c7383f3431cc2e31c344991",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:20:41+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3203,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"RISK\", \"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PLUVICTO can cause severe and life-threatening myelosuppression, including anemia, thrombocytopenia, leukopenia, and neutropenia.\"}, {\"passage\": \"P2\", \"quote\": \"Withhold, reduce dose, or permanently discontinue PLUVICTO based on the severity of renal toxicity\"}], \"message\": \"The claim's myelosuppression and renal toxicity content matches the PI, but it describes the risks in lay terms and says nothing about the PI's indication restriction to adult PSMA-positive mCRPC patients previously treated with ARPI therapy and considered appropriate to delay or having received taxane chemotherapy. The PI also lists permanent discontinuation for adverse reactions in 12% of patients (P5), which the claim omits, so the risk presentation is incomplete.\", \"suggestion\": \"Pluvicto can cause severe and life-threatening low blood cell counts (myelosuppression), including anemia, thrombocytopenia, leukopenia, and neutropenia, and kidney problems. Your doctor will check your blood counts and kidney function before and during treatment and may withhold, reduce the dose of, or permanently stop Pluvicto based on the severity of these side effects. Pluvicto is approved for adults with PSMA-positive metastatic castration-resistant prostate cancer who have been treated with ARPI therapy and are considered appropriate to delay taxane-based chemotherapy, or have received prior taxane-based chemotherapy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4141,
+  "output_tokens": 559,
+  "cost_usd": 0.00098572,
+  "duration_ms": 5437
+ }
+}

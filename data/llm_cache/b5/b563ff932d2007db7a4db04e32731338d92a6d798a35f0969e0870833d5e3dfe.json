@@ -1,0 +1,17 @@
+{
+ "key": "b563ff932d2007db7a4db04e32731338d92a6d798a35f0969e0870833d5e3dfe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:08+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5996,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In Studies 1 and 2, REXULTI (plus ADT) 2 mg once daily and 3 mg once daily were superior to placebo plus ADT in reducing mean MADRS total scores.\"}, {\"passage\": \"P2\", \"quote\": \"At randomization, the mean MADRS total score was 27.\"}, {\"passage\": \"P1\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS)\"}], \"message\": \"The PI supports that Rexulti 2 mg was superior to placebo in reducing MADRS scores over 6 weeks, with a mean baseline of 27. The specific values of 8.4 and 5.2 points are not in the listed passages, because they would appear in Table 12, which is referenced but not provided, so they must be confirmed against that table before the claim is used.\", \"suggestion\": \"In two 6-week studies in adults with major depressive disorder receiving an antidepressant, adjunctive Rexulti 2 mg and 3 mg once daily were superior to placebo plus antidepressant in reducing mean MADRS total scores (mean baseline score of 27 on a 0 to 60 scale).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5641,
+  "output_tokens": 2128,
+  "cost_usd": 0.00219686,
+  "duration_ms": 12507
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "1f3218e0ee612002ed819348c72dab42417428b4d722ad343db3d34b00249963",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5803,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common adverse reactions (≥10%) in patients with gMG are headache, infections, diarrhea, pyrexia, hypersensitivity reactions, and nausea.\"}, {\"passage\": \"P2\", \"quote\": \"RYSTIGGO may increase the risk of infection\"}, {\"passage\": \"P2\", \"quote\": \"Delay RYSTIGGO administration in patients with an active infection until the infection is resolved.\"}], \"message\": \"The PI lists the same six adverse reactions at 10% or more in patients with gMG (P1, P3), and Section 5.1 supports the infection risk, the delay in dosing for active infection, and infection monitoring during treatment (P2). The claim is faithful to the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5737,
+  "output_tokens": 900,
+  "cost_usd": 0.0016551600000000001,
+  "duration_ms": 5231
+ }
+}

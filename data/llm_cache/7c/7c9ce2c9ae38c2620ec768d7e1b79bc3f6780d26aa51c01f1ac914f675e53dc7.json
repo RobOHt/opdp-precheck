@@ -1,0 +1,17 @@
+{
+ "key": "7c9ce2c9ae38c2620ec768d7e1b79bc3f6780d26aa51c01f1ac914f675e53dc7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:01+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5171,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ADCETRIS + CHP N=226: 48.2 (35.2, NE) | CHOP N=226: 20.8 (12.7, 47.6)\"}], \"message\": \"The PI reports median PFS of 48.2 months with ADCETRIS + CHP versus 20.8 months with CHOP in the randomized ECHELON-2 trial, with 226 patients per arm (452 total), so the figures and the active comparator match. The claim describes this as time without lymphoma getting worse, which is the PFS endpoint the PI reports.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5106,
+  "output_tokens": 1768,
+  "cost_usd": 0.00199622,
+  "duration_ms": 9494
+ }
+}

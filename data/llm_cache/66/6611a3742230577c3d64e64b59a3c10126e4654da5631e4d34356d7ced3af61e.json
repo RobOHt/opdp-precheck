@@ -1,0 +1,17 @@
+{
+ "key": "6611a3742230577c3d64e64b59a3c10126e4654da5631e4d34356d7ced3af61e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8573,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}, {\"passage\": \"P3\", \"quote\": \"Complete response rate, % | Adagrasib (n = 112): 0.9\"}, {\"passage\": \"P4\", \"quote\": \"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)\"}, {\"passage\": \"P1\", \"quote\": \"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1.\"}], \"message\": \"The claim matches KRYSTAL-1 in the PI: confirmed ORR 43% (95% CI 34, 53) with CR 0.9% and PR 42%, median DOR 8.5 months (6.2, 13.8), by BICR, n=112. It also discloses the single-arm, open-label design and the prior platinum and checkpoint inhibitor therapy, and it states the CR and PR rates, so it does not imply more complete responses than the PI shows.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6865,
+  "output_tokens": 454,
+  "cost_usd": 0.0230718,
+  "duration_ms": 9406
+ }
+}

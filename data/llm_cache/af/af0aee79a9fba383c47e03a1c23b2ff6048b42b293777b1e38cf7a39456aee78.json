@@ -1,0 +1,17 @@
+{
+ "key": "af0aee79a9fba383c47e03a1c23b2ff6048b42b293777b1e38cf7a39456aee78",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:55:20+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2707,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents no risk information at all, so it cannot give risks prominence comparable to any benefit claim.\"}, \"indication\": {\"statement\": \"KRAZATI, as a single agent, is indicated for adult patients with KRAS G12C-mutated locally advanced or metastatic NSCLC, as determined by an FDA-approved test, who have received at least one prior systemic therapy. This indication is approved under accelerated approval based on ORR and DOR; continued approval may be contingent upon verification and description of a clinical benefit in a confirmatory trial.\", \"missing\": [], \"message\": \"The NSCLC statement matches the PI's population, single-agent use, prior-therapy requirement, test requirement, and accelerated approval status. The piece does not mention the separate cetuximab combination CRC indication, but that omission does not broaden the NSCLC claim.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2430,
+  "output_tokens": 1077,
+  "cost_usd": 0.0012721,
+  "duration_ms": 7697
+ }
+}

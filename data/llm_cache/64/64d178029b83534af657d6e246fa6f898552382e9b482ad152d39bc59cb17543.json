@@ -1,0 +1,17 @@
+{
+ "key": "64d178029b83534af657d6e246fa6f898552382e9b482ad152d39bc59cb17543",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:09:08+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4983,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the efficacy claim has no risk counterpart to be weighed against.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is present; the piece does not say DANZITEN is indicated for adult patients with Ph+ CML in chronic phase (newly diagnosed) or in chronic and accelerated phase resistant or intolerant to prior imatinib-containing therapy.\", \"The piece describes a trial population (adults with Ph+ CML-CP resistant or intolerant to prior imatinib-containing therapy) but omits the approved phase, line-of-therapy, and newly diagnosed limits.\"], \"message\": \"The piece gives no statement of what DANZITEN is indicated for, only trial efficacy data. The data also come from nilotinib capsules (Tasigna) at a dose equivalent to DANZITEN 190 mg twice daily, which the piece should state clearly.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3446,
+  "output_tokens": 1608,
+  "cost_usd": 0.0018717,
+  "duration_ms": 8095
+ }
+}

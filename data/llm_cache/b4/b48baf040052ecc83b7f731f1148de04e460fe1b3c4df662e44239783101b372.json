@@ -1,0 +1,17 @@
+{
+ "key": "b48baf040052ecc83b7f731f1148de04e460fe1b3c4df662e44239783101b372",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"New or worsening suicidal thoughts and behavior have happened in some people treated with BIMZELX.\"}, {\"passage\": \"P3\", \"quote\": \"BIMZELX is a medicine that may lower the ability of your immune system to fight infections and may increase your risk of infections, including serious infections.\"}, {\"passage\": \"P5\", \"quote\": \"If such changes occur, instruct patients to promptly seek medical attention or call the National Suicide and Crisis Lifeline at 988\"}], \"message\": \"The claim tracks the Medication Guide and Warnings and Precautions 5.1: suicidal thoughts and behavior have occurred in treated patients, patients should get medical help or call 988, and the drug may lower immune defenses and raise infection risk, including serious infections. The 'right away' wording reflects the PI's instruction to seek help promptly and is not an efficacy timing claim, so the timing flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5927,
+  "output_tokens": 372,
+  "cost_usd": 0.0183676,
+  "duration_ms": 5352
+ }
+}

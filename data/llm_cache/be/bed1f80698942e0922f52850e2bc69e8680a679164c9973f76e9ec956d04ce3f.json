@@ -1,0 +1,17 @@
+{
+ "key": "bed1f80698942e0922f52850e2bc69e8680a679164c9973f76e9ec956d04ce3f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3224,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results from one study and includes no risk information, so risk information cannot be prominent or comparable to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Statement of the indication (treatment of ADHD) is absent\", \"Pediatric population of 6 to 17 years is not stated; the piece cites only a study of children ages 6 to 12\"], \"message\": \"The piece does not state what Cotempla XR-ODT is indicated for. The only age range it mentions, 6 to 12 years, comes from the study population and does not state the labeled 6 to 17 year indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2701,
+  "output_tokens": 997,
+  "cost_usd": 0.001342,
+  "duration_ms": 6230
+ }
+}

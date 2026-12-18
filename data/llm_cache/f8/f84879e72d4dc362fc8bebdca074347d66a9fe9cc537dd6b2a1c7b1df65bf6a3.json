@@ -1,0 +1,17 @@
+{
+ "key": "f84879e72d4dc362fc8bebdca074347d66a9fe9cc537dd6b2a1c7b1df65bf6a3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:20+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6661,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"gastrointestinal adverse reactions occurred more frequently among patients receiving ZEPBOUND (5 mg 56%, 10 mg 56%, 15 mg 56%) than placebo (30%)\"}, {\"passage\": \"P2\", \"quote\": \"severe gastrointestinal adverse reactions were reported more frequently among patients receiving ZEPBOUND (5 mg 1.7%, 10 mg 2.5%, 15 mg 3.1%) than placebo (1%)\"}], \"message\": \"The PI supports each figure: 56% at each dose versus 30% placebo for GI adverse reactions, severe GI reactions of 1.7% to 3.1% versus 1% placebo, and discontinuation due to GI reactions of 1.9% to 4.3% versus 0.5% placebo, all from the pooled weight-reduction Studies 1 and 2.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6067,
+  "output_tokens": 1337,
+  "cost_usd": 0.0019008100000000002,
+  "duration_ms": 7025
+ }
+}

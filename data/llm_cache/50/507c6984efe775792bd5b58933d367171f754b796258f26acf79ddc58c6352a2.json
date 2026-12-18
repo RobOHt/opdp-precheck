@@ -1,0 +1,17 @@
+{
+ "key": "507c6984efe775792bd5b58933d367171f754b796258f26acf79ddc58c6352a2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4973,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Insert INLEXZO (225 mg of gemcitabine) into the bladder once every 3 weeks for up to 6 months (8 doses), followed by once every 12 weeks for up to 18 months (6 doses), or until persistent or recurrent NMIBC, disease progression, or unacceptable toxicity.\"}, {\"passage\": \"P13\", \"quote\": \"Remove INLEXZO after each 3-week indwelling period.\"}, {\"passage\": \"P8\", \"quote\": \"INLEXZO should be inserted and removed by a trained healthcare provider.\"}], \"message\": \"The dosing schedule, 225 mg every 3 weeks for up to 6 months (8 doses) then every 12 weeks for up to 18 months (6 doses), matches the PI. The 3-week indwelling period and the requirement for a trained healthcare provider to insert and remove the system are also stated in the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5340,
+  "output_tokens": 1037,
+  "cost_usd": 0.00154641,
+  "duration_ms": 8418
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "83e241da4464bba366b8df77ba911318f402a2b4420d40662885143b3a7185ae",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7201,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Patients with events n (%) Placebo N=8,801: 701 (8%) | Patients with events n (%) WEGOVY N=8,803: 569 (6.5%) | Hazard Ratio (95% CI): 0.8 (0.72; 0.9)*\"}, {\"passage\": \"P5\", \"quote\": \"Patients with a history of type 1 or type 2 diabetes were excluded.\"}, {\"passage\": \"P8\", \"quote\": \"The median follow-up duration was 41.8 months.\"}], \"message\": \"The 6.5% versus 8% event rates, the placebo comparator, the 41.8-month median follow-up, and the exclusion of diabetes all match the cardiovascular outcomes trial results. The claim's age and BMI restrictions reflect the trial population, not the indication, so it does not broaden the labeled use.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6145,
+  "output_tokens": 2022,
+  "cost_usd": 0.0022806099999999998,
+  "duration_ms": 10888
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e167da0fe6b38cae8d1f7d7d27c605271c5a9c7850b81261f95fa23659f76375",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:08:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7786,
+ "text": "{\"judgments\": [{\"claim_id\": \"c3\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SUP\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The PI passages do not report a 62% reduction, a greater reduction versus antidepressant alone, or any result that would support the word \\\"PROVEN.\\\" They show only that the primary endpoint was change from baseline to Week 6 in MADRS.\", \"suggestion\": \"When added to an antidepressant, REXULTI is indicated for adults with major depressive disorder. In the 6-week adjunctive study, the primary endpoint was change from baseline to Week 6 in MADRS score; see the full Prescribing Information for results.\"}, {\"claim_id\": \"c13\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SUP\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The PI passages do not report a 62% greater reduction, a comparison with antidepressant alone, or any result that would support the word \\\"PROVEN.\\\" They show only the MADRS primary endpoint and the Week 6 time point.\", \"suggestion\": \"When added to an antidepressant, REXULTI is indicated for adults with major depressive disorder. In the 6-week adjunctive study, the primary endpoint was change from baseline to Week 6 in MADRS score; see the full Prescribing Information for results.\"}, {\"claim_id\": \"c16\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\", \"SUP\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The PI passages do not report a 62% greater reduction, a comparison with antidepressant alone, or any result that would support the word \\\"PROVEN.\\\" The upbeat tagline beside the claim adds to the impression of a proven benefit without supplying the missing data.\", \"suggestion\": \"When added to an antidepressant, REXULTI is indicated for adults with major depressive disorder. In the 6-week adjunctive study, the primary endpoint was change from baseline to Week 6 in MADRS score; see the full Prescribing Information for results.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6485,
+  "output_tokens": 3161,
+  "cost_usd": 0.0029590099999999998,
+  "duration_ms": 14617
+ }
+}

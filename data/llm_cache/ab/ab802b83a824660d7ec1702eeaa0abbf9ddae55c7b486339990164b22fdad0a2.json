@@ -1,0 +1,17 @@
+{
+ "key": "ab802b83a824660d7ec1702eeaa0abbf9ddae55c7b486339990164b22fdad0a2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7484,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"CAMZYOS is a cardiac myosin inhibitor indicated for the treatment of adults with symptomatic New York Heart Association (NYHA) class II-III obstructive hypertrophic cardiomyopathy (HCM) to improve functional capacity and symptoms. (1)\"}], \"message\": \"The PI identifies CAMZYOS as a cardiac myosin inhibitor but does not say it was the first in its class approved, so the 'first in its class' claim cannot be checked against the PI. FDA approval history is needed. The claim also omits the NYHA class II-III limit in the indication.\", \"suggestion\": \"CAMZYOS is a cardiac myosin inhibitor indicated for the treatment of adults with symptomatic NYHA class II-III obstructive HCM to improve functional capacity and symptoms.\"}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The line implies patients can return to playing sports and enjoy daily activity. The passages provided for this claim cover only pregnancy and fetal risk, and none reports a benefit on return to activity. The indication (P3, P4) refers to improved functional capacity and symptoms, but a claim of 'playing again' is a specific lifestyle outcome the PI does not report, and individual results are not shown to be typical.\", \"suggestion\": \"CAMZYOS is indicated to improve functional capacity and symptoms in adults with symptomatic NYHA class II-III obstructive HCM. Individual results may vary.\"}, {\"claim_id\": \"c19\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI says nothing about cost, copay assistance or commercial insurance, so this savings claim cannot be checked against it. The terms of the BMS copay program are needed to confirm the $10 figure and the eligibility conditions. The flagged '1 month' is just the 'per month' wording and is not a clinical figure.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6625,
+  "output_tokens": 770,
+  "cost_usd": 0.025189500000000004,
+  "duration_ms": 6962
+ }
+}

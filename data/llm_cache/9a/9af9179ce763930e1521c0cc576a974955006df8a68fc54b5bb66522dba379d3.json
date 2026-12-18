@@ -1,0 +1,17 @@
+{
+ "key": "9af9179ce763930e1521c0cc576a974955006df8a68fc54b5bb66522dba379d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:22:53+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3463,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"RISK\", \"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Many of the cases reported serious outcomes, including hospitalizations and disability, generally related to debilitating pain.\"}], \"message\": \"The claim says new or worsening high blood pressure has been reported, but none of the cited passages mention hypertension. The claim also omits that many Raynaud's cases had serious outcomes, including hospitalizations and disability, which P4 reports.\", \"suggestion\": \"Qulipta can cause serious allergic reactions, including anaphylaxis, which can happen when you take it or days after. Stop taking Qulipta and get emergency medical help right away if you have swelling of the face, lips, or tongue, trouble breathing, rash, itching, or hives. Raynaud's phenomenon has been reported with CGRP antagonists, including Qulipta; many reported cases had serious outcomes, including hospitalization and disability. The most common side effects (in at least 4% of people and more often than with placebo) are nausea, constipation, and tiredness or sleepiness.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4182,
+  "output_tokens": 1833,
+  "cost_usd": 0.00174022,
+  "duration_ms": 10396
+ }
+}

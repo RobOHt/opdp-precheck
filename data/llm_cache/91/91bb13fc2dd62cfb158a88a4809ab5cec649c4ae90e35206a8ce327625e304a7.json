@@ -1,0 +1,17 @@
+{
+ "key": "91bb13fc2dd62cfb158a88a4809ab5cec649c4ae90e35206a8ce327625e304a7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:41:03+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5923,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The interim analysis showed a 45% decrease in UPCR at Week 36 relative to baseline for patients treated with FILSPARI compared to a 15% decrease for patients treated with irbesartan resulting in a 35% reduction in the ratio of mean UPCR (95% CI: 23% to 45% reduction; p<0.0001).\"}], \"message\": \"The PI reports these exact Week 36 UPCR results from the PROTECT interim analysis of 281 patients, compared with irbesartan in the same active-controlled trial, and the claim does not extend them to eGFR or kidney function decline. The PI also states that the final analysis of 404 patients was consistent with these results.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5225,
+  "output_tokens": 1762,
+  "cost_usd": 0.0019075200000000002,
+  "duration_ms": 9476
+ }
+}

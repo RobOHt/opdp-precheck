@@ -1,0 +1,17 @@
+{
+ "key": "e136a125de654b97d022bd94420dbe077903f28190d43e7204bc39c7d576c1d6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:14+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6924,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1.\"}, {\"passage\": \"P3\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}], \"message\": \"The PI reports a confirmed ORR of 43% (95% CI 34, 53) by BICR, a complete response rate of 0.9%, a partial response rate of 42%, and a median DOR of 8.5 months (95% CI 6.2, 13.8) in the 112 patients of the single-arm, open-label KRYSTAL-1 cohort, and the claim states these figures and the single-arm, open-label design accurately. The population described is a subset of the indication, not a broadening of it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6235,
+  "output_tokens": 1369,
+  "cost_usd": 0.00201196,
+  "duration_ms": 9205
+ }
+}

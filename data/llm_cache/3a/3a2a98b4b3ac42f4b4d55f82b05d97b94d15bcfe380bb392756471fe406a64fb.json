@@ -1,0 +1,17 @@
+{
+ "key": "3a2a98b4b3ac42f4b4d55f82b05d97b94d15bcfe380bb392756471fe406a64fb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:44:01+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 10174,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The recommended starting dosage of ZEPBOUND for all indications is 2.5 mg injected subcutaneously once weekly for 4 weeks.\"}], \"message\": \"The PI does not report prices, so the $349 low-dose and $499 per month figures cannot be checked against it. The PI shows only the 2.5 mg starting dose, not that every dose is priced at $499 per month. Confirm the figures against current LillyDirect pricing.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"serious allergic reactions. Stop using ZEPBOUND and get medical help right away if you have any symptoms of a serious allergic reaction including:\"}, {\"passage\": \"P21\", \"quote\": \"inflammation of your pancreas (pancreatitis). Stop using ZEPBOUND and call your healthcare provider right away if you have severe pain in your stomach area (abdomen) that will not go away, with or without vomiting.\"}], \"message\": \"Calling Zepbound 'safe' without qualification overstates its safety. The PI carries a boxed warning for thyroid C-cell tumors and a contraindication in patients with a personal or family history of MTC or MEN 2, and it warns of serious allergic reactions and pancreatitis.\", \"suggestion\": \"This is an option for adults with obesity who want self-pay access through LillyDirect. Zepbound has serious risks, including a boxed warning for thyroid C-cell tumors, so discuss whether it is appropriate with your healthcare provider.\"}, {\"claim_id\": \"c11\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"ZEPBOUND is an injectable prescription medicine that may help adults with:\"}], \"message\": \"The PI describes ZEPBOUND as a prescription medicine, which supports the statement that a valid prescription is needed.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Read this Instructions for Use before you start taking ZEPBOUND and each time you get a new vial.\"}], \"message\": \"The PI confirms that ZEPBOUND is supplied as single-dose vials, but it says nothing about LillyDirect or how vials are obtained. The access pathway needs a reference outside the PI, such as LillyDirect program terms.\", \"suggestion\": \"Talk to your healthcare provider about a prescription for ZEPBOUND, which comes as single-dose vials and single-dose pens.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7126,
+  "output_tokens": 4216,
+  "cost_usd": 0.0036790600000000005,
+  "duration_ms": 20013
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e95a61e49164f951de5546fb28c361894910ef50feaefaebede21b65d6c58bf3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:36:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12513,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients.\"}], \"message\": \"The question implies that Niktimvo removes what holds patients back, but the PI reports no quality of life endpoint. The only patient-reported result is an exploratory symptom-bother analysis that supports the overall response rate.\", \"suggestion\": \"Remove the question. If a benefit is described, limit it to the overall response rate in AGAVE-201 (75% partial response, 0% complete response).\"}, {\"claim_id\": \"c12\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)\"}], \"message\": \"The PI reports 59 of 79 patients (75%) with a partial response, and the claim describes a partial response as the NIH category that the PI names. The claim does not imply any complete response.\", \"suggestion\": null}, {\"claim_id\": \"c14\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"EFF\"], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\"}], \"message\": \"The claim says half of responders saw a first response within 6 weeks, a figure the PI does not report. The PI gives a median time to first response of 1.5 months (about 6.5 weeks), so the claim overstates how quickly responders improved.\", \"suggestion\": \"Among patients who responded, the median time to first response was 1.5 months (range 0.9 to 5.1 months).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8599,
+  "output_tokens": 3444,
+  "cost_usd": 0.00373691,
+  "duration_ms": 15932
+ }
+}

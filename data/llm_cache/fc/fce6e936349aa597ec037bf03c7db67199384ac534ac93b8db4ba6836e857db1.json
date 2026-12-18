@@ -1,0 +1,17 @@
+{
+ "key": "fce6e936349aa597ec037bf03c7db67199384ac534ac93b8db4ba6836e857db1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:43:45+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 1856,
+ "text": "{\"claims\": [{\"text\": \"For Adult Patients Taking Tasigna® (nilotinib) capsules'\", \"kind\": \"indication\"}, {\"text\": \"Danziten (nilotinib) tablets 71mg, 95mg\", \"kind\": \"dosing\"}, {\"text\": \"Danziten™M: is the Only Nilotinib Without Mealtime Restrictions.\", \"kind\": \"comparative\"}, {\"text\": \"Eat Whenever You Want!2,a,*\", \"kind\": \"administration\"}, {\"text\": \"a. Patients should not consume grapefruit products and other foods that are known to inhibit CYP3A4 at any time during Danziten™ treatment.\", \"kind\": \"administration\"}, {\"text\": \"Patients on Tasigna® should avoid food 2 hours before and 1 hour after taking dose.\", \"kind\": \"administration\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2704,
+  "output_tokens": 1270,
+  "cost_usd": 0.00132068,
+  "duration_ms": 10434
+ }
+}

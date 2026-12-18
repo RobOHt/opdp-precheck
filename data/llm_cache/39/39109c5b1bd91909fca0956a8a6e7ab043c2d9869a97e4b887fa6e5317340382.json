@@ -1,0 +1,17 @@
+{
+ "key": "39109c5b1bd91909fca0956a8a6e7ab043c2d9869a97e4b887fa6e5317340382",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:45:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5962,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The claim implies a survival or quality-of-life benefit (\\\"more of my life\\\"), but none of the cited passages reports overall survival, progression-free survival, or any quality-of-life result. The passages cover half-life, hemorrhage, dose modification and patient-information side effects, so the 7.4 vs 4.8 month figure in the nearby text cannot be checked against them.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The line implies FRUZAQLA will help patients \\\"claim more\\\" of their lives, but none of the cited passages reports a survival or quality-of-life benefit. The cited passages do report serious risks, including blood clots that may lead to heart attack, stroke, or death, which the call to action does not mention.\", \"suggestion\": \"Ask your doctor whether FRUZAQLA is right for you, and about its serious side effects, including high blood pressure and blood clots.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5193,
+  "output_tokens": 2469,
+  "cost_usd": 0.00236032,
+  "duration_ms": 15603
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c30dbefc4db5db9d97e988d3ce20558e6d548f0b730f1531c404828f0d82eb98",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:47+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4458,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the MG-ADL total score change from baseline [-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)].\"}, {\"passage\": \"P6\", \"quote\": \"During the treatment period, RYSTIGGO or placebo were administered subcutaneously once a week for six weeks.\"}], \"message\": \"The PI reports the same primary endpoint (MG-ADL total score change from baseline at day 43), the same magnitude (-3.4 vs -0.8 points, p<0.001), the same placebo comparator and the same once-weekly, 6-week treatment period. The claim describes the dosing as 'infusions' where this section of the PI says 'administered subcutaneously', but that does not change the efficacy result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5529,
+  "output_tokens": 743,
+  "cost_usd": 0.0204668,
+  "duration_ms": 6984
+ }
+}

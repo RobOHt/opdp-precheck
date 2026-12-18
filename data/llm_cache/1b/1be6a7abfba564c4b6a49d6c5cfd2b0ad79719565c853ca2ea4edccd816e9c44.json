@@ -1,0 +1,17 @@
+{
+ "key": "1be6a7abfba564c4b6a49d6c5cfd2b0ad79719565c853ca2ea4edccd816e9c44",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:39+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5456,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Take one tablet daily for 28 consecutive days; one white active tablet daily during the first 24 days and one green inert tablet daily during the 4 following days.\"}, {\"passage\": \"P2\", \"quote\": \"Starting SLYND in females with no current use of hormonal contraception (Day 1 Start)\"}, {\"passage\": \"P2\", \"quote\": \"Take first white active tablet on the first day of menses.\"}, {\"passage\": \"P11\", \"quote\": \"Each white tablet contains 4 mg of drospirenone.\"}], \"message\": \"The start-day, dosing schedule, 4 mg strength and 24-hour interval all match P1, P2 and P11, and the population is the one the PI names for Day 1 starts. The claim omits the PI's advice to consider the possibility of ovulation and conception before starting (P2), which the reviewer may wish to note, but the dosing instructions themselves are accurate.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5313,
+  "output_tokens": 1441,
+  "cost_usd": 0.0017581600000000001,
+  "duration_ms": 9790
+ }
+}

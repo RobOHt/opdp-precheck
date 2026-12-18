@@ -1,0 +1,17 @@
+{
+ "key": "9a959be32b87e5464a150d9196517c49b6983cdf9d8adca1dcc848fcbaecc090",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3960,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 days or >35 days in length and cycles in which no intercourse was reported.\"}], \"message\": \"The figures match the PI (101 pregnancies, 1183 subjects, 4769 evaluable cycles, 13.7%), but the claim omits that the 13.7% rate excludes cycles with back-up contraception, cycles outside 21 to 35 days, and cycles with no reported intercourse. It also leaves out the 95% CI (10.0%, 17.5%) and that the study was open-label and single-arm, so the rate reads as more certain and complete than the PI shows.\", \"suggestion\": \"In the open-label, single-arm clinical study, the 7-cycle typical use cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 or >35 days in length, and cycles with no reported intercourse.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4969,
+  "output_tokens": 427,
+  "cost_usd": 0.01502,
+  "duration_ms": 7485
+ }
+}

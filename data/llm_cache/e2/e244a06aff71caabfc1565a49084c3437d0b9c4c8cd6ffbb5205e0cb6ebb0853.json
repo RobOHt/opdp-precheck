@@ -1,0 +1,17 @@
+{
+ "key": "e244a06aff71caabfc1565a49084c3437d0b9c4c8cd6ffbb5205e0cb6ebb0853",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:10+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6140,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"WEGOVY is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).\"}, {\"passage\": \"P2\", \"quote\": \"In rodents, semaglutide causes thyroid C-cell tumors at clinically relevant exposures.\"}, {\"passage\": \"P1\", \"quote\": \"Cases of MTC in patients treated with liraglutide, another GLP-1 receptor agonist, have been reported in the postmarketing period\"}], \"message\": \"The PI supports the contraindication for patients with a personal or family history of MTC or MEN 2, the rodent tumor finding, the unknown human relevance, and the postmarketing MTC reports with liraglutide. The PI does not explicitly tell prescribers to screen for this history, but the contraindication requires that the history be checked.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5795,
+  "output_tokens": 1911,
+  "cost_usd": 0.00215271,
+  "duration_ms": 9862
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "4af363e308ba0ab8507fbd6c4952b2f5750941f809915494a9bc81ea022cf2da",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8123,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"One pediatric patient developed T-cell lymphoblastic lymphoma (T-LBL).\"}, {\"passage\": \"P1\", \"quote\": \"Across clinical trials of 758 adults who received TAZVERIK 800 mg twice daily as monotherapy, myelodysplastic syndrome (MDS), acute myeloid leukemia (AML), or B-cell acute lymphoblastic leukemia (B-ALL) occurred in 1.7% of patients.\"}, {\"passage\": \"P4\", \"quote\": \"TAZVERIK increases the risk of developing secondary malignancies, including T-cell lymphoblastic lymphoma, myelodysplastic syndrome, acute myeloid leukemia, and B-cell acute lymphoblastic leukemia.\"}, {\"passage\": \"P2\", \"quote\": \"The most common (≥20%) adverse reactions in patients with follicular lymphoma are fatigue, upper respiratory tract infection, musculoskeletal pain, nausea, and abdominal pain. (6.1)\"}], \"message\": \"The adverse reaction list and the 1.7% adult figure match the PI, but the 1.7% covers only MDS, AML and B-ALL. The claim omits the pediatric T-cell lymphoblastic lymphoma case that the PI lists among the secondary malignancies, which understates the overall malignancy risk.\", \"suggestion\": \"The most common (≥20%) adverse reactions in patients with follicular lymphoma are fatigue, upper respiratory tract infection, musculoskeletal pain, nausea, and abdominal pain. TAZVERIK increases the risk of secondary malignancies, including T-cell lymphoblastic lymphoma, myelodysplastic syndrome, acute myeloid leukemia, and B-cell acute lymphoblastic leukemia. Across clinical trials of 758 adults treated with TAZVERIK 800 mg twice daily as monotherapy, MDS, AML, or B-ALL occurred in 1.7% of patients; one pediatric patient developed T-cell lymphoblastic lymphoma. Monitor patients long-term for secondary malignancies.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6541,
+  "output_tokens": 2858,
+  "cost_usd": 0.0028146099999999995,
+  "duration_ms": 13485
+ }
+}

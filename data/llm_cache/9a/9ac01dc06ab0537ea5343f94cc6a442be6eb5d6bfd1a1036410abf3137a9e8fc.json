@@ -1,0 +1,17 @@
+{
+ "key": "9ac01dc06ab0537ea5343f94cc6a442be6eb5d6bfd1a1036410abf3137a9e8fc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:18+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3579,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Trial EV-001 | N=246 68% | N=84 1%\"}, {\"passage\": \"P1\", \"quote\": \"Trial EV-002 | N=246 70% | N=78 1%\"}], \"message\": \"The PI reports the 68% and 70% responder rates and the 1% placebo rates at Day 30 in trials EV-001 and EV-002, but it does not report a head to head comparison with another active product, so the phrase 'compared with' is supported only against placebo. The PI does not support any claim that JEUVEAU outperforms another botulinum toxin, and that comparison would need an external head to head reference.\", \"suggestion\": \"In two randomized, double-blind, placebo-controlled trials in adults with moderate to severe glabellar lines, 68% and 70% of subjects treated with a single 20-Unit dose of JEUVEAU achieved at least a 2-grade improvement from baseline at maximum frown at Day 30 (composite investigator and subject assessment), compared with 1% and 1% of placebo-treated subjects, respectively.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4405,
+  "output_tokens": 410,
+  "cost_usd": 0.00114292,
+  "duration_ms": 3855
+ }
+}

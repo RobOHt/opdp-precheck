@@ -1,0 +1,17 @@
+{
+ "key": "76d5008d02f268b98ce2f8196eb134e93fb2b2739281d30dbf4ade8d8ece99c9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:20+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4545,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Nonclinical studies suggest that naltrexone and bupropion have effects on two separate areas of the brain involved in the regulation of food intake: the hypothalamus (appetite regulatory center) and the mesolimbic dopamine circuit (reward system).\"}, {\"passage\": \"P1\", \"quote\": \"The exact neurochemical effects of CONTRAVE leading to weight loss are not fully understood.\"}], \"message\": \"The PI states that nonclinical studies suggest the two components act on the appetite regulatory center and the reward system, and that the exact neurochemical effects leading to weight loss are not fully understood, so the claim matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4997,
+  "output_tokens": 818,
+  "cost_usd": 0.0013225600000000002,
+  "duration_ms": 9165
+ }
+}

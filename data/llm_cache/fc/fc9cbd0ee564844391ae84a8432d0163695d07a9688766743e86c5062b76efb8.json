@@ -1,0 +1,17 @@
+{
+ "key": "fc9cbd0ee564844391ae84a8432d0163695d07a9688766743e86c5062b76efb8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:14:43+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6321,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Don't take if allergic to QULIPTA. Stop taking QULIPTA and get help right away for allergic reactions like trouble breathing, face, lip, or tongue swelling, itching, or rash.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Tell your doctor about increased blood pressure, or color changes, pain or numbness in fingers or toes.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Tell your doctor about increased blood pressure, or color changes, pain or numbness in fingers or toes.\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risk statements appear only as brief supers and voiceover at the end of each benefit segment, with no risk headline or full risk statement, while the benefit claim \\\"More zero-migraine days possible\\\" is the headline and the cost offer is given a full-screen super.\"}, \"indication\": {\"statement\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\", \"missing\": [\"Adults only is stated, so no population broadening; the piece does not state the PI's limitations of use, and it does not mention the prior-treatment or line-of-therapy context, so the piece's indication statement is complete relative to the PI indication text provided.\"], \"message\": \"The piece's indication statement matches the PI's indication for preventive treatment of migraine in adults. The piece omits no population, age, or line-of-therapy limit, so the indication is stated accurately.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4378,
+  "output_tokens": 514,
+  "cost_usd": 0.0016063,
+  "duration_ms": 5603
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "565f6e1ab92f770624ffa501d09ebbe9725f2da262642c9f8e1f3257e9dd3991",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:33+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 13208,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Nilotinib prolongs the QT interval. Prior to DANZITEN administration and periodically, monitor for hypokalemia or hypomagnesemia and correct deficiencies [see Warnings and Precautions (5.3)].\"}, {\"passage\": \"P2\", \"quote\": \"Sudden deaths have been reported in patients receiving nilotinib [see Warnings and Precautions (5.4)].\"}, {\"passage\": \"P2\", \"quote\": \"Do not administer DANZITEN tablets to patients with hypokalemia, hypomagnesemia, or long QT syndrome [see Contraindications (4), Warnings and Precautions (5.3)].\"}], \"message\": \"The claim restates the Boxed Warning faithfully: QT prolongation and sudden deaths, electrolyte monitoring and correction, ECGs at baseline, 7 days after initiation, periodically and after dose adjustments, the contraindicated patients, and avoidance of QT-prolonging drugs and strong CYP3A4 inhibitors. It does not minimize or add to the risk information.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8545,
+  "output_tokens": 428,
+  "cost_usd": 0.029669800000000003,
+  "duration_ms": 5081
+ }
+}

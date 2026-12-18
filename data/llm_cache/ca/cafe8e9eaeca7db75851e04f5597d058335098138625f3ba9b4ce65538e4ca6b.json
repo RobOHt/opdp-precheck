@@ -1,0 +1,17 @@
+{
+ "key": "cafe8e9eaeca7db75851e04f5597d058335098138625f3ba9b4ce65538e4ca6b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8444,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"QNT\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 57% of patients who received adagrasib.\"}, {\"passage\": \"P1\", \"quote\": \"The most common adverse reactions (≥ 20%) were diarrhea, nausea, fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema, decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc interval prolongation.\"}, {\"passage\": \"P13\", \"quote\": \"Patients received adagrasib 600 mg orally twice daily (n = 116).\"}], \"message\": \"The claim attributes the 57% serious and 11% fatal adverse reaction rates to the KRYSTAL-1 NSCLC population (n=116), but the PI states these rates generally for patients who received adagrasib, and the serious adverse reaction percentages (for example pneumonia 17% and fatal pneumonia 3.4%) correspond to a denominator of about 116. The passages do not tie the 57% and 11% figures to a specific population, and the claim also leaves out the dose interruption rate (77%) and specific serious reactions such as pneumonia (17%), which make the risk picture more concrete. The adverse reaction list matches the PI, but the claim is incompletely presented as a safety summary.\", \"suggestion\": \"In KRYSTAL-1 NSCLC patients (n=116) treated with KRAZATI 600 mg twice daily, serious adverse reactions occurred in 57% and fatal adverse reactions in 11%; dose interruptions due to an adverse reaction occurred in 77%. The most common adverse reactions (≥20%) were diarrhea, nausea, fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema, decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc interval prolongation.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6965,
+  "output_tokens": 733,
+  "cost_usd": 0.0262321,
+  "duration_ms": 9282
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0fce835aad169c34aa4480b24710980fca50b75f7fc7d9f10dea6fb3d69c1914",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:54+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 10114,
+ "text": "{\"claims\": [{\"text\": \"A new T-cell lymphoma diagnosis brings many questions. Self-advocacy matters when deciding on a treatment\", \"kind\": \"other\"}, {\"text\": \"ADCETRIS plus CHP is an FDA-approved treatment for adults with certain CD30-expressing T-cell lymphomas who haven't been treated\", \"kind\": \"indication\"}, {\"text\": \"Talk to your doctor about ADCETRIS plus CHP when deciding on a treatment\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5859,
+  "output_tokens": 177,
+  "cost_usd": 0.021960699999999996,
+  "duration_ms": 3530
+ }
+}

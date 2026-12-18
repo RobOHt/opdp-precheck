@@ -1,0 +1,17 @@
+{
+ "key": "434e4fcf1883810c6dbcb3be54ad22e30c07ad5e56b8643a82518c8651488755",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:34:11+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4957,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Alymsys, in combination with intravenous fluorouracil-based chemotherapy, is indicated for the first-or second-line treatment of patients with metastatic colorectal cancer (mCRC).\"}, {\"passage\": \"P1\", \"quote\": \"Alymsys, in combination with fluoropyrimidine-irinotecan- or fluoropyrimidine-oxaliplatin-based chemotherapy, is indicated for the second-line treatment of patients with mCRC who have progressed on a first-line bevacizumab product-containing regimen.\"}], \"message\": \"P2 supports first- or second-line use with IV fluorouracil-based chemotherapy, and P1 supports second-line use with irinotecan- or oxaliplatin-based chemotherapy after progression on a bevacizumab product-containing first-line regimen. The adjuvant exclusion matches the Limitations of Use in Indications and Usage, which is not one of the numbered passages.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4825,
+  "output_tokens": 1739,
+  "cost_usd": 0.00190632,
+  "duration_ms": 8055
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "3288cfb22f92f365721d8db4b2bf58231f6da44a2ead85c868ea322e9521673e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:33+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6454,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"QNT\", \"QOL\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"63 (67%) patients had normal mUFC at the end of the titration phase\"}, {\"passage\": \"P1\", \"quote\": \"16 (17%) patients had normal mUFC at the end of the extended evaluation phase without dose increase during maintenance or extended evaluation phase\"}, {\"passage\": \"P1\", \"quote\": \"because 51% of patients discontinued treatment prematurely due to adverse reaction, lack of efficacy, or other reasons, these results should be interpreted with caution.\"}], \"message\": \"The claim presents 'normal cortisol levels' as if it were a patient outcome, but the PI reports normal mUFC (urinary free cortisol), a biochemical marker, not a quality of life or patient reported outcome. The 67% and 17% figures are accurate, yet the claim calls them 'normal cortisol levels' without naming mUFC, and it omits that the 17% reflects the extended evaluation phase without dose increase, with 51% of patients discontinuing treatment. The PI also states that these results should be interpreted with caution.\", \"suggestion\": \"In the titration phase, 63 of 94 patients (67%) in Study 2 had normal mUFC (urinary free cortisol). By the end of the extended evaluation phase without dose increase, 16 of 94 patients (17%) had normal mUFC. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5311,
+  "output_tokens": 536,
+  "cost_usd": 0.00132042,
+  "duration_ms": 3863
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "040aac9392c7e29180b7b4c51df7ca32d614abcccb040e0dd972a92c719c925a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:10:30+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6224,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Nilotinib prolongs the QT interval.\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Nilotinib prolongs the QT interval.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Sudden deaths have been reported in patients receiving nilotinib.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The headline benefit claim \\\"Eat Whenever You Want!\\\" is prominent, while the boxed warning appears only at the end of the text after the references and copyright lines, behind a \\\"See Full Prescribing Information\\\" pointer.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Disease: Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML)\", \"Disease phase: chronic phase and accelerated phase\", \"Line of therapy: newly diagnosed adults, and adults resistant or intolerant to prior therapy that included imatinib\"], \"message\": \"The piece never states what DANZITEN is indicated for; its only population reference is the audience heading \\\"For Adult Patients Taking Tasigna® (nilotinib) capsules,\\\" which does not describe the disease, phase, or prior-therapy context.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4021,
+  "output_tokens": 2960,
+  "cost_usd": 0.0027007,
+  "duration_ms": 16598
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "367fe03f9de14d6c1d0eb901a430f9b4325305a3b250fef6a24e67e3e25abf2a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6037,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"RATIONALE-302 (NCT03430843) was a multicenter, randomized (1:1), open-label trial in 512 adult patients with unresectable advanced or metastatic ESCC who progressed on or after prior systemic chemotherapy.\"}, {\"passage\": \"P6\", \"quote\": \"Overall Survival | Median (months) (95% CI) | TEVIMBRA (N=256): 8.6 (7.5, 10.4) | ICC (N=256): 6.3 (5.3, 7)\"}, {\"passage\": \"P3\", \"quote\": \"Table 10: Efficacy Results in RATIONALE-302 in ITT Population | Overall Survival | Hazard ratio (95% CI) | TEVIMBRA (N=256): 0.7 (0.57, 0.85)\"}, {\"passage\": \"P5\", \"quote\": \"Overall Survival | p-value | TEVIMBRA (N=256): 0.0001\"}], \"message\": \"The PI reports the same trial, population, overall survival endpoint and chemotherapy comparator: median OS 8.6 vs 6.3 months, HR 0.7 (95% CI 0.57, 0.85), p=0.0001 (P1, P3, P5, P6), and the open-label design is disclosed accurately. The linked passages do not state the dose used in the trial, so confirm that 200 mg every 3 weeks matches Section 14 (it is one of the Table 1 recommended dosages, P9).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6186,
+  "output_tokens": 3239,
+  "cost_usd": 0.00297971,
+  "duration_ms": 15338
+ }
+}

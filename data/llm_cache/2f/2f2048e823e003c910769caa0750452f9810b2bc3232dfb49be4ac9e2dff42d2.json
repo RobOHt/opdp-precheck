@@ -1,0 +1,17 @@
+{
+ "key": "2f2048e823e003c910769caa0750452f9810b2bc3232dfb49be4ac9e2dff42d2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:30+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4451,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended dosage of HEMADY is 20 mg or 40 mg, orally, once daily, on specific days depending on the treatment regimen.\"}, {\"passage\": \"P2\", \"quote\": \"Dose-reduction for HEMADY is recommended for elderly patients, due to increased toxicity in these patients.\"}], \"message\": \"The dosing, the with-or-without-food statement, the referral to the partner products' labeling, and the dose reduction for elderly patients due to increased toxicity all match P1 and P2. \\\"Older adults\\\" is a faithful plain-language rendering of the PI's \\\"elderly patients\\\" in this dosing context, and the claim does not broaden the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5100,
+  "output_tokens": 1048,
+  "cost_usd": 0.00149036,
+  "duration_ms": 6448
+ }
+}

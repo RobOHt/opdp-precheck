@@ -1,0 +1,17 @@
+{
+ "key": "a2fd5bfa6e209aad3b2c4e7cbfc0859fe1f4169a15c24b1dfb5bcf3878f27d7d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:51+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4877,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Administer one pre-filled applicator of PHEXXI (5 grams) vaginally immediately before or up to one hour before each act of vaginal intercourse.\"}, {\"passage\": \"P6\", \"quote\": \"PHEXXI is not effective at preventing pregnancy when used after vaginal sex.\"}, {\"passage\": \"P1\", \"quote\": \"PHEXXI is a prescription medicine used to prevent pregnancy in females who can become pregnant and choose to use an on-demand method of birth control.\"}], \"message\": \"Each statement matches the PI: the one-applicator dose and timing (immediately or up to one hour before each act of intercourse) are in P3, and the lack of efficacy after sex is in P6. The 'immediately' timing flag refers to administration, not onset of effect, so no speed claim is made; the claim also omits that a new applicator is needed if intercourse does not occur within an hour (P4, P13), which does not change what it states.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5248,
+  "output_tokens": 1686,
+  "cost_usd": 0.0018828599999999999,
+  "duration_ms": 10575
+ }
+}

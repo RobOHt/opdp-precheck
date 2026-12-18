@@ -1,0 +1,98 @@
+{
+ "letter": {
+  "letter_id": "2025-02-03_HEMADY_185653",
+  "date": "2025-02-03",
+  "letter_type": "untitled",
+  "company": "Edenbridge DBA Dexcel",
+  "brand": "HEMADY",
+  "generic": "dexamethasone tablets",
+  "letter_url": "https://www.fda.gov/media/185653/download",
+  "material_type": "exhibit panel",
+  "material_description": "An exhibit booth panel, \"Hemady Conference Banner,\" for HEMADY tablets.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/185654/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-02-03_HEMADY_185653/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "6b9cf32c-6d60-4853-bbfd-2304ffc2c129",
+   "version": 3,
+   "published_date": "2024-06-06",
+   "effective_date": "20240603",
+   "path": "data/raw/labels/6b9cf32c-6d60-4853-bbfd-2304ffc2c129/v3.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a single 117 by 92 inch page whose text layer holds only printer marks; the standard 170 DPI OCR render exceeds the image size limit, so the whole page was OCRed at 32 DPI with scripts/gold_d1_ocr_tiles.py (one tile).",
+  "categories": [
+   "EFF",
+   "RISK",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-02-03_HEMADY_185653#r1",
+   "letter_id": "2025-02-03_HEMADY_185653",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "exhibit panel",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The panel presents efficacy claims (fewer tablets, unique strength) but entirely omits risk information for a drug with multiple serious risks.",
+   "fda_quote": "The exhibit panel is misleading because it presents efficacy claims for Hemady but fails to communicate any risk information.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS",
+    "5.1 Alterations in Endocrine Function",
+    "5.2 Immunosuppression and Increased Risk of Infection",
+    "5.3 Alterations in Cardiovascular/Renal Function",
+    "5.4 Venous and Arterial Thromboembolism",
+    "5.5 Vaccination",
+    "5.6 Ophthalmic Effects",
+    "5.7 Gastrointestinal Perforation",
+    "5.8 Osteoporosis",
+    "5.9 Myopathy",
+    "5.10 Behavioral and Mood Disturbances",
+    "5.11 Kaposi's Sarcoma",
+    "5.12 HEMADY in Combination with Anti-Myeloma Products",
+    "5.13 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-02-03_HEMADY_185653#r2",
+   "letter_id": "2025-02-03_HEMADY_185653",
+   "record_kind": "claim",
+   "claim_text": "REAL-WORLD COMPARISON OF ADHERENCE to Hemady® and generic dexamethasone among patients with MM",
+   "location": "exhibit panel, table title",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The table suggests better adherence with Hemady than generic dexamethasone 4 mg, but the retrospective claims study cited as data on file had inconsistent patient selection, mixed NDMM and RRMM, no covariate control and very unbalanced groups (43 vs 3,775).",
+   "fda_quote": "Therefore, due to limitations of study design and methodology, the cited study does not support the claims regarding comparative adherence to Hemady and generic dexamethasone 4 mg among patients with MM.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/6b9cf32c-6d60-4853-bbfd-2304ffc2c129/v3.xml"
+}

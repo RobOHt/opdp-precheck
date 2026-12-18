@@ -1,0 +1,17 @@
+{
+ "key": "ee535811885722334b8dd55b8e74d06d16ff7ece3d59cbf75ce89ef041dd3e1c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:19+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4743,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ESCC OR First-Line Gastric Cancer | Recommended Dosage of TEVIMBRA: 150 mg every 2 weeks OR 200 mg every 3 weeks OR 300 mg every 4 weeks OR 400 mg every 6 weeks | Duration/Timing of Treatment: Until disease progression or unacceptable toxicity.\"}, {\"passage\": \"P9\", \"quote\": \"The recommended dosages of TEVIMBRA administered intravenously as a single agent or in combination with other therapeutic agents are presented in Table 1.\"}], \"message\": \"The claim matches PI Table 1, which lists the four dosing regimens for ESCC and first-line gastric cancer, given intravenously as a single agent or in combination, until disease progression or unacceptable toxicity. Nothing in the PI undercuts the dosing statement.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5375,
+  "output_tokens": 356,
+  "cost_usd": 0.015933,
+  "duration_ms": 3920
+ }
+}

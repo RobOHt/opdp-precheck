@@ -1,0 +1,17 @@
+{
+ "key": "2658b0ce8901be144e73fbaaf0c24afc0c2a2b4069ce72ae82ed8f9ee9538d5f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 14109,
+ "text": "{\"judgments\": [{\"claim_id\": \"c8\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"PEMAZYRE is indicated for the treatment of adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement as detected by an FDA-approved test\"}], \"message\": \"The NCCN recommendation cannot be checked against the PI, which does not mention NCCN guidelines. The PI indication (previously treated, FGFR2 fusion or rearrangement, detected by an FDA-approved test) matches the population described, but the current NCCN guideline would be needed to verify the recommendation.\", \"suggestion\": null}, {\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"OTHER\"], \"evidence\": [{\"passage\": \"P14\", \"quote\": \"Constitutive FGFR signaling can support the proliferation and survival of malignant cells.\"}], \"message\": \"The PI describes constitutive FGFR signaling supporting malignant cell proliferation in cell lines, but it does not state that FGFR2 fusions are detectable early in disease progression or that they are key drivers of tumor growth in cholangiocarcinoma. The early-detection implication has no support in the PI.\", \"suggestion\": \"FGFR2 fusions result in constitutive FGFR signaling, which can support the proliferation and survival of malignant cells.\"}, {\"claim_id\": \"c19\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Select patients for the treatment of locally advanced or metastatic cholangiocarcinoma with PEMAZYRE based on the presence of an FGFR2 fusion or rearrangement as detected by an FDA-approved test\"}], \"message\": \"The quotation is from NCCN guidelines about biliary tract cancer molecular profiling, which the PI does not contain. The PI only requires FGFR2 fusion or rearrangement testing before treatment, so the NCCN source would be needed to verify the quote and its currency.\", \"suggestion\": null}, {\"claim_id\": \"c37\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The PI passages listed report no follow-up duration, overall survival data or number of deaths for FIGHT-202 (P1 describes only ORR and DoR as major outcomes), so the 15.4 months, 40 patients and 37% cannot be checked against the PI. The clinical study report or publication would be needed. The statement that OS was immature is a limitation, but OS from a single-arm trial should not be presented as evidence of benefit.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 9329,
+  "output_tokens": 990,
+  "cost_usd": 0.0385585,
+  "duration_ms": 7717
+ }
+}

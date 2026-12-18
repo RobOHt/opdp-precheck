@@ -1,0 +1,17 @@
+{
+ "key": "45484aa740113ba4cf093c181250a6f0aa307642b73cbcd03153c83662a04826",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:52+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5066,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ESCC OR First-Line Gastric Cancer | Recommended Dosage of TEVIMBRA: 150 mg every 2 weeks OR 200 mg every 3 weeks OR 300 mg every 4 weeks OR 400 mg every 6 weeks\"}], \"message\": \"The dosing schedules and the until-progression duration match Table 1, but the claim suggests single-agent use for first-line ESCC and first-line gastric cancer. The Indications show single-agent ESCC use only after prior chemotherapy without a PD-(L)1 inhibitor, and first-line use only in combination with platinum-containing chemotherapy (ESCC, PD-L1 ≥1) or platinum and fluoropyrimidine-based chemotherapy (G/GEJ, PD-L1 ≥1).\", \"suggestion\": \"Dosing for TEVIMBRA is 150 mg every 2 weeks, 200 mg every 3 weeks, 300 mg every 4 weeks, or 400 mg every 6 weeks, given intravenously until disease progression or unacceptable toxicity. Single-agent use is indicated only for adults with unresectable or metastatic ESCC after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor; first-line use is in combination with platinum-containing chemotherapy for ESCC whose tumors express PD-L1 (≥1), and with platinum and fluoropyrimidine-based chemotherapy for HER2-negative gastric or GEJ adenocarcinoma whose tumors express PD-L1 (≥1).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5520,
+  "output_tokens": 2267,
+  "cost_usd": 0.00225156,
+  "duration_ms": 10953
+ }
+}

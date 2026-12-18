@@ -1,0 +1,17 @@
+{
+ "key": "c399ba4ddfffd40e053c4c70c743c05b5f3afc621af1a7f03f9d70a65915cefe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:37+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7392,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"LS Mean Change from Baseline (SE): -15.5 (0.91) | Placebo-subtracted Difference (95% CI): -3.7 (-6.2, -1.2)\"}, {\"passage\": \"P5\", \"quote\": \"LS Mean Change from Baseline (SE): -11.7 (0.90)\"}], \"message\": \"The 15.5 and 11.7 figures match the PI's least-squares mean changes, but presenting them side by side as the effect of taking each drug omits the PI's placebo-subtracted difference of -3.7 points (95% CI -6.2 to -1.2), which is the drug-attributable effect. The claim suggests a much larger drug effect than the PI shows. The 'comparative without head-to-head' measurement does not apply here because the comparator is placebo, as in the PI.\", \"suggestion\": \"In a 6-week, randomized, double-blind, placebo-controlled study of adults with ADHD, the AISRS score decreased by 15.5 points from a baseline of 38.5 with Qelbree and by 11.7 points from a baseline of 37.6 with placebo. The placebo-subtracted difference was 3.7 points (95% CI 1.2 to 6.2).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6276,
+  "output_tokens": 2227,
+  "cost_usd": 0.00241716,
+  "duration_ms": 11534
+ }
+}

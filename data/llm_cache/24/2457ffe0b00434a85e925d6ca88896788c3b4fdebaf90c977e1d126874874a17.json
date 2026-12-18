@@ -1,0 +1,17 @@
+{
+ "key": "2457ffe0b00434a85e925d6ca88896788c3b4fdebaf90c977e1d126874874a17",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:00+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4154,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"EFF\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"APRETUDE can only help reduce your risk of getting HIV-1 infection before you are infected.\"}, {\"passage\": \"P2\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition\"}], \"message\": \"The 'A-game' framing presents Apretude as a confident part of a personal prevention plan, and the note that it is 'not always effective' is minimized in a tagline. The PI also states that Apretude can only help before a person is infected, and the claim omits the required negative HIV-1 test before starting and with each injection.\", \"suggestion\": \"Apretude is indicated for PrEP to reduce the risk of sexually acquired HIV-1 infection, as part of a comprehensive prevention strategy that includes adherence to the injection schedule and safer sex practices, including condoms. It is not always effective in preventing HIV-1 acquisition. You must test negative for HIV-1 before starting and with each injection, because Apretude can only help reduce risk before infection.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4958,
+  "output_tokens": 1782,
+  "cost_usd": 0.00185276,
+  "duration_ms": 10205
+ }
+}

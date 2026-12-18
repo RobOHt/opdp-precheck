@@ -1,0 +1,17 @@
+{
+ "key": "38a2ea8549071ee21c3efbfe6a4596f44e106d204a23a3d4fbab464a849e6b21",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:42+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6091,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PHOTOFRIN ® is indicated for the palliation of patients with completely obstructing esophageal cancer, or of patients with partially obstructing esophageal cancer who, in the opinion of their healthcare provider, cannot be satisfactorily treated with Nd:YAG laser therapy.\"}, {\"passage\": \"P3\", \"quote\": \"PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery and radiotherapy are not indicated.\"}, {\"passage\": \"P8\", \"quote\": \"PHOTOFRIN is indicated for the reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC.\"}, {\"passage\": \"P5\", \"quote\": \"PHOTOFRIN is indicated for the ablation of high-grade dysplasia in Barrett’s esophagus patients who do not undergo esophagectomy.\"}], \"message\": \"The statement lists all four indications and keeps the PI's limits: the Nd:YAG and healthcare provider opinion qualifier for esophageal palliation, the surgery and radiotherapy not indicated limit for microinvasive endobronchial NSCLC, and the no esophagectomy limit for Barrett's HGD. The PI supports each of these as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5712,
+  "output_tokens": 1706,
+  "cost_usd": 0.00202211,
+  "duration_ms": 12006
+ }
+}

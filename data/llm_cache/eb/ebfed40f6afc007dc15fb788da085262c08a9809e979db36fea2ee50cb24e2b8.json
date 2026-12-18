@@ -1,0 +1,17 @@
+{
+ "key": "ebfed40f6afc007dc15fb788da085262c08a9809e979db36fea2ee50cb24e2b8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:37+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7248,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"RISK\", \"OTHER\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"ZEPBOUND is contraindicated in patients with a personal or family history of MTC or in patients with MEN 2.\"}, {\"passage\": \"P15\", \"quote\": \"inflammation of your pancreas (pancreatitis).\"}], \"message\": \"The thyroid C-cell tumor, severe stomach problem, acute kidney injury, gallbladder, and insulin or sulfonylurea hypoglycemia items match the passages, but the listed passages do not mention serious allergic reactions, so that item must be checked against the full PI. The claim also omits that the thyroid tumor risk is a boxed warning with a contraindication in personal or family history of MTC or MEN 2, and it says 'acute pancreatitis' where the PI says only pancreatitis.\", \"suggestion\": \"Zepbound may cause serious side effects, including thyroid C-cell tumors (in rats; it is unknown whether Zepbound causes them in humans, including medullary thyroid carcinoma), severe stomach problems, acute kidney injury that can result from dehydration caused by nausea, vomiting, or diarrhea, gallbladder problems, inflammation of the pancreas (pancreatitis), and low blood sugar, with a higher risk when used with insulin or a sulfonylurea. Zepbound has a boxed warning for thyroid C-cell tumors and is contraindicated in people with a personal or family history of MTC or MEN 2. Keep 'serious allergic reactions' only if the full PI Warnings and Precautions confirms it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6279,
+  "output_tokens": 2988,
+  "cost_usd": 0.00282131,
+  "duration_ms": 15757
+ }
+}

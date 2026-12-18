@@ -1,0 +1,17 @@
+{
+ "key": "679a82535ff05f4e309d6a7e260e947ec22b19e85541bd106005c3948332faa3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:50:45+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3230,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall, the percentage of females with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13.\"}, {\"passage\": \"P1\", \"quote\": \"Similarly, the overall percentage of females with unscheduled bleeding or spotting decreased from 61% in Cycle 1 to 40% in Cycle 13.\"}], \"message\": \"The PI reports these same figures for adult females (scheduled 81% to 26%, unscheduled 61% to 40%), and P2 identifies CF111/303 as the adult study, so the claim matches the PI for the same population, endpoint and time points. The claim does not say that the Cycle 13 figures come from a smaller evaluable group (n=700 versus n=2178 at Cycle 1), so the PI's own presentation should be preserved if the claim is reused.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4271,
+  "output_tokens": 1893,
+  "cost_usd": 0.00168612,
+  "duration_ms": 10841
+ }
+}

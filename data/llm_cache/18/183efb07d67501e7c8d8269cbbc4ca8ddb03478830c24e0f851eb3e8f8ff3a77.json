@@ -1,0 +1,17 @@
+{
+ "key": "183efb07d67501e7c8d8269cbbc4ca8ddb03478830c24e0f851eb3e8f8ff3a77",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:53:37+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4867,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P2\", \"quote\": \"In Studies 1 and 2, REXULTI (plus ADT) 2 mg once daily and 3 mg once daily were superior to placebo plus ADT in reducing mean MADRS total scores.\"}], \"message\": \"The claim attributes these figures to one 6-week study, but Table 12 pools Studies 1 and 2 (N=175). The PI reports the placebo comparison as a placebo-subtracted difference of -3.2 points (95% CI -4.9 to -1.5), not a 5.2-point placebo change, so presenting the two raw changes omits the reported comparison.\", \"suggestion\": \"In two 6-week studies of adults with MDD taking an antidepressant, REXULTI 2 mg plus an antidepressant reduced MADRS scores more than placebo plus an antidepressant at Week 6: mean change of -8.4 points, with a placebo-subtracted difference of -3.2 points (95% CI -4.9 to -1.5).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4855,
+  "output_tokens": 2043,
+  "cost_usd": 0.00206002,
+  "duration_ms": 9764
+ }
+}

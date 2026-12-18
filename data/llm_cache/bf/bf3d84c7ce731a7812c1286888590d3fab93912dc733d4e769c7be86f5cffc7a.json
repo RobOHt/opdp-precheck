@@ -1,0 +1,17 @@
+{
+ "key": "bf3d84c7ce731a7812c1286888590d3fab93912dc733d4e769c7be86f5cffc7a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:17+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7882,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Across clinical trials of 758 adults who received TAZVERIK 800 mg twice daily as monotherapy, myelodysplastic syndrome (MDS), acute myeloid leukemia (AML), or B-cell acute lymphoblastic leukemia (B-ALL) occurred in 1.7% of patients.\"}, {\"passage\": \"P1\", \"quote\": \"One pediatric patient developed T-cell lymphoblastic lymphoma (T-LBL).\"}, {\"passage\": \"P4\", \"quote\": \"Gastrointestinal | Abdominal pain | TAZVERIK N=99 All Grades (%): 20 | TAZVERIK N=99 Grade 3 or 4 (%): 3\"}], \"message\": \"The adverse reaction list and the 1.7% secondary malignancy figure match the PI, but the claim lists only MDS, AML and B-ALL and omits the pediatric T-cell lymphoblastic lymphoma case reported in the same section, which understates the secondary malignancy risk. The claim also does not say that the monitoring recommendation covers all these malignancies.\", \"suggestion\": \"The risk of secondary malignancies is increased with TAZVERIK. Across clinical trials of 758 adults who received TAZVERIK 800 mg twice daily as monotherapy, MDS, AML, or B-ALL occurred in 1.7% of patients, and one pediatric patient developed T-cell lymphoblastic lymphoma. Monitor patients long-term for the development of secondary malignancies.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6628,
+  "output_tokens": 2792,
+  "cost_usd": 0.00281036,
+  "duration_ms": 17663
+ }
+}

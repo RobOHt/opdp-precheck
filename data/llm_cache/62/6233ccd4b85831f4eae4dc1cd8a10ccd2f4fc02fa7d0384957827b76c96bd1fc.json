@@ -1,0 +1,17 @@
+{
+ "key": "6233ccd4b85831f4eae4dc1cd8a10ccd2f4fc02fa7d0384957827b76c96bd1fc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8442,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"WEGOVY may cause serious side effects, including:\"}, {\"passage\": \"P15\", \"quote\": \"Stomach problems, sometimes severe, have been reported in people who use WEGOVY.\"}, {\"passage\": \"P12\", \"quote\": \"gallbladder problems. WEGOVY may cause gallbladder problems including gallstones.\"}], \"message\": \"Most listed risks match the passages (thyroid C-cell tumors, pancreatitis, gallbladder problems, low blood sugar in type 2 diabetes, dehydration with kidney problems, severe stomach problems, and food getting into the lungs during anesthesia). None of the listed passages mention serious allergic reactions, vision changes, increased heart rate, or depression or suicidal thoughts, so these need checking against the full PI, including Warnings and Precautions and the Medication Guide.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6560,
+  "output_tokens": 2182,
+  "cost_usd": 0.0023881099999999997,
+  "duration_ms": 11716
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "b5c90f0193165e79e61d551facc587beb42b7286f23c6eb27110e605b7f2bed8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4278,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"During these cycles, a total of 17 (1.8%) females reported pregnancy, leading to a Pearl Index (95% CI) of 4.0 (2.3, 6.4).\"}, {\"passage\": \"P1\", \"quote\": \"This single arm multicenter, clinical trial was conducted in the U.S. The efficacy population consisted of 953 females ≤ 35 years of age with 5,547 evaluable cycles.\"}], \"message\": \"The claim matches the PI: Study CF111/303 was single arm, multicenter and conducted in the U.S., with 953 females aged 35 or younger, 5,547 evaluable cycles, 17 pregnancies (1.8%) and a Pearl Index of 4.0 (95% CI 2.3, 6.4). It states the single-arm design and the age limit of the efficacy population, so it does not broaden the population or imply a comparison.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5303,
+  "output_tokens": 362,
+  "cost_usd": 0.015701800000000002,
+  "duration_ms": 9691
+ }
+}

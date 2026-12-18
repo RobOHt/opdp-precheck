@@ -1,0 +1,17 @@
+{
+ "key": "84ea1ddaf62eeadcfdf1cc6646dda11d72ca7ae27e4ce44bbba48e119cc14e72",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:15:07+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4014,
+ "text": "{\"judgments\": [{\"claim_id\": \"c41\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"The primary endpoint was the change from baseline to the end of study on the total score on the ADHD Rating Scale (ADHD-RS-5), an 18-question scale that assesses hyperactivity, impulsivity, and inattentive symptoms.\"}], \"message\": \"The claim says Qelbree can make ADHD symptoms manageable, but the PI passages show only that a placebo-controlled study in ages 6 to 11 measured change in ADHD-RS-5 total score, with no effect size reported, so 'manageable' implies a degree of control the PI does not quantify. The phrase 'non-stimulant' does not appear in the provided passages and would need a reference outside the PI to confirm.\", \"suggestion\": \"Ask your doctor whether Qelbree is an option for your ADHD. Qelbree is indicated for the treatment of ADHD in adults and pediatric patients 6 years and older.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4888,
+  "output_tokens": 1911,
+  "cost_usd": 0.00185731,
+  "duration_ms": 9210
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "dcbb7e785ca392e7c3e2777b2ec363f891602c7dbdc7c39921d8376ad6392831",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:11+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2803,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"subsequent dosing of 20 mg by subcutaneous injection once monthly starting at Week 4.\"}, {\"passage\": \"P5\", \"quote\": \"initial dosing of 20 mg by subcutaneous injection at Weeks 0, 1, and 2, followed by\"}, {\"passage\": \"P1\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional\"}], \"message\": \"The PI supports the monthly schedule (once monthly from Week 4, after 20 mg doses at Weeks 0, 1, and 2) and the supervised first injection, so the flagged \\\"1 month\\\" is not a numbers problem. The PI does not say that patients inject at home, so that convenience claim needs a reference such as the patient instructions for use.\", \"suggestion\": \"When ready, I can give my own injection once a month, starting at Week 4, after initial 20 mg doses at Weeks 0, 1, and 2. The first injection is given under the guidance of a healthcare professional.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3970,
+  "output_tokens": 1664,
+  "cost_usd": 0.0015664199999999998,
+  "duration_ms": 10770
+ }
+}

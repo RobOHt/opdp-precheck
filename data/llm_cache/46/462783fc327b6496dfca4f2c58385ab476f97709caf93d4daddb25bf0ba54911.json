@@ -1,0 +1,17 @@
+{
+ "key": "462783fc327b6496dfca4f2c58385ab476f97709caf93d4daddb25bf0ba54911",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:36+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 64504,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"Cigarette smoking increases the risk of serious cardiovascular events from combination oral contraceptive (COC) use.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"Thromboembolic Disorders and Other Vascular Problems: Stop NEXTSTELLIS if a thrombotic or thromboembolic event occurs.\"},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"Hyperkalemia: Check serum potassium concentration during the first NEXTSTELLIS treatment cycle in females on long-term treatment with medications that may increase serum potassium concentration.\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"Hypertension: Monitor blood pressure periodically and stop use if blood pressure rises significantly.\"},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"Migraine: Discontinue if new, recurrent, persistent, or severe migraines occur.\"},{\"risk\":\"R6\",\"present\":true,\"piece_quote\":\"Hormonally Sensitive Malignancy: Discontinue NEXTSTELLIS if a hormonally sensitive malignancy is diagnosed.\"},{\"risk\":\"R7\",\"present\":true,\"piece_quote\":\"Liver Disease: Withhold or permanently discontinue for persistent or significant elevation of liver enzymes.\"},{\"risk\":\"R8\",\"present\":true,\"piece_quote\":\"Coadministration with hepatitis C drug combination (ombitasvir/paritaprevir/ritonavir, with or without dasabuvir)\"},{\"risk\":\"R9\",\"present\":true,\"piece_quote\":\"Glucose Tolerance and Hypertriglyceridemia: Monitor glucose in females with prediabetes or diabetes.\"},{\"risk\":\"R10\",\"present\":true,\"piece_quote\":\"Gallbladder Disease and Cholestasis: Consider discontinuing NEXTSTELLIS in females with symptomatic gallbladder or cholestatic disease.\"},{\"risk\":\"R11\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R12\",\"present\":true,\"piece_quote\":\"Bleeding Irregularities and Amenorrhea: May cause irregular bleeding or amenorrhea. Evaluate for other causes if symptoms persist.\"},{\"risk\":\"R13\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R14\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R15\",\"present\":false,\"piece_quote\":null}],\"prominence\":{\"comparable\":true,\"note\":\"The boxed warning appears on the early product slide and again in a dedicated multi-slide Important Safety Information section, so risks are not buried in a footer, though the Summary slide's 'Proven Safety' and 'ideal' claims are not balanced by risk statements and several W&P risks are omitted.\"},\"indication\":{\"statement\":\"NEXTSTELLIS is a combination of drospirenone, a progestin, and estetrol, an estrogen, indicated for use by females of reproductive potential to prevent pregnancy.\",\"missing\":[],\"message\":\"The piece's indication matches the PI, including the Limitations of Use on reduced effectiveness in females with BMI ≥30 kg/m2, and does not narrow or broaden it.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 29714,
+  "output_tokens": 2635,
+  "cost_usd": 0.14609740000000002,
+  "duration_ms": 18936
+ }
+}

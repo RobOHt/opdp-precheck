@@ -1,0 +1,17 @@
+{
+ "key": "6e7101a6c05ea96403f8c2574178214391d0aeae6dcfff8b3ce3fc61410482c6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:11+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6816,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Heart failure is a serious condition that can lead to death.\"}, {\"passage\": \"P8\", \"quote\": \"Based on animal data, CAMZYOS may cause fetal harm when administered to a pregnant female\"}, {\"passage\": \"P9\", \"quote\": \"Advise females of reproductive potential to use effective contraception during treatment with CAMZYOS and for 4 months after the last dose.\"}], \"message\": \"The PI supports each element: heart failure as a serious risk that can lead to death, echocardiograms during treatment, REMS-restricted availability (P4), fetal harm based on animal data, and contraception for 4 months after the last dose. The 4-month figure describes the contraception period, not a response or durability measure, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5939,
+  "output_tokens": 1111,
+  "cost_usd": 0.00179176,
+  "duration_ms": 7620
+ }
+}

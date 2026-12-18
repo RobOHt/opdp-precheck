@@ -1,0 +1,17 @@
+{
+ "key": "3492bcf4a6cd6faa33036f9354f91445acbbe0de86578f60aa9d1c60a18c2253",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:29+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3585,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended starting dosage for adults is 200 mg orally once daily. Dosage may be titrated in increments of 200 mg weekly to the maximum recommended dosage of 600 mg once daily, depending on response and tolerability.\"}], \"message\": \"The dosing matches the PI for adults: 200 mg once daily start, 200 mg weekly increments, maximum 600 mg once daily, depending on response and tolerability. However, the PI passages provided do not say Qelbree can be taken with or without food, so that part cannot be confirmed here.\", \"suggestion\": \"For adults, the recommended starting dosage of Qelbree is 200 mg orally once daily. Your doctor may increase the dose in 200 mg increments weekly, depending on response and tolerability, up to a maximum of 600 mg once daily.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4759,
+  "output_tokens": 336,
+  "cost_usd": 0.0132031,
+  "duration_ms": 4125
+ }
+}

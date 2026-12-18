@@ -1,0 +1,17 @@
+{
+ "key": "1911d4474447200bfa67c300b1691f9bf26ba1b90cf591917858041e0f2d9459",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:55:51+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2698,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"diarrhea, nausea, fatigue, vomiting\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"QTc interval prolongation\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"hepatotoxicity\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only risk information is one sentence of trial adverse-reaction frequencies with no boxed warning, no safety headline, and no benefit claims shown to compare against, so it is not presented with prominence comparable to benefit content.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece, so the disease, the drug's use, and all limits are absent.\", \"Locally advanced or metastatic NSCLC population\", \"KRAS G12C-mutation requirement, as determined by an FDA-approved test\", \"Requirement of at least one prior systemic therapy for NSCLC\", \"Accelerated approval basis (ORR and DOR) and that continued approval may depend on a confirmatory trial\", \"CRC indication: use only in combination with cetuximab\", \"CRC limitation to patients previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy\"], \"message\": \"The piece does not state what KRAZATI is indicated for, so readers cannot learn the disease, the mutation requirement, the prior-therapy limits, or the accelerated-approval status. The piece must add the full indication, including both NSCLC and CRC populations and their limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2465,
+  "output_tokens": 2263,
+  "cost_usd": 0.0018846999999999998,
+  "duration_ms": 11831
+ }
+}

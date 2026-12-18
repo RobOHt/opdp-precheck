@@ -1,0 +1,17 @@
+{
+ "key": "e02406add1ed3173220ec4bf46e4aaf269c389eb046b5dfc9a66d57fcfdd0926",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:35:07+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 11729,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"You must be HIV negative and get tested before each injection.\"},{\"risk\":\"R2\",\"present\":true,\"piece_quote\":\"Does not prevent other sexually transmitted infections. Practice safer sex to reduce your risk.\"},{\"risk\":\"R3\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R4\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R5\",\"present\":true,\"piece_quote\":\"Serious side effects: allergic reactions or rash\"},{\"risk\":\"R6\",\"present\":true,\"piece_quote\":\"liver problems\"},{\"risk\":\"R7\",\"present\":true,\"piece_quote\":\"depression\"},{\"risk\":\"R8\",\"present\":true,\"piece_quote\":\"Don't take APRETUDE if allergic or taking medicines that may interact.\"}],\"prominence\":{\"comparable\":true,\"note\":\"Risk statements are delivered in both voiceover and on-screen supers, each with the APRETUDE logo and in their own frames (about 6 seconds for serious side effects), so the text shows no sign they are subordinated to the benefit claims, though they are brief and fragmented between scenes.\"},\"indication\":{\"statement\":\"a prescription medicine used to reduce the risk of HIV\",\"missing\":[\"Does not say the indication is limited to sexually acquired HIV-1 infection; 'reduce the risk of HIV' is broader\",\"Does not state that the population is people at risk for HIV-1 acquisition; the spot targets a general audience\",\"Does not specify HIV-1 (it says only 'HIV')\"],\"message\":\"The piece gives the weight limit (at least 77 pounds, equal to 35 kg) and the HIV-negative testing requirement, but its indication line is broader than the PI. It omits 'sexually acquired' and the at-risk population, and says 'HIV' rather than HIV-1.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7267,
+  "output_tokens": 1720,
+  "cost_usd": 0.0450268,
+  "duration_ms": 16270
+ }
+}

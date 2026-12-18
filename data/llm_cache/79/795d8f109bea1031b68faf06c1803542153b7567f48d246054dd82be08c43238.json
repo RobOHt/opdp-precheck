@@ -1,0 +1,17 @@
+{
+ "key": "795d8f109bea1031b68faf06c1803542153b7567f48d246054dd82be08c43238",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6051,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"PEMAZYRE is indicated for the treatment of adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement as detected by an FDA-approved test [see Dosage and Administration (2.1)].\"}, {\"passage\": \"P2\", \"quote\": \"This indication is approved under accelerated approval based on overall response rate and duration of response [see Clinical Studies (14.1)].\"}, {\"passage\": \"P4\", \"quote\": \"PEMAZYRE is indicated for the treatment of adults with relapsed or refractory myeloid/lymphoid neoplasms (MLNs) with fibroblast growth factor receptor 1 (FGFR1) rearrangement.\"}], \"message\": \"The claim restates the PI's Indications and Usage faithfully, including the previously treated, unresectable locally advanced or metastatic population, the FGFR2 fusion or rearrangement detected by an FDA-approved test, the accelerated approval basis, and the MLN with FGFR1 rearrangement indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5710,
+  "output_tokens": 447,
+  "cost_usd": 0.0182325,
+  "duration_ms": 4482
+ }
+}

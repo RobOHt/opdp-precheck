@@ -1,0 +1,17 @@
+{
+ "key": "2f2060140b38f41345430bdad74c17bb29d183425849e488371bb488796c03b7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:49+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7690,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Withhold for at least 28 days prior to elective surgery.\"}, {\"passage\": \"P5\", \"quote\": \"the incidence of wound healing complications, including serious and fatal complications, was 15% in patients with mCRC who underwent surgery while receiving bevacizumab and 4% in patients who did not receive bevacizumab.\"}], \"message\": \"The PI supports both the risk language, which reports serious and fatal wound healing complications, and the 28-day timing around elective and major surgery. The 'healed' wording is a safety timing statement, not an efficacy claim, so the superlative flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6277,
+  "output_tokens": 1868,
+  "cost_usd": 0.0022564100000000004,
+  "duration_ms": 10089
+ }
+}

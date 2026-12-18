@@ -1,0 +1,17 @@
+{
+ "key": "cc3d65ad235d6f485162f6391921b3c95c464fa250a8fefb16eeb401e2218e5e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:51+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4768,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Table 5: Efficacy Endpoints in Study 3 | Monthly Migraine Days (MMD) across 12 weeks | Mean change from baseline | QULIPTA 60 mg QD N= 256: -6.9 | Placebo N= 246: -5.1\"}, {\"passage\": \"P1\", \"quote\": \"The study enrolled patients with at least a 1-year history of chronic migraine, according to the ICHD-3 diagnostic criteria.\"}, {\"passage\": \"P4\", \"quote\": \"The mean migraine frequency at baseline was approximately 19 migraine days per month and was similar across treatment groups.\"}], \"message\": \"The PI reports a 12-week mean change in monthly migraine days of -6.9 for Qulipta 60 mg QD and -5.1 for placebo in the chronic migraine study (P3), with a baseline of about 19 days (P4). The 5.1-day placebo figure is in the table, so the numbers_match flag is a false positive, and the placebo comparison matches the study design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5156,
+  "output_tokens": 1653,
+  "cost_usd": 0.00187186,
+  "duration_ms": 13077
+ }
+}

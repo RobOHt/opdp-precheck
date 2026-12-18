@@ -1,0 +1,17 @@
+{
+ "key": "6d8ca46fe7dfdb5e9e5df6d278badd9e7c28c699cd2b6a2f154dcec28dc7fdbe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:06:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1861,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only benefit claims (a symptom-improvement testimonial and an EXPLORER-HCM efficacy result) and contains no risk information at all.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Adult population limit\", \"Obstructive hypertrophic cardiomyopathy (HCM) as the diagnosis\", \"Symptomatic NYHA class II-III disease severity requirement\", \"Stated purpose: improve functional capacity and symptoms\"], \"message\": \"The piece never states what CAMZYOS is indicated for, so it omits the adult, obstructive HCM, and NYHA class II-III limits. Readers could reasonably infer a broader use from the testimonial and efficacy claim.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2178,
+  "output_tokens": 1002,
+  "cost_usd": 0.0011785,
+  "duration_ms": 6987
+ }
+}

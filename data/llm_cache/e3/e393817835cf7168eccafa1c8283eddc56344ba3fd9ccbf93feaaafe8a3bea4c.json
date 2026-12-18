@@ -1,0 +1,17 @@
+{
+ "key": "e393817835cf7168eccafa1c8283eddc56344ba3fd9ccbf93feaaafe8a3bea4c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:34:51+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4781,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"gastrointestinal perforation\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"severe bleeding\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"arterial blood clots\"}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and the risk sentence appears in body text rather than a footer or link, so prominence is not shown to be deficient, though the piece names only three of the PI risks.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Metastatic colorectal cancer indication, including first- and second-line use and the requirement of progression on a first-line bevacizumab-containing regimen\", \"Non-squamous NSCLC first-line indication with carboplatin and paclitaxel\", \"Recurrent glioblastoma indication in adults\", \"Metastatic renal cell carcinoma indication with interferon alfa\", \"Persistent, recurrent, or metastatic cervical cancer indication with paclitaxel and cisplatin or topotecan\", \"Platinum-resistant ovarian, fallopian tube, or primary peritoneal cancer indication with no more than 2 prior chemotherapy regimens\", \"Required chemotherapy combinations for each indication\", \"Limitation of use: not indicated for adjuvant treatment of colon cancer\", \"Limitation of use: not indicated for use with anthracycline-based chemotherapy\"], \"message\": \"The piece gives no statement of what ALYMSYS is for, so it omits every indication, population, line-of-therapy requirement, required combination, and limitation of use in the PI. It needs a complete indications statement before it can be considered accurate.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3239,
+  "output_tokens": 2058,
+  "cost_usd": 0.0018880999999999998,
+  "duration_ms": 9873
+ }
+}

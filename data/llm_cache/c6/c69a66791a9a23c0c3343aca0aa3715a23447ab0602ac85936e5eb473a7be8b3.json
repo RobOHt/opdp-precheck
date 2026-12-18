@@ -1,0 +1,17 @@
+{
+ "key": "c69a66791a9a23c0c3343aca0aa3715a23447ab0602ac85936e5eb473a7be8b3",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:44:17+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 7256,
+ "text": "{\"claims\": [{\"text\": \"[Are your immunizations trailing off during RSV season?]\", \"kind\": \"other\"}, {\"text\": \"[ALT Subject 1: Help to increase immunization rates for RSV season]\", \"kind\": \"other\"}, {\"text\": \"[ALT Subject 2: Your role contributes to population health]\", \"kind\": \"other\"}, {\"text\": \"Help prevent RSV disease in infants with Beyfortus® and see how you can affect population health\", \"kind\": \"efficacy\"}, {\"text\": \"As you may know, immunizing infants to help protect against the risk of RSV disease remains important through the entirety of the RSV season.\", \"kind\": \"other\"}, {\"text\": \"Data from the 2024-2025 RSV season showed rates of infant immunization and maternal vaccination for RSV declined during December.\", \"kind\": \"other\"}, {\"text\": \"Data also indicated an increase in RSV hospitalization rates in the same month.1-3*†\", \"kind\": \"other\"}, {\"text\": \"MORE can be done to help protect infants this RSV season with Beyfortus\", \"kind\": \"efficacy\"}, {\"text\": \"Beyfortus is a monoclonal antibody that helps prevent RSV disease starting from Day 1 after injection.\", \"kind\": \"mechanism\"}, {\"text\": \"Beyfortus has been studied in clinical trials and real-world settings for its effectiveness against infant RSV hospitalization.\", \"kind\": \"efficacy\"}, {\"text\": \"Additionally, real-world studies have evaluated population health impact.4-8§\", \"kind\": \"efficacy\"}, {\"text\": \"Your efforts in immunizing infants against RSV disease can impact the population health burden in your community.\", \"kind\": \"efficacy\"}, {\"text\": \"In the 2024-2025 RSV season, the combined maternal and Beyfortus coverage rate was only 53.8%, leaving every other infant vulnerable.2,6-8ۅ\", \"kind\": \"other\"}, {\"text\": \"It is important to keep immunization efforts strong throughout the RSV season to help protect infants from RSV-LRTI when they need it most.1\", \"kind\": \"efficacy\"}, {\"text\": \"Do you have sufficient Beyfortus inventory to last through March 31?\", \"kind\": \"other\"}, {\"text\": \"As a healthcare professional, you play an important role in addressing the population health burden of RSV disease.\", \"kind\": \"other\"}, {\"text\": \"Help to maintain consistent immunization rates throughout the entirety of the RSV season.\", \"kind\": \"other\"}, {\"text\": \"Take the opportunity to administer Beyfortus at the hospital after birth, or at the first week well-baby visit, to help protect infants from RSV-LRTI.9¶\", \"kind\": \"administration\"}, {\"text\": \"Thank you for doing your part to help protect infants from RSV disease this season.\", \"kind\": \"efficacy\"}, {\"text\": \"Please reach out if I can assist you with increasing immunization coverage over the remaining RSV season.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4735,
+  "output_tokens": 998,
+  "cost_usd": 0.0255476,
+  "duration_ms": 8528
+ }
+}

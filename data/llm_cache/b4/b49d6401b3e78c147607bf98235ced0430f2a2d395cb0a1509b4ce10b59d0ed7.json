@@ -1,0 +1,17 @@
+{
+ "key": "b49d6401b3e78c147607bf98235ced0430f2a2d395cb0a1509b4ce10b59d0ed7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:55:08+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2672,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy data (ORR and DOR from KRYSTAL-1) and contains no risk information, so risks have no prominence relative to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication omitted: the piece never states what KRAZATI is indicated for\", \"NSCLC indication: adult patients with KRAS G12C-mutated locally advanced or metastatic NSCLC\", \"Requirement for an FDA-approved test to determine KRAS G12C mutation status\", \"Prior-therapy requirement: at least one prior systemic therapy\", \"Single-agent use for the NSCLC indication\", \"Accelerated approval status for both indications and the contingency on confirmatory trial verification of clinical benefit\", \"CRC indication: KRAS G12C-mutated locally advanced or metastatic colorectal cancer in combination with cetuximab, after prior fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy\"], \"message\": \"The piece gives no indication statement, only trial efficacy data from a 112-patient single-arm study. A reader cannot tell what KRAZATI is approved for, so the indication must be stated in full, including the accelerated approval status.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2469,
+  "output_tokens": 1162,
+  "cost_usd": 0.0013182,
+  "duration_ms": 7871
+ }
+}

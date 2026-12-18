@@ -1,0 +1,17 @@
+{
+ "key": "b2a21c95afd373f41b940d38779697243748bffc077cfed8b7456d631bb04552",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 8910,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Cohort T315I Cohort (N = 64): 70%\"}, {\"passage\": \"P4\", \"quote\": \"Only the efficacy results for the recommended starting dose of 45 mg are described below.\"}, {\"passage\": \"P4\", \"quote\": \"The major efficacy outcome measure was ≤1% BCR::ABL1 at 12 months.\"}], \"message\": \"The PI reports 70% major cytogenetic response and 66% complete cytogenetic response in the 64-patient T315I cohort of PACE, but it does not give a 12-month time point for these rates or identify major cytogenetic response as PACE's primary endpoint. The 45 mg starting dose is described for OPTIC, not PACE, and OPTIC's major efficacy outcome was ≤1% BCR::ABL1 at 12 months.\", \"suggestion\": \"In the single-arm, open-label PACE trial, 70% (95% CI: 58%, 81%) of 64 patients with T315I-positive chronic phase CML that was resistant or intolerant to a prior kinase inhibitor achieved a major cytogenetic response, and 66% achieved a complete cytogenetic response.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7282,
+  "output_tokens": 3312,
+  "cost_usd": 0.00328196,
+  "duration_ms": 16743
+ }
+}

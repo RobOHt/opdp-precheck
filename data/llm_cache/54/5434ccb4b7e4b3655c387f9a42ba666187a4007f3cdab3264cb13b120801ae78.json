@@ -1,0 +1,17 @@
+{
+ "key": "5434ccb4b7e4b3655c387f9a42ba666187a4007f3cdab3264cb13b120801ae78",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:10+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4347,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"ZEPBOUND contains tirzepatide. Coadministration with other tirzepatide-containing products or with any glucagon-like peptide-1 (GLP-1) receptor agonist is not recommended.\"}, {\"passage\": \"P4\", \"quote\": \"ZEPBOUND® is a glucose-dependent insulinotropic polypeptide (GIP) receptor and glucagon-like peptide-1 (GLP-1) receptor agonist indicated in combination with a reduced-calorie diet and increased physical activity:\"}], \"message\": \"The claim restates the Indications and Usage: use with a reduced-calorie diet and increased physical activity, weight reduction and long-term maintenance in adults with obesity or overweight with at least one weight-related comorbidity, moderate to severe OSA in adults with obesity, and the limitation on coadministration with other tirzepatide products or GLP-1 receptor agonists. 'Long term' mirrors the PI's indication wording and is not a durability claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5043,
+  "output_tokens": 402,
+  "cost_usd": 0.014930299999999999,
+  "duration_ms": 4025
+ }
+}

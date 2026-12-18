@@ -1,0 +1,17 @@
+{
+ "key": "1d8e9ea4b5eadc7fe280cf025320bfb12be4f42b63bc5f6bf2ff2be662aa8997",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:51+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3280,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"• In patients with a history of serious hypersensitivity to ubrogepant or any component of UBRELVY.\"}, {\"passage\": \"P4\", \"quote\": \"You should not take a second tablet within 24 hours if you consume grapefruit or grapefruit juice or are taking medications that may include:\"}], \"message\": \"The PI lists only serious hypersensitivity as a contraindication, and it does not list strong CYP3A4 inhibitors as a contraindication; it only says a second tablet should not be taken within 24 hours when taking certain interacting medicines. The side effect frequencies (nausea, somnolence, at least 2% and more often than placebo) do not appear in the linked passages and would need to be checked against the full Adverse Reactions section.\", \"suggestion\": \"Do not take Ubrelvy if you have had a serious allergic reaction to ubrogepant or any ingredient in Ubrelvy. Do not take a second Ubrelvy tablet within 24 hours if you are taking certain medicines that may interact with it, such as fluconazole, fluvoxamine, verapamil, cyclosporine, or ciprofloxacin. Allergic reactions, including anaphylaxis, trouble breathing, and swelling of the face or throat, can happen minutes, hours, or days after taking Ubrelvy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4151,
+  "output_tokens": 2281,
+  "cost_usd": 0.0019349200000000001,
+  "duration_ms": 11183
+ }
+}

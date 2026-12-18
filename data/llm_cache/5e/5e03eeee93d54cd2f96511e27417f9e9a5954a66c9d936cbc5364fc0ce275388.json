@@ -1,0 +1,17 @@
+{
+ "key": "5e03eeee93d54cd2f96511e27417f9e9a5954a66c9d936cbc5364fc0ce275388",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:30+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4330,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended dosage of FYARRO is 100 mg/m2 administered as an intravenous infusion over 30 minutes on Days 1 and 8 of each 21-day cycle until disease progression or unacceptable toxicity.\"}], \"message\": \"The PI's recommended dosage matches the claim: 100 mg/m2 as a 30-minute IV infusion on Days 1 and 8 of each 21-day cycle until disease progression or unacceptable toxicity. The claim omits dose modifications, but that omission does not change its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5202,
+  "output_tokens": 459,
+  "cost_usd": 0.00124731,
+  "duration_ms": 13939
+ }
+}

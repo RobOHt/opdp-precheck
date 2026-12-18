@@ -1,0 +1,17 @@
+{
+ "key": "846102a225b5bce28290e429b2580f258278a68ec32ab63784f45a0e592621d4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5627,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"COTEMPLA XR-ODT has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction.\"}, {\"passage\": \"P1\", \"quote\": \"Misuse and abuse of CNS stimulants, including COTEMPLA XR-ODT, can result in overdose and death\"}, {\"passage\": \"P2\", \"quote\": \"Your healthcare provider should check your child’s risk for abuse, misuse, and addiction before treatment with COTEMPLA XR-ODT and will monitor your child during treatment.\"}], \"message\": \"The claim is a faithful plain-language version of the boxed warning (P1) and the Medication Guide's monitoring advice (P2). The PI's additional point that risk rises with higher doses or unapproved routes such as snorting or injection is not stated in the claim, but the claim does not suggest the risk is lower than the PI shows.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5578,
+  "output_tokens": 1451,
+  "cost_usd": 0.0018219100000000002,
+  "duration_ms": 7597
+ }
+}

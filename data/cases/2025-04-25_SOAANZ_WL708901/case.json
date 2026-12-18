@@ -1,0 +1,638 @@
+{
+ "letter": {
+  "letter_id": "2025-04-25_SOAANZ_WL708901",
+  "date": "2025-04-25",
+  "letter_type": "warning",
+  "company": "Sarfez Pharmaceuticals, Inc.",
+  "brand": "SOAANZ",
+  "generic": "torsemide",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sarfez-pharmaceuticals-inc-708901-04252025",
+  "material_type": "webpages + pamphlet + exhibit panel",
+  "material_description": "Two webpages (soaanz.com and sarfez.com, with an embedded video), a healthcare provider pamphlet and an exhibit booth panel shown at the ACC 2024 meeting; none were submitted on Form FDA 2253.",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "05eaa163-b6e9-438a-85f8-6a60e743d460",
+   "version": 3,
+   "published_date": "2024-01-19",
+   "effective_date": "20240116",
+   "path": "data/raw/labels/05eaa163-b6e9-438a-85f8-6a60e743d460/v3.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Warning letter with no exhibit attached, so there is no readable piece. Most efficacy and superiority objections rest on the bioavailability study design and an outside crossover study, not on the PI. The letter refers to the June 2021 PI; the pinned version in force on the letter date has the same Warnings and Precautions text that FDA quotes.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "QNT",
+   "IND",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r1",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Slow Drug Release Novel Torsemide Formulation May Help Patients With Bladder Sensitivity",
+   "location": "soaanz.com webpage",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims present Soaanz as uniquely helping heart failure patients whose bladder problems worsen on loop diuretics, but the bioavailability study behind approval collected urine at fixed times and was not designed to show any bladder benefit.",
+   "fda_quote": "The claims cited from the website and pamphlet above, also misleadingly represent that Soaanz can uniquely help patients with heart failure that are using a loop diuretic by mitigating “bladder issues,” “bladder problems,” “bladder sensitivity,” or “hypokalemia.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r2",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "SOAANZ May Help Patients Who Experience Worsening Bladder Problems With The Use Of Generic Loop Diuretics",
+   "location": "soaanz.com webpage",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims present Soaanz as uniquely helping heart failure patients whose bladder problems worsen on loop diuretics, but the bioavailability study behind approval collected urine at fixed times and was not designed to show any bladder benefit.",
+   "fda_quote": "The claims cited from the website and pamphlet above, also misleadingly represent that Soaanz can uniquely help patients with heart failure that are using a loop diuretic by mitigating “bladder issues,” “bladder problems,” “bladder sensitivity,” or “hypokalemia.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r3",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "If you are a heart failure patient experiencing bladder issues from generic loop diuretics, SOAANZ may help.",
+   "location": "soaanz.com webpage",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Soaanz is superior to generic loop diuretics for patients with bladder problems, persistent or refractory edema, worsening heart failure, excessive urination or hypokalemia, but no data show clinically meaningful differences from torsemide.",
+   "fda_quote": "Furthermore, claims that Soaanz may help, “if you are a heart failure patient experiencing bladder issues from generic loop diuretics,” or if you are a “patient[] whose bladder problems get worse with the use of a generic loop diuretic,” and that Soaanz is “specially formulated” for patients who have “persistent edema,” “refractory edema,” “symptoms of worsening heart failure,” “signs of worsening HF,” “problem[s] of excessive urination,” or who “developed hypokalemia” misleadingly suggest that Soaanz is superior to generic loop diuretics due to its pharmacologic profile, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r4",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "SOAANZ does not cause excessive or acute urination but retains diuretic effectiveness.",
+   "location": "soaanz.com webpage, \"Key Benefits Of SOAANZ\"",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Specifically, these claims represent that Soaanz is “specially formulated for patients whose bladder symptoms get worse with the use of a loop diuretic” because, unlike other loop diuretics, it “reduces peak urination,” “does not cause excessive or abrupt urination,” and “does not cause excessive or acute urination but retains diuretic effectiveness” when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r5",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Causes No Excessive Urination",
+   "location": "soaanz.com webpage, \"key benefits of SOAANZ\" list",
+   "categories": [
+    "EFF",
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "Saying Soaanz causes no excessive urination undermines the labeled risk that excessive diuresis may cause dehydration, blood volume reduction, hypotension and worsening renal function; it also implies an unsupported advantage over other loop diuretics.",
+   "fda_quote": "These claims misleadingly minimize the serious risks caused by excessive urination as discussed in the WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function section of the PI for Soaanz.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r6",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Maintains Natriuresis For Up to 8 hours",
+   "location": "soaanz.com webpage, \"key benefits of SOAANZ\" list",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The natriuresis claims rest on a single dose crossover study in 10 healthy subjects that cannot support conclusions about natriuretic efficacy in patients with edema from heart failure or renal disease.",
+   "fda_quote": "Finally, claims that Soaanz, “maintains natriuretic efficacy,” “induces natriuresis for up to 8h,” and “maintains natriuresis for up to 8 hours” misleadingly represent that Soaanz has shown a benefit regarding natriuretic efficacy, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r7",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "No excessive urination",
+   "location": "sarfez.com webpage",
+   "categories": [
+    "EFF",
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "Saying Soaanz causes no excessive urination undermines the labeled risk that excessive diuresis may cause dehydration, blood volume reduction, hypotension and worsening renal function; it also implies an unsupported advantage over other loop diuretics.",
+   "fda_quote": "These claims misleadingly minimize the serious risks caused by excessive urination as discussed in the WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function section of the PI for Soaanz.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r8",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Specially formulated for patients whose bladder symptoms get worse with the use of a loop diuretic",
+   "location": "sarfez.com webpage",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Soaanz is superior to generic loop diuretics for patients with bladder problems, persistent or refractory edema, worsening heart failure, excessive urination or hypokalemia, but no data show clinically meaningful differences from torsemide.",
+   "fda_quote": "Furthermore, claims that Soaanz may help, “if you are a heart failure patient experiencing bladder issues from generic loop diuretics,” or if you are a “patient[] whose bladder problems get worse with the use of a generic loop diuretic,” and that Soaanz is “specially formulated” for patients who have “persistent edema,” “refractory edema,” “symptoms of worsening heart failure,” “signs of worsening HF,” “problem[s] of excessive urination,” or who “developed hypokalemia” misleadingly suggest that Soaanz is superior to generic loop diuretics due to its pharmacologic profile, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r9",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "May help with incidences of hypokalemia",
+   "location": "sarfez.com webpage, \"Benefits of SOAANZ\" list",
+   "categories": [
+    "EFF",
+    "RISK"
+   ],
+   "fda_reasoning": "The claim presents relief of hypokalemia as a benefit, but the PI warns that Soaanz can cause potentially symptomatic hypokalemia and other electrolyte abnormalities.",
+   "fda_quote": "These claims which represent that Soaanz provides a benefit for patients by mitigating “bladder issues,” “bladder problems,” “bladder sensitivity,” or “hypokalemia” are also misleading.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Electrolyte and Metabolic Abnormalities"
+   ],
+   "label_section_ids": [
+    "S5.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r10",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "May reduce excessive urination",
+   "location": "sarfez.com webpage, \"Benefits of SOAANZ\" list",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Moreover, this study does not support the conclusion that Soaanz reduces or does not cause “excessive urination.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r11",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "If you have heart failure and are taking a furosemide-class diuretic, but excessive urination is affecting your daily life try SOAANZ",
+   "location": "embedded video on the webpages",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Moreover, this study does not support the conclusion that Soaanz reduces or does not cause “excessive urination.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r12",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Prevents sudden and excessive urination while maintaining diuretic efficacy.",
+   "location": "pamphlet, page one",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Moreover, this study does not support the conclusion that Soaanz reduces or does not cause “excessive urination.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r13",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "If patients continue to experience: Refractory edema Signs of worsening HF",
+   "location": "pamphlet, page one, \"Try SOAANZ\" box",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Soaanz is superior to generic loop diuretics for patients with bladder problems, persistent or refractory edema, worsening heart failure, excessive urination or hypokalemia, but no data show clinically meaningful differences from torsemide.",
+   "fda_quote": "Furthermore, claims that Soaanz may help, “if you are a heart failure patient experiencing bladder issues from generic loop diuretics,” or if you are a “patient[] whose bladder problems get worse with the use of a generic loop diuretic,” and that Soaanz is “specially formulated” for patients who have “persistent edema,” “refractory edema,” “symptoms of worsening heart failure,” “signs of worsening HF,” “problem[s] of excessive urination,” or who “developed hypokalemia” misleadingly suggest that Soaanz is superior to generic loop diuretics due to its pharmacologic profile, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r14",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Reduces peak urination",
+   "location": "pamphlet, page one, \"Features of SOAANZ\"",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Consequently, the bioavailability study does not provide evidence to suggest that reductions in peak urination from Soaanz compared to torsemide or other loop diuretics results in a clinically meaningful reduction in the frequency or urgency of urination.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r15",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Does not cause excessive urination",
+   "location": "pamphlet, page one, \"Features of SOAANZ\"",
+   "categories": [
+    "EFF",
+    "RISK",
+    "SUP"
+   ],
+   "fda_reasoning": "Saying Soaanz causes no excessive urination undermines the labeled risk that excessive diuresis may cause dehydration, blood volume reduction, hypotension and worsening renal function; it also implies an unsupported advantage over other loop diuretics.",
+   "fda_quote": "These claims misleadingly minimize the serious risks caused by excessive urination as discussed in the WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function section of the PI for Soaanz.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Hypotension and Worsening Renal Function"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r16",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Maintains natriuretic efficacy",
+   "location": "pamphlet, page two",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The natriuresis claims rest on a single dose crossover study in 10 healthy subjects that cannot support conclusions about natriuretic efficacy in patients with edema from heart failure or renal disease.",
+   "fda_quote": "Finally, claims that Soaanz, “maintains natriuretic efficacy,” “induces natriuresis for up to 8h,” and “maintains natriuresis for up to 8 hours” misleadingly represent that Soaanz has shown a benefit regarding natriuretic efficacy, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r17",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Reduces peak urination by 30%",
+   "location": "pamphlet, page two",
+   "categories": [
+    "EFF",
+    "QNT",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Consequently, the bioavailability study does not provide evidence to suggest that reductions in peak urination from Soaanz compared to torsemide or other loop diuretics results in a clinically meaningful reduction in the frequency or urgency of urination.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r18",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "No acute and excessive urination",
+   "location": "pamphlet, page three",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Moreover, this study does not support the conclusion that Soaanz reduces or does not cause “excessive urination.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r19",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Induces natriuresis for up to 8h",
+   "location": "pamphlet, page three",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The natriuresis claims rest on a single dose crossover study in 10 healthy subjects that cannot support conclusions about natriuretic efficacy in patients with edema from heart failure or renal disease.",
+   "fda_quote": "Finally, claims that Soaanz, “maintains natriuretic efficacy,” “induces natriuresis for up to 8h,” and “maintains natriuresis for up to 8 hours” misleadingly represent that Soaanz has shown a benefit regarding natriuretic efficacy, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r20",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "May help patients whose bladder problems get worse with the use of a generic loop diuretic.",
+   "location": "pamphlet, page three",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The claims suggest Soaanz is superior to generic loop diuretics for patients with bladder problems, persistent or refractory edema, worsening heart failure, excessive urination or hypokalemia, but no data show clinically meaningful differences from torsemide.",
+   "fda_quote": "Furthermore, claims that Soaanz may help, “if you are a heart failure patient experiencing bladder issues from generic loop diuretics,” or if you are a “patient[] whose bladder problems get worse with the use of a generic loop diuretic,” and that Soaanz is “specially formulated” for patients who have “persistent edema,” “refractory edema,” “symptoms of worsening heart failure,” “signs of worsening HF,” “problem[s] of excessive urination,” or who “developed hypokalemia” misleadingly suggest that Soaanz is superior to generic loop diuretics due to its pharmacologic profile, when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r21",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "SOAANZ releases drug slowly and does not cause excessive or abrupt urination",
+   "location": "pamphlet, page four, headline",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Specifically, these claims represent that Soaanz is “specially formulated for patients whose bladder symptoms get worse with the use of a loop diuretic” because, unlike other loop diuretics, it “reduces peak urination,” “does not cause excessive or abrupt urination,” and “does not cause excessive or acute urination but retains diuretic effectiveness” when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r22",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "Lower Acute Diuresis",
+   "location": "pamphlet, page four, bar graphs of urine volume, 20 mg Soaanz vs 20 mg torsemide",
+   "categories": [
+    "EFF",
+    "QNT",
+    "SUP"
+   ],
+   "fda_reasoning": "The left graph shows only the 0 to 2 hour and 8 to 13 hour intervals and leaves out the 2 to 8 hour intervals in which Soaanz produced more urine than torsemide, selectively presenting favorable data from the bioavailability study.",
+   "fda_quote": "However, the graph on the left selectively presents more favorable data for Soaanz and mispresents the findings from the bioavailability study used to support approval of Soaanz.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r23",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "NO EXCESSIVE URINATION",
+   "location": "exhibit panel",
+   "categories": [
+    "EFF",
+    "SUP"
+   ],
+   "fda_reasoning": "The bioavailability study against Demadex collected urine at fixed times, cannot show frequency, urgency or the timing of peak diuresis, and found similar 23 hour urine volumes (4369 mL vs 4552 mL), so claims about excessive or acute urination are unsupported.",
+   "fda_quote": "Moreover, this study does not support the conclusion that Soaanz reduces or does not cause “excessive urination.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r24",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "claim",
+   "claim_text": "May benefit heart failure patients who feel sudden need to urinate with use of a loop diuretic",
+   "location": "exhibit panel",
+   "categories": [
+    "EFF",
+    "IND",
+    "SUP"
+   ],
+   "fda_reasoning": "The claim omits that Soaanz is indicated only for edema associated with heart failure or renal disease, misrepresenting its use in heart failure patients, and implies an unsupported advantage over other loop diuretics.",
+   "fda_quote": "This claim omits material information from the full FDA-approved indication for Soaanz and misleadingly represents Soaanz’s effectiveness in heart failure patients.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-04-25_SOAANZ_WL708901#r25",
+   "letter_id": "2025-04-25_SOAANZ_WL708901",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "exhibit panel",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The exhibit panel makes benefit claims but includes no risk information, which misrepresents the drug's risks.",
+   "fda_quote": "The exhibit panel contains claims about the benefits of Soaanz, as discussed above, but fails to include any risk information about the drug.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS",
+    "5.1 Hypotension and Worsening Renal Function",
+    "5.2 Electrolyte and Metabolic Abnormalities",
+    "5.3 Ototoxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/05eaa163-b6e9-438a-85f8-6a60e743d460/v3.xml"
+}

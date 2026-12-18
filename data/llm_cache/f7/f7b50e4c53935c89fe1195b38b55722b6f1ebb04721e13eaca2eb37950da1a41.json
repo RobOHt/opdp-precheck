@@ -1,0 +1,17 @@
+{
+ "key": "f7b50e4c53935c89fe1195b38b55722b6f1ebb04721e13eaca2eb37950da1a41",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9364,
+ "text": "{\"judgments\": [{\"claim_id\": \"c4\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The primary efficacy endpoint was the comparison of the change from baseline between treatment groups in the MG-ADL total score at day 43.\"}, {\"passage\": \"P3\", \"quote\": \"RYSTIGGO ≈7mg/kg N = 66: -3.4 (0.5) | RYSTIGGO ≈10mg/kg N = 67: -3.4 (0.5) | Placebo N = 67: -0.8 (0.5)\"}], \"message\": \"The Week 6 MG-ADL result (-3.4 vs -0.8; p<0.001) matches the PI, which reports it at day 43. However, the PI reports no assessment at Week 1 and no time to onset of improvement, so 'improvements observed as early as Week 1' has no support. Paired with 'rapid efficacy,' the claim implies a speed of onset the PI does not show.\", \"suggestion\": \"In a clinical study, RYSTIGGO demonstrated a statistically significant improvement vs placebo in MG-ADL total score change from baseline at day 43 (-3.4 vs -0.8; p<0.001).\"}, {\"claim_id\": \"c6\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The primary efficacy endpoint was the comparison of the change from baseline between treatment groups in the MG-ADL total score at day 43.\"}, {\"passage\": \"P3\", \"quote\": \"RYSTIGGO ≈7mg/kg N = 66: -3.4 (0.5) | RYSTIGGO ≈10mg/kg N = 67: -3.4 (0.5) | Placebo N = 67: -0.8 (0.5)\"}], \"message\": \"The Week 6 MG-ADL result (-3.4 vs -0.8; p<0.001) matches the PI, which reports it at day 43. However, the PI reports no assessment at Week 1 and no time to onset of improvement, so 'improvements observed as early as Week 1' has no support. The 'Rapid efficacy in action' heading reinforces an implied speed of onset the PI does not show.\", \"suggestion\": \"In a clinical study, RYSTIGGO demonstrated a statistically significant improvement vs placebo in MG-ADL total score change from baseline at day 43 (-3.4 vs -0.8; p<0.001).\"}, {\"claim_id\": \"c7\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"The efficacy of RYSTIGGO for the treatment of generalized myasthenia gravis (gMG) in adults who are anti-AChR antibody positive or anti-MuSK antibody positive was established in a multicenter, randomized, double-blind, placebo-controlled study (Study 1; NCT03971422).\"}, {\"passage\": \"P14\", \"quote\": \"In Study 1 and the extension studies, out of 196 patients treated with RYSTIGGO, 94 (48%) patients reported infections.\"}], \"message\": \"The PI describes Study 1 in adults who are anti-AChR or anti-MuSK antibody positive with gMG and refers to extension studies, consistent with this study-description line. The trial name 'MycarinG' and 'Phase 3' are not in the PI passages but do not change the meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7734,
+  "output_tokens": 1196,
+  "cost_usd": 0.034005600000000004,
+  "duration_ms": 8100
+ }
+}

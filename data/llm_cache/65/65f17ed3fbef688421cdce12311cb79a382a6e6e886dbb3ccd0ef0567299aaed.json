@@ -1,0 +1,17 @@
+{
+ "key": "65f17ed3fbef688421cdce12311cb79a382a6e6e886dbb3ccd0ef0567299aaed",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:35+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5364,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 39% of patients receiving LYTGOBI.\"}, {\"passage\": \"P1\", \"quote\": \"The most common (≥20%) adverse reactions were nail toxicity, musculoskeletal pain, constipation, diarrhea, fatigue, dry mouth, alopecia, stomatitis, abdominal pain, dry skin, arthralgia, dysgeusia, dry eye, nausea, decreased appetite, urinary tract infection, palmar-plantar erythrodysesthesia syndrome, and vomiting.\"}, {\"passage\": \"P4\", \"quote\": \"Table 3: Adverse Reactions (≥15%) in Patients Receiving LYTGOBI in Study TAS-120-101\"}], \"message\": \"The PI reports serious adverse reactions in 39% of patients receiving LYTGOBI, and the list of most common adverse reactions (≥20%) matches P1 exactly. The n=103 denominator and the TAS-120-101 study name come from the P4 table, which is the study the PI describes for these adverse reaction data.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5549,
+  "output_tokens": 1968,
+  "cost_usd": 0.0021225600000000003,
+  "duration_ms": 9464
+ }
+}

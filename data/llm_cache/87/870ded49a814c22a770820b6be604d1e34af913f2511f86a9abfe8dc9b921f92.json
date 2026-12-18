@@ -1,0 +1,17 @@
+{
+ "key": "870ded49a814c22a770820b6be604d1e34af913f2511f86a9abfe8dc9b921f92",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:46+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3615,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Dosage may be titrated in increments of 200 mg weekly to the maximum recommended dosage of 600 mg once daily, depending on response and tolerability.\"}], \"message\": \"The adult starting dose of 200 mg once daily, weekly 200 mg increases, and the 600 mg daily maximum match P1. The statement that Qelbree may be taken with or without food does not appear in the listed passages, so it must be confirmed against the full PI dosage section before submission.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4721,
+  "output_tokens": 1318,
+  "cost_usd": 0.00150366,
+  "duration_ms": 9999
+ }
+}

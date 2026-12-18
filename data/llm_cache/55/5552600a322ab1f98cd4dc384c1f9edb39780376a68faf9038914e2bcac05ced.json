@@ -1,0 +1,17 @@
+{
+ "key": "5552600a322ab1f98cd4dc384c1f9edb39780376a68faf9038914e2bcac05ced",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:28+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3717,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ADZENYS XR-ODT is a central nervous system (CNS) stimulant indicated for the treatment of Attention Deficit Hyperactivity Disorder (ADHD) in patients 6 years and older.\"}], \"message\": \"The PI's Indications and Usage states the product is a CNS stimulant indicated for ADHD in patients 6 years and older, which matches the claim; \\\"people\\\" is a faithful lay rewording of \\\"patients.\\\"\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4889,
+  "output_tokens": 520,
+  "cost_usd": 0.00115551,
+  "duration_ms": 4336
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d9be42a7b6cc7e052c6600b1ef712fa0802dfb00d0dc74c7f6cb1871aca65935",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:07:34+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 7352,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Bupropion has caused some people to have suicidal thoughts or actions or unusual changes in behavior, whether or not they are taking medicines used to treat depression.\"}], \"message\": \"The claim matches the Medication Guide's safety statements, including that bupropion has caused some people to have suicidal thoughts or actions. The 'right away' wording is the label's own instruction to stop and call a provider, not a claim about how fast the drug works, so the timing flag does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5418,
+  "output_tokens": 2036,
+  "cost_usd": 0.00219022,
+  "duration_ms": 11462
+ }
+}

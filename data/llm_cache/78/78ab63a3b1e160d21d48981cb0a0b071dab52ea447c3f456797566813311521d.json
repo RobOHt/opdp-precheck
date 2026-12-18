@@ -1,0 +1,17 @@
+{
+ "key": "78ab63a3b1e160d21d48981cb0a0b071dab52ea447c3f456797566813311521d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:03+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3321,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The recommended dosage is 160 mg by subcutaneous injection every 4 weeks.\"}, {\"passage\": \"P1\", \"quote\": \"use the dosing regimen for adult patients with plaque psoriasis\"}], \"message\": \"The PI gives 160 mg by subcutaneous injection every 4 weeks as the recommended dose for psoriatic arthritis (P2), and directs patients with coexistent moderate to severe plaque psoriasis to the plaque psoriasis dosing regimen (P1). The claim states both accurately for adults with active psoriatic arthritis.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4682,
+  "output_tokens": 769,
+  "cost_usd": 0.00125906,
+  "duration_ms": 5082
+ }
+}

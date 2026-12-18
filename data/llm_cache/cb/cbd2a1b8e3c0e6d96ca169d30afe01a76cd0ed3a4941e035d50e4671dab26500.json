@@ -1,0 +1,17 @@
+{
+ "key": "cbd2a1b8e3c0e6d96ca169d30afe01a76cd0ed3a4941e035d50e4671dab26500",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:57+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Table 1 Recommended Dosage of BEYFORTUS for the First RSV Season || Less than 5 kg | Recommended Dosage: 50 mg by IM injection || 5 kg and greater | Recommended Dosage: 100 mg by IM injection\"}, {\"passage\": \"P3\", \"quote\": \"For children up to 24 months of age, regardless of body weight, who remain at increased risk for severe RSV disease in their second RSV season, refer to Table 2 below for recommended dosage.\"}, {\"passage\": \"P2\", \"quote\": \"Up to 24 months of age | Recommended Dosage: 200 mg administered as two IM injections of (2 × 100 mg)\"}], \"message\": \"The PI supports the dosing as stated: a single IM injection of 50 mg (<5 kg) or 100 mg (≥5 kg) in the first season, and 200 mg as two 100 mg IM injections regardless of body weight in the second season for children up to 24 months who remain at increased risk. The 'up to 24 months' wording is an age limit, not a duration claim, and the claim does not broaden the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6102,
+  "output_tokens": 439,
+  "cost_usd": 0.019771499999999997,
+  "duration_ms": 4793
+ }
+}

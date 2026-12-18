@@ -1,0 +1,17 @@
+{
+ "key": "bee066671d7057b47162d6b8d19a8b31eab38ea168644a8b1eee47e23964a120",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:26+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5178,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"WEGOVY is contraindicated in patients with a personal or family history of MTC or in patients with MEN2.\"}], \"message\": \"The PI contraindicates WEGOVY in patients with a personal or family history of MTC or MEN 2 (P5), and it states that the human relevance of rodent thyroid C-cell tumors has not been determined (P2, P3). The liraglutide MTC reports (P1) are described accurately, though the claim omits P1's statement that the data are insufficient to establish or exclude a causal relationship.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5333,
+  "output_tokens": 2004,
+  "cost_usd": 0.0020538600000000002,
+  "duration_ms": 12918
+ }
+}

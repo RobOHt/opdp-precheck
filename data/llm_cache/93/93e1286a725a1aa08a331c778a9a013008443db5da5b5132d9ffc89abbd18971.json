@@ -1,0 +1,17 @@
+{
+ "key": "93e1286a725a1aa08a331c778a9a013008443db5da5b5132d9ffc89abbd18971",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:19:18+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5484,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"After open-label ZEPBOUND treatment, randomized patients (n=670) had an average body weight loss of 20.9% (Week 0 to Week 36).\"}], \"message\": \"The claim implies that treatments in general show this weight loss efficacy, but the PI reports weight loss results only for ZEPBOUND (tirzepatide), and the 20.9% figure comes from an open-label lead-in with no placebo comparison. Presenting this as an established efficacy shared across treatments is not supported by the PI.\", \"suggestion\": \"ZEPBOUND, in combination with a reduced-calorie diet and increased physical activity, is indicated to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5521,
+  "output_tokens": 1734,
+  "cost_usd": 0.00202621,
+  "duration_ms": 8663
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "db4e961bb86c5b565b39304017b223e014853f87ed29294caaa32b51a43aac7f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:31:36+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9305,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The claim states a 62% greater reduction in depression symptoms than the antidepressant alone, but the PI reports no such figure; it describes only the MADRS change from baseline to Week 6 as the primary endpoint. \\\"Proven\\\" and the percentage comparison create an impression of magnitude that the PI does not show.\", \"suggestion\": \"REXULTI added to an antidepressant was evaluated in two 6-week, placebo-controlled studies in adults with MDD who had an inadequate response to antidepressant therapy; state the MADRS result exactly as reported in the PI.\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The line implies patients will keep and extend improvement gained earlier, a benefit to daily life. None of the listed passages (P8 to P11) reports progress, functional or quality of life outcomes, so the PI does not support this implied benefit.\", \"suggestion\": \"Remove the progress implication, or tie it to an efficacy result the PI reports, such as MADRS change at Week 6 for adjunctive use in adults with MDD.\"}, {\"claim_id\": \"c11\", \"verdict\": \"unsupported\", \"severity\": \"review\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The tagline implies that treatment helps patients move forward in life, a functional or quality of life benefit. The listed passages (P10 to P14) report no functional or quality of life outcome.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.\"}], \"message\": \"The claim implies REXULTI helps patients recover from setbacks and resume daily life, but the PI reports only a clinician-rated MADRS endpoint and no functional or quality of life benefit. It also gives no indication of the adjunctive use in adults with MDD.\", \"suggestion\": \"When depression symptoms persist despite an antidepressant, REXULTI is approved as adjunctive treatment of MDD in adults.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7045,
+  "output_tokens": 999,
+  "cost_usd": 0.0291985,
+  "duration_ms": 8358
+ }
+}

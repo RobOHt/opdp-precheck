@@ -1,0 +1,17 @@
+{
+ "key": "eab7b2749307df95dd00d5535c04671f50570b47dd8280fe8f6ba22cc0785730",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:15:30+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12223,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P16\", \"quote\": \"WARNING: RISK OF THYROID C-CELL TUMORS\"}, {\"passage\": \"P14\", \"quote\": \"It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including MTC, in humans\"}], \"message\": \"By contrasting knockoffs with authentic medicine, the claim implies ZEPBOUND is safe and effective without qualification. The PI carries a boxed warning for risk of thyroid C-cell tumors, and the claim does not mention it.\", \"suggestion\": \"Ask your healthcare provider about FDA-approved ZEPBOUND, which carries a boxed warning for the risk of thyroid C-cell tumors, and avoid online offers for unapproved versions.\"}, {\"claim_id\": \"c2\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim that knockoff and online-scam products pose a health risk is not addressed by any listed PI passage, so it can only be checked against sources outside the PI, such as FDA consumer safety warnings about unapproved products. No passage bears on it, so none is cited.\", \"suggestion\": null}, {\"claim_id\": \"c7\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P20\", \"quote\": \"ZEPBOUND (tirzepatide) is a clear, colorless to slightly yellow solution available in cartons containing 4 pre-filled single-dose pens\"}], \"message\": \"The PI describes the pen and vial presentations but says nothing about LillyDirect or a self-pay pharmacy channel, so the availability claim needs a source outside the PI, such as the LillyDirect program terms.\", \"suggestion\": null}, {\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P22\", \"quote\": \"Each single-dose pen or single-dose vial contains preservative-free 0.5 mL solution of 2.5 mg, 5 mg, 7.5 mg, 10 mg, 12.5 mg, or 15 mg of tirzepatide\"}, {\"passage\": \"P24\", \"quote\": \"use 1 time each week\"}], \"message\": \"The PI supports that vials come in all six strengths from 2.5 mg to 15 mg, but it reports no prices and no monthly supply. It states weekly dosing, so the per-month price needs a check of the supply period and a source outside the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8338,
+  "output_tokens": 4763,
+  "cost_usd": 0.00431601,
+  "duration_ms": 22026
+ }
+}

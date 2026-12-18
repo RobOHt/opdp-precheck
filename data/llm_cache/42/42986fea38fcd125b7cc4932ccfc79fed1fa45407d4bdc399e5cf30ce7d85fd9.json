@@ -1,0 +1,17 @@
+{
+ "key": "42986fea38fcd125b7cc4932ccfc79fed1fa45407d4bdc399e5cf30ce7d85fd9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:34:34+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4725,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Alymsys can cause wound healing problems, including serious and fatal complications.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, so no prominence imbalance can be shown from this text, though the review cannot confirm comparability for the full piece.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece, so it does not say what Alymsys is for\", \"Metastatic colorectal cancer, first- or second-line, in combination with fluorouracil-based chemotherapy\", \"Second-line mCRC after progression on a first-line bevacizumab product-containing regimen, with fluoropyrimidine-irinotecan or fluoropyrimidine-oxaliplatin chemotherapy\", \"Limitation of use: not indicated for adjuvant treatment of colon cancer\", \"First-line non-squamous non-small cell lung cancer, with carboplatin and paclitaxel\", \"Recurrent glioblastoma in adults\", \"Metastatic renal cell carcinoma, with interferon alfa\", \"Persistent, recurrent, or metastatic cervical cancer, with paclitaxel and cisplatin or paclitaxel and topotecan\", \"Platinum-resistant recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer after no more than 2 prior chemotherapy regimens, with paclitaxel, pegylated liposomal doxorubicin, or topotecan\"], \"message\": \"The piece makes no statement of what Alymsys is indicated for, so it omits every approved indication and its population, line-of-therapy, and combination limits. Prescribers and patients cannot tell from this text where the drug is authorized for use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3209,
+  "output_tokens": 1848,
+  "cost_usd": 0.0019142999999999999,
+  "duration_ms": 8873
+ }
+}

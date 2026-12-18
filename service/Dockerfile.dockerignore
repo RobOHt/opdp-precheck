@@ -1,0 +1,11 @@
+# Build context is the repository root; only the package and the service go into the image.
+*
+!pyproject.toml
+!README.md
+!precheck/
+!service/
+**/__pycache__/
+**/*.pyc
+service/tests/
+service/.env
+service/.data/

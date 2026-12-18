@@ -1,0 +1,17 @@
+{
+ "key": "62d2d9a541f914d253969c91d41946fea7a95a3a7d74284fb7388f1610e9664e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:38:16+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 16191,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The tagline implies Rexulti helps patients keep moving forward in daily life when depression sets them back, but the PI contains no quality of life or functional outcome data. The passages provided cover only the boxed warning, suicidality and safety information from the Medication Guide.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode\"}], \"message\": \"The footnote describes the studies only as adults with ongoing depression still taking an antidepressant, but the PI population also required an inadequate response to 1 to 3 prior antidepressant courses and an inadequate response throughout 8 weeks of prospective treatment with a specified antidepressant. The disclaimer that individual results may vary does not correct this incomplete population description.\", \"suggestion\": \"*Two 6-week, placebo-controlled studies in adults with major depressive disorder who had an inadequate response to prior antidepressant therapy and to 8 weeks of prospective treatment with an antidepressant. Individual results may vary.\"}, {\"claim_id\": \"c19\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode\"}], \"message\": \"The footnote describes the studies only as adults with ongoing depression still taking an antidepressant, but the PI population also required an inadequate response to 1 to 3 prior antidepressant courses and an inadequate response throughout 8 weeks of prospective treatment with a specified antidepressant. The disclaimer that individual results may vary does not correct this incomplete population description.\", \"suggestion\": \"*Two 6-week, placebo-controlled studies in adults with major depressive disorder who had an inadequate response to prior antidepressant therapy and to 8 weeks of prospective treatment with an antidepressant. Individual results may vary.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8795,
+  "output_tokens": 2776,
+  "cost_usd": 0.00348372,
+  "duration_ms": 15825
+ }
+}

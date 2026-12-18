@@ -1,0 +1,17 @@
+{
+ "key": "ab129dbc65db5f6b074586e4fda937d479a9f466c2ed37bf0f3b2820c8915b09",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:47+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3498,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Based on clinical data, the duration of protection offered by a single dose of BEYFORTUS extends through 5 months.\"}], \"message\": \"The PI states that the duration of protection from a single dose extends through 5 months, which matches the claim's wording and timing, so the timing flag is not a problem. The description of Beyfortus as a monoclonal antibody does not appear in the passages supplied, but it does not change the verdict on the duration claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4253,
+  "output_tokens": 1256,
+  "cost_usd": 0.00148532,
+  "duration_ms": 7315
+ }
+}

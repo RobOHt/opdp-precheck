@@ -1,0 +1,17 @@
+{
+ "key": "fa47fd6badd3739b74f9acea1a98c5104a4451d2153aee6ddff279b8683d7f4e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:46+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4680,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"HIV-1 incident infections (incidence rate per 100 person-years) | APRETUDE (N = 1,613): 3 (0.15) | TRUVADA (N = 1,610): 36 (1.85)\"}, {\"passage\": \"P3\", \"quote\": \"In HPTN 084, a superiority study, 3,224 cisgender women were randomized 1:1\"}], \"message\": \"The PI reports this same randomized, double-blind comparison in HPTN 084 within one trial: 3 infections (0.15 per 100 person-years) with APRETUDE vs 36 (1.85) with TRUVADA among cisgender women. The comparative flag is dismissed because the PI itself reports this head-to-head result, and the population, endpoint and figures match.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5409,
+  "output_tokens": 809,
+  "cost_usd": 0.0206393,
+  "duration_ms": 9070
+ }
+}

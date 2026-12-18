@@ -1,0 +1,17 @@
+{
+ "key": "0528265238710421f93e6287cc05e45a7eb846dc4478155d87c145c241993c11",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:57:16+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4436,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"QNT\", \"SUP\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}], \"message\": \"The claim says UBRELVY 50 mg 'ELIMINATED migraine pain' at 2 hours, but the PI reports only the percentage of patients pain free at 2 hours (19.2% and 21.8% vs 11.8% and 14.3% with placebo), meaning most patients were not pain free and the pain-free endpoint is not the same as eliminating pain. The 'VS' comparison is a placebo comparison and the PI does not report any head-to-head comparison with another treatment.\", \"suggestion\": \"In two studies, 19.2% and 21.8% of adults taking UBRELVY 50 mg were pain free at 2 hours, compared with 11.8% and 14.3% taking placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5422,
+  "output_tokens": 429,
+  "cost_usd": 0.00145562,
+  "duration_ms": 3194
+ }
+}

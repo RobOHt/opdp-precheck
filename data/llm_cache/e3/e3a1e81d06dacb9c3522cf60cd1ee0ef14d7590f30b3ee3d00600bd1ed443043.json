@@ -1,0 +1,17 @@
+{
+ "key": "e3a1e81d06dacb9c3522cf60cd1ee0ef14d7590f30b3ee3d00600bd1ed443043",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5435,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"For induction: ANKTIVA is recommended at a dose of 400 mcg administered intravesically with BCG once a week for 6 weeks.\"}, {\"passage\": \"P5\", \"quote\": \"A second induction course may be administered if complete response is not achieved at month 3.\"}, {\"passage\": \"P2\", \"quote\": \"For patients with an ongoing complete response at month 25 and later, maintenance instillations with BCG may be administered once a week for 3 weeks at months 25, 31, and 37 for a maximum of 9 additional instillations.\"}], \"message\": \"The schedule matches the PI: 400 mcg with BCG weekly for 6 weeks for induction, an optional second induction course if complete response is not achieved at month 3, maintenance at months 4, 7, 10, 13 and 19, and additional instillations at months 25, 31 and 37 for patients with an ongoing complete response.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5443,
+  "output_tokens": 1162,
+  "cost_usd": 0.0015467100000000002,
+  "duration_ms": 7019
+ }
+}

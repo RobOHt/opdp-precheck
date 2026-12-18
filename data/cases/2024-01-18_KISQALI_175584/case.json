@@ -1,0 +1,129 @@
+{
+ "letter": {
+  "letter_id": "2024-01-18_KISQALI_175584",
+  "date": "2024-01-18",
+  "letter_type": "untitled",
+  "company": "Novartis Pharmaceuticals Corporation",
+  "brand": "KISQALI",
+  "generic": "ribociclib",
+  "letter_url": "https://www.fda.gov/media/175584/download",
+  "material_type": "TV ad",
+  "material_description": "DTC broadcast advertisement \"KISQALI_MBC_Long Live-Post Meno_US_11.22\".",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/175585/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2024-01-18_KISQALI_175584/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "aaeaef94-f3f5-4367-8ea2-b181d7be2da8",
+   "version": 19,
+   "published_date": "2023-09-07",
+   "effective_date": "20230824",
+   "path": "data/raw/labels/aaeaef94-f3f5-4367-8ea2-b181d7be2da8/v19.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Quality of life claims rest on MONALEESA-2 design facts (exploratory PRO endpoint, no alpha allocation, assessment schedule) that the PI does not contain, and the overall survival finding is about SUPER reading speed and competing visuals; nothing is checkable from the PI alone.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2024-01-18_KISQALI_175584#r1",
+   "letter_id": "2024-01-18_KISQALI_175584",
+   "record_kind": "claim",
+   "claim_text": "And KISQALI helps preserve quality of life so you’re not just living, you’re living well.",
+   "location": "TV ad, voiceover, frames eight and nine",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "Quality of life was an exploratory secondary PRO endpoint in MONALEESA-2 with no alpha allocation, so the data cannot show that Kisqali preserves quality of life or lets patients live well; the PI contains no quality of life data.",
+   "fda_quote": "The PRO data in the cited references are, therefore, considered exploratory (i.e., hypothesis generating), and they do not, as you have claimed, demonstrate that Kisqali “helps preserve quality of life” or that it supports patients “living well.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-01-18_KISQALI_175584#r2",
+   "letter_id": "2024-01-18_KISQALI_175584",
+   "record_kind": "claim",
+   "claim_text": "PRESERVES QUALITY OF LIFE",
+   "location": "TV ad, graphic, frames eight and nine",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "Quality of life was an exploratory secondary PRO endpoint in MONALEESA-2 with no alpha allocation, so the data cannot show that Kisqali preserves quality of life or lets patients live well; the PI contains no quality of life data.",
+   "fda_quote": "The PRO data in the cited references are, therefore, considered exploratory (i.e., hypothesis generating), and they do not, as you have claimed, demonstrate that Kisqali “helps preserve quality of life” or that it supports patients “living well.”",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-01-18_KISQALI_175584#r3",
+   "letter_id": "2024-01-18_KISQALI_175584",
+   "record_kind": "claim",
+   "claim_text": "At a 26-month check-in, median time to worsening of at least 10% in quality of life score was 27.7 months with KISQALI + letrozole vs 27.6 months with placebo + letrozole.",
+   "location": "TV ad, SUPER, frame nine",
+   "categories": [
+    "SEC",
+    "QOL"
+   ],
+   "fda_reasoning": "The 26 month quality of life data come from an exploratory analysis with infrequent assessments, a seven day recall, an unvalidated 10% deterioration threshold, possible confounding and missing data after discontinuation, so they cannot support a quality of life benefit.",
+   "fda_quote": "The presentation of these data creates a misleading impression regarding the benefits of Kisqali because of the significant limitations to the PRO analysis performed in the MONALEESA-2 trial.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-01-18_KISQALI_175584#r4",
+   "letter_id": "2024-01-18_KISQALI_175584",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, SUPER at the bottom of frames seven and eight",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The overall survival SUPER that qualifies the live longer claims shows 48 words in about 5 seconds (576 words per minute) while competing audio, music, scene changes and larger graphics play, so viewers cannot read the material information.",
+   "fda_quote": "However, the presentation of the SUPER is undermined by multiple, competing presentational aspects that distract the viewer from material information about the benefits of Kisqali and, therefore, creates a misleading impression about the drug’s efficacy.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/aaeaef94-f3f5-4367-8ea2-b181d7be2da8/v19.xml"
+}

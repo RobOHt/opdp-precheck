@@ -1,0 +1,17 @@
+{
+ "key": "9969db60540b4f69b11684520b710227ba4b32fac069ce5fccf46f47c7dc8664",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:33:45+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3044,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Of the 77 evaluable patients with BCG-unresponsive CIS treated with ANKTIVA with BCG in QUILT-3.032, 10% (n = 8) progressed to muscle invasive (T2 or greater) bladder cancer, including 7 during the treatment period.\"}], \"message\": \"The claim presents the trial's 10% (8 of 77) progression rate as the consequence of delaying cystectomy, but the PI reports that 7 of the 8 progressions occurred during the treatment period and does not attribute the progression rate to surgical delay. The PI's delay-related statement is that risk increases the longer cystectomy is delayed.\", \"suggestion\": \"Delaying cystectomy in patients with BCG-unresponsive CIS could lead to muscle invasive or metastatic bladder cancer, which can be lethal, and the risk increases the longer cystectomy is delayed. In the clinical trial, 8 of 77 evaluable patients (10%) progressed to muscle invasive bladder cancer, 7 of them during treatment with ANKTIVA plus BCG. If your cancer does not completely respond after a second induction course, talk with your doctor about whether cystectomy is needed.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4136,
+  "output_tokens": 2115,
+  "cost_usd": 0.00189712,
+  "duration_ms": 10039
+ }
+}

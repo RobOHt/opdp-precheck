@@ -1,0 +1,17 @@
+{
+ "key": "9b006940cf5edc50ceee33a9570b301bccdb96496d1c6c8e4681ef1f1c76e406",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6693,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"11/21 (52.4%) in RECORLEV group and 1/18 (5.6%) in placebo group\"}], \"message\": \"The PI reports that 11/21 (52.4%) RECORLEV-randomized and 1/18 (5.6%) placebo-randomized patients had normal mUFC at the end of the randomized withdrawal phase, which matches the claim's population, endpoint and comparator. The PI notes that the placebo line should be interpreted with caution because most placebo patients were rescued early, so the reviewer may want to confirm that this caveat does not need to appear alongside the comparison.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5897,
+  "output_tokens": 1610,
+  "cost_usd": 0.0020164600000000003,
+  "duration_ms": 9801
+ }
+}

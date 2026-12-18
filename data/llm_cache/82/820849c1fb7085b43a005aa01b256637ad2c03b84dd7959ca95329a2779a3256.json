@@ -1,0 +1,17 @@
+{
+ "key": "820849c1fb7085b43a005aa01b256637ad2c03b84dd7959ca95329a2779a3256",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:46:23+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4867,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In both studies, the primary efficacy parameters were mean percent change in body weight and the percentage of patients achieving ≥5% weight reduction from baseline to Week 72\"}], \"message\": \"The claim implies that multiple treatments are showing the efficacy seen in this promotion, but the PI supports efficacy only for ZEPBOUND (tirzepatide) in the studies described. The PI reports no results for any other treatment, so the claim is broader than the evidence.\", \"suggestion\": \"In clinical studies, ZEPBOUND, used with a reduced-calorie diet and increased physical activity, reduced body weight compared with placebo at Week 72 in adults with obesity or overweight.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5205,
+  "output_tokens": 1165,
+  "cost_usd": 0.0014846599999999998,
+  "duration_ms": 7391
+ }
+}

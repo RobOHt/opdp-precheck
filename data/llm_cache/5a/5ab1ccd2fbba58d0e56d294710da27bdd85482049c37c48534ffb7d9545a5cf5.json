@@ -1,0 +1,17 @@
+{
+ "key": "5ab1ccd2fbba58d0e56d294710da27bdd85482049c37c48534ffb7d9545a5cf5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:37+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2517,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"randomization of patients to QULIPTA 60 mg once daily (N = 262)\"}], \"message\": \"The PI supports a once-daily oral tablet for preventive treatment of migraine in adults: the Study 3 dosing is once daily, the dosage form is tablets for oral use (P6), and the indication is preventive treatment of migraine in adults (P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4356,
+  "output_tokens": 438,
+  "cost_usd": 0.0009812100000000002,
+  "duration_ms": 5297
+ }
+}

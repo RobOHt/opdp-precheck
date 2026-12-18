@@ -1,0 +1,17 @@
+{
+ "key": "54ca88318ff173d40ad27ef9088858507d3143aadec470839093f2dd893e8bb3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:00:35+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5939,
+ "text": "{\"judgments\": [{\"claim_id\": \"c57\", \"verdict\": \"unsupported\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"For Intravesical Use Only. Do NOT administer by subcutaneous or intravenous or intramuscular routes.\"}], \"message\": \"The PI restricts how ANKTIVA is given (intravesical use only), but it does not state that the drug acts only on bladder cancer, so the word \\\"only\\\" is not supported. The claim also leaves out that the PI warns of progression to muscle invasive or metastatic bladder cancer with delayed cystectomy.\", \"suggestion\": \"ANKTIVA is given directly into the bladder (intravesical use).\"}, {\"claim_id\": \"c58\", \"verdict\": \"unsupported\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"Advise patients to immediately report prolonged irritable bladder symptoms or prolonged passage of red-colored urine to their healthcare provider.\"}], \"message\": \"The passages provided contain no comparison of side effects with BCG alone or any other treatment, so \\\"may reduce side effects\\\" has no support. The PI instead tells patients to report irritable bladder symptoms and red-colored urine, which signals that side effects occur.\", \"suggestion\": \"ANKTIVA can cause irritable bladder symptoms and red-colored urine. Tell your healthcare provider right away if these symptoms are prolonged.\"}, {\"claim_id\": \"c59\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"None of the passages describes the origin or chemical nature of the molecule, so the claim that it is a biologic similar to molecules made naturally by the body cannot be checked against the PI excerpts. The product description (PI Section 11) or the approval record would be needed to verify it.\", \"suggestion\": null}, {\"claim_id\": \"c60\", \"verdict\": \"needs_other_reference\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If patients with CIS do not have a complete response to treatment after a second induction course of ANKTIVA with BCG, reconsider cystectomy.\"}], \"message\": \"The passages do not say where or by whom ANKTIVA is administered, so the claim that patients need not change providers cannot be checked against the PI. The PI's treatment-decision language, such as reconsidering cystectomy, does not address provider location, so the statement would need an administration or dispensing reference.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5300,
+  "output_tokens": 4165,
+  "cost_usd": 0.003219820000000001,
+  "duration_ms": 20092
+ }
+}

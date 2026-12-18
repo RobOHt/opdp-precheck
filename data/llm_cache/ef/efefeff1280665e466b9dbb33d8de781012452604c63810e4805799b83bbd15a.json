@@ -1,0 +1,17 @@
+{
+ "key": "efefeff1280665e466b9dbb33d8de781012452604c63810e4805799b83bbd15a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:46+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5692,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"Patients greater than or equal to 30 kg (approximately 66 pounds or more): AUVI-Q 0.3 mg\"}, {\"passage\": \"P2\", \"quote\": \"Patients 15 to 30 kg (33 to 66 pounds): AUVI-Q 0.15 mg\"}, {\"passage\": \"P1\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}, {\"passage\": \"P10\", \"quote\": \"AUVI-Q should be injected into the middle of the outer thigh (through clothing, if necessary).\"}, {\"passage\": \"P10\", \"quote\": \"Each device is a single-dose injection.\"}], \"message\": \"The PI's dosing section assigns 0.3 mg at 30 kg or more, 0.15 mg at 15 to 30 kg, and 0.1 mg at 7.5 to 15 kg, and the counseling section gives the outer-thigh site, through-clothing use, and single-dose device. The population flag is a dosing-weight term, not an indication claim, so it does not apply.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5838,
+  "output_tokens": 1321,
+  "cost_usd": 0.00174211,
+  "duration_ms": 7841
+ }
+}

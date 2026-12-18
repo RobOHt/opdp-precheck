@@ -1,0 +1,17 @@
+{
+ "key": "e6f4ea409cc6dcc1e9ddf67d24b6c46a2e4bafbc375c21cea91b7fd209a47722",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:14:16+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2785,
+ "text": "{\"judgments\": [{\"claim_id\": \"c89\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The tagline \\\"What's Next in Birth Control\\\" implies Nextstellis is a newer or better option than other birth control. None of the cited PI passages makes a comparison with other methods or describes the product as an advance over them, so the implied superiority is unsupported.\", \"suggestion\": \"Name the product and its approved use directly, for example: \\\"NEXTSTELLIS (drospirenone and estetrol) is indicated for use by females of reproductive potential to prevent pregnancy.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4375,
+  "output_tokens": 1015,
+  "cost_usd": 0.00135696,
+  "duration_ms": 7564
+ }
+}

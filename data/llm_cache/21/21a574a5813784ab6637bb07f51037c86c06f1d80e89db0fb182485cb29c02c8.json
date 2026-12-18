@@ -1,0 +1,17 @@
+{
+ "key": "21a574a5813784ab6637bb07f51037c86c06f1d80e89db0fb182485cb29c02c8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:11:54+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 10127,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Suicidal thoughts and behavior, infections and lowered ability to fight them, liver problems, inflammatory bowel disease have occurred.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Suicidal thoughts and behavior, infections and lowered ability to fight them, liver problems, inflammatory bowel disease have occurred.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Before starting, get checked for infections, tuberculosis, and liver problems.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Suicidal thoughts and behavior, infections and lowered ability to fight them, liver problems, inflammatory bowel disease have occurred.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Suicidal thoughts and behavior, infections and lowered ability to fight them, liver problems, inflammatory bowel disease have occurred.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Risks appear only in small, brief end-of-spot superscripts and rapid voiceover, while benefit claims get large headlines and percentage superscripts across most of the spot.\"}, \"indication\": {\"statement\": \"For adults with active psoriatic arthritis.\", \"missing\": [], \"message\": \"The piece's indication statement accurately matches the PI's psoriatic arthritis indication and does not broaden it. The spot's clear-skin claims reference patients with moderate-to-severe psoriasis as efficacy context, not as an indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7107,
+  "output_tokens": 3253,
+  "cost_usd": 0.0036464,
+  "duration_ms": 15737
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "5b398fa0f5ed572153b1f7555b0b9da09262c7de07201b4f8668b2b564b8cb9a",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:05+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6884,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The number and percent of patients who had normal mUFC at the end of the randomized withdrawal phase was 11/21 (52.4%) in RECORLEV group and 1/18 (5.6%) in placebo group, and the treatment difference (CI) was 46.8% (16.5%, 70.2%).\"}, {\"passage\": \"P2\", \"quote\": \"followed by an 8-week double-blind, placebo-controlled, randomized withdrawal phase (NCT03277690).\"}], \"message\": \"The PI reports normal mUFC at the end of the randomized withdrawal phase in 52.4% of patients on Recorlev and 5.6% on placebo. These patients already had normal mUFC at baseline, and the phase lasted about 8 weeks, so the claim matches the population, endpoint, time point and comparator. The pro_claim flag does not apply because 'normal' here means a laboratory urinary cortisol value, not a patient-reported outcome.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6012,
+  "output_tokens": 827,
+  "cost_usd": 0.0232686,
+  "duration_ms": 11041
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "ebc40a25bf2d7fd6569ae7495b614d82e27cb461a3f2d319308ade372b3948f7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:40+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2458,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information, so the risks have no prominence relative to its dosing content.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Population: adults only\", \"Disease status: unresectable or metastatic disease\", \"ESCC first-line use requires combination with platinum-containing chemotherapy\", \"ESCC first-line use requires PD-L1 expression (CPS/TPS ≥1, as stated in the PI)\", \"Previously treated ESCC: single-agent use only after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor\", \"Gastric use is limited to HER2-negative gastric or gastroesophageal junction adenocarcinoma\", \"Gastric use requires PD-L1 expression (≥1) and combination with platinum and fluoropyrimidine-based chemotherapy\", \"Broadened: 'as a single agent' is listed for first-line ESCC and gastric cancer, but single-agent use is indicated only for previously treated ESCC\", \"Broadened: 'or with other therapeutic agents' implies any combination, but the indications specify platinum-based (and for gastric, fluoropyrimidine-based) chemotherapy\"], \"message\": \"The piece contains no statement of what TEVIMBRA is indicated for, only a dosing sentence that mentions ESCC and first-line gastric cancer. It also omits the PD-L1, HER2, prior-therapy, and combination requirements and implies single-agent first-line use that the label does not support.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2436,
+  "output_tokens": 1654,
+  "cost_usd": 0.0016077,
+  "duration_ms": 9393
+ }
+}

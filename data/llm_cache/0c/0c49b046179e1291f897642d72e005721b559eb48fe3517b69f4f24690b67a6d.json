@@ -1,0 +1,17 @@
+{
+ "key": "0c49b046179e1291f897642d72e005721b559eb48fe3517b69f4f24690b67a6d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:38:47+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4011,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy results and contains no risk information, so risk prominence cannot be comparable to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is present; use in Barrett's esophagus HGD is only implied by the efficacy data\", \"Omits the palliation indication for completely or partially obstructing esophageal cancer\", \"Omits the endobronchial NSCLC indications (microinvasive disease where surgery and radiotherapy are not indicated, and reduction of obstruction and symptom palliation)\", \"Omits the limitation of the Barrett's indication to patients who do not undergo esophagectomy\"], \"message\": \"The piece does not state what Photofrin is indicated for, so readers cannot identify its approved uses. The Barrett's HGD use is only implied, and the piece omits the esophageal cancer and lung cancer indications along with the esophagectomy limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2993,
+  "output_tokens": 1274,
+  "cost_usd": 0.0015619,
+  "duration_ms": 7222
+ }
+}

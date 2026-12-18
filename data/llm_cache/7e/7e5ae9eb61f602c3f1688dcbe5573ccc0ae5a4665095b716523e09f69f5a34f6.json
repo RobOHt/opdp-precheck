@@ -1,0 +1,17 @@
+{
+ "key": "7e5ae9eb61f602c3f1688dcbe5573ccc0ae5a4665095b716523e09f69f5a34f6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3844,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Adjunctive treatment of major depressive disorder (MDD) in adults\"}], \"message\": \"The PI approves Rexulti as adjunctive treatment of MDD in adults, which matches the first sentence. The second sentence matches the boxed warning, which states that safety and effectiveness have not been established in pediatric patients with MDD; that passage was not among the listed passages.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4349,
+  "output_tokens": 728,
+  "cost_usd": 0.00123712,
+  "duration_ms": 4799
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "df86d1cd2d2df38356a8b269c67c0115469f95fb23fd15feecdc6b0d8712cf2d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:07:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9347,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The tagline implies that Rexulti helps patients keep moving forward after setbacks, but no listed passage reports a quality of life, functional or patient-reported outcome. The listed passages are safety and medication guide text that do not bear on this benefit.\", \"suggestion\": \"Remove the tagline. The PI supports only a reduction in depressive symptoms (MADRS change from baseline at Week 6) in adjunctive treatment, not an improvement in ability to resume daily activities.\"}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}, {\"passage\": \"P10\", \"quote\": \"who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment\"}], \"message\": \"The footnote describes the study as a 6-week study in adults with ongoing symptoms, but the PI describes two placebo-controlled studies in adults with an inadequate response to 1 to 3 prior antidepressant courses and to 8 weeks of prospective antidepressant treatment. The footnote omits the placebo comparator and this prior-treatment requirement.\", \"suggestion\": \"*Two 6-week, placebo-controlled studies in adults with major depressive disorder who had an inadequate response to prior antidepressant treatment and were taking an antidepressant (adjunctive treatment). Individual results may vary.\"}, {\"claim_id\": \"c19\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}, {\"passage\": \"P10\", \"quote\": \"who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment\"}], \"message\": \"The footnote describes the study as a 6-week study in adults with ongoing symptoms, but the PI describes two placebo-controlled studies in adults with an inadequate response to 1 to 3 prior antidepressant courses and to 8 weeks of prospective antidepressant treatment. The footnote omits the placebo comparator and this prior-treatment requirement.\", \"suggestion\": \"*Two 6-week, placebo-controlled studies in adults with major depressive disorder who had an inadequate response to prior antidepressant treatment and were taking an antidepressant (adjunctive treatment). Individual results may vary.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7032,
+  "output_tokens": 3898,
+  "cost_usd": 0.00347401,
+  "duration_ms": 19283
+ }
+}

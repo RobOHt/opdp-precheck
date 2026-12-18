@@ -1,0 +1,17 @@
+{
+ "key": "ae0e6103e01cc97c9550833b41847d5df744d3554219431c848c1fbc0105edbf",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:34:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4305,
+ "text": "{\"judgments\": [{\"claim_id\": \"c4\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Complete Response Rate (95% CI) | ANKTIVA with BCG (n=77): 62% (51, 73)\"}, {\"passage\": \"P7\", \"quote\": \"Of the 77 evaluable patients with BCG-unresponsive CIS treated with ANKTIVA with BCG in QUILT-3.032, 10% (n = 8) progressed to muscle invasive (T2 or greater) bladder cancer, including 7 during the treatment period.\"}], \"message\": \"The claim says the cancer was \\\"eliminated,\\\" but the PI reports a complete response rate of 62% (n=77) and describes response without saying the cancer was eliminated. The PI also reports that 10% progressed to muscle invasive disease, and that response was defined by negative cystoscopy and urine cytology, so \\\"eliminated\\\" overstates what the response shows. The nearby 71% (n=100) figure is not found in the PI, which reports 62% (n=77).\", \"suggestion\": \"Complete response was achieved in 62% of patients (95% CI: 51, 73) treated with ANKTIVA with BCG in QUILT-3.032 (n=77).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5066,
+  "output_tokens": 453,
+  "cost_usd": 0.015639,
+  "duration_ms": 8717
+ }
+}

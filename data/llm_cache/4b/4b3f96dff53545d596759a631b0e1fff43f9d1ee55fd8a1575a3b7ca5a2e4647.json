@@ -1,0 +1,17 @@
+{
+ "key": "4b3f96dff53545d596759a631b0e1fff43f9d1ee55fd8a1575a3b7ca5a2e4647",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3150,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"COTEMPLA XR-ODT is given orally once daily in the morning.\"}, {\"passage\": \"P6\", \"quote\": \"Patients are advised to take COTEMPLA XR-ODT consistently either with food or without food. ( 2.2)\"}, {\"passage\": \"P5\", \"quote\": \"Take COTEMPLA XR-ODT right after opening the blister pack.\"}, {\"passage\": \"P1\", \"quote\": \"Place the whole tablet on the tongue and allow it to disintegrate without chewing or crushing.\"}, {\"passage\": \"P4\", \"quote\": \"No liquid is needed to take the tablet.\"}], \"message\": \"The administration instructions match the PI: once daily in the morning, consistently with or without food, taken right after opening the blister pack, placed whole on the tongue without chewing or crushing, and no liquid needed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4621,
+  "output_tokens": 344,
+  "cost_usd": 0.0127112,
+  "duration_ms": 5342
+ }
+}

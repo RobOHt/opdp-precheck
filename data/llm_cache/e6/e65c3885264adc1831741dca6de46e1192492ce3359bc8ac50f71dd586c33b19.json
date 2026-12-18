@@ -1,0 +1,17 @@
+{
+ "key": "e65c3885264adc1831741dca6de46e1192492ce3359bc8ac50f71dd586c33b19",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4846,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"AHI (events/hr) | Change from baseline | -5.3 | -25.3 | -5.5 | -29.3\"}, {\"passage\": \"P2\", \"quote\": \"AHI (events/hr) | Baseline mean | 50.1 | 52.9 | 53.1 | 46.1\"}], \"message\": \"The 52.9 to -25.3 and 50.1 to -5.3 AHI values at Week 52 appear in Table 9, and the 52-week design, moderate to severe OSA with obesity, and diet and activity instruction are supported. The passages do not label the table columns or name a placebo arm, so the comparator and which study the values come from cannot be confirmed from the passages provided.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5285,
+  "output_tokens": 2683,
+  "cost_usd": 0.00237296,
+  "duration_ms": 13645
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "9c4f42e14edfd613314a3c0c707300fecb1210e4580d044f9f8aacbcfdd86fa7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:31:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3743,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents an efficacy result with no risk information at all, so the risks are absent rather than presented with comparable prominence to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The chronic weight-management indication (reducing excess body weight and maintaining weight reduction long term in adults with obesity, or adults with overweight plus at least one weight-related comorbid condition) is omitted entirely.\", \"The piece describes a trial population of adults unable or unwilling to use PAP therapy, which could be read as a prior-treatment or PAP-refractory requirement that the labeled OSA indication does not contain.\", \"The Limitations of Use are omitted: coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended.\", \"The requirement to use the drug with a reduced-calorie diet and increased physical activity appears only as trial background, not as a stated labeled combination with the drug.\"], \"message\": \"The piece does not state what Zepbound is indicated for; it only reports a trial result in adults with moderate to severe OSA and obesity who were unable or unwilling to use PAP therapy. The piece should state both labeled indications and the coadministration limitation, and should not imply that the PAP-refractory trial population is a labeled requirement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2915,
+  "output_tokens": 1709,
+  "cost_usd": 0.0017567,
+  "duration_ms": 9422
+ }
+}

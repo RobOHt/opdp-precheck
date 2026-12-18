@@ -1,0 +1,228 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_CONTRAVE_188701",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Nalpropion Pharmaceuticals, LLC",
+  "brand": "CONTRAVE",
+  "generic": "naltrexone hydrochloride and bupropion hydrochloride",
+  "letter_url": "https://www.fda.gov/media/188701/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television broadcast advertisement (TV ad) titled “CONTRAVE TV Spot 60 Sec_v2” (CON- 2306)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188702/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_CONTRAVE_188701/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "485ff360-32c8-11df-928b-0002a5d5c51b",
+   "version": 25,
+   "published_date": "2025-05-12",
+   "effective_date": "20250507",
+   "path": "data/raw/labels/485ff360-32c8-11df-928b-0002a5d5c51b/v25.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard with a text layer. The Medication Guide is one untitled SPL section (sec-114) in the pinned label, so Medication Guide citations resolve to it. The cravings question is split over frames 10 and 11 on two storyboard pages, so it is not contiguous on any one page (claim_in_exhibit false); the “2 ways” VO is split over frames 19 and 20 on one page and was confirmed by eye.",
+  "categories": [
+   "RISK",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r1",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "claim",
+   "claim_text": "CONTRAVE helps keep those cravings away.",
+   "location": "Audio Voice Over (AVO), song lyrics, Frame 5",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims and on-screen text present Contrave's two-way action on hunger and cravings as a fully understood mechanism behind its weight loss. The PI's Mechanism of Action says nonclinical studies only suggest effects on two brain areas and that the exact neurochemical effects of Contrave leading to weight loss are not fully understood; the SUPER saying so lacks comparable emphasis.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that Contrave’s mechanism of action in relation to its therapeutic effect is fully understood when this is not the case.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "S12.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r2",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "claim",
+   "claim_text": "Is it hard to lose weight because it can be difficult to control cravings?",
+   "location": "AVO, Frames 10-11",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims and on-screen text present Contrave's two-way action on hunger and cravings as a fully understood mechanism behind its weight loss. The PI's Mechanism of Action says nonclinical studies only suggest effects on two brain areas and that the exact neurochemical effects of Contrave leading to weight loss are not fully understood; the SUPER saying so lacks comparable emphasis.",
+   "fda_quote": "Additionally, these claims and presentations create a misleading impression about the physiology of weight loss, when the contribution of opioid antagonism and dopamine and norepinephrine neuronal reuptake inhibition to weight loss efficacy is not fully understood.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "S12.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r3",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "claim",
+   "claim_text": "It is designed to work in 2 ways to help reduce hunger and control cravings.",
+   "location": "AVO",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims and on-screen text present Contrave's two-way action on hunger and cravings as a fully understood mechanism behind its weight loss. The PI's Mechanism of Action says nonclinical studies only suggest effects on two brain areas and that the exact neurochemical effects of Contrave leading to weight loss are not fully understood; the SUPER saying so lacks comparable emphasis.",
+   "fda_quote": "Thus, the impression that Contrave’s mechanism of action and neurochemical effects are fully understood is misleading.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "S12.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r4",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "claim",
+   "claim_text": "2 Ways Reduce Hunger Control Cravings",
+   "location": "ON-SCREEN TEXT, Frames 19-20",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims and on-screen text present Contrave's two-way action on hunger and cravings as a fully understood mechanism behind its weight loss. The PI's Mechanism of Action says nonclinical studies only suggest effects on two brain areas and that the exact neurochemical effects of Contrave leading to weight loss are not fully understood; the SUPER saying so lacks comparable emphasis.",
+   "fda_quote": "These claims and presentations are misleading because they suggest that Contrave’s mechanism of action in relation to its therapeutic effect is fully understood when this is not the case.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "S12.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r5",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The TV ad presents uses and benefits, but its major statement leaves out the warning and precaution for activation of mania that the Medication Guide describes (bupropion can make people who were manic or depressed in the past manic or depressed again).",
+   "fda_quote": "The TV ad is also misleading because it includes claims and presentations about the uses and benefits of Contrave but fails to include the warning and precaution for activation of mania.",
+   "label_sections_cited": [
+    "warning and precaution for activation of mania",
+    "“What are the possible side effects of CONTRAVE?” section of the Medication Guide (MG)"
+   ],
+   "label_section_ids": [
+    "S5.8",
+    "sec-114"
+   ],
+   "omitted_risks": [
+    "5.8 Activation of Mania"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r6",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "major statement, Frame 22 (“Call a doctor right away if any unusual changes in mood, behaviors, thoughts, or feelings occur.”)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The major statement tells viewers to call a doctor about unusual changes in mood, behaviors, thoughts or feelings but leaves out the Medication Guide's directive to stop taking Contrave and call a healthcare provider right away.",
+   "fda_quote": "This claim includes the recommendation to call a healthcare provider, but fails to communicate the directive to stop taking Contrave.",
+   "label_sections_cited": [
+    "“What is the most important information I should know about CONTRAVE?” section of the MG"
+   ],
+   "label_section_ids": [
+    "sec-114"
+   ],
+   "omitted_risks": [
+    "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS",
+    "5.1 Suicidal Behavior and Ideation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_CONTRAVE_188701#r7",
+   "letter_id": "2025-09-09_CONTRAVE_188701",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "major statement, frame 24 (“Do not take CONTRAVE if you have…history of seizures”)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The major statement mentions a history of seizures only as a contraindication and does not adequately convey that Contrave can cause seizures, as the Medication Guide's side effects section describes.",
+   "fda_quote": "By omitting these serious risks associated with Contrave and material information pertaining to the risks of Contrave, the TV ad creates a misleading impression of the drug’s safety.",
+   "label_sections_cited": [
+    "“What are the possible side effects of CONTRAVE?” section of the MG"
+   ],
+   "label_section_ids": [
+    "sec-114"
+   ],
+   "omitted_risks": [
+    "5.3 Seizures"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/485ff360-32c8-11df-928b-0002a5d5c51b/v25.xml"
+}

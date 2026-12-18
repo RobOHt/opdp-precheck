@@ -1,0 +1,17 @@
+{
+ "key": "d5ad4c641ef610adf35fd84a2e28863daa4c14c196945a54531991a003b271af",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2517,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"QULIPTA is indicated for the preventive treatment of migraine in adults.\"}, {\"passage\": \"P5\", \"quote\": \"Study 3 (NCT03855137) included randomization of patients to QULIPTA 60 mg once daily (N = 262) or placebo (N = 259) for 12 weeks.\"}], \"message\": \"The indication (preventive treatment of migraine in adults) matches the PI, and the PI shows once-daily dosing in Study 3 (60 mg once daily). The passages listed do not include the Dosage and Administration section or a description of the tablet formulation, so the 'once-daily' dosing statement across approved doses cannot be fully confirmed here.\", \"suggestion\": \"Confirm against Section 2 (Dosage and Administration) that once-daily dosing applies to all approved doses and indications, or reword to: 'QULIPTA is a prescription medicine for the preventive treatment of migraine in adults.'\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4332,
+  "output_tokens": 382,
+  "cost_usd": 0.011935000000000001,
+  "duration_ms": 4614
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0243ccaad37e31570f04df5093a4f2553abbb8ad4eaca898848f102fd77a6fcc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:21:09+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3346,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [\"SUP\", \"EFF\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"PLUVICTO plus BSoC: 17 (9)\"}, {\"passage\": \"P4\", \"quote\": \"BSoC administered at the investigator’s discretion included ketoconazole; radiation therapy to localized prostate cancer targets; bone-targeted agents; ADT; ARPIs.\"}, {\"passage\": \"P5\", \"quote\": \"VISION\"}], \"message\": \"The linked passages describe the VISION study, not PSMAfore, and report a complete response of 9% with PLUVICTO plus BSoC versus 0% with BSoC alone. None of the claim's figures (49%, 14%, 21%, 2.8%) or its comparison with switching to a different ARPI appear in the linked passages, so the PSMAfore results in the full PI section 14.1 would need to be checked before the claim can be assessed.\", \"suggestion\": \"In the VISION study of adults with PSMA-positive mCRPC previously treated with ARPI therapy and taxane-based chemotherapy, PLUVICTO plus BSoC produced a complete response in 9% of patients versus 0% with BSoC alone.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4277,
+  "output_tokens": 3231,
+  "cost_usd": 0.00247002,
+  "duration_ms": 17101
+ }
+}

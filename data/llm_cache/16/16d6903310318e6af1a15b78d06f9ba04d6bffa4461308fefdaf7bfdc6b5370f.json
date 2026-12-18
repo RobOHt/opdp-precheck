@@ -1,0 +1,17 @@
+{
+ "key": "16d6903310318e6af1a15b78d06f9ba04d6bffa4461308fefdaf7bfdc6b5370f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 12360,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Life-threatening lung problems and abnormal heartbeats can occur.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Life-threatening lung problems and abnormal heartbeats can occur.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"KISQALI may cause serious skin reactions, liver problems, and low white blood cell counts that may result in serious infections.\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"as it can harm an unborn baby.\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risks appear in on-screen text and voiceover in the body of the spot rather than a footer, but each serious risk gets a single brief line, followed by a benign \\\"Common side effects\\\" line, while the survival figures and \\\"help me live longer\\\" benefit claims are repeated and given more emphasis.\"}, \"indication\": {\"statement\": \"KISQALI® (ribociclib) is a treatment for adults with HR+, HER2- metastatic breast cancer in combination with a nonsteroidal aromatase inhibitor (NSAl) as the first endocrine-based therapy.\", \"missing\": [\"Adjuvant treatment of stage II and III early breast cancer at high risk of recurrence is omitted.\", \"Combination with fulvestrant as initial endocrine-based therapy is omitted.\", \"Use following disease progression on endocrine therapy is omitted, because \\\"as the first endocrine-based therapy\\\" limits use to initial therapy only.\", \"The PI allows any aromatase inhibitor; the piece limits it to nonsteroidal aromatase inhibitors.\", \"The narrator's line \\\"KISQALI with an aromatase inhibitor is for adults with HR-positive, HER2-negative metastatic breast cancer\\\" drops the first-line restriction, which broadens the indication and conflicts with the on-screen statement.\"], \"message\": \"The piece's on-screen indication limits KISQALI to first-line metastatic use with a nonsteroidal aromatase inhibitor, omitting the adjuvant early breast cancer indication, the fulvestrant combinations, and use after progression on endocrine therapy. The narrator's version drops the first-line limit, so the piece's own indication statements are inconsistent.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6785,
+  "output_tokens": 3969,
+  "cost_usd": 0.004030100000000001,
+  "duration_ms": 20990
+ }
+}

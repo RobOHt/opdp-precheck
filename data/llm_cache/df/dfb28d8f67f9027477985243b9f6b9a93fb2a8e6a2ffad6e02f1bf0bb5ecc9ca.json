@@ -1,0 +1,17 @@
+{
+ "key": "dfb28d8f67f9027477985243b9f6b9a93fb2a8e6a2ffad6e02f1bf0bb5ecc9ca",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:14:01+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3760,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Complete cure defined as 0% clinical involvement of the target toenail plus negative KOH and negative culture.\"}, {\"passage\": \"P1\", \"quote\": \"Trial 1 JUBLIA (N=656): 117 17.8% | Trial 1 Vehicle (N=214): 7 3.3%\"}], \"message\": \"The 17.8% and 15.2% figures are accurate, but the PI's complete cure rates are measured at Week 52, four weeks after the 48 weeks of therapy, and the claim's 'compared with' framing is not a head-to-head comparison the PI describes; the 'cure' wording also needs to match the PI's definition of complete cure as 0% involvement plus mycologic cure. The PI does not report a head-to-head comparison with other treatments, so the comparison here is only against vehicle.\", \"suggestion\": \"In a placebo-controlled trial (vehicle), 17.8% and 15.2% of patients treated with JUBLIA for 48 weeks had complete cure (0% toenail involvement plus negative KOH and culture) at Week 52, compared with 3.3% and 5.5% using vehicle.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4647,
+  "output_tokens": 448,
+  "cost_usd": 0.0012015200000000002,
+  "duration_ms": 4755
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "ec8e8495536b480d5c8debc9de79e3b10c4276354ea2f36401e80e77b13cb195",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:13:14+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 13702,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit figures such as 71%, 84%, and 99% are headlined in the main body, while the only safety content is an Indication and Important Safety Information section reached through links and footers, and it never states the delayed-cystectomy risk.\"}, \"indication\": {\"statement\": \"ANKTIVA is an interleukin-15 (IL-15) receptor agonist indicated with Bacillus Calmette-Guérin (BCG) for the treatment of adult patients with BCG-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors.\", \"missing\": [], \"message\": \"The piece's indication matches the PI on population, BCG combination, and CIS with or without papillary tumors. Its 'Who Should Consider' section adds a 'high-risk' criterion and an 'unable or unwilling to have their bladder surgically removed' option that are not in the PI indication, which narrows rather than broadens it.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7093,
+  "output_tokens": 2242,
+  "cost_usd": 0.00216878,
+  "duration_ms": 12420
+ }
+}

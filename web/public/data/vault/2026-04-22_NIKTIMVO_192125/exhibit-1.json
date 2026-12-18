@@ -1,0 +1,1251 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381",
+  "version": 5,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 47848,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "2c9f8cb6af498cd8",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 227
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 NIKTIMVO is a colony stimulating factor-1 receptor (CSF-1R)-blocking antibody indicated for the treatment of chronic graft-versus-host dis",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 273
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The median time to first response was 1.5 months (range, 0.9 to 5.1 months).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 40411,
+      "text_end_index__sys": 40487
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the mod",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41684,
+      "text_end_index__sys": 41909
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The efficacy of NIKTIMVO was evaluated in AGAVE-201 (NCT04710576), a randomized, open-label, multicenter study",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 35107,
+      "text_end_index__sys": 35217
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41460,
+      "text_end_index__sys": 41536
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41580,
+      "text_end_index__sys": 41657
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41002,
+      "text_end_index__sys": 41078
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Overall response rate, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41232,
+      "text_end_index__sys": 41314
+     }
+    }
+   ],
+   "anchor_keys": [
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p2",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p1",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+    "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Is your chronic graft-versus-host disease (GVHD) holding you back?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       174.5,
+       1354.0,
+       525.0,
+       1354.0,
+       174.5,
+       1339.0,
+       525.0,
+       1339.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, IND): The question invites any patient with cGVHD to consider Niktimvo and implies it will free them from limits on daily life, but the PI reports no patient-reported or quality of life benefit. The PI limits use to cGVHD after failure of at least two prior lines of systemic therapy in patients weighing at least 40 kg, and the question does not state this.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       174.5,
+       1354.0,
+       525.0,
+       1354.0,
+       174.5,
+       1339.0,
+       525.0,
+       1339.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The tagline implies a benefit (staying ahead of the disease, possibly preventing progression or worsening), but the PI passages listed (storage and how supplied) say nothing on this. The PI reports only overall response (all partial responses, 0% complete) with a median duration of response of 1.9 months.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       176.5,
+       1332.0,
+       577.5,
+       1332.0,
+       176.5,
+       1317.0,
+       577.5,
+       1317.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo is the FIRST and ONLY treatment that takes a different approach to treat chronic GVHD in people who weigh at least 88.2 pounds (40 kg) and received at least 2 prior treatments that did not work.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       159.5,
+       1058.5,
+       533.5,
+       1058.5,
+       159.5,
+       1047.0,
+       533.5,
+       1047.0,
+       159.0,
+       1049.0,
+       557.0,
+       1049.0,
+       159.0,
+       1036.0,
+       557.0,
+       1036.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The population matches the indication, and the PI describes the drug as a CSF-1R-blocking antibody. But whether it is the first and only treatment with this approach is a approval-history claim the PI cannot establish. FDA approval history or other substantiation is needed, and 'different approach' is not defined.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       159.5,
+       1058.5,
+       533.5,
+       1058.5,
+       159.5,
+       1047.0,
+       533.5,
+       1047.0,
+       159.0,
+       1049.0,
+       557.0,
+       1049.0,
+       159.0,
+       1036.0,
+       557.0,
+       1036.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo may offer fast and lasting responses",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       179.0,
+       958.5,
+       314.0,
+       958.5,
+       179.0,
+       945.5,
+       314.0,
+       945.5,
+       225.0,
+       947.0,
+       268.0,
+       947.0,
+       225.0,
+       937.0,
+       268.0,
+       937.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim suggests quick and durable responses, but the PI reports a median time to first response of 1.5 months and a median duration of response of only 1.9 months. 'May' does not cure the implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       179.0,
+       958.5,
+       314.0,
+       958.5,
+       179.0,
+       945.5,
+       314.0,
+       945.5,
+       225.0,
+       947.0,
+       268.0,
+       947.0,
+       225.0,
+       937.0,
+       268.0,
+       937.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "If you continue to experience chronic GVHD symptoms, ask your doctor if it's time for Niktimvo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       220.0,
+       850.0,
+       644.0,
+       850.0,
+       220.0,
+       835.0,
+       644.0,
+       835.0,
+       370.5,
+       835.5,
+       493.0,
+       835.5,
+       370.5,
+       822.5,
+       493.0,
+       822.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The call to action invites patients to ask about Niktimvo for any ongoing cGVHD symptoms without stating that it is indicated only after failure of at least two prior systemic therapies in patients weighing at least 40 kg. The PI does not support symptom relief beyond exploratory analyses.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       220.0,
+       850.0,
+       644.0,
+       850.0,
+       220.0,
+       835.0,
+       644.0,
+       835.0,
+       370.5,
+       835.5,
+       493.0,
+       835.5,
+       370.5,
+       822.5,
+       493.0,
+       822.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is a statement about a patient support program, not a claim about the drug's efficacy or safety.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       297.5,
+       780.0,
+       672.0,
+       780.0,
+       297.5,
+       767.0,
+       672.0,
+       767.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "in a study of people experiencing chronic GVHD symptoms after taking at least 2 therapies, Niktimvo™ (axatilimab-csfr) delivered fast and lasting responses",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       240.0,
+       1857.0,
+       623.5,
+       1857.0,
+       240.0,
+       1845.5,
+       623.5,
+       1845.5,
+       202.5,
+       1844.5,
+       660.0,
+       1844.5,
+       202.5,
+       1821.0,
+       660.0,
+       1821.0,
+       386.0,
+       1820.0,
+       477.5,
+       1820.0,
+       386.0,
+       1803.5,
+       477.5,
+       1803.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT, SEC): The claim states as fact that responses were fast and lasting, but the PI reports a median time to first response of 1.5 months and a median duration of response of 1.9 months. The study was open label, and the 12-month measure applies only to responders.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       240.0,
+       1857.0,
+       623.5,
+       1857.0,
+       240.0,
+       1845.5,
+       623.5,
+       1845.5,
+       202.5,
+       1844.5,
+       660.0,
+       1844.5,
+       202.5,
+       1821.0,
+       660.0,
+       1821.0,
+       386.0,
+       1820.0,
+       477.5,
+       1820.0,
+       386.0,
+       1803.5,
+       477.5,
+       1803.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo was studied in 79 people who had received a stem cell transplant, received at least 2 prior treatments for chronic graft-versus-host disease (GVHD), and weighed at least 88.2 pounds (4O kg).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.5,
+       1748.5,
+       638.5,
+       1748.5,
+       176.5,
+       1738.5,
+       638.5,
+       1738.5,
+       175.5,
+       1739.0,
+       467.0,
+       1739.0,
+       175.5,
+       1727.5,
+       467.0,
+       1727.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The PI describes patients with recurrent or refractory cGVHD who required additional treatment, but the claim omits that and states a stem cell transplant and weight criteria the passages do not describe. The count of 79 is in Table 5 (N = 79), but the study description given here should be confirmed against the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.5,
+       1748.5,
+       638.5,
+       1748.5,
+       176.5,
+       1738.5,
+       638.5,
+       1738.5,
+       175.5,
+       1739.0,
+       467.0,
+       1739.0,
+       175.5,
+       1727.5,
+       467.0,
+       1727.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Most people achieved a response with Niktimvo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1686.0,
+       436.0,
+       1686.0,
+       175.0,
+       1669.0,
+       436.0,
+       1669.0,
+       175.0,
+       1668.5,
+       238.0,
+       1668.5,
+       175.0,
+       1653.0,
+       238.0,
+       1653.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim is shown with a definition of response that leads with complete response (resolution of all signs and symptoms), implying complete responses. The PI reports 0% complete response; all 59 responses (75%) were partial.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1686.0,
+       436.0,
+       1686.0,
+       175.0,
+       1669.0,
+       436.0,
+       1669.0,
+       175.0,
+       1668.5,
+       238.0,
+       1668.5,
+       175.0,
+       1653.0,
+       238.0,
+       1653.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "75% of people (59 out of 79) experienced a response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       484.5,
+       1669.0,
+       628.5,
+       1669.0,
+       484.5,
+       1656.0,
+       628.5,
+       1656.0,
+       484.5,
+       1654.5,
+       603.5,
+       1654.5,
+       484.5,
+       1643.0,
+       603.5,
+       1643.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The 75% figure matches the PI, but it is presented next to a definition that includes complete response (resolution of all signs and symptoms). The PI reports 0 (0%) complete responses; all responses were partial.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       484.5,
+       1669.0,
+       628.5,
+       1669.0,
+       484.5,
+       1656.0,
+       628.5,
+       1656.0,
+       484.5,
+       1654.5,
+       603.5,
+       1654.5,
+       484.5,
+       1643.0,
+       603.5,
+       1643.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Some people saw a fast response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1543.0,
+       409.0,
+       1543.0,
+       175.0,
+       1525.5,
+       409.0,
+       1525.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): Describing the response as fast implies a speed the PI does not show; the median time to first response was 1.5 months, with a range up to 5.1 months. The statement also applies only to responders.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1543.0,
+       409.0,
+       1543.0,
+       175.0,
+       1525.5,
+       409.0,
+       1525.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Of the people who responded to treatment, half saw their first response in 6 weeks or less",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       239.0,
+       1518.0,
+       398.5,
+       1518.0,
+       239.0,
+       1505.0,
+       398.5,
+       1505.0,
+       238.5,
+       1504.0,
+       381.0,
+       1504.0,
+       238.5,
+       1492.5,
+       381.0,
+       1492.5,
+       238.5,
+       1491.5,
+       298.0,
+       1491.5,
+       238.5,
+       1479.5,
+       298.0,
+       1479.5,
+       238.5,
+       1479.0,
+       368.5,
+       1479.0,
+       238.5,
+       1462.5,
+       368.5,
+       1462.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The PI reports a median time to first response of 1.5 months (about 6.5 weeks), not 6 weeks or less. Half seeing a response by 6 weeks is a different figure than the PI reports.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       239.0,
+       1518.0,
+       398.5,
+       1518.0,
+       239.0,
+       1505.0,
+       398.5,
+       1505.0,
+       238.5,
+       1504.0,
+       381.0,
+       1504.0,
+       238.5,
+       1492.5,
+       381.0,
+       1492.5,
+       238.5,
+       1491.5,
+       298.0,
+       1491.5,
+       238.5,
+       1479.5,
+       298.0,
+       1479.5,
+       238.5,
+       1479.0,
+       368.5,
+       1479.0,
+       238.5,
+       1462.5,
+       368.5,
+       1462.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The time to first response ranged from 4 weeks to 22 weeks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.5,
+       1448.5,
+       408.5,
+       1448.5,
+       176.5,
+       1438.5,
+       408.5,
+       1438.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The range of 4 to 22 weeks corresponds to 0.9 to 5.1 months in the PI, so the figures are consistent. However, the claim covers only responders and is presented as a range without the median of 1.5 months.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.5,
+       1448.5,
+       408.5,
+       1448.5,
+       176.5,
+       1438.5,
+       408.5,
+       1438.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo provided lasting responses",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       436.5,
+       1543.5,
+       690.5,
+       1543.5,
+       436.5,
+       1524.5,
+       690.5,
+       1524.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim says responses were lasting, but the PI reports a median duration of response of only 1.9 months (95% CI: 1.6, 3.5).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       436.5,
+       1543.5,
+       690.5,
+       1543.5,
+       436.5,
+       1524.5,
+       690.5,
+       1524.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "More than half (60%) of the people who showed a response to Niktimvo continued to respond for at least 1 year",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       502.0,
+       1518.5,
+       674.0,
+       1518.5,
+       502.0,
+       1504.5,
+       674.0,
+       1504.5,
+       502.5,
+       1505.0,
+       679.5,
+       1505.0,
+       502.5,
+       1491.5,
+       679.5,
+       1491.5,
+       503.0,
+       1491.5,
+       610.5,
+       1491.5,
+       503.0,
+       1480.0,
+       610.5,
+       1480.0,
+       501.5,
+       1480.0,
+       648.5,
+       1480.0,
+       501.5,
+       1460.5,
+       648.5,
+       1460.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The PI's 60% is the share of responders with no death or new systemic therapy for at least 12 months, not those who continued to respond. The claim also leaves out the median duration of response of 1.9 months.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       502.0,
+       1518.5,
+       674.0,
+       1518.5,
+       502.0,
+       1504.5,
+       674.0,
+       1504.5,
+       502.5,
+       1505.0,
+       679.5,
+       1505.0,
+       502.5,
+       1491.5,
+       679.5,
+       1491.5,
+       503.0,
+       1491.5,
+       610.5,
+       1491.5,
+       503.0,
+       1480.0,
+       610.5,
+       1480.0,
+       501.5,
+       1480.0,
+       648.5,
+       1480.0,
+       501.5,
+       1460.5,
+       648.5,
+       1460.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "People achieved responses in multiple affected organs",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.5,
+       1400.5,
+       544.0,
+       1400.5,
+       175.5,
+       1384.0,
+       544.0,
+       1384.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI reports only an overall response rate and does not report response by organ. The claim of responses in multiple organs is not supported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.5,
+       1400.5,
+       544.0,
+       1400.5,
+       175.5,
+       1384.0,
+       544.0,
+       1384.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo offered symptom improvement",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1088.5,
+       460.0,
+       1088.5,
+       175.0,
+       1071.5,
+       460.0,
+       1071.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QOL, SEC): The claim states symptom improvement as an established benefit, but the PI describes the patient-reported symptom result only as an exploratory analysis supporting ORR, in 56% of patients. The PI does not establish symptom improvement as a primary or controlled endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       175.0,
+       1088.5,
+       460.0,
+       1088.5,
+       175.0,
+       1071.5,
+       460.0,
+       1071.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "44 out of 79 people who received Niktimvo (56%) reported improvement in the specific chronic GVHD symptoms assessed in the study.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.0,
+       1063.5,
+       516.0,
+       1063.5,
+       176.0,
+       1052.0,
+       516.0,
+       1052.0,
+       175.5,
+       1054.0,
+       359.0,
+       1054.0,
+       175.5,
+       1042.0,
+       359.0,
+       1042.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QOL, SEC): The 56% figure matches the PI, but it comes from an exploratory analysis in an open-label study and is defined as at least a 7-point decrease in the modified Lee Symptom Scale score. The claim presents it as established symptom improvement without that definition or the exploratory, open-label context.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       176.0,
+       1063.5,
+       516.0,
+       1063.5,
+       176.0,
+       1052.0,
+       516.0,
+       1052.0,
+       175.5,
+       1054.0,
+       359.0,
+       1054.0,
+       175.5,
+       1042.0,
+       359.0,
+       1042.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Niktimvo may provide fast and lasting responses across a range of affected organs",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       246.5,
+       963.0,
+       680.5,
+       963.0,
+       246.5,
+       948.0,
+       680.5,
+       948.0,
+       246.5,
+       947.5,
+       290.0,
+       947.5,
+       246.5,
+       934.0,
+       290.0,
+       934.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim suggests fast and lasting responses, but the PI reports a median time to first response of 1.5 months and a median duration of response of 1.9 months, with 0% complete response. The PI also reports only an overall response and no response by organ, so the claim of responses across a range of affected organs has no PI support. 'May' does not cure the implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       246.5,
+       963.0,
+       680.5,
+       963.0,
+       246.5,
+       948.0,
+       680.5,
+       948.0,
+       246.5,
+       947.5,
+       290.0,
+       947.5,
+       246.5,
+       934.0,
+       290.0,
+       934.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e17671b19f1b326ea18bcad0cbe0de40ee6fe1e513f617288e4167a5d5f30b2f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:13+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4427,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test [see Dosage and Administration (2.1)], who have received at least one prior systemic therapy.\"}, {\"passage\": \"P3\", \"quote\": \"This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR) [see Clinical Studies (14.1)].\"}], \"message\": \"The claim matches the PI's NSCLC indication: single-agent use, adults with KRAS G12C-mutated locally advanced or metastatic NSCLC, an FDA-approved test, at least one prior systemic therapy, and accelerated approval based on ORR and DOR. The contingent-approval language also matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4959,
+  "output_tokens": 932,
+  "cost_usd": 0.0014161599999999999,
+  "duration_ms": 6729
+ }
+}

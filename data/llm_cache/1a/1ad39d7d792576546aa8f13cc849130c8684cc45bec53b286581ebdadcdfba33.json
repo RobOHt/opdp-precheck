@@ -1,0 +1,17 @@
+{
+ "key": "1ad39d7d792576546aa8f13cc849130c8684cc45bec53b286581ebdadcdfba33",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:36+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4345,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents benefit-oriented headlines (\\\"ATTACK CANCER MARGINS WITH NON-THERMAL LIGHT\\\") with no risk information at all, only a referral to the full Prescribing Information at www.photofrin.com.\"}, \"indication\": {\"statement\": \"Treatment of microinvasive endobronchial man-smaili-cell lung cancen (NSCLC) in patients foa whom surgery and tadiotherapy are nol indicatea\", \"missing\": [\"Omits the indication for palliation of completely obstructing esophageal cancer, or partially obstructing esophageal cancer in patients who cannot be satisfactorily treated with Nd:YAG laser therapy\", \"Omits the indication for reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC\", \"Omits the indication for ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy\", \"Imagery references 'Adenoid Cystic Carcinoma' and 'Adenocarcinoma' with partial/central airway obstruction, suggesting tumor types and uses beyond the NSCLC indication\"], \"message\": \"The piece states only the microinvasive endobronchial NSCLC indication accurately (with the surgery/radiotherapy not indicated limit) and omits the other PI indications. Its mentions of adenoid cystic carcinoma and adenocarcinoma with airway obstruction imply uses not in the PI, and no safety information is provided.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3284,
+  "output_tokens": 826,
+  "cost_usd": 0.0197674,
+  "duration_ms": 6543
+ }
+}

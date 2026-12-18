@@ -1,0 +1,17 @@
+{
+ "key": "15a211356e69251ec50c6b4ecc3ac3f247e6cd4b1e8244d1563ff71796286725",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:07+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3820,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)\"}], \"message\": \"The MG-ADL result at Day 43 (-3.4 points with RYSTIGGO at either dose vs -0.8 with placebo, p<0.001) matches the PI, but the listed passages do not describe the once-weekly 6-week schedule or the word \\\"infusions\\\". RYSTIGGO is a subcutaneous injection, so the administration wording must be checked against the Dosage and Administration section before it is used.\", \"suggestion\": \"RYSTIGGO showed a statistically significant improvement in MG-ADL total score vs placebo at Day 43 (-3.4 points with RYSTIGGO at either dose vs -0.8 points with placebo; p<0.001).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5262,
+  "output_tokens": 1961,
+  "cost_usd": 0.0019014600000000002,
+  "duration_ms": 11769
+ }
+}

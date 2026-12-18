@@ -1,0 +1,432 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb",
+  "version": 2,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 45732,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "09892065e6bca26c",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Duration of Response | % (n) with duration ≥12 months | INLEXZO N=83: 51% (35)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24264,
+      "text_end_index__sys": 24342
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 a single-arm, multi-center trial in 83 adults with BCG-unresponsive, NMIBC with CIS, with or without papillary tumors",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 21585,
+      "text_end_index__sys": 21702
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Table 3: Efficacy Results in SunRISe-1 | Complete Response Rate (95% CI) | INLEXZO N=83: 82% (72, 90)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24398,
+      "text_end_index__sys": 24499
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Delaying cystectomy in patients with BCG-unresponsive CIS could lead to development of muscle invasive or metastatic bladder cancer, whi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3432,
+      "text_end_index__sys": 3585
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 INLEXZO is indicated for the treatment of adult patients with Bacillus Calmette-Guérin (BCG)-unresponsive, non-muscle invasive bladder can",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 236
+     }
+    }
+   ],
+   "anchor_keys": [
+    "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p7",
+    "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p1",
+    "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p8",
+    "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S5.2#p1",
+    "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "INLEXZO delivers a powerful camplete and durable response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       215.5,
+       760.0,
+       335.0,
+       760.0,
+       215.5,
+       750.0,
+       335.0,
+       750.0,
+       214.5,
+       753.0,
+       283.5,
+       753.0,
+       214.5,
+       742.0,
+       283.5,
+       742.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Powerful\" and \"durable\" overstate the PI: the complete response rate is 82% from a single-arm trial, and only 51% (35) of responders had a duration of 12 months or more, with no median duration reported. No comparator or controlled data supports \"powerful\".",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       215.5,
+       760.0,
+       335.0,
+       760.0,
+       215.5,
+       750.0,
+       335.0,
+       750.0,
+       214.5,
+       753.0,
+       283.5,
+       753.0,
+       214.5,
+       742.0,
+       283.5,
+       742.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "NLEXZO delivers a powerful complete and duralble response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       222.0,
+       587.5,
+       363.5,
+       587.5,
+       222.0,
+       579.5,
+       363.5,
+       579.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Powerful\" and \"durable\" go beyond the PI. The PI reports an 82% complete response rate in a single-arm trial and 51% of responders with duration of 12 months or more, not a typical durability and not a controlled result.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       222.0,
+       587.5,
+       363.5,
+       587.5,
+       222.0,
+       579.5,
+       363.5,
+       579.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CRrate at 3 months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       222.0,
+       505.5,
+       269.5,
+       505.5,
+       222.0,
+       498.5,
+       269.5,
+       498.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a complete response rate at 3 months or a figure of about 96%. It reports a complete response rate at any time of 82%, and the passages listed for this claim do not address it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       222.0,
+       505.5,
+       269.5,
+       505.5,
+       222.0,
+       498.5,
+       269.5,
+       498.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (IND, QOL): The PI contains no statement about bladder preservation as a design purpose or outcome; the passages describe bladder perforation risks and no preservation endpoint. The PI also notes the trial included patients ineligible for or who elected not to undergo cystectomy, but it does not show bladder preservation as a result. The claim implies a benefit and population not shown in the PI, and the Indications limit use to BCG-unresponsive NMIBC with CIS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       221.5,
+       469.5,
+       367.5,
+       469.5,
+       221.5,
+       461.0,
+       367.5,
+       461.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "INI.EXZC delivers a powerful complete and durableresponse",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       226.0,
+       765.5,
+       331.5,
+       765.5,
+       226.0,
+       755.0,
+       331.5,
+       755.0,
+       226.0,
+       758.5,
+       286.5,
+       758.5,
+       226.0,
+       747.5,
+       286.5,
+       747.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p8}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Powerful\" and \"durable\" overstate the PI. The 82% complete response rate comes from a single-arm trial, and durability is reported only as the share of responders with response lasting 12 months or more (51%), not as a median.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       226.0,
+       765.5,
+       331.5,
+       765.5,
+       226.0,
+       755.0,
+       331.5,
+       755.0,
+       226.0,
+       758.5,
+       286.5,
+       758.5,
+       226.0,
+       747.5,
+       286.5,
+       747.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PSLEXZO delivers a pawerful complete and turable response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       231.5,
+       515.5,
+       356.5,
+       515.5,
+       231.5,
+       506.5,
+       356.5,
+       506.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb:v2:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Powerful\" and \"durable\" overstate the PI, which reports an 82% complete response rate in a single-arm trial and 51% of responders with duration of 12 months or more. The adjacent 3-month CR rate is also not in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       231.5,
+       515.5,
+       356.5,
+       515.5,
+       231.5,
+       506.5,
+       356.5,
+       506.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (IND, QOL): The PI does not describe INLEXZO as designed for bladder preservation or report any bladder preservation outcome. It warns that delaying cystectomy can lead to metastatic bladder cancer, which a bladder preservation message could downplay, and the indication is limited to BCG-unresponsive NMIBC with CIS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       231.0,
+       411.5,
+       360.0,
+       411.5,
+       231.0,
+       402.5,
+       360.0,
+       402.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.2 Risk of Metastatic Bladder Cancer with Delayed Cystectomy from the PI, so it omits material risk information. Repeated benefit headlines ('powerful complete and durable response', 'designed for patients seeking bladder preservation') and response-rate figures contrast with an Important Safety Information block that gives only truncated headings and fragments, with no legible explanation of the risks and nothing on delayed cystectomy.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece has no readable statement of what INLEXZO is indicated for, so the adult, BCG-unresponsive NMIBC with CIS (with or without papillary tumors) limits cannot be confirmed. The broad claims about a 'powerful complete and durable response' and being 'designed for patients seeking bladder preservation' are not tied to that defined population.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

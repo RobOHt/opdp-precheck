@@ -1,0 +1,17 @@
+{
+ "key": "d2bcf202415856c7e3e46d678666b023d1c14b68f4d1b5036f77e74a3e87ed49",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:58:45+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5488,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common (≥20%) adverse reactions were nail toxicity, musculoskeletal pain, constipation, diarrhea, fatigue, dry mouth, alopecia, stomatitis, abdominal pain, dry skin, arthralgia, dysgeusia, dry eye, nausea, decreased appetite, urinary tract infection, palmar-plantar erythrodysesthesia syndrome, and vomiting.\"}], \"message\": \"The PI passages do not report that serious adverse reactions occurred in 39% of patients or that the TAS-120-101 trial enrolled 103 patients, so the first sentence cannot be verified against the PI. The list of most common adverse reactions matches P1, but the 20% figure is only the reporting threshold, not a rate for serious reactions.\", \"suggestion\": \"The most common adverse reactions (≥20%) were nail toxicity, musculoskeletal pain, constipation, diarrhea, fatigue, dry mouth, alopecia, stomatitis, abdominal pain, dry skin, arthralgia, dysgeusia, dry eye, nausea, decreased appetite, urinary tract infection, palmar-plantar erythrodysesthesia syndrome, and vomiting.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5033,
+  "output_tokens": 1417,
+  "cost_usd": 0.00178582,
+  "duration_ms": 7350
+ }
+}

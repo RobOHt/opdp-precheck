@@ -1,0 +1,17 @@
+{
+ "key": "9bd4223e2ec9e1e68a6d18915a124a0e85ac62deff972b757ddf49515b7a0c24",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:31+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1750,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Serious hypersensitivity reactions, including urticaria, dyspnea, cyanosis, and/or hypotonia, have been reported following BEYFORTUS administration\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"As with other IM injections, give BEYFORTUS with caution to infants and children with thrombocytopenia, any coagulation disorder, or on anticoagulation therapy.\"}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains only the risk paragraph and no benefit claims or headlines to compare against, so prominence relative to benefits cannot be fully assessed from this text.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece does not state that BEYFORTUS is indicated for prevention of RSV lower respiratory tract disease.\", \"The piece does not name the first-season population: neonates and infants born during or entering their first RSV season.\", \"The piece does not name the second-season population: children up to 24 months of age who remain vulnerable to severe RSV disease through their second RSV season.\"], \"message\": \"The piece has no indication statement, so it does not say what BEYFORTUS is for or who it is for. The prevention indication and both target populations need to be added to state the indication accurately.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2057,
+  "output_tokens": 1363,
+  "cost_usd": 0.0013627000000000001,
+  "duration_ms": 7017
+ }
+}

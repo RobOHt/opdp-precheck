@@ -1,0 +1,17 @@
+{
+ "key": "c1f609ac6d8dde7152f1db380296f9fd8bf0c056be72254c9ab28fea0725a18c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:25+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5572,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Bupropion has caused some people to have suicidal thoughts or actions or unusual changes in behavior, whether or not they are taking medicines used to treat depression.\"}], \"message\": \"The PI's Medication Guide states that bupropion has caused some people to have suicidal thoughts or actions or unusual changes in behavior, and says to stop taking CONTRAVE and call a healthcare provider right away for these symptoms. The listed symptoms 'new or worse depression or anxiety' go beyond the excerpted passages, which mention only depression, so confirm the anxiety wording against the full Medication Guide.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5408,
+  "output_tokens": 1897,
+  "cost_usd": 0.00199926,
+  "duration_ms": 11002
+ }
+}

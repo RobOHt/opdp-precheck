@@ -1,0 +1,17 @@
+{
+ "key": "5d0e04e094ccfe8060a3f22f9e34b28b087576f1ea38a63b8ca8bd5aaf303856",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6666,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FIGHT-202 (NCT02924376), a multicenter open-label single-arm trial, evaluated the efficacy of PEMAZYRE in 107 patients\"}, {\"passage\": \"P4\", \"quote\": \"ORR (95% CI) | PEMAZYRE N = 107: 36% (27, 45)\"}, {\"passage\": \"P7\", \"quote\": \"Complete response | PEMAZYRE N = 107: 2.8%\"}, {\"passage\": \"P3\", \"quote\": \"Median DoR (months) (95% CI) | PEMAZYRE N = 107: 9.1 (6.0, 14.5)\"}, {\"passage\": \"P10\", \"quote\": \"The major efficacy outcome measures were overall response rate (ORR) and duration of response (DoR) as determined by an independent review committee (IRC) according to RECIST v1.1.\"}], \"message\": \"Each figure matches Table 7 of the PI (ORR 36% (27, 45), complete response 2.8%, median DoR 9.1 months (6.0, 14.5)), and the claim correctly identifies the trial as open-label and single-arm, with the IRC assessment named. The population matches the indication's previously treated cholangiocarcinoma with an FGFR2 alteration.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6199,
+  "output_tokens": 2295,
+  "cost_usd": 0.00246231,
+  "duration_ms": 11562
+ }
+}

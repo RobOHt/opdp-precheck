@@ -1,0 +1,17 @@
+{
+ "key": "a1be5f3bbef2395e20e455d4a7d0a05d6bfa458946d203343d568f60c39b2848",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6166,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The overall Pearl Index was 2.65 (95% CI: 1.73-3.88) per 100 woman-years of use.\"}, {\"passage\": \"P9\", \"quote\": \"The efficacy of NEXTSTELLIS was evaluated in a prospective, multicenter, open-label, single-arm study in North America (NCT02817841; C302) of one-year duration that enrolled 1,674 females 16 to 35 years of age.\"}], \"message\": \"The PI reports the same design, population, one-year duration, 26 pregnancies in 1,524 females, 12,763 at-risk cycles, and overall Pearl Index of 2.65 (95% CI 1.73-3.88) per 100 woman-years, and P1 reports the BMI trend. The claim omits the Limitations of Use on BMI ≥30 kg/m2 from the Indications, which the PI's own Indications section states, so the reviewer may want to consider adding it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6011,
+  "output_tokens": 1972,
+  "cost_usd": 0.00223356,
+  "duration_ms": 11962
+ }
+}

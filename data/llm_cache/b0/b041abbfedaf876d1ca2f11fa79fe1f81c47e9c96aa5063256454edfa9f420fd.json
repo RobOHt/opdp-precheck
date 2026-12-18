@@ -1,0 +1,17 @@
+{
+ "key": "b041abbfedaf876d1ca2f11fa79fe1f81c47e9c96aa5063256454edfa9f420fd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:05:13+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2290,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a benefit claim (ACR50 response in psoriatic arthritis) with no risk information shown, so risk prominence cannot be comparable to the benefit.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece contains no statement of what BIMZELX is indicated for, so the psoriasis, psoriatic arthritis, axial spondyloarthritis (non-radiographic and ankylosing), and hidradenitis suppurativa indications are not stated.\", \"Population limits (adults; moderate to severe plaque psoriasis in candidates for systemic therapy or phototherapy; active disease) are not stated.\", \"The piece's efficacy claim implies a psoriatic arthritis population who had not taken a biologic, which is narrower than the PI indication for adults with active psoriatic arthritis; the prior-biologic limitation is not in the PI indication text and should not be presented as a label limit.\"], \"message\": \"The piece makes no statement of the indication, so readers cannot tell which conditions BIMZELX is approved for or the adult population and disease-severity limits. The only population described is a clinical-study subgroup, which should not be presented as the labeled population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2290,
+  "output_tokens": 556,
+  "cost_usd": 0.0010413,
+  "duration_ms": 4380
+ }
+}

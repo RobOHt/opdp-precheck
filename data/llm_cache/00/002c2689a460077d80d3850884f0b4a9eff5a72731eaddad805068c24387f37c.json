@@ -1,0 +1,17 @@
+{
+ "key": "002c2689a460077d80d3850884f0b4a9eff5a72731eaddad805068c24387f37c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:04+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5995,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Counsel patients regarding the potential risk of MTC and symptoms of thyroid tumors ( 4 , 5.1 ).\"}], \"message\": \"The contraindication in patients with a personal or family history of MTC or MEN 2 and the unknown human relevance of the rodent tumors are accurately stated, and the PI supports the MTC case reports (P1). However, the PI directs counseling and does not require that all patients be screened for this history, so \\\"we have to always screen\\\" goes beyond what the PI says.\", \"suggestion\": \"WEGOVY is contraindicated in patients with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Your health care provider will ask about these conditions and will talk with you about the potential risk of MTC and the symptoms of thyroid tumors.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5696,
+  "output_tokens": 1726,
+  "cost_usd": 0.00206286,
+  "duration_ms": 9542
+ }
+}

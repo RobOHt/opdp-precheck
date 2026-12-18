@@ -1,0 +1,17 @@
+{
+ "key": "efb91cd0faa77e79425c2f5e668bac2bc69d4b5ac4b31eb196060bc8edf8f7db",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:49:38+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2987,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"overstated\", \"categories\": [\"RISK\", \"EFF\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Perform complete blood counts before and during treatment with PLUVICTO. Withhold, reduce dose, or permanently discontinue PLUVICTO based on the severity of myelosuppression\"}, {\"passage\": \"P1\", \"quote\": \"PLUVICTO may cause infertility in males.\"}], \"message\": \"The PI describes myelosuppression as requiring complete blood count monitoring and dose changes or discontinuation based on severity, and it does not describe kidney problems as a risk; the claim's 'low levels of blood cell counts' wording understates the warning, and the kidney claim has no support in the cited passages. The infertility statement is supported by the PI.\", \"suggestion\": \"PLUVICTO can cause myelosuppression (low blood cell counts), which requires complete blood count monitoring during treatment and may require dose interruption, reduction, or permanent discontinuation. PLUVICTO may cause temporary or permanent infertility in males.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4183,
+  "output_tokens": 377,
+  "cost_usd": 0.0010325199999999999,
+  "duration_ms": 4866
+ }
+}

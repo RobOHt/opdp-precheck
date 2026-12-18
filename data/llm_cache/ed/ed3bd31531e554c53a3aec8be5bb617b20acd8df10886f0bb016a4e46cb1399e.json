@@ -1,0 +1,17 @@
+{
+ "key": "ed3bd31531e554c53a3aec8be5bb617b20acd8df10886f0bb016a4e46cb1399e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:40:48+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 718,
+ "text": "{\"claims\": [{\"text\": \"BRINGING MORETO THETABLE INUPPER GICANCERS\", \"kind\": \"other\"}, {\"text\": \"APPROVED IN CERTAIN UPPER GI CANCERS\", \"kind\": \"indication\"}, {\"text\": \"APPROVED IN CERTAIN UPPERGICANCERS\", \"kind\": \"indication\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2285,
+  "output_tokens": 497,
+  "cost_usd": 0.010512999999999998,
+  "duration_ms": 5246
+ }
+}

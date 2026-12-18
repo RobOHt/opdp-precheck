@@ -1,0 +1,17 @@
+{
+ "key": "b94a647aae12491cc62c4b91caaa69402522d352f66f49a7e9aa9b51ef7cbcbf",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:28+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 7169,
+ "text": "{\"claims\": [{\"text\": \"MY TIME MY WAY\", \"kind\": \"quality_of_life\"}, {\"text\": \"I'm more than relapsing MS,...\", \"kind\": \"quality_of_life\"}, {\"text\": \"...and I want to spend my time, my way.\", \"kind\": \"quality_of_life\"}, {\"text\": \"I chose KESIMPTA because it works for me and my busy life.\", \"kind\": \"quality_of_life\"}, {\"text\": \"B-CELL TREATMENT gives you the POWER OF PROVEN RESULTS\", \"kind\": \"efficacy\"}, {\"text\": \"In 2 studies vs teriflunomide.\", \"kind\": \"comparative\"}, {\"text\": \"Reduced RELAPSES\", \"kind\": \"efficacy\"}, {\"text\": \"KESIMPTA is a B-cell treatment that gives you the power of proven results...\", \"kind\": \"efficacy\"}, {\"text\": \"..for reduced relapses...\", \"kind\": \"efficacy\"}, {\"text\": \"Slowed DISABILITY PROGRESSION\", \"kind\": \"efficacy\"}, {\"text\": \"Once monthly after 3 weekly starter doses. Typical administration time when ready to inject.\", \"kind\": \"dosing\"}, {\"text\": \"...and slowed disability progression.\", \"kind\": \"efficacy\"}, {\"text\": \"Treatment TIME Take it at home 1 MINUTE A MONTH\", \"kind\": \"administration\"}, {\"text\": \"Once monthly after 3 weekly starter doses. Typical administration time when ready to inject.\", \"kind\": \"dosing\"}, {\"text\": \"When ready, I take it at home in one minute a month.\", \"kind\": \"administration\"}, {\"text\": \"GET STARTED FOR AS LITTLE AS $O\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5342,
+  "output_tokens": 1773,
+  "cost_usd": 0.03589900000000001,
+  "duration_ms": 12708
+ }
+}

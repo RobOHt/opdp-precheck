@@ -1,0 +1,17 @@
+{
+ "key": "b835d63dbfab6ab131acde5c6c466720d75585ba2489f2b944a9df8189695c4b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:11+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2655,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In patients with advanced or metastatic breast cancer, the most common (incidence ≥ 20%) adverse reactions, including laboratory abnormalities, are leukocytes decreased, neutrophils decreased, hemoglobin decreased, lymphocytes decreased, aspartate aminotransferase increased,\"}, {\"passage\": \"P1\", \"quote\": \"decreased red blood cell counts\"}], \"message\": \"The listed events match the most common (≥20%) adverse reactions in advanced or metastatic breast cancer in the PI, with lay terms that map to PI terms: white blood cell counts to leukocytes, liver tests to AST/ALT/GGT, kidney test to creatinine, hair loss to alopecia, and tiredness to fatigue. The claim uses \\\"include,\\\" so omitting neutrophils and lymphocytes decreased does not change its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4309,
+  "output_tokens": 2329,
+  "cost_usd": 0.0019241599999999998,
+  "duration_ms": 12113
+ }
+}

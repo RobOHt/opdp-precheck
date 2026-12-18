@@ -1,0 +1,17 @@
+{
+ "key": "8c5555c39c15758905e3744bbd359e8decf3a3754f8a803ad19994945b7f074f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:51:33+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4230,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Table 1. Adverse Reactions that Occurred in ≥ 2% of Subjects Who Used PHEXXI to Prevent Pregnancy (Studies 1 and 2 – U.S. population only)\"}, {\"passage\": \"P3\", \"quote\": \"Of these, one case of pyelonephritis was considered serious and required hospitalization.\"}, {\"passage\": \"P3\", \"quote\": \"Avoid use of PHEXXI in females of reproductive potential with a history of recurrent urinary tract infection or urinary tract abnormalities.\"}], \"message\": \"The ten listed side effects match the ten adverse reactions in Table 1 that occurred in 2% or more of subjects, and the PI reports cystitis, pyelonephritis and other UTIs with one serious pyelonephritis requiring hospitalization, plus the avoidance advice for recurrent UTI or urinary tract abnormalities. The table covers the U.S. population only, which the claim's wording does not specify but does not change the result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4758,
+  "output_tokens": 2142,
+  "cost_usd": 0.0020620199999999995,
+  "duration_ms": 10556
+ }
+}

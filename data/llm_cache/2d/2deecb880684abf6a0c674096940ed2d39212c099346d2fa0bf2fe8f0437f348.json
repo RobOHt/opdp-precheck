@@ -1,0 +1,17 @@
+{
+ "key": "2deecb880684abf6a0c674096940ed2d39212c099346d2fa0bf2fe8f0437f348",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:50:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2728,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"SLYND contains drospirenone, which has anti-mineralocorticoid activity, including the potential for hyperkalemia in high-risk females.\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The text contains no benefit claims to compare against, so no prominence imbalance is visible; the problem is that only hyperkalemia (R1) is addressed while eight other PI risks are absent.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece has no statement of what SLYND is indicated for, so the indication to prevent pregnancy is omitted entirely.\", \"The population 'females of reproductive potential' is not stated.\"], \"message\": \"The piece does not state an indication. It should state that SLYND is a progestin indicated for use by females of reproductive potential to prevent pregnancy.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2428,
+  "output_tokens": 1467,
+  "cost_usd": 0.0014969,
+  "duration_ms": 9050
+ }
+}

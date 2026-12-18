@@ -1,0 +1,17 @@
+{
+ "key": "aed83e662d038d6188a927405d5bd9dbdc05fa6cb6fc657bc1110e48ac2c0120",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:25+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2936,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The risk for venous and arterial thromboembolism increases significantly when dexamethasone is administered with anti-myeloma products (e.g., thalidomide, lenalidomide, pomalidomide, and carfilzomib).\"}, {\"passage\": \"P2\", \"quote\": \"Consider thromboprophylaxis based on an assessment of individual patients’ underlying risk factors and the anti-myeloma drugs.\"}], \"message\": \"The PI states that thromboembolism is a known adverse reaction of dexamethasone, including HEMADY, and that its risk increases significantly with anti-myeloma products such as thalidomide, lenalidomide, pomalidomide, and carfilzomib (P1). It also advises considering thromboprophylaxis based on patients' risk factors and the anti-myeloma drugs used (P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4427,
+  "output_tokens": 839,
+  "cost_usd": 0.00117486,
+  "duration_ms": 4685
+ }
+}

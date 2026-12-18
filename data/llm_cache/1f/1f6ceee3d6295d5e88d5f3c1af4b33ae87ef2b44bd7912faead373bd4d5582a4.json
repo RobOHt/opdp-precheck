@@ -1,0 +1,17 @@
+{
+ "key": "1f6ceee3d6295d5e88d5f3c1af4b33ae87ef2b44bd7912faead373bd4d5582a4",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8977,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients weighing 15 kg and less:8,500 International Units (1 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P2\", \"quote\": \"Patients weighing more than 15 kg:17,000 International Units (2 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P3\", \"quote\": \"Mix Sucraid with cold or room temperature water, milk or infant formula prior to administration.\"}, {\"passage\": \"P10\", \"quote\": \"Administer half of the dose at the beginning of the meal or snack and the other half of the dose during the meal or snack.\"}], \"message\": \"The claim matches the PI dosing by weight (8,500 IU/1 mL for 15 kg or less; 17,000 IU/2 mL for more than 15 kg), the diluent instructions, the exclusion of fruit juice, and the split-dose timing with each meal or snack. The 15 kg term is a dosing threshold, not a population outside the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6733,
+  "output_tokens": 390,
+  "cost_usd": 0.0218274,
+  "duration_ms": 3666
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "235b0e920eb0802c7f4a102a7ff0cb21255fcbe96f5d95055613c68efba1f2f1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:31:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4291,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"EFF\", \"QOL\", \"ADM\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you have vomiting or diarrhea for more than 1 day, your birth control pills may not work as well.\"}, {\"passage\": \"P2\", \"quote\": \"SLYND progestin-only oral contraceptive lowers the risk of becoming pregnant primarily by suppressing ovulation.\"}], \"message\": \"The claim says SLYND has a 24-hour missed pill window comparable to combined oral contraceptives and gives patients more freedom, but the passages listed do not report a missed pill window or any comparison with combined oral contraceptives. No quality of life or patient reported outcome result about freedom is reported either. The PI also says efficacy can be reduced by vomiting or diarrhea and that back-up contraception is needed, which undercuts the impression of flexibility.\", \"suggestion\": \"Describe missed-pill instructions exactly as they appear in the PI's dosing section, without comparing SLYND to combined oral contraceptives or promising more freedom, and state that SLYND is a progestin-only pill indicated to prevent pregnancy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4930,
+  "output_tokens": 427,
+  "cost_usd": 0.014791200000000001,
+  "duration_ms": 14852
+ }
+}

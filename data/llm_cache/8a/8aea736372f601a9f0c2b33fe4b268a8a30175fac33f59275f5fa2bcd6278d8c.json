@@ -1,0 +1,17 @@
+{
+ "key": "8aea736372f601a9f0c2b33fe4b268a8a30175fac33f59275f5fa2bcd6278d8c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:30:52+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6503,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"EFF\", \"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you inject a young child or infant with AUVI-Q, hold their leg firmly in place before and during the injection to prevent injuries.\"}], \"message\": \"The claim says the post helps parents learn 'how to best respond' to severe food allergies in young children, which implies AUVI-Q is the best response. The PI states AUVI-Q is emergency supportive therapy only, not a substitute for immediate medical care, and the post gives no administration or risk information. The PI also requires holding the leg of a young child or infant firmly in place during injection.\", \"suggestion\": \"I'm excited to partner with @auvi_q to raise awareness about severe food allergies in young children. AUVI-Q is for emergency treatment and is not a substitute for immediate medical care. Talk to a pediatrician about being prepared.\"}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Patients 7.5 to 15 kg (16.5 to 33 pounds): AUVI-Q 0.1 mg\"}, {\"passage\": \"P13\", \"quote\": \"Selection of the appropriate dosage strength (AUVI-Q 0.3 mg, AUVI-Q 0.15 mg or AUVI-Q 0.1 mg) is determined according to patient body weight.\"}], \"message\": \"The PI ties AUVI-Q 0.1 mg to patients weighing 7.5 to 15 kg (16.5 to 33 pounds), with the dose chosen by body weight, not by 'infants and toddlers'. The claim leaves out that this is for emergency treatment of allergic reactions (Type I) including anaphylaxis, in patients at increased risk. Weight alone does not describe the population.\", \"suggestion\": \"AUVI-Q 0.1 mg is for patients who weigh 7.5 to 15 kg (16.5 to 33 pounds) and are at increased risk for anaphylaxis, for the emergency treatment of allergic reactions (Type I) including anaphylaxis.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5992,
+  "output_tokens": 771,
+  "cost_usd": 0.022593799999999997,
+  "duration_ms": 9909
+ }
+}

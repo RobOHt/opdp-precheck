@@ -1,0 +1,17 @@
+{
+ "key": "3cc08210354d7a8368f099128b31c3b4bd1c207af5752b7afef30a623bee2315",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:33:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1436,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"delaying bladder removal surgery (cystectomy) could lead to bladder cancer that invades the bladder muscle or spreads, which can be fatal\"}], \"prominence\": {\"comparable\": false, \"note\": \"The piece text shows only this one risk statement, with no visible benefit headlines to compare against, so prominence cannot be confirmed as comparable from the text provided.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Piece has no indication statement; it omits that ANKTIVA is for adult patients\", \"Omits that use is in combination with BCG\", \"Omits the population: adults with BCG-unresponsive NMIBC\", \"Omits the disease scope: carcinoma in situ (CIS) with or without papillary tumors\"], \"message\": \"The piece does not state what ANKTIVA is indicated for, so readers cannot tell the approved population, the BCG combination requirement, or the disease scope. An accurate indication statement should be added.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1975,
+  "output_tokens": 339,
+  "cost_usd": 0.0006505,
+  "duration_ms": 3233
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "9d471b00102fbce618f4533f6b6c30d302ebfd29a1ff1b101a0cb37c2549a1d1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:52:10+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1526,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only text shown is an efficacy figure (13.7% typical-use pregnancy rate), with no risk information visible to compare against it.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of the indication (prevention of pregnancy in females of reproductive potential)\", \"No statement that the product is an on-demand method of contraception\", \"No statement that it is not effective when used after intercourse\"], \"message\": \"The piece does not state what Phexxi is indicated for, so readers cannot tell the intended use or the limitation on post-coital use. The piece should add the indication and its limitation of use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1999,
+  "output_tokens": 581,
+  "cost_usd": 0.0008723000000000001,
+  "duration_ms": 4498
+ }
+}

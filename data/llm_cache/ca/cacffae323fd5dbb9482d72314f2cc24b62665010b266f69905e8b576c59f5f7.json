@@ -1,0 +1,17 @@
+{
+ "key": "cacffae323fd5dbb9482d72314f2cc24b62665010b266f69905e8b576c59f5f7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:34:52+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 8317,
+ "text": "{\"claims\":[{\"text\":\"But it's not going to control me anymore.\",\"kind\":\"quality_of_life\"},{\"text\":\"For adults with active psoriatic arthritis.\",\"kind\":\"indication\"},{\"text\":\"For adults with active psoriatic arthritis.\",\"kind\":\"indication\"},{\"text\":\"I'm Back\",\"kind\":\"quality_of_life\"},{\"text\":\"TARGETS & BLOCKS IL-17A + IL-17F TO CALM INFLAMMATION\",\"kind\":\"mechanism\"},{\"text\":\"Only BIMZELX targets and blocks IL-17A plus F to calm inflammation.\",\"kind\":\"comparative\"},{\"text\":\"CAN DELIVER TRANSFORMATIVE RELIEF OF JOINT PAIN AND STIFFNESS\",\"kind\":\"efficacy\"},{\"text\":\"In a study, more than 4 in 10 people taking BIMZELX saw at least 50% improvement in joint pain, swelling, and stiffness at 16 weeks vs less than 1 in 10 taking placebo.\",\"kind\":\"efficacy\"},{\"text\":\"BIMZELX can deliver transformative relief of joint pain, and stiffness.\",\"kind\":\"efficacy\"},{\"text\":\"FAST & LASTING RELIEF OF JOINT PAIN AND STIFFNESS\",\"kind\":\"efficacy\"},{\"text\":\"Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.\",\"kind\":\"efficacy\"},{\"text\":\"Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.\",\"kind\":\"efficacy\"},{\"text\":\"Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.\",\"kind\":\"efficacy\"},{\"text\":\"It's fast and lasting.\",\"kind\":\"efficacy\"},{\"text\":\"I'm back to what moves me.\",\"kind\":\"quality_of_life\"},{\"text\":\"I'm back to reaching for new heights.\",\"kind\":\"quality_of_life\"},{\"text\":\"LESS FATIGUE\",\"kind\":\"efficacy\"},{\"text\":\"At 16 weeks nearly 6 in 10 people saw improvement in fatigue; nearly 5 in 10 had 0 swollen joints.\",\"kind\":\"efficacy\"},{\"text\":\"At 16 weeks nearly 6 in 10 people saw improvement in fatigue; nearly 5 in 10 had 0 swollen joints.\",\"kind\":\"efficacy\"},{\"text\":\"FOR SOME, ZERO SWOLLEN JOINTS\",\"kind\":\"efficacy\"},{\"text\":\"FOR MOST, 100% CLEAR SKIN\",\"kind\":\"efficacy\"},{\"text\":\"Of those with psoriatic arthritis and moderate- to-severe psoriasis, nearly 6 in 10 saw clear skin at 16 weeks, at dosage of 160 mg every 4 weeks.\",\"kind\":\"efficacy\"},{\"text\":\"Of those with psoriatic arthritis and moderate-to-severe psoriasis, nearly 6 in 10 saw clear skin at 16 weeks, at dosage of 160 mg every 4 weeks.\",\"kind\":\"efficacy\"},{\"text\":\"Less fatigue...\",\"kind\":\"efficacy\"},{\"text\":\"For some, zero swollen joints...\",\"kind\":\"efficacy\"},{\"text\":\"And 100% clear skin for most.\",\"kind\":\"efficacy\"},{\"text\":\"I'm back to what inspires me.\",\"kind\":\"quality_of_life\"},{\"text\":\"Pay as little as $5 per dose\",\"kind\":\"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6859,
+  "output_tokens": 2666,
+  "cost_usd": 0.0509702,
+  "duration_ms": 17577
+ }
+}

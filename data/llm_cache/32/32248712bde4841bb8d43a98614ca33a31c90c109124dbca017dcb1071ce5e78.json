@@ -1,0 +1,17 @@
+{
+ "key": "32248712bde4841bb8d43a98614ca33a31c90c109124dbca017dcb1071ce5e78",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:50+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 22021,
+ "text": "{\"claims\":[{\"text\":\"When making a treatment decision for previously untreated peripheral T-cell lymphoma (PTCL), learning about treatment options may help.\",\"kind\":\"other\"},{\"text\":\"Learn more about ADCETRIS plus CHP as a potential treatment option.\",\"kind\":\"other\"},{\"text\":\"When making a treatment decision for previously untreated peripheral T-cell lymphoma (PTCL), learning about treatment options may help.\",\"kind\":\"other\"},{\"text\":\"Learn more about ADCETRIS plus CHP as a potential treatment option.\",\"kind\":\"other\"},{\"text\":\"Recently diagnosed with T-cell lymphoma? Discussingtreatment options can make a difference\",\"kind\":\"other\"},{\"text\":\"ADCETRIS plus CHP is an FDA-approved option for adults with certain CD30-expressing T-cell lymphomas\",\"kind\":\"indication\"},{\"text\":\"When deciding on treatment for certain peripheral T-cell lymphomas, researching treatment options might be helpful.\",\"kind\":\"other\"},{\"text\":\"Review the study results and ask about ADCETRIS plus CHP as a treatment option.\",\"kind\":\"other\"},{\"text\":\"When deciding on treatment for certain peripheral T-cell lymphomas, researching treatment options might be helpful.\",\"kind\":\"other\"},{\"text\":\"Review the study results and ask about ADCETRIS plus CHP as a treatment option.\",\"kind\":\"other\"},{\"text\":\"Find out why others chose ADCÉTRIS plus CHP\",\"kind\":\"other\"},{\"text\":\"Find out why others chose ADCETRIS plus CHP\",\"kind\":\"other\"},{\"text\":\"Making a treatment decision for T-cell lymphoma? Speaking up and asking questions really matters\",\"kind\":\"other\"},{\"text\":\"ADCETRIS plus CHP is an FDA-approved option for adults with certain CD30-expressing T-cell lymphomas who haven't been treated\",\"kind\":\"indication\"},{\"text\":\"Diagnosed with T-cell lymphoma? Deciding on a treatment option can be an intimidating process.\",\"kind\":\"quality_of_life\"},{\"text\":\"ADCETRIS plus CHP is FDA approved for adults with certain CD30-expressing peripheral T-cell lymphomas that have not been treated yet.\",\"kind\":\"indication\"},{\"text\":\"Diagnosed with T-cell lymphoma? Deciding on a treatment option can be an intimidating process.\",\"kind\":\"quality_of_life\"},{\"text\":\"ADCETRIS plus CHP is FDA approved for adults with certain CD30-expressing peripheral T-cell lymphomas that have not been treated yet.\",\"kind\":\"indication\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 11386,
+  "output_tokens": 2456,
+  "cost_usd": 0.0674084,
+  "duration_ms": 15324
+ }
+}

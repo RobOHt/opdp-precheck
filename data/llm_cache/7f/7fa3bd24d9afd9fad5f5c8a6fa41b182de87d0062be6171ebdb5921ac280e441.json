@@ -1,0 +1,17 @@
+{
+ "key": "7fa3bd24d9afd9fad5f5c8a6fa41b182de87d0062be6171ebdb5921ac280e441",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:15+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5735,
+ "text": "{\"judgments\": [{\"claim_id\": \"c20\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim describes a pharmacy support service (regular check-ins by a PANTHERx clinical pharmacist). The PI does not describe this program, so it cannot be verified against the PI. The PI's monitoring passages (ECG, electrolytes, liver enzymes) are provider-directed and do not mention pharmacist check-ins. The sponsor's program documentation would be needed to substantiate it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5573,
+  "output_tokens": 205,
+  "cost_usd": 0.0153093,
+  "duration_ms": 4267
+ }
+}

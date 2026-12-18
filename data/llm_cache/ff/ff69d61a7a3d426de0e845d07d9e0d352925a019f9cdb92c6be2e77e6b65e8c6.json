@@ -1,0 +1,17 @@
+{
+ "key": "ff69d61a7a3d426de0e845d07d9e0d352925a019f9cdb92c6be2e77e6b65e8c6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:58:04+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3814,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Thromboembolism is a known adverse reaction of dexamethasone, including HEMADY\"}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, so no visible imbalance is shown, though the single risk sentence is unheaded and cannot be judged for prominence without the full piece.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece contains no statement of what HEMADY is indicated for\", \"Disease: multiple myeloma (MM)\", \"Population: adults only\", \"Required combination use in combination with other anti-myeloma products\"], \"message\": \"The piece gives no indication statement, so readers cannot tell what HEMADY is for or who it is for. The PI limits use to adults with multiple myeloma in combination with other anti-myeloma products, and none of this appears in the excerpt.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2853,
+  "output_tokens": 1616,
+  "cost_usd": 0.0016543,
+  "duration_ms": 8881
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "989e1a2961676f9c67e41513a8ce75c379db267b1fb1b41a09e4ae8612a9c220",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:04:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6559,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"QOL\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you have sex within 7 days after 1 or more days of vomiting or having diarrhea, use an additional form of birth control, like condoms or spermicide, as back-up contraception.\"}], \"message\": \"The listed PI passages contain no 24-hour missed-pill window and no comparison with combined oral contraceptives. P5 instead says vomiting or diarrhea may make SLYND work less well and calls for backup contraception, and the 'freedom' language is a patient-reported outcome claim the PI does not support.\", \"suggestion\": null}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"EFF\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"Females using SLYND may experience unscheduled (breakthrough or intracyclic) bleeding and spotting, especially during the first three months of use.\"}, {\"passage\": \"P14\", \"quote\": \"Based on subject diaries from four clinical trials of SLYND, 64.4% of females experienced unscheduled bleeding at Cycle 1. This percentage decreased to 40.3% by cycle 13.\"}], \"message\": \"'Periods on a schedule' omits the unscheduled bleeding the PI describes, which affects 64.4% of females in cycle 1 and still 40.3% by cycle 13. The claim makes predictable bleeding sound like the norm when the PI shows it is not.\", \"suggestion\": \"Offer your patients estrogen-free progestin-only birth control. Unscheduled bleeding and spotting are common, especially during the first three months of use.\"}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Carefully observe females for a history of depression and discontinue SLYND if depression recurs to a serious degree.\"}, {\"passage\": \"P15\", \"quote\": \"Your healthcare provider can suggest a different method of birth control.\"}], \"message\": \"The tagline implies SLYND is the right choice for any patient, but the PI includes a depression warning and notes that some patients need a different method. The claim does not reflect these limits on suitability.\", \"suggestion\": \"Find out whether SLYND is a good fit for your patients, and review the depression warning and other conditions listed in the full Prescribing Information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5791,
+  "output_tokens": 2975,
+  "cost_usd": 0.00266361,
+  "duration_ms": 18624
+ }
+}

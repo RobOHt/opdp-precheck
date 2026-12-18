@@ -1,0 +1,17 @@
+{
+ "key": "beb240fc52ef931f64643aa7066c303bad978fb1f8e7e10ef7cf6c7f63ce355c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:04+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9767,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P10\", \"quote\": \"Body Weight | % change from Week 36 at Week 88 | Study 4 N=670: 14.0 | Study 4 N=670: -5.5\"}, {\"passage\": \"P2\", \"quote\": \"After the lead-in period, patients were randomized at Week 36 to continue ZEPBOUND or switch to placebo for 52 weeks.\"}], \"message\": \"Study 4 reports a further 5.5% weight loss from Week 36 to Week 88 with continued Zepbound and a 14.0% weight gain with placebo. The population (adults with obesity, or with overweight and a comorbidity, without type 2 diabetes), the 36-week lead-in, the 52-week randomized period and the lifestyle intervention all match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7211,
+  "output_tokens": 793,
+  "cost_usd": 0.027850200000000002,
+  "duration_ms": 6914
+ }
+}

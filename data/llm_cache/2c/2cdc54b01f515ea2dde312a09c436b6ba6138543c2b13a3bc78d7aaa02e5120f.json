@@ -1,0 +1,17 @@
+{
+ "key": "2cdc54b01f515ea2dde312a09c436b6ba6138543c2b13a3bc78d7aaa02e5120f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:38+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5207,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Table 17: Efficacy Results in Patients with Previously Untreated, CD30-Expressing PTCL (Study 6: ECHELON‑2) | PFS | Median PFS, months (95% CI) | ADCETRIS + CHP N=226: 48.2 (35.2, NE) | CHOP N=226: 20.8 (12.7, 47.6)\"}, {\"passage\": \"P4\", \"quote\": \"The efficacy of ADCETRIS in combination with chemotherapy for the treatment of adult patients with previously untreated, CD30-expressing PTCL was evaluated in a multicenter, randomized, double-blind, double-dummy, actively controlled trial.\"}], \"message\": \"The PI reports median PFS of 48.2 months for ADCETRIS + CHP versus 20.8 months for CHOP in ECHELON-2, with 226 patients per arm (452 total). The trial was randomized and double-blind, and the claim's population, endpoint and comparator match. \\\"Lived ... without their lymphoma getting worse\\\" is a faithful lay version of PFS, though a reviewer may want to confirm it does not read as overall survival, since median OS was not estimable in either arm.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5541,
+  "output_tokens": 1198,
+  "cost_usd": 0.025103100000000003,
+  "duration_ms": 10547
+ }
+}

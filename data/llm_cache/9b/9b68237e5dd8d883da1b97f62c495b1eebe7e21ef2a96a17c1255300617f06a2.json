@@ -1,0 +1,17 @@
+{
+ "key": "9b68237e5dd8d883da1b97f62c495b1eebe7e21ef2a96a17c1255300617f06a2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:27+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6102,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Overall Survival | Median, in months | 20.3 | 15.6\"}, {\"passage\": \"P2\", \"quote\": \"The safety and efficacy of bevacizumab was evaluated in a double-blind, active-controlled study [AVF2107g (NCT00109070)] in 923 patients with previously untreated mCRC\"}], \"message\": \"The PI's Table 6 for Study AVF2107g reports median overall survival of 20.3 months with bevacizumab plus bolus-IFL versus 15.6 months with placebo plus bolus-IFL. The study was double-blind, in previously untreated mCRC, and overall survival was the main outcome measure, so the claim matches the PI on population, endpoint, magnitude and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5813,
+  "output_tokens": 315,
+  "cost_usd": 0.0173512,
+  "duration_ms": 4010
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "429a2c9629fb69198cb550851cbaa1147be38ae8ad5933ca312c7de0b4e1532f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:14:18+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4842,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Relative reduction | Study 1: 51% (p < 0.001) | Study 2: 58% (p < 0.001)\"}, {\"passage\": \"P1\", \"quote\": \"Annualized relapse rate (primary endpoint) | Study 1: 0.11 | Study 1: 0.22 | Study 2: 0.10 | Study 2: 0.25\"}, {\"passage\": \"P5\", \"quote\": \"the active comparator, teriflunomide, at a dose of 14 mg orally once daily\"}], \"message\": \"The PI reports relative reductions in annualized relapse rate of 51% (Study 1) and 58% (Study 2) versus teriflunomide 14 mg once daily, with rates of 0.11 vs 0.22 and 0.10 vs 0.25, in adults with relapsing MS from two randomized, double-blind trials. The claim's figures and comparator match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4977,
+  "output_tokens": 1716,
+  "cost_usd": 0.00192952,
+  "duration_ms": 9785
+ }
+}

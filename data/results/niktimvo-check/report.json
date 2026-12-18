@@ -1,0 +1,1782 @@
+{
+ "run": {
+  "run_id": "0e5c1d9ea439",
+  "pipeline_version": "0.1.0",
+  "mode": "llm",
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "started_at": "2026-12-17T19:31:03+00:00",
+  "duration_ms": 108898,
+  "llm_calls": 5,
+  "cost_usd": 0.023376,
+  "steps": [
+   "extract",
+   "retrieve",
+   "measure",
+   "judge",
+   "verify",
+   "risk",
+   "assemble"
+  ]
+ },
+ "piece_id": "2c9f8cb6af498cd8",
+ "label": {
+  "setid": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381",
+  "version": 5,
+  "effective_date": "20250116",
+  "title": "These highlights do not include all the information needed to use NIKTIMVO safely and effectively. See full prescribing information for NIKTIMVO. NIKTIMVO™ (axatilimab-csfr) injection, for intravenous use Initial U.S. Approval: 2024",
+  "brand": "NIKTIMVO"
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Is your chronic graft-versus-host disease (GVHD) holding you back?",
+   "start": 232,
+   "end": 298,
+   "page": 0,
+   "bbox": [
+    174.5,
+    95.0,
+    525.0,
+    110.0
+   ],
+   "kind": "quality_of_life"
+  },
+  {
+   "id": "c2",
+   "text": "A CHANCE TO STAY ONE STEP AHEAD WITH NIKTIMVO",
+   "start": 299,
+   "end": 344,
+   "page": 0,
+   "bbox": [
+    176.5,
+    117.0,
+    577.5,
+    132.0
+   ],
+   "kind": "other"
+  },
+  {
+   "id": "c3",
+   "text": "Niktimvo is the FIRST and ONLY treatment that takes a different approach to treat chronic GVHD in people who weigh at least 88.2 pounds (40 kg) and received at least 2 prior treatments that did not work.",
+   "start": 384,
+   "end": 587,
+   "page": 0,
+   "bbox": [
+    159.0,
+    390.5,
+    557.0,
+    413.0
+   ],
+   "kind": "comparative"
+  },
+  {
+   "id": "c4",
+   "text": "Niktimvo may offer fast and lasting responses",
+   "start": 614,
+   "end": 659,
+   "page": 0,
+   "bbox": [
+    179.0,
+    490.5,
+    314.0,
+    512.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c5",
+   "text": "If you continue to experience chronic GVHD symptoms, ask your doctor if it's time for Niktimvo",
+   "start": 905,
+   "end": 999,
+   "page": 0,
+   "bbox": [
+    220.0,
+    599.0,
+    644.0,
+    626.5
+   ],
+   "kind": "indication"
+  },
+  {
+   "id": "c6",
+   "text": "in a study of people experiencing chronic GVHD symptoms after taking at least 2 therapies, Niktimvo™ (axatilimab-csfr) delivered fast and lasting responses",
+   "start": 4762,
+   "end": 4917,
+   "page": 1,
+   "bbox": [
+    202.5,
+    94.5,
+    660.0,
+    148.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c7",
+   "text": "Niktimvo was studied in 79 people who had received a stem cell transplant, received at least 2 prior treatments for chronic graft-versus-host disease (GVHD), and weighed at least 88.2 pounds (4O kg).",
+   "start": 4933,
+   "end": 5132,
+   "page": 1,
+   "bbox": [
+    175.5,
+    203.0,
+    638.5,
+    224.0
+   ],
+   "kind": "other"
+  },
+  {
+   "id": "c8",
+   "text": "Most people achieved a response with Niktimvo",
+   "start": 5180,
+   "end": 5225,
+   "page": 1,
+   "bbox": [
+    175.0,
+    265.5,
+    436.0,
+    298.5
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c9",
+   "text": "A response to treatment with Niktirrvo was defined as",
+   "start": 5226,
+   "end": 5279,
+   "page": 1,
+   "bbox": [
+    176.5,
+    308.0,
+    384.0,
+    318.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c10",
+   "text": "75% of people (59 out of 79) experienced a response",
+   "start": 5281,
+   "end": 5332,
+   "page": 1,
+   "bbox": [
+    484.5,
+    282.5,
+    628.5,
+    308.5
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c11",
+   "text": "A resolution of all signs and symptoms of chronic GVHD (complete response).",
+   "start": 5335,
+   "end": 5410,
+   "page": 1,
+   "bbox": [
+    175.5,
+    326.0,
+    476.5,
+    337.5
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c12",
+   "text": "Improvement in at least one affected area without worsening signs or symptoms in other areas (partial response)",
+   "start": 5416,
+   "end": 5527,
+   "page": 1,
+   "bbox": [
+    175.5,
+    349.5,
+    445.0,
+    371.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c13",
+   "text": "Some people saw a fast response",
+   "start": 5528,
+   "end": 5559,
+   "page": 1,
+   "bbox": [
+    175.0,
+    408.5,
+    409.0,
+    426.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c14",
+   "text": "Of the people who responded to treatment, half saw their first response in 6 weeks or less",
+   "start": 5560,
+   "end": 5650,
+   "page": 1,
+   "bbox": [
+    238.5,
+    433.5,
+    398.5,
+    489.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c15",
+   "text": "The time to first response ranged from 4 weeks to 22 weeks.",
+   "start": 5651,
+   "end": 5710,
+   "page": 1,
+   "bbox": [
+    176.5,
+    503.0,
+    408.5,
+    513.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c16",
+   "text": "Niktimvo provided lasting responses",
+   "start": 5711,
+   "end": 5746,
+   "page": 1,
+   "bbox": [
+    436.5,
+    408.0,
+    690.5,
+    427.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c17",
+   "text": "More than half (60%) of the people who showed a response to Niktimvo continued to respond for at least 1 year",
+   "start": 5751,
+   "end": 5860,
+   "page": 1,
+   "bbox": [
+    501.5,
+    433.0,
+    679.5,
+    491.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c18",
+   "text": "People achieved responses in multiple affected organs",
+   "start": 5861,
+   "end": 5914,
+   "page": 1,
+   "bbox": [
+    175.5,
+    551.0,
+    544.0,
+    567.5
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c19",
+   "text": "A complete or partial response in each organ was evaluated by recording changes in chronic GVHD severity from the beginning of the study to the end.",
+   "start": 5915,
+   "end": 6063,
+   "page": 1,
+   "bbox": [
+    175.5,
+    575.5,
+    679.5,
+    597.0
+   ],
+   "kind": "efficacy"
+  },
+  {
+   "id": "c20",
+   "text": "Niktimvo offered symptom improvement",
+   "start": 6426,
+   "end": 6462,
+   "page": 1,
+   "bbox": [
+    175.0,
+    863.0,
+    460.0,
+    880.0
+   ],
+   "kind": "quality_of_life"
+  },
+  {
+   "id": "c21",
+   "text": "44 out of 79 people who received Niktimvo (56%) reported improvement in the specific chronic GVHD symptoms assessed in the study.",
+   "start": 6463,
+   "end": 6592,
+   "page": 1,
+   "bbox": [
+    175.5,
+    888.0,
+    516.0,
+    909.5
+   ],
+   "kind": "quality_of_life"
+  },
+  {
+   "id": "c22",
+   "text": "Symptom improvement was defined as a reduction in chronic GVHD symptoms compared to the start of the study.",
+   "start": 6593,
+   "end": 6700,
+   "page": 1,
+   "bbox": [
+    176.0,
+    912.0,
+    518.0,
+    933.0
+   ],
+   "kind": "quality_of_life"
+  },
+  {
+   "id": "c23",
+   "text": "Niktimvo may provide fast and lasting responses across a range of affected organs",
+   "start": 6701,
+   "end": 6782,
+   "page": 1,
+   "bbox": [
+    246.5,
+    988.5,
+    680.5,
+    1017.5
+   ],
+   "kind": "efficacy"
+  }
+ ],
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": "c1",
+   "verdict": "unsupported",
+   "categories": [
+    "QOL"
+   ],
+   "severity": "must_fix",
+   "message": "The question implies that Niktimvo removes a limit on daily life, but the PI reports only an exploratory patient-reported symptom bother analysis, with no established quality-of-life or functional benefit.",
+   "measurements": [
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"holding you back\"; such claims need an adequate, well controlled PRO endpoint."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 0.0,
+     "quote": "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "passage_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "section_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80",
+     "section_title": "6.1 Clinical Trial Experience",
+     "rank": 2,
+     "score": 35.347565,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 3,
+     "score": 27.523492,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 7.167287,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f2",
+   "claim_id": "c2",
+   "verdict": "unsupported",
+   "categories": [
+    "QOL"
+   ],
+   "severity": "review",
+   "message": "The tagline implies that Niktimvo keeps patients ahead of their disease and its effects on daily life, but no PI passage supports this; the only passage cited for this piece is a storage and supply description that does not bear on it.",
+   "measurements": [
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"STAY ONE STEP AHEAD\"; such claims need an adequate, well controlled PRO endpoint."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9af37c28-1797-41d9-91d8-17e5a757a05c#p1",
+     "passage_id": "LINK_9af37c28-1797-41d9-91d8-17e5a757a05c#p1",
+     "section_id": "LINK_9af37c28-1797-41d9-91d8-17e5a757a05c",
+     "section_title": "16 HOW SUPPLIED/STORAGE AND HANDLING",
+     "rank": 1,
+     "score": 5.495206,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f3",
+   "claim_id": "c3",
+   "verdict": "needs_other_reference",
+   "categories": [
+    "SUP"
+   ],
+   "severity": "review",
+   "message": "The population wording matches the Indications and Usage, but the PI does not say whether Niktimvo is the first or only treatment with this approach, so 'FIRST and ONLY' needs approval history or competitive landscape support.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"88.2 pounds\"."
+    },
+    {
+     "check": "exclusivity_language",
+     "status": "flag",
+     "detail": "Exclusivity or priority language \"is the FIRST and ONLY treatment\"; a label does not establish being first, only or leading, so this needs other substantiation."
+    },
+    {
+     "check": "population_scope",
+     "status": "pass",
+     "detail": "Population terms match Indications and Usage: \"2 prior\", \"88.2 pounds\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 1,
+     "score": 18.921574,
+     "quote": "NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 14.844542,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "passage_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "section_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317",
+     "section_title": "8.4 Pediatric Use",
+     "rank": 3,
+     "score": 14.582848,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_93392fec-1c7d-4c6e-b23d-a32ea2259d52#p1",
+     "passage_id": "LINK_93392fec-1c7d-4c6e-b23d-a32ea2259d52#p1",
+     "section_id": "LINK_93392fec-1c7d-4c6e-b23d-a32ea2259d52",
+     "section_title": "2.1 Recommended Dosage",
+     "rank": 4,
+     "score": 9.054478,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Niktimvo is indicated for chronic GVHD after failure of at least two prior lines of systemic therapy in adults and pediatric patients weighing at least 40 kg."
+  },
+  {
+   "id": "f4",
+   "claim_id": "c4",
+   "verdict": "overstated",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "severity": "must_fix",
+   "message": "The PI reports a median time to first response of 1.5 months and a median duration of response of 1.9 months, which do not show a fast or lasting response; the 12-month figure applies only to the subset of responders and does not replace the median.",
+   "measurements": [
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"fast\"; duration \"lasting\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initi..."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 6.61428,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 6.61428,
+     "quote": "The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 4.241184,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Niktimvo produced responses in 75% of patients in a study of 79 people, with a median time to first response of 1.5 months (range 0.9 to 5.1 months) and a median duration of response of 1.9 months."
+  },
+  {
+   "id": "f5",
+   "claim_id": "c5",
+   "verdict": "overstated",
+   "categories": [
+    "IND"
+   ],
+   "severity": "must_fix",
+   "message": "The prompt omits the labeled requirements of failure of at least two prior lines of systemic therapy and a weight of at least 40 kg, so it invites use outside the indication.",
+   "measurements": [
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 1,
+     "score": 4.347917,
+     "quote": "NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "passage_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "section_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80",
+     "section_title": "6.1 Clinical Trial Experience",
+     "rank": 2,
+     "score": 7.240298,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.866888,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "passage_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "section_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c",
+     "section_title": "17 PATIENT COUNSELING INFORMATION",
+     "rank": 4,
+     "score": 4.866888,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "If you have chronic GVHD and have not responded to at least two prior systemic therapies, ask your doctor whether Niktimvo is right for you. It is approved for adults and pediatric patients weighing at least 40 kg."
+  },
+  {
+   "id": "f6",
+   "claim_id": "c6",
+   "verdict": "overstated",
+   "categories": [
+    "QNT",
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "The words 'fast' and 'lasting' overstate results whose median time to first response is 1.5 months and whose median duration of response is 1.9 months.",
+   "measurements": [
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"fast\"; duration \"lasting\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initi..."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 11.96547,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 11.96547,
+     "quote": "The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 3,
+     "score": 15.387882,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 12.937872,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 9.493444,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In a study of 79 people with chronic GVHD after at least 2 prior therapies, 75% had an overall response, with a median time to first response of 1.5 months and a median duration of response of 1.9 months."
+  },
+  {
+   "id": "f7",
+   "claim_id": "c7",
+   "verdict": "needs_other_reference",
+   "categories": [
+    "OTHER"
+   ],
+   "severity": "review",
+   "message": "The 79 patients, the at-least-2-prior-therapies requirement and the 40 kg weight match the PI, but the cited passages do not state that the studied patients had a stem cell transplant, so that detail needs the full Clinical Studies enrollment criteria.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"79 people\", \"88.2 pounds\"."
+    },
+    {
+     "check": "population_scope",
+     "status": "pass",
+     "detail": "Population terms match Indications and Usage: \"2 prior\", \"88.2 pounds\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p19",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p19",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 10.083426,
+     "quote": "NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 27 (34)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 2,
+     "score": 38.409712,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "passage_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "section_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80",
+     "section_title": "6.1 Clinical Trial Experience",
+     "rank": 3,
+     "score": 35.347565,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 16.079724,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f8",
+   "claim_id": "c8",
+   "verdict": "overstated",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "severity": "must_fix",
+   "message": "The 75% (59 of 79) rate is accurate, but all responses were partial responses and no patient had a complete response, while the page's definition of response describes complete resolution of all signs and symptoms.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 4.241184,
+     "quote": "Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 4.241184,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 9.235741,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 4.173613,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Most people (75%, 59 of 79) had an overall response, which was a partial response in every case; no patients had a complete response."
+  },
+  {
+   "id": "f9",
+   "claim_id": "c9",
+   "verdict": "supported",
+   "categories": [],
+   "severity": "pass",
+   "message": "The PI defines overall response as complete or partial response under the 2014 NIH criteria, so this definitional statement matches the PI.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 6.61428,
+     "quote": "where overall response included complete response or partial response according to the 2014 NIH Consensus Development Project on Response Criteria."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.241184,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f10",
+   "claim_id": "c10",
+   "verdict": "overstated",
+   "categories": [
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "The 75% (59 of 79) is accurate, but the PI reports 0% complete response, so every response was a partial response; presenting the rate alongside a complete-response definition suggests fuller responses than the PI shows.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"75%\", \"59 out of 79\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 5.675424,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 15.215967,
+     "quote": "Partial response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 59 (75%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 15.821656,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p30",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 14.973546,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 6.61428,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Through Cycle 7 Day 1, 75% of patients (59 of 79) had an overall response, all of them partial responses; 0% had a complete response."
+  },
+  {
+   "id": "f11",
+   "claim_id": "c11",
+   "verdict": "overstated",
+   "categories": [
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "Listing complete response as a way patients achieved a response implies some patients resolved all signs and symptoms, but the PI reports 0 (0%) complete responses in AGAVE-201.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 9.011455,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "passage_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "section_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c",
+     "section_title": "17 PATIENT COUNSELING INFORMATION",
+     "rank": 2,
+     "score": 11.079339,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 8.784507,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 7.819144,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In the AGAVE-201 study, no patients (0 of 79) achieved a complete response."
+  },
+  {
+   "id": "f12",
+   "claim_id": "c12",
+   "verdict": "needs_other_reference",
+   "categories": [
+    "OTHER"
+   ],
+   "severity": "review",
+   "message": "The PI reports 59 partial responses but does not itself define partial response; the definition would need to be checked against the 2014 NIH Consensus Development Project response criteria.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 10.482195,
+     "quote": "where overall response included complete response or partial response according to the 2014 NIH Consensus Development Project on Response Criteria."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "passage_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "section_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c",
+     "section_title": "17 PATIENT COUNSELING INFORMATION",
+     "rank": 2,
+     "score": 11.079339,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 9.011455,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 7.991457,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f13",
+   "claim_id": "c13",
+   "verdict": "overstated",
+   "categories": [
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "Calling the response fast implies a quicker onset than the PI shows; the median time to first response is 1.5 months, with a range of 0.9 to 5.1 months.",
+   "measurements": [
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"fast\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initiation occurred in 60..."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 6.61428,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.241184,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In AGAVE-201, the median time to first response was 1.5 months (range 0.9 to 5.1 months)."
+  },
+  {
+   "id": "f14",
+   "claim_id": "c14",
+   "verdict": "overstated",
+   "categories": [
+    "QNT"
+   ],
+   "severity": "must_fix",
+   "message": "The PI reports a median of 1.5 months (about 6.5 weeks) among responders, not a 6-week figure, so the claim understates the time to response for half of responders.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "flag",
+     "detail": "Not stated in the label: \"6 weeks\". Stated elsewhere in the label, not in the linked passages: \"half\"."
+    },
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"in 6 weeks\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initiation occurred..."
+    },
+    {
+     "check": "responder_subset",
+     "status": "flag",
+     "detail": "Result among a subset \"Of the people who responded\"; the denominator is not everyone treated."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 11.066587,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "passage_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "section_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317",
+     "section_title": "8.4 Pediatric Use",
+     "rank": 2,
+     "score": 7.909857,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 6.590661,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 5.513083,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Among patients who responded, the median time to first response was 1.5 months (range 0.9 to 5.1 months)."
+  },
+  {
+   "id": "f15",
+   "claim_id": "c15",
+   "verdict": "supported",
+   "categories": [],
+   "severity": "pass",
+   "message": "The PI range of 0.9 to 5.1 months converts to about 4 to 22 weeks, so the stated range matches the PI within rounding.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"4 weeks\", \"22 weeks\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 12.517902,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p17",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p17",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 7.372874,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 6.590661,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p12",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p12",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 5.979428,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": null
+  },
+  {
+   "id": "f16",
+   "claim_id": "c16",
+   "verdict": "overstated",
+   "categories": [
+    "QNT",
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "Describing responses as lasting implies durable benefit, but the PI reports a median duration of response of 1.9 months; the 60% figure for no death or new systemic therapy is a different measure and does not show continued response.",
+   "measurements": [
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: duration \"lasting\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initiation occurred..."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 6.61428,
+     "quote": "The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.241184,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In AGAVE-201, the median duration of response was 1.9 months (95% CI 1.6 to 3.5 months)."
+  },
+  {
+   "id": "f17",
+   "claim_id": "c17",
+   "verdict": "overstated",
+   "categories": [
+    "QNT",
+    "SEC",
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "The 60% figure is a subset of responders (95% CI 43 to 74) who had no death or new systemic therapy for at least 12 months, and it is not a measure of how long responses last. The PI reports a median duration of response of only 1.9 months (95% CI 1.6 to 3.5), so the claim implies durability the label does not show.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"60%\", \"1 year\"."
+    },
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: duration \"continued to respond\", \"for at least 1 year\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new..."
+    },
+    {
+     "check": "responder_subset",
+     "status": "flag",
+     "detail": "Result among a subset \"of the people who showed a response\"; the denominator is not everyone treated."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 11.93351,
+     "quote": "In patients who achieved response, no death or new systemic therapy initiation occurred in 60% (95% CI: 43, 74) of patients for at least 12 months since response."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 11.93351,
+     "quote": "The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 9.789962,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "passage_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317#p1",
+     "section_id": "LINK_59b52349-623b-4a78-9842-1ff420d72317",
+     "section_title": "8.4 Pediatric Use",
+     "rank": 4,
+     "score": 7.851712,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "passage_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb#p1",
+     "section_id": "LINK_9843bae4-580b-4b02-b9e6-2f02e13d35bb",
+     "section_title": "1 INDICATIONS AND USAGE",
+     "rank": 5,
+     "score": 6.771289,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In the AGAVE-201 study, the median duration of response was 1.9 months (95% CI 1.6 to 3.5). Among the 75% of patients who responded, 60% (95% CI 43 to 74) had no death or new systemic therapy for at least 12 months after response."
+  },
+  {
+   "id": "f18",
+   "claim_id": "c18",
+   "verdict": "unsupported",
+   "categories": [
+    "EFF"
+   ],
+   "severity": "must_fix",
+   "message": "The PI reports only overall response by patient, with 0% complete response and 75% partial response, and reports no organ-level response results. The claim that responses occurred in multiple organs has no support in the label.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 4.923852,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 9.235741,
+     "quote": "The ORR results from AGAVE-201 for the 0.3 mg/kg every 2 weeks dosage regimen are presented in Table 5."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_36dfc449-89e4-4c44-b4fc-dc2554858eb8#p3",
+     "passage_id": "LINK_36dfc449-89e4-4c44-b4fc-dc2554858eb8#p3",
+     "section_id": "LINK_36dfc449-89e4-4c44-b4fc-dc2554858eb8",
+     "section_title": "8.1 Pregnancy",
+     "rank": 3,
+     "score": 5.62895,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 4.241184,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In the AGAVE-201 study, 75% of patients (59 of 79) achieved an overall partial response; no patients achieved a complete response."
+  },
+  {
+   "id": "f19",
+   "claim_id": "c19",
+   "verdict": "unsupported",
+   "categories": [
+    "EFF",
+    "OTHER"
+   ],
+   "severity": "must_fix",
+   "message": "The PI does not report organ-specific response or any per-organ evaluation method, and it reports only overall response with 0% complete response. The claim about per-organ response assessment, and the organ percentages on the page, have no basis in the label.",
+   "measurements": [],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 11.770816,
+     "quote": "where overall response included complete response or partial response according to the 2014 NIH Consensus Development Project on Response Criteria."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 10.805246,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 11.803169,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 10.805246,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_7ef882d3-697a-4d44-8f01-a4c53b801721#p9",
+     "passage_id": "LINK_7ef882d3-697a-4d44-8f01-a4c53b801721#p9",
+     "section_id": "LINK_7ef882d3-697a-4d44-8f01-a4c53b801721",
+     "section_title": "2.2 Dosage Modifications for Adverse Reactions",
+     "rank": 5,
+     "score": 10.752164,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Remove the organ-level response claim. Replace it with the PI result: overall response (complete or partial) in 75% of patients (59 of 79), with 0% complete response."
+  },
+  {
+   "id": "f20",
+   "claim_id": "c20",
+   "verdict": "unsupported",
+   "categories": [
+    "QOL",
+    "SEC"
+   ],
+   "severity": "must_fix",
+   "message": "The only symptom data in the PI is an exploratory patient-reported analysis of symptom bother, which the label uses only to support the ORR; the PI does not establish symptom improvement as a clinical benefit. The claim presents this exploratory result as a general symptom benefit.",
+   "measurements": [
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"symptom improvement\"; such claims need an adequate, well controlled PRO endpoint."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 4.866888,
+     "quote": "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "passage_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c#p3",
+     "section_id": "LINK_0d99011c-d8c6-4ba2-bd84-e448a824597c",
+     "section_title": "17 PATIENT COUNSELING INFORMATION",
+     "rank": 2,
+     "score": 4.866888,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 3.633815,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_150fe597-0312-4b6c-a287-d83d103e1bf4#p2",
+     "passage_id": "LINK_150fe597-0312-4b6c-a287-d83d103e1bf4#p2",
+     "section_id": "LINK_150fe597-0312-4b6c-a287-d83d103e1bf4",
+     "section_title": "5.1 Infusion-Related Reactions",
+     "rank": 4,
+     "score": 2.723054,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Remove the claim of symptom improvement. If the exploratory analysis is discussed, state that it was exploratory and report the result as it appears in the PI."
+  },
+  {
+   "id": "f21",
+   "claim_id": "c21",
+   "verdict": "overstated",
+   "categories": [
+    "QOL",
+    "SEC",
+    "QNT"
+   ],
+   "severity": "must_fix",
+   "message": "The 56% figure is an exploratory patient-reported result (95% CI 44 to 67) from a 7-point decrease in the modified Lee Symptom Scale. The claim presents it as a general symptom improvement, does not give the 95% CI, and does not say the analysis was exploratory.",
+   "measurements": [
+    {
+     "check": "numbers_match",
+     "status": "pass",
+     "detail": "Found in the linked passages: \"56%\", \"44 out of 79\"."
+    },
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"reported improvement\"; such claims need an adequate, well controlled PRO endpoint."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 20.342459,
+     "quote": "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 6.533255,
+     "quote": "Median (range) modified Lee Symptom Scale Score at baseline | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 24 (4, 55)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p11",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p11",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 8.258469,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 6.157785,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "passage_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "section_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80",
+     "section_title": "6.1 Clinical Trial Experience",
+     "rank": 5,
+     "score": 5.583895,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In an exploratory analysis of AGAVE-201, 56% of patients (95% CI 44 to 67) had at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1. This analysis supported the overall response results and was not a prespecified endpoint."
+  },
+  {
+   "id": "f22",
+   "claim_id": "c22",
+   "verdict": "unsupported",
+   "categories": [
+    "QOL",
+    "OTHER"
+   ],
+   "severity": "must_fix",
+   "message": "The PI does not define symptom improvement as a change compared to baseline in these terms, and it does not report a comparative symptom result. The definition in the claim does not match the exploratory measure the PI reports, which is a 7-point decrease in the modified Lee Symptom Scale.",
+   "measurements": [
+    {
+     "check": "comparative_without_h2h",
+     "status": "flag",
+     "detail": "Comparative language \"compared to\" against \"start\"; no linked label passage reports this comparison."
+    },
+    {
+     "check": "pro_claim",
+     "status": "flag",
+     "detail": "Quality of life or patient reported outcome language \"Symptom improvement\"; such claims need an adequate, well controlled PRO endpoint."
+    },
+    {
+     "check": "weak_evidence_terms",
+     "status": "flag",
+     "detail": "The linked label passage describes the supporting analysis as \"exploratory\"."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p35",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 6.368875,
+     "quote": "ORR results were supported by exploratory analyses of patient-reported symptom bother which showed at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1 in 56% (95% CI: 44, 67) of patients."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p2",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 6.157785,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "passage_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80#p2",
+     "section_id": "LINK_a6eefb44-3c12-4949-8221-49daf46bda80",
+     "section_title": "6.1 Clinical Trial Experience",
+     "rank": 3,
+     "score": 5.583895,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p25",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 5.24501,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "Remove the definition. If the exploratory measure is discussed, say: at least a 7-point decrease in the modified Lee Symptom Scale score through Cycle 7 Day 1, in an exploratory analysis."
+  },
+  {
+   "id": "f23",
+   "claim_id": "c23",
+   "verdict": "overstated",
+   "categories": [
+    "EFF",
+    "QNT",
+    "SEC"
+   ],
+   "severity": "must_fix",
+   "message": "The PI reports a median time to first response of 1.5 months (range 0.9 to 5.1 months) and a median duration of response of 1.9 months, which do not support 'fast' or 'lasting' as general descriptions. The PI also reports no organ-level responses, and the claim that responses occur 'across a range of affected organs' is not supported.",
+   "measurements": [
+    {
+     "check": "timing_claim",
+     "status": "flag",
+     "detail": "Speed or durability language: onset \"fast\"; duration \"lasting\". Label time points: \"The median time to first response was 1.5 months (range, 0.9 to 5.1 months).\" \"The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5).\" \"In patients who achieved response, no death or new systemic therapy initi..."
+    }
+   ],
+   "evidence": [
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 1,
+     "score": 8.150986,
+     "quote": "The median time to first response was 1.5 months (range, 0.9 to 5.1 months)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p28",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 2,
+     "score": 8.150986,
+     "quote": "The median duration of response, calculated from first response to progression, death, or new systemic therapies for cGVHD, was 1.9 months (95% CI: 1.6, 3.5)."
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p32",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 3,
+     "score": 4.241184,
+     "quote": "Complete response, n (%) | NIKTIMVO 0.3 mg/kg every 2 weeks (N = 79): 0 (0%)"
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p29",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 4,
+     "score": 4.923852,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "passage_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16#p33",
+     "section_id": "LINK_03ace978-f161-47bd-87a1-0558f1b13c16",
+     "section_title": "14 CLINICAL STUDIES",
+     "rank": 5,
+     "score": 4.241184,
+     "quote": null
+    },
+    {
+     "anchor": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381:v5:LINK_7ef882d3-697a-4d44-8f01-a4c53b801721#p9",
+     "passage_id": "LINK_7ef882d3-697a-4d44-8f01-a4c53b801721#p9",
+     "section_id": "LINK_7ef882d3-697a-4d44-8f01-a4c53b801721",
+     "section_title": "2.2 Dosage Modifications for Adverse Reactions",
+     "rank": 6,
+     "score": 4.201915,
+     "quote": null
+    }
+   ],
+   "omitted": [],
+   "suggestion": "In the AGAVE-201 study, 75% of patients (59 of 79) had an overall partial response. The median time to first response was 1.5 months (range 0.9 to 5.1 months), and the median duration of response was 1.9 months (95% CI 1.6 to 3.5)."
+  }
+ ],
+ "summary": {
+  "must_fix": 17,
+  "review": 4,
+  "pass": 2,
+  "by_category": {
+   "EFF": 11,
+   "IND": 1,
+   "OTHER": 4,
+   "QNT": 8,
+   "QOL": 5,
+   "SEC": 4,
+   "SUP": 1
+  }
+ }
+}

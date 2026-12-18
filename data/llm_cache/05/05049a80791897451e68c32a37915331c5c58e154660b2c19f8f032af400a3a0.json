@@ -1,0 +1,17 @@
+{
+ "key": "05049a80791897451e68c32a37915331c5c58e154660b2c19f8f032af400a3a0",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:44:17+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3898,
+ "text": "{\"risks\":[{\"risk\":\"R1\",\"present\":true,\"piece_quote\":\"Mksieierith Reoted Wdder\"},{\"risk\":\"R2\",\"present\":false,\"piece_quote\":null},{\"risk\":\"R3\",\"present\":true,\"piece_quote\":\"EZ0 car anybesadycamet wit M undereraircondtions\"},{\"risk\":\"R4\",\"present\":true,\"piece_quote\":\"Pemeseséntryo-FetiTaicitgloeris formatior datec tepregiécy\"}],\"prominence\":{\"comparable\":false,\"note\":\"Repeated benefit headlines ('powerful complete and durable response', 'designed for patients seeking bladder preservation') and response-rate figures contrast with an Important Safety Information block that gives only truncated headings and fragments, with no legible explanation of the risks and nothing on delayed cystectomy.\"},\"indication\":{\"statement\":null,\"missing\":[\"No legible indication statement; the 'INDICATION' heading is followed only by garbled text\",\"Adult patient population not stated\",\"BCG-unresponsive requirement not clearly stated\",\"Non-muscle invasive bladder cancer (NMIBC) not clearly stated\",\"Carcinoma in situ (CIS), with or without papillary tumors, not clearly stated\"],\"message\":\"The piece has no readable statement of what INLEXZO is indicated for, so the adult, BCG-unresponsive NMIBC with CIS (with or without papillary tumors) limits cannot be confirmed. The broad claims about a 'powerful complete and durable response' and being 'designed for patients seeking bladder preservation' are not tied to that defined population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3362,
+  "output_tokens": 1827,
+  "cost_usd": 0.029974500000000005,
+  "duration_ms": 16498
+ }
+}

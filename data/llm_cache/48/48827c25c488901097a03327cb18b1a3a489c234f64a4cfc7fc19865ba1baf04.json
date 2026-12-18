@@ -1,0 +1,17 @@
+{
+ "key": "48827c25c488901097a03327cb18b1a3a489c234f64a4cfc7fc19865ba1baf04",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:31+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5994,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Median, months (95% CI) | PLUVICTO plus BSoC: 15.3 (14.2, 16.9) | BSoC: 11.3 (9.8, 13.5)\"}, {\"passage\": \"P5\", \"quote\": \"The efficacy of PLUVICTO was evaluated in VISION (NCT03511664), a randomized (2:1), multicenter, open-label trial of PLUVICTO plus BSoC (N = 551) versus BSoC alone (N = 280) in patients with progressive, PSMA-positive mCRPC.\"}], \"message\": \"The PI's VISION efficacy table reports medians of 15.3 months for PLUVICTO plus BSoC and 11.3 months for BSoC alone, in the randomized, open-label VISION trial of patients who had received an ARPI and taxane-based chemotherapy. The quoted table row does not name the endpoint, so the reviewer should confirm that the table's median is overall survival, as the claim's wording implies.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5803,
+  "output_tokens": 2310,
+  "cost_usd": 0.00230711,
+  "duration_ms": 11803
+ }
+}

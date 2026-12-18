@@ -1,0 +1,17 @@
+{
+ "key": "28d57daeda6a650a8f5221a9f30030c0b3131acfe676cc92316cb36146d4f310",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:10+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2019,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece makes benefit-oriented claims but contains no risk information at all, so risks cannot be presented with prominence comparable to benefits.\"}, \"indication\": {\"statement\": \"Recorlev is a prescription medicine used to treat high cortisol levels in adults with Cushing's syndrome who cannot have surgery or whose surgery did not cure their Cushing's syndrome. Recorlev is not approved to treat fungal infections.\", \"missing\": [], \"message\": \"The piece's indication matches the PI in population (adults), surgical eligibility (not an option or not curative), and the fungal-infection limitation of use. Its consumer wording of endogenous hypercortisolemia as high cortisol levels is complete.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2195,
+  "output_tokens": 1085,
+  "cost_usd": 0.0011855000000000001,
+  "duration_ms": 5998
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "69ceb9ceedea1887f3a239aaa60a283e76ecf2b5c81132c6660c6d54dc3956b2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:34:18+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4945,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so it presents benefit-only content with no risk counterpart to compare against.\"}, \"indication\": {\"statement\": \"Alymsys is a prescription medicine used with intravenous fluorouracil-based chemotherapy as a first-line or second-line treatment for metastatic colorectal cancer. It is also used with fluoropyrimidine-irinotecan- or fluoropyrimidine-oxaliplatin-based chemotherapy as a second-line treatment for metastatic colorectal cancer that has progressed on first-line treatment that included a bevacizumab product. Alymsys is not approved for adjuvant treatment of colon cancer.\", \"missing\": [\"First-line treatment of unresectable, locally advanced, recurrent or metastatic non-squamous non-small cell lung cancer with carboplatin and paclitaxel\", \"Treatment of recurrent glioblastoma in adults\", \"Treatment of metastatic renal cell carcinoma with interferon alfa\", \"Treatment of persistent, recurrent, or metastatic cervical cancer with paclitaxel and cisplatin or paclitaxel and topotecan\", \"Treatment of platinum-resistant recurrent epithelial ovarian, fallopian tube or primary peritoneal cancer with paclitaxel, pegylated liposomal doxorubicin, or topotecan, in patients who received no more than 2 prior chemotherapy regimens\"], \"message\": \"The piece covers only the colorectal cancer indications and omits five other approved indications, including lung, brain, kidney, cervical, and ovarian cancer. Its colorectal wording matches the PI's limits, including the adjuvant exclusion.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3304,
+  "output_tokens": 1640,
+  "cost_usd": 0.0018138999999999998,
+  "duration_ms": 7423
+ }
+}

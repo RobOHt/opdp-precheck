@@ -1,0 +1,17 @@
+{
+ "key": "4cf793b87fff50bb8a3b643feeadf426e2987b62c3df453d1ecbad39dac7f087",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:29:47+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3529,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"In rats, tirzepatide caused thyroid C-cell tumors, and it is unknown whether Zepbound causes these tumors, including MTC, in humans.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"In rats, tirzepatide caused thyroid C-cell tumors, and it is unknown whether Zepbound causes these tumors, including MTC, in humans.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The piece contains no benefit claims to compare against, and its only risk content (thyroid C-cell tumors) appears in the main body text rather than a footer or behind a link, though it covers just one of the eleven PI risks.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is present at all, so the piece omits the chronic weight reduction indication (adults with obesity, or adults with overweight plus at least one weight-related comorbid condition)\", \"No indication for moderate to severe obstructive sleep apnea in adults with obesity is stated\", \"The requirement to use ZEPBOUND with a reduced-calorie diet and increased physical activity is not stated\", \"The limitation of use against coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not stated\"], \"message\": \"The piece never says what ZEPBOUND is for, so readers cannot tell which populations or conditions it is approved to treat. The indication and its limitations of use should be added before the piece runs.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2836,
+  "output_tokens": 2002,
+  "cost_usd": 0.0019102,
+  "duration_ms": 9795
+ }
+}

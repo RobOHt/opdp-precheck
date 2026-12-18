@@ -1,0 +1,17 @@
+{
+ "key": "2224aaa7d75e70232715516a40761d4f782cd5a0aa7dc3678a585fabec2c63d4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:28+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4297,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common (>15%) adverse reactions, including laboratory abnormalities, were urinary frequency, urinary tract infection, dysuria, micturition urgency, decreased hemoglobin, increased lipase, urinary tract pain, decreased lymphocytes, hematuria, increased creatinine, increased potassium, increased AST, decreased sodium, bladder irritation, and increased ALT.\"}], \"message\": \"The list matches the PI's most common (>15%) adverse reactions, including laboratory abnormalities, word for word (P2, also P1). The claim does not cover serious adverse reactions or fatal reactions (P4), which the PI reports separately.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5196,
+  "output_tokens": 1491,
+  "cost_usd": 0.0017248100000000002,
+  "duration_ms": 13077
+ }
+}

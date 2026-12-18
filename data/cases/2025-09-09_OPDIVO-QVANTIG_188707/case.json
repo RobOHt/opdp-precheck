@@ -1,0 +1,165 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Bristol-Myers Squibb",
+  "brand": "OPDIVO QVANTIG",
+  "generic": "nivolumab and hyaluronidase-nvhy",
+  "letter_url": "https://www.fda.gov/media/188707/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (TV ad), 1992-US-2500295.",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "7f8c38fa-42f4-4387-9e8c-7a1c66855d8b",
+   "version": 5,
+   "published_date": "2025-06-19",
+   "effective_date": "20250606",
+   "path": "data/raw/labels/7f8c38fa-42f4-4387-9e8c-7a1c66855d8b/v5.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached, so there is no readable piece. The PI's 3 to 5 minute injection time agrees with the claims; FDA's objection is total clinic time conveyed by the visuals, which the PI does not address, so the claims are marked not checkable.",
+  "categories": [
+   "MS",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r1",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "claim",
+   "claim_text": "Cancer isn’t me, it’s something I treat. And the less time I spend treating cancer, the better. This is me.",
+   "location": "TV ad, Hero, 0:00",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in a clinic but are actually at a café, a movie theater, an arcade or a spa, the claims suggest patients will spend little to no time in a clinical setting, which may not be true for every patient at every session; the lower-third SUPER that clinic time may vary does not correct this. The PI's 3 to 5 minute injection time agrees with the claims, so the problem rests on total clinic time, which the PI does not address.",
+   "fda_quote": "The totality of these representations makes the TV ad misleading by suggesting that patients receiving Opdivo Qvantig will spend little to no time in a clinical setting, but instead, will spend their time engaging in activities that they enjoy (i.e., “This is me”).",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r2",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "claim",
+   "claim_text": "Opdivo Qvantig lets you receive treatment quickly – in as little as 3 minutes",
+   "location": "TV ad, Voice Over, 0:15",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in a clinic but are actually at a café, a movie theater, an arcade or a spa, the claims suggest patients will spend little to no time in a clinical setting, which may not be true for every patient at every session; the lower-third SUPER that clinic time may vary does not correct this. The PI's 3 to 5 minute injection time agrees with the claims, so the problem rests on total clinic time, which the PI does not address.",
+   "fda_quote": "However, this may not be the case for every patient during every treatment session.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r3",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "claim",
+   "claim_text": "INJECTION IN AS LITTLE AS 3 MINUTES",
+   "location": "TV ad, SUPER, 0:18",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in a clinic but are actually at a café, a movie theater, an arcade or a spa, the claims suggest patients will spend little to no time in a clinical setting, which may not be true for every patient at every session; the lower-third SUPER that clinic time may vary does not correct this. The PI's 3 to 5 minute injection time agrees with the claims, so the problem rests on total clinic time, which the PI does not address.",
+   "fda_quote": "The totality of these representations makes the TV ad misleading by suggesting that patients receiving Opdivo Qvantig will spend little to no time in a clinical setting, but instead, will spend their time engaging in activities that they enjoy (i.e., “This is me”).",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r4",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "claim",
+   "claim_text": "A treatment that’s faster.",
+   "location": "TV ad, Voice Over, 1:08",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in a clinic but are actually at a café, a movie theater, an arcade or a spa, the claims suggest patients will spend little to no time in a clinical setting, which may not be true for every patient at every session; the lower-third SUPER that clinic time may vary does not correct this. The PI's 3 to 5 minute injection time agrees with the claims, so the problem rests on total clinic time, which the PI does not address.",
+   "fda_quote": "The totality of these representations makes the TV ad misleading by suggesting that patients receiving Opdivo Qvantig will spend little to no time in a clinical setting, but instead, will spend their time engaging in activities that they enjoy (i.e., “This is me”).",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r5",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "claim",
+   "claim_text": "A TREATMENT THAT’S FASTER",
+   "location": "TV ad, SUPER, 1:08",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "With scenes of patients who seem to be in a clinic but are actually at a café, a movie theater, an arcade or a spa, the claims suggest patients will spend little to no time in a clinical setting, which may not be true for every patient at every session; the lower-third SUPER that clinic time may vary does not correct this. The PI's 3 to 5 minute injection time agrees with the claims, so the problem rests on total clinic time, which the PI does not address.",
+   "fda_quote": "The totality of these representations makes the TV ad misleading by suggesting that patients receiving Opdivo Qvantig will spend little to no time in a clinical setting, but instead, will spend their time engaging in activities that they enjoy (i.e., “This is me”).",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_OPDIVO-QVANTIG_188707#r6",
+   "letter_id": "2025-09-09_OPDIVO-QVANTIG_188707",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals and frequent scene changes (arcade games, coffee with friends then a spa, a movie theater) during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals and frequent scene changes (i.e., one “hero” playing arcade games, a second “hero” having coffee with friends then at a spa, a third “hero” at a movie theater) during the presentation of the major statement interfere with the comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/7f8c38fa-42f4-4387-9e8c-7a1c66855d8b/v5.xml"
+}

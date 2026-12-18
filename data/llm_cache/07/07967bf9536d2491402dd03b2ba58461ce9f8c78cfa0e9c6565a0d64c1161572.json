@@ -1,0 +1,17 @@
+{
+ "key": "07967bf9536d2491402dd03b2ba58461ce9f8c78cfa0e9c6565a0d64c1161572",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:39+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2907,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall Response Rate (95% CI) | FYARRO (N=31): 39% (22%, 58%)\"}, {\"passage\": \"P4\", \"quote\": \"Two patients with partial response converted to complete response during the follow up-period.\"}], \"message\": \"The PI reports an overall response rate of 39% (95% CI 22%, 58%) in 31 patients in the single-arm AMPECT trial, and responses included partial and complete responses (P4), so the claim matches the PI and discloses the single-arm design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4618,
+  "output_tokens": 1021,
+  "cost_usd": 0.00134016,
+  "duration_ms": 6822
+ }
+}

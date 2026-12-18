@@ -1,0 +1,17 @@
+{
+ "key": "0257e317327275bd8239b7a81ada89067c14499fb5c4cd87da1b96cdd2a61b59",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:43+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7015,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"At the end of the maintenance phase, 29 of 94 patients (30.9%, 95% exact confidence interval 21.7%, 41.2%) met the primary endpoint.\"}, {\"passage\": \"P5\", \"quote\": \"Supportive evidence of efficacy was obtained from Study 2 which was a multicenter, single-arm, open-label study\"}], \"message\": \"The PI supports the 30.9% figure (29 of 94 patients) as the primary endpoint at the end of the 6-month maintenance phase, and the single-arm, open-label design and the caution about 51% early discontinuation match the PI. The endpoint is urinary free cortisol (mUFC) at or below the ULN, so the plain-language 'normal cortisol levels' is a faithful rewording.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5984,
+  "output_tokens": 2103,
+  "cost_usd": 0.0022804599999999998,
+  "duration_ms": 11183
+ }
+}

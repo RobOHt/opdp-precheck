@@ -1,0 +1,17 @@
+{
+ "key": "60d08d8fb14e7ac3c9996b7378d7cec6c4eec0c608c7a75e5282d4a268423933",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5994,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Table 10: Efficacy Results in VISION | Median, months (95% CI) | PLUVICTO plus BSoC: 15.3 (14.2, 16.9) | BSoC: 11.3 (9.8, 13.5)\"}, {\"passage\": \"P5\", \"quote\": \"The efficacy of PLUVICTO was evaluated in VISION (NCT03511664), a randomized (2:1), multicenter, open-label trial of PLUVICTO plus BSoC (N = 551) versus BSoC alone (N = 280) in patients with progressive, PSMA-positive mCRPC.\"}], \"message\": \"The PI's Table 10 reports a median of 15.3 months with PLUVICTO plus BSoC versus 11.3 months with BSoC alone in VISION, a randomized, open-label trial of PSMA-positive mCRPC patients previously treated with an ARPI and taxane-based chemotherapy. The claim matches the PI in population, comparator, and magnitude, and it discloses the open-label design. The 'best' in 'best standard of care' is the name of the comparator arm, not a superiority claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5776,
+  "output_tokens": 446,
+  "cost_usd": 0.0184995,
+  "duration_ms": 5009
+ }
+}

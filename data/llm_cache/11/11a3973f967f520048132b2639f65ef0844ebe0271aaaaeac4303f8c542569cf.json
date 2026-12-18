@@ -1,0 +1,17 @@
+{
+ "key": "11a3973f967f520048132b2639f65ef0844ebe0271aaaaeac4303f8c542569cf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3575,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Serious hypersensitivity reactions have been reported following BEYFORTUS administration.\"}, {\"passage\": \"P2\", \"quote\": \"As with any other IM injections, BEYFORTUS should be given with caution to infants and children with thrombocytopenia, any coagulation disorder, or to individuals on anticoagulation therapy.\"}], \"message\": \"The PI reports serious hypersensitivity reactions with urticaria, dyspnea, cyanosis and/or hypotonia, notes that anaphylaxis has been observed with IgG1 monoclonal antibodies, and advises caution in infants and children with thrombocytopenia, coagulation disorders or on anticoagulation. The claim states these accurately.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4249,
+  "output_tokens": 850,
+  "cost_usd": 0.0013171200000000002,
+  "duration_ms": 4851
+ }
+}

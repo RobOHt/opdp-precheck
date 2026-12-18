@@ -1,0 +1,17 @@
+{
+ "key": "5b85fae1a58c99dd5da0acd8a3503928218a8ed587e969e8bff14008eed98b6b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:41+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4012,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Median (95% CI) in months | FYARRO (N=31): NR (6.5, NE)\"}, {\"passage\": \"P1\", \"quote\": \"Duration of Response (DOR) | FYARRO (N=31): (N=12)\"}], \"message\": \"The 39% response rate matches the PI, and the 12-responder denominator fits the PI's DOR analysis (N=12). However, the claim highlights the share of responders lasting 6 and 12 months instead of the median duration of response, which the PI reports as not reached (95% CI 6.5 months to not estimable), with a range of 5.6 to 55.5 months.\", \"suggestion\": \"In AMPECT, a single-arm trial of 31 adults with locally advanced unresectable or metastatic malignant PEComa, FYARRO achieved an overall response rate of 39% (95% CI: 22%, 58%) by blinded independent central review. Among the 12 responders, the median duration of response was not reached (95% CI: 6.5 months, not estimable), with durations ranging from 5.6 to 55.5 months.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5069,
+  "output_tokens": 2031,
+  "cost_usd": 0.00194886,
+  "duration_ms": 11036
+ }
+}

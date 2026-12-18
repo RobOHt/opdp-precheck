@@ -1,0 +1,17 @@
+{
+ "key": "1b44e6d9fe4abe770761367beb264cac5865c336b696a6aa5cdd6670f4a99290",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7821,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"OTHER\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"An effective dose for facial lines is determined by gross observation of the patient\\u2019s ability to activate the superficial muscles injected.\"}], \"message\": \"The claim implies that patients will get the 'full benefits' of treatment, but the PI does not define or report 'full benefits.' The PI reports temporary improvement in glabellar lines, with effective dose varying by individual, and the Boxed Warning and serious side effect information are not reflected.\", \"suggestion\": \"Jeuveau is indicated for the temporary improvement in the appearance of moderate to severe glabellar lines associated with corrugator and/or procerus muscle activity in adult patients.\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SUP\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"The primary efficacy endpoint was measured at Day 30 and was defined as the proportion of subjects achieving \\u22652-grade improvement from baseline at maximum frown\"}], \"message\": \"The claim implies that manufacturing gives Jeuveau consistent and superior efficacy, but the PI reports no data on consistency of effect or on any link between manufacturing and efficacy. The PI reports only the Day 30 responder rate on the Glabellar Line Scale in two trials.\", \"suggestion\": null}, {\"claim_id\": \"c11\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SUP\", \"ADM\"], \"evidence\": [{\"passage\": \"P14\", \"quote\": \"PrabotulinumtoxinA-xvfs is a 900 kDa botulinum toxin type A, produced from fermentation of Clostridium botulinum.\"}, {\"passage\": \"P15\", \"quote\": \"Each vial of JEUVEAU (prabotulinumtoxinA-xvfs) for injection contains 100 Units of botulinum toxin type A neurotoxin complex, human serum albumin (0.5 mg), and sodium chloride (0.9 mg) in a sterile, vacuum-dried form without a preservative.\"}], \"message\": \"The PI confirms the 900 kDa size and vacuum-dried form, but says nothing about 'active accessory proteins' or 'full efficacy,' or that the complex yields greater efficacy than other products. The claim implies a mechanism-based efficacy advantage the PI does not show, and the 'Trust' wording adds no safety context.\", \"suggestion\": \"Jeuveau is a vacuum-dried 900 kDa botulinum toxin type A indicated for the temporary improvement in the appearance of moderate to severe glabellar lines in adult patients.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6455,
+  "output_tokens": 965,
+  "cost_usd": 0.026443200000000004,
+  "duration_ms": 7864
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "letter": {
+  "letter_id": "2026-06-22_PHOTOFRIN_193307",
+  "date": "2026-06-22",
+  "letter_type": "untitled",
+  "company": "Pinnacle Biologics, Inc.",
+  "brand": "PHOTOFRIN",
+  "generic": "porfimer sodium",
+  "letter_url": "https://www.fda.gov/media/193307/download",
+  "material_type": "MOA videos",
+  "material_description": "“Esophageal Cancer_MOA Video” (US/PHO/PM/0094) and “NSCLC_MOA Video” (US/PHO/PM/0095)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/193308/download",
+   "https://www.fda.gov/media/193309/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-06-22_PHOTOFRIN_193307/exhibit-1.pdf",
+   "data/cases/2026-06-22_PHOTOFRIN_193307/exhibit-2.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf",
+   "version": 15,
+   "published_date": "2026-04-30",
+   "effective_date": "20260428",
+   "path": "data/raw/labels/5c4841b4-fbc0-4163-8ee1-cb28629cbfbf/v15.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The two exhibits are PDF renderings of the two videos with a text layer. The indication omission is recorded with omitted_risks naming INDICATIONS AND USAGE.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "QNT",
+   "IND",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r1",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "beginning of both videos; indications shown at the end in small font for about five seconds",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "The videos introduce Photofrin for esophageal cancer, high-grade dysplasia in Barrett's esophagus and endobronchial NSCLC without the specific patient populations and limitations in the indications, and the full indications shown briefly at the end compete with the risk information.",
+   "fda_quote": "By failing to adequately disclose the full indications associated with Photofrin, the videos create a misleading impression about the drug’s FDA-approved indications.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "id_link_7408235b-917a-ba5d-e053-2a91aa0a7656"
+   ],
+   "omitted_risks": [
+    "1 INDICATIONS AND USAGE"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r2",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "both videos",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The videos omit the contraindications for patients with porphyria and for tumors eroding into a major blood vessel.",
+   "fda_quote": "The videos are misleading because they include numerous claims and presentations about the use and benefits of Photofrin but omit material information pertaining to the serious risks associated with Photofrin.",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS"
+   ],
+   "label_section_ids": [
+    "id_link_741fb4c5-ba47-0b79-e053-2991aa0a0df8"
+   ],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r3",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "claim",
+   "claim_text": "selectively destroys the cancer cells with … a diameter of up to 1.2cm",
+   "location": "EC video VO (2:32)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Suggests esophageal tumors with ulcers larger than 1 cm can be treated safely, but the contraindications say PDT is not suitable for patients with esophageal ulcers larger than 1 cm in diameter.",
+   "fda_quote": "In addition, the EC video minimizes the risks pertaining to the contraindications by suggesting that patients with esophageal ulcers of greater than 1 cm in diameter can be safely treated with Photofrin with PDT when this is not the case (i.e., VO (2:32) (in pertinent part): “… selectively destroys the cancer cells with … a diameter of up to 1.2cm”).",
+   "label_sections_cited": [
+    "CONTRAINDICATIONS"
+   ],
+   "label_section_ids": [
+    "id_link_741fb4c5-ba47-0b79-e053-2991aa0a0df8"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r4",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "end of both videos (warnings and precautions)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The closing risk presentation omits that perforation and massive hemoptysis can be fatal, that all patients will be photosensitive (some for 90 days or more), airway obstruction and respiratory distress, and embryo-fetal toxicity with contraception for 5 months.",
+   "fda_quote": "Furthermore, the videos are misleading because they omit material risk information pertaining to the warnings and precautions associated with Photofrin.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "L2481f0e1-4859-4471-8795-d4e6799a88b5",
+    "L8be829d7-9614-4b36-8060-df6dd59ff1d4",
+    "L27cd1da5-73f1-4a26-9214-4ede48fe3ec6",
+    "Lc22693bb-ec32-4665-badb-89c3b7f16341",
+    "L335f05e3-3504-4abd-9c03-3cd2fa322dc8"
+   ],
+   "omitted_risks": [
+    "5.1 Gastroesophageal Fistula and Perforation",
+    "5.2 Pulmonary and Gastroesophageal Hemorrhage",
+    "5.4 Photosensitivity",
+    "5.8 Airway Obstruction and Respiratory Distress",
+    "5.12 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r5",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "risk presentation (about 0:56 and the last five seconds)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Serious risks appear as small static text for about five seconds at the end with no signal, after about ten seconds of risk information at 0:56, while benefits get large animated graphics.",
+   "fda_quote": "These videos are also misleading because they fail to present information relating to the serious risks and side effects associated with Photofrin with a prominence and readability reasonably comparable with the presentation of information relating to the benefits of the drug.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r6",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "claim",
+   "claim_text": "Following photodynamic therapy. Debridement may be performed if residual tumor remains",
+   "location": "NSCLC video voiceover (3:34 to 3:36)",
+   "categories": [
+    "RISK",
+    "ADM"
+   ],
+   "fda_reasoning": "Suggests debridement is optional for endobronchial tumors, but the PI calls the debridement bronchoscopy mandatory and says debridement 2 to 3 days after each light treatment is important to prevent obstruction.",
+   "fda_quote": "Additionally, the NSCLC video misleadingly minimizes the risks associated with Photofrin by suggesting that debridement is optional when treating endobronchial tumors, when this is not the case.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS",
+    "DOSAGE AND ADMINISTRATION, Photoactivation"
+   ],
+   "label_section_ids": [
+    "Lc22693bb-ec32-4665-badb-89c3b7f16341",
+    "L1b241d32-40b9-4a8b-80ef-5d752b3e6782"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r7",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "claim",
+   "claim_text": "Photodynamic therapy is proven to boost anti-tumor immunity and improves tumor cell immunogenicity, essentially training the body to attack the invading cancer.",
+   "location": "VO (3:07)",
+   "categories": [
+    "EFF",
+    "ADM"
+   ],
+   "fda_reasoning": "Claims photodynamic therapy with Photofrin is proven to boost anti-tumor immunity, but the cited review covers PDT generally and in animal models, not Photofrin, and the PI's mechanism of action only says tumor death also occurs, which does not support the claim.",
+   "fda_quote": "Therefore, these conclusory claims and presentations (i.e., “proven”) are misleading.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "L10338b62-0b79-4f57-8e9b-f3aa99d93b23"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r8",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "claim",
+   "claim_text": "Systemic Neutrophilia, Acute Phase Reactants, Inflammatory Cytokines, T- Cells",
+   "location": "SUPER (3:14), footnoted to a 2017 review",
+   "categories": [
+    "EFF",
+    "ADM"
+   ],
+   "fda_reasoning": "Claims photodynamic therapy with Photofrin is proven to boost anti-tumor immunity, but the cited review covers PDT generally and in animal models, not Photofrin, and the PI's mechanism of action only says tumor death also occurs, which does not support the claim.",
+   "fda_quote": "Therefore, these conclusory claims and presentations (i.e., “proven”) are misleading.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY, Mechanism of Action"
+   ],
+   "label_section_ids": [
+    "L10338b62-0b79-4f57-8e9b-f3aa99d93b23"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2026-06-22_PHOTOFRIN_193307#r9",
+   "letter_id": "2026-06-22_PHOTOFRIN_193307",
+   "record_kind": "claim",
+   "claim_text": "The energy transfer generates reactive singlet oxygen which selectively destroys the cancer cells with … a diameter of up to 1.2cm.",
+   "location": "NSCLC video VO (2:31)",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Implies a definitive, quantified benefit of selectively destroying tumors up to 1.2 cm in NSCLC, with no reference cited and no supporting data known to FDA.",
+   "fda_quote": "This claim creates a misleading impression that treatment with Photofrin in NSCLC has shown a definitive and quantified benefit in selectively destroying cancer cells with up to a diameter of 1.2cm when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/5c4841b4-fbc0-4163-8ee1-cb28629cbfbf/v15.xml"
+}

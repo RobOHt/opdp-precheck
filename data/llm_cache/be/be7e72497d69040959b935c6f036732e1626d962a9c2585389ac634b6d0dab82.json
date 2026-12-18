@@ -1,0 +1,17 @@
+{
+ "key": "be7e72497d69040959b935c6f036732e1626d962a9c2585389ac634b6d0dab82",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:20+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4299,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Objective tumor response rates (CR + PR), which demonstrate reduction of obstruction, were 59% for PDT and 58% for Nd:YAG at Week 1.\"}], \"message\": \"The PI reports these Week 1 figures (59% PDT, 58% Nd:YAG) from two randomized multicenter studies comparing PDT with Nd:YAG, and Table 11 gives N=102 and N=109 for all randomized patients. The claim matches the PI in population, endpoint, time point, magnitude and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5273,
+  "output_tokens": 1354,
+  "cost_usd": 0.00175246,
+  "duration_ms": 8775
+ }
+}

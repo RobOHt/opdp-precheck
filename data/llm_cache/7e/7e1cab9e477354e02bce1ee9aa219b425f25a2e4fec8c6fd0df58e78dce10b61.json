@@ -1,0 +1,17 @@
+{
+ "key": "7e1cab9e477354e02bce1ee9aa219b425f25a2e4fec8c6fd0df58e78dce10b61",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:08:44+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 21362,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Liver damage (hepatotoxicity). Hepatotoxicity can happen in people who take Recorlev.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Liver damage (hepatotoxicity). Hepatotoxicity can happen in people who take Recorlev.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Heart rhythm problems (QT prolongation). Recorlev can cause a heart problem called QT interval prolongation, or QT prolongation.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Recorlev may cause adrenal function insufficiency by excessively lowering production of cortisol.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Hypersensitivity reactions. Serious allergic reactions can happen in people who take Recorlev.\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"Decreased testosterone. Recorlev may lower testosterone levels in males (breast enlargement, erectile dysfunction) and females (low desire for sex and mood changes).\"}], \"prominence\": {\"comparable\": false, \"note\": \"Risks appear only in dense Important Safety Information panels and a 'Possible side effects' teaser that says 'some that are serious', while benefit claims such as '52%' and '67%' normal cortisol levels are presented as large headline statistics.\"}, \"indication\": {\"statement\": \"Recorlev is a prescription medicine used to treat high cortisol (endogenous hypercortisolemia) levels in adult patients with Cushing's syndrome who cannot have surgery or who have had surgery that did not cure their Cushing's syndrome.\", \"missing\": [], \"message\": \"The piece matches the PI's adult Cushing's syndrome population, the surgery-not-an-option or not-curative requirement, and the fungal infection limitation of use. It does not leave out or broaden any indication element.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 9354,
+  "output_tokens": 3156,
+  "cost_usd": 0.004273,
+  "duration_ms": 14640
+ }
+}

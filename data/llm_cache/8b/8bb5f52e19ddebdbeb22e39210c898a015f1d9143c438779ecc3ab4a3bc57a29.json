@@ -1,0 +1,17 @@
+{
+ "key": "8bb5f52e19ddebdbeb22e39210c898a015f1d9143c438779ecc3ab4a3bc57a29",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:01+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6811,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"At the end of the maintenance phase, 29 of 94 patients (30.9%, 95% exact confidence interval 21.7%, 41.2%) met the primary endpoint.\"}, {\"passage\": \"P1\", \"quote\": \"However, because 51% of patients discontinued treatment prematurely due to adverse reaction, lack of efficacy, or other reasons, these results should be interpreted with caution.\"}, {\"passage\": \"P5\", \"quote\": \"Supportive evidence of efficacy was obtained from Study 2 which was a multicenter, single-arm, open-label study\"}], \"message\": \"The PI reports that 29 of 94 patients (30.9%) met the primary endpoint of mUFC at or below the ULN at the end of the 6-month maintenance phase without a dose increase, in a single-arm, open-label study. The claim states the open-label design and the 51% early discontinuation caution, and 'normal cortisol levels' is a faithful plain-language version of mUFC at or below the ULN. The 'normal' hint is not a patient-reported outcome claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5959,
+  "output_tokens": 877,
+  "cost_usd": 0.0235513,
+  "duration_ms": 12639
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "c2ec93c46ad6875f7fcf88fc2c63271a79abc65e553e5e552a9765cd230d4ce1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:26+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 8380,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"RISK\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 57% of patients who received adagrasib.\"}, {\"passage\": \"P11\", \"quote\": \"The pooled safety population described in the WARNINGS AND PRECAUTIONS reflect exposure to adagrasib as a single agent at 600 mg orally twice daily in 366 patients with NSCLC and other solid tumors enrolled in KRYSTAL-1 and KRYSTAL-12 (NCT04685135), respectively.\"}, {\"passage\": \"P8\", \"quote\": \"Respiratory | Dyspnea | Adagrasib N = 116 All Grades (%): 35 | Adagrasib N = 116 Grade 3 or 4 (%): 10\"}], \"message\": \"The 57% serious and 11% fatal adverse reaction rates come from the pooled safety population of 366 patients with NSCLC and other solid tumors, not the 116 KRYSTAL-1 NSCLC patients the claim names, and the PI does not report them for n=116. The ≥20% adverse reaction list is also drawn from the general adverse reactions text (P1), which does not tie it to the n=116 population, and P11 gives a different threshold (≥25%) for the pooled population.\", \"suggestion\": \"In the pooled safety population of 366 patients with NSCLC and other solid tumors who received KRAZATI 600 mg orally twice daily, serious adverse reactions occurred in 57% and fatal adverse reactions in 11%. In KRYSTAL-1 patients with NSCLC (n=116), the most common adverse reactions (≥20%) are listed in Table 3 of the prescribing information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6842,
+  "output_tokens": 4132,
+  "cost_usd": 0.00361436,
+  "duration_ms": 17810
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "b18010876bff4a9ace637be993f3027463524220c069bb483c84eb88ef253ae6",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6243,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Relative reduction | Study 1: 51% (p < 0.001) | Study 2: 58% (p < 0.001)\"}, {\"passage\": \"P3\", \"quote\": \"Annualized relapse rate (primary endpoint) | Study 1: 0.11 | Study 1: 0.22 | Study 2: 0.10 | Study 2: 0.25\"}, {\"passage\": \"P6\", \"quote\": \"In both studies, KESIMPTA significantly lowered the ARR compared to teriflunomide.\"}], \"message\": \"The PI reports ARR as the primary endpoint in two randomized, double-blind, active comparator-controlled trials, with 0.11 vs 0.22 (51% reduction) in Study 1 and 0.10 vs 0.25 (58% reduction) in Study 2 against teriflunomide. The claim matches the PI on population, endpoint, magnitude and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5977,
+  "output_tokens": 369,
+  "cost_usd": 0.0185585,
+  "duration_ms": 3858
+ }
+}

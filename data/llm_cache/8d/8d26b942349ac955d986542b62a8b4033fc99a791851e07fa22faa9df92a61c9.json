@@ -1,0 +1,17 @@
+{
+ "key": "8d26b942349ac955d986542b62a8b4033fc99a791851e07fa22faa9df92a61c9",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7651,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Out of the 94 patients who enrolled in Study 2, 63 (67%) patients had normal mUFC at the end of the titration phase, 29 (30.9%) patients had normal mUFC at the end of the maintenance phase without any dose increase during the maintenance phase, and 16 (17%) patients had normal mUFC at the end of the extended evaluation phase without dose increase during maintenance or extended evaluation phase.\"}, {\"passage\": \"P1\", \"quote\": \"However, because 51% of patients discontinued treatment prematurely due to adverse reaction, lack of efficacy, or other reasons, these results should be interpreted with caution.\"}], \"message\": \"The PI reports 67% of the 94 patients in Study 2 with normal mUFC at the end of titration, 17% at the end of the extended evaluation phase, and 51% premature discontinuation with a caution to interpret results carefully. The claim's figures and caveat match; 'normal cortisol levels' is a faithful lay version of normal mUFC, and the 'normal' flag is not a PRO claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6321,
+  "output_tokens": 424,
+  "cost_usd": 0.0204893,
+  "duration_ms": 7718
+ }
+}

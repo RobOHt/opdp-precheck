@@ -1,0 +1,17 @@
+{
+ "key": "b413de6d9531849161fbcd8c8f2863111016632159d4c3ffa98c450b8b56ddde",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:12+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4877,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Counsel patients regarding the potential risk for MTC with the use of ZEPBOUND and inform them of symptoms of thyroid tumors (e.g., a mass in the neck, dysphagia, dyspnea, persistent hoarseness).\"}], \"message\": \"The contraindication for personal or family history of MTC or MEN 2 and the rat and human-relevance statements match the PI. The PI does not require screening for history, and it calls for counseling patients on the risk and on symptoms of thyroid tumors. The phrase \\\"always screen\\\" also omits that routine calcitonin or thyroid ultrasound monitoring is of uncertain value for early detection of MTC.\", \"suggestion\": \"ZEPBOUND is contraindicated in people with a personal or family history of MTC or with MEN 2. In rats, tirzepatide caused thyroid C-cell tumors, and it is unknown whether ZEPBOUND causes these tumors, including MTC, in humans. Your clinician should ask about these conditions and counsel you on the risk and on symptoms of thyroid tumors, such as a mass in the neck, trouble swallowing, shortness of breath, or persistent hoarseness.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5304,
+  "output_tokens": 1926,
+  "cost_usd": 0.00200516,
+  "duration_ms": 9852
+ }
+}

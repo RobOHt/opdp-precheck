@@ -1,0 +1,17 @@
+{
+ "key": "d73ddfd912d6fb1d7482f98c519e091c8afda10b0c43478da3f7b34c7f04510a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:45+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6701,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"63 (67%) patients had normal mUFC at the end of the titration phase\"}, {\"passage\": \"P1\", \"quote\": \"16 (17%) patients had normal mUFC at the end of the extended evaluation phase without dose increase during maintenance or extended evaluation phase.\"}], \"message\": \"The 67% figure matches the PI, but the 17% counts only patients who normalized without any dose increase during maintenance or extended evaluation, and the claim drops that qualifier and presents it as the end-of-study result. The PI measures urinary free cortisol (mUFC), a lab value rather than a patient-reported outcome, so the quality of life flag does not apply.\", \"suggestion\": \"63 of 94 patients enrolled in Study 2 (67%) had normal urinary free cortisol (mUFC) at the end of the dose titration phase. At the end of the extended evaluation phase, 16 patients (17%) had normal mUFC without a dose increase during maintenance or extended evaluation. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5846,
+  "output_tokens": 2705,
+  "cost_usd": 0.0025384599999999998,
+  "duration_ms": 13767
+ }
+}

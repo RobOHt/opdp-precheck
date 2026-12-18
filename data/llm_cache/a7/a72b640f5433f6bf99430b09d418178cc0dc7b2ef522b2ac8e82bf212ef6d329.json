@@ -1,0 +1,17 @@
+{
+ "key": "a72b640f5433f6bf99430b09d418178cc0dc7b2ef522b2ac8e82bf212ef6d329",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:14:38+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3595,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"not_assessed\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [], \"message\": \"This is a savings-program call to action about cost assistance, not a claim about the drug's efficacy, safety, or indication, so the PI passages provided do not bear on it. It should be reviewed under the savings-program and cost-assistance terms rather than against the PI.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"PRE\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"The tagline presents Qulipta as a migraine medicine without the indication limit: the PI approves it only for preventive treatment of migraine in adults, not for acute treatment. Since the claim frames the product as a general migraine medicine, it implies a broader use than the approved one.\", \"suggestion\": \"QULIPTA is a prescription medicine for the preventive treatment of migraine in adults.\"}, {\"claim_id\": \"c11\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"PRE\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"Calling Qulipta 'the forget-you-get migraine medicine' implies a general migraine treatment, but the PI limits the indication to preventive treatment of migraine in adults. The tagline also lacks any indication qualifier, and it is a broad lifestyle-style claim not backed by the PI.\", \"suggestion\": \"QULIPTA is a prescription medicine for the preventive treatment of migraine in adults. Ask your healthcare provider if it is right for you.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4970,
+  "output_tokens": 640,
+  "cost_usd": 0.0012749600000000001,
+  "duration_ms": 18093
+ }
+}

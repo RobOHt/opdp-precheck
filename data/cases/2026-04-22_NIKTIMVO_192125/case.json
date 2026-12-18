@@ -1,0 +1,332 @@
+{
+ "letter": {
+  "letter_id": "2026-04-22_NIKTIMVO_192125",
+  "date": "2026-04-22",
+  "letter_type": "untitled",
+  "company": "Incyte Corporation",
+  "brand": "NIKTIMVO",
+  "generic": "axatilimab-csfr",
+  "letter_url": "https://www.fda.gov/media/192125/download",
+  "material_type": "DTC webpages",
+  "material_description": "Landing page and “Niktimvo may offer fast and lasting responses” (“Responses”) webpage of the DTC website (MAT-AXA-00050)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/192126/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-04-22_NIKTIMVO_192125/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "bb6dba23-e7a6-4765-a1e6-b9e277ce0381",
+   "version": 5,
+   "published_date": "2025-11-18",
+   "effective_date": "20250116",
+   "path": "data/raw/labels/bb6dba23-e7a6-4765-a1e6-b9e277ce0381/v5.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit reused from the existing download (exhibit-1.pdf with its cached OCR). The “Niktimvo provided lasting responses” heading and its 60% sub-bullet are recorded as two claims, as FDA quotes the sub-bullet on its own.",
+  "categories": [
+   "EFF",
+   "QNT",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r1",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Most people achieved a response with Niktimvo",
+   "location": "“Responses” webpage",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Suggests complete responses, but per the PI no patient had a complete response and all 59 responders had only a partial response; the nearby definitions of complete and partial response do not cure this.",
+   "fda_quote": "These claims misleadingly overstate the efficacy of Niktimvo by suggesting that Niktimvo has demonstrated complete responses in patients with chronic graft-versus-host disease (cGVHD), when this is not the case.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r2",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "75% of people (59 out of 79) experienced a response",
+   "location": "“Responses” webpage",
+   "categories": [
+    "QNT",
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests complete responses, but per the PI no patient had a complete response and all 59 responders had only a partial response; the nearby definitions of complete and partial response do not cure this.",
+   "fda_quote": "These claims misleadingly overstate the efficacy of Niktimvo by suggesting that Niktimvo has demonstrated complete responses in patients with chronic graft-versus-host disease (cGVHD), when this is not the case.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r3",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Niktimvo may offer fast and lasting responses",
+   "location": "landing page, small font under “See how Niktimvo may help”",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "“Fast” overstates onset because the median time to first response was 1.5 months (range 0.9 to 5.1 months), and “lasting” overstates durability because the median duration of response was 1.9 months.",
+   "fda_quote": "These claims and presentations suggest that Niktimvo provides greater benefits to patients with cGVHD than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r4",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "In a study of people experiencing chronic GVHD symptoms after taking at least 2 therapies, Niktimvo™ (axatilimab-csfr) delivered fast and lasting responses",
+   "location": "“Responses” webpage",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "“Fast” overstates onset because the median time to first response was 1.5 months (range 0.9 to 5.1 months), and “lasting” overstates durability because the median duration of response was 1.9 months.",
+   "fda_quote": "These claims and presentations suggest that Niktimvo provides greater benefits to patients with cGVHD than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r5",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Niktimvo provided lasting responses",
+   "location": "“Responses” webpage, next to a flipping calendar image",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Suggests a long-term benefit, but the median duration of response was 1.9 months.",
+   "fda_quote": "Second, the claims and presentations regarding “lasting responses” misleadingly suggest that Niktimvo provides a long-term benefit or capacity to continue indefinitely.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r6",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "More than half (60%) of the people who showed a response to Niktimvo continued to respond for at least 1 year",
+   "location": "“Responses” webpage, under “Niktimvo provided lasting responses”",
+   "categories": [
+    "QNT",
+    "EFF"
+   ],
+   "fda_reasoning": "Uses an alternate durability measure (no death or new systemic therapy for 12 months) that leaves out progression, conflating it with the median duration of response of 1.9 months.",
+   "fda_quote": "Thus, in direct conjunction with claims regarding the median duration of response and in the context of the multiple “response” claims on the webpage, this additional measure of durability data misleadingly undermines consumers ability to interpret the efficacy of Niktimvo and conflates the measures of response.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r7",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Niktimvo may provide fast and lasting responses across a range of affected organs",
+   "location": "“Responses” webpage, next to a clock image and a body diagram with organ response rates",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Repeats the fast and lasting overstatement and, with organ-by-organ response rates, misrepresents efficacy because overall response was assessed cumulatively across all organs and the organ rates ignore progression elsewhere.",
+   "fda_quote": "Overall, this presentation misrepresents the efficacy of Niktimvo because it creates a misleading impression of the treatment benefit of Niktimvo across organ systems.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r8",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "People achieved responses in multiple affected organs",
+   "location": "“Responses” webpage, with a body diagram of organ response rates",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "Organ-specific response rates imply benefit in individual organs even where no overall response was achieved; the PI bases efficacy on overall response across all organs.",
+   "fda_quote": "Overall, this presentation misrepresents the efficacy of Niktimvo because it creates a misleading impression of the treatment benefit of Niktimvo across organ systems.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r9",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Niktimvo offered symptom improvement",
+   "location": "“Responses” webpage",
+   "categories": [
+    "QOL",
+    "EFF"
+   ],
+   "fda_reasoning": "Defining “symptom improvement” as a reduction in chronic GVHD symptoms suggests fewer symptoms in 44 of 79 patients, but the PI reports only exploratory analyses of patient-reported symptom bother on the modified Lee Symptom Scale, which does not count symptoms.",
+   "fda_quote": "Thus, it is misleading to suggest Niktimvo demonstrated “symptom improvement” by way of an overall reduction in chronic GVHD symptoms.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r10",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "44 out of 79 people who received Niktimvo (56%) reported improvement in the specific chronic GVHD symptoms assessed in the study.",
+   "location": "“Responses” webpage",
+   "categories": [
+    "QOL",
+    "EFF"
+   ],
+   "fda_reasoning": "Defining “symptom improvement” as a reduction in chronic GVHD symptoms suggests fewer symptoms in 44 of 79 patients, but the PI reports only exploratory analyses of patient-reported symptom bother on the modified Lee Symptom Scale, which does not count symptoms.",
+   "fda_quote": "Thus, it is misleading to suggest Niktimvo demonstrated “symptom improvement” by way of an overall reduction in chronic GVHD symptoms.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-04-22_NIKTIMVO_192125#r11",
+   "letter_id": "2026-04-22_NIKTIMVO_192125",
+   "record_kind": "claim",
+   "claim_text": "Symptom improvement was defined as a reduction in chronic GVHD symptoms compared to the start of the study.",
+   "location": "“Responses” webpage",
+   "categories": [
+    "QOL",
+    "EFF"
+   ],
+   "fda_reasoning": "Defining “symptom improvement” as a reduction in chronic GVHD symptoms suggests fewer symptoms in 44 of 79 patients, but the PI reports only exploratory analyses of patient-reported symptom bother on the modified Lee Symptom Scale, which does not count symptoms.",
+   "fda_quote": "Thus, it is misleading to suggest Niktimvo demonstrated “symptom improvement” by way of an overall reduction in chronic GVHD symptoms.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "LINK_03ace978-f161-47bd-87a1-0558f1b13c16"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/bb6dba23-e7a6-4765-a1e6-b9e277ce0381/v5.xml"
+}

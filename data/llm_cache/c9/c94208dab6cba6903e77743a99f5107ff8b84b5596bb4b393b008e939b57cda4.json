@@ -1,0 +1,17 @@
+{
+ "key": "c94208dab6cba6903e77743a99f5107ff8b84b5596bb4b393b008e939b57cda4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:41+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6435,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"All patients who receive PHOTOFRIN will be photosensitive and must observe precautions to avoid exposure of skin and eyes to direct sunlight or bright indoor light\"}, {\"passage\": \"P2\", \"quote\": \"For at least 30 days and until ocular sensitivity resolves, instruct patients when outdoors to wear dark sunglasses which have an average white light transmittance of <4%.\"}], \"message\": \"The PI states that all patients will be photosensitive, that precautions apply for at least 30 days, that some patients may remain photosensitive for 90 days or more, and that dark sunglasses with white light transmittance under 4% should be worn outdoors for at least 30 days and until ocular sensitivity resolves. The claim matches these results.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5726,
+  "output_tokens": 1344,
+  "cost_usd": 0.0018059100000000002,
+  "duration_ms": 10419
+ }
+}

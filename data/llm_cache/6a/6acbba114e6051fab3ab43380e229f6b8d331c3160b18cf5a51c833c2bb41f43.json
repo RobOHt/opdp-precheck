@@ -1,0 +1,17 @@
+{
+ "key": "6acbba114e6051fab3ab43380e229f6b8d331c3160b18cf5a51c833c2bb41f43",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:50+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8573,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The efficacy of adagrasib was evaluated in KRYSTAL-1 (NCT03785249), a multicenter, single-arm, open-label expansion cohort study.\"}, {\"passage\": \"P3\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}], \"message\": \"The PI reports an ORR of 43% (95% CI 34, 53) in 112 patients, with a complete response rate of 0.9%, a partial response rate of 42%, and a median duration of response of 8.5 months (95% CI 6.2, 13.8). The claim accurately discloses that KRYSTAL-1 was single-arm and open-label, and the population matches the PI's platinum- and immune checkpoint inhibitor-pretreated cohort.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6886,
+  "output_tokens": 1504,
+  "cost_usd": 0.00225551,
+  "duration_ms": 8077
+ }
+}

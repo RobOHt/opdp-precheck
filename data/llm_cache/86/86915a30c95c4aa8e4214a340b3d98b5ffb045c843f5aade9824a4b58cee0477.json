@@ -1,0 +1,17 @@
+{
+ "key": "86915a30c95c4aa8e4214a340b3d98b5ffb045c843f5aade9824a4b58cee0477",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:40:46+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5131,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [], \"message\": \"The claim \\\"AS LITTLE AS $0 COPAY*\\\" is a pricing and access statement that the PI does not address; the asterisked terms (for eligible patients with commercial insurance) can only be checked against the program's terms and conditions, not the PI. No passage was retrieved to confirm or contradict it.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}], \"message\": \"The claim tells patients to ask whether Attruby is right for them for \\\"ATTR-cardiac amyloidosis\\\" generally, but the PI limits the indication to adults with ATTR-CM (cardiomyopathy) to reduce cardiovascular death and cardiovascular-related hospitalization. The claim omits the adult population and the specific cardiomyopathy indication.\", \"suggestion\": \"If you have transthyretin amyloid cardiomyopathy (ATTR-CM), ask your cardiologist whether Attruby, which is indicated in adults to reduce cardiovascular death and cardiovascular-related hospitalization, may be right for you.\"}, {\"claim_id\": \"c19\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Figure 3: Time to First All-cause Mortality or Cardiovascular-Related Hospitalization over Month 30, mITT Population\"}], \"message\": \"The tagline \\\"It's time to get busy livin'\\\" implies a benefit to daily life and activity, but the PI reports only time to first all-cause mortality or cardiovascular-related hospitalization, with no quality of life or functional outcome data. The PI also does not support any statement about restored energy or activity.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5182,
+  "output_tokens": 738,
+  "cost_usd": 0.00138112,
+  "duration_ms": 4929
+ }
+}

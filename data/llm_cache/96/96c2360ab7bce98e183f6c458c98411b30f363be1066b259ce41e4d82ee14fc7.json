@@ -1,0 +1,17 @@
+{
+ "key": "96c2360ab7bce98e183f6c458c98411b30f363be1066b259ce41e4d82ee14fc7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:27+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2596,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a survival benefit from RATIONALE-302 and no risk information, so risks receive no prominence relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece\", \"Describes only a trial population, which implies single-agent use after prior chemotherapy without a PD-(L)1 inhibitor in previously treated ESCC\", \"Omits first-line ESCC in combination with platinum-containing chemotherapy\", \"Omits first-line HER2-negative gastric or gastroesophageal junction adenocarcinoma in combination with platinum and fluoropyrimidine-based chemotherapy\", \"Omits the PD-L1 expression (≥1) restriction in both first-line indications\", \"Omits the unresectable or metastatic disease qualifier\"], \"message\": \"The piece makes no statement of what TEVIMBRA is indicated for, so readers cannot tell which of the three approved indications the trial data supports. Any indication claim added to the piece must match the PI, including the PD-L1 restriction and line-of-therapy limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2494,
+  "output_tokens": 999,
+  "cost_usd": 0.0012517000000000001,
+  "duration_ms": 6575
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_KESIMPTA_188723",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Novartis Pharmaceuticals Corporation",
+  "brand": "KESIMPTA",
+  "generic": "ofatumumab",
+  "letter_url": "https://www.fda.gov/media/188723/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television advertisement (TV ad) titled “KSM DTC My Time My Way :60 TVC Campaign Expansion 11-24” (FA-11225957)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188724/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_KESIMPTA_188723/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "6a8a3f53-2062-48ff-9dbe-b939df133ca3",
+   "version": 10,
+   "published_date": "2025-08-25",
+   "effective_date": "20250818",
+   "path": "data/raw/labels/6a8a3f53-2062-48ff-9dbe-b939df133ca3/v10.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard (three pages, no text layer). Reuses and re-verifies the KESIMPTA records from the earlier hand-checked sample. The pinned SPL has two Instructions for Use sections (pen and syringe); both are listed.",
+  "categories": [
+   "MS",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_KESIMPTA_188723#r1",
+   "letter_id": "2025-09-09_KESIMPTA_188723",
+   "record_kind": "claim",
+   "claim_text": "When ready, I take it at home in one minute a month.",
+   "location": "Frame seven, voiceover",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims suggest the whole Kesimpta administration process takes one minute, oversimplifying the steps. The Instructions for Use require several detailed steps that take longer, the PI's Dosage and Administration says the first injection should be performed under the guidance of a healthcare professional, and the small SUPER on typical administration time does not cure this.",
+   "fda_quote": "This claim and presentation are misleading because they suggest that the overall administration process of Kesimpta can be completed in “1 minute,” thereby oversimplifying the steps involved.",
+   "label_sections_cited": [
+    "Instructions for Use",
+    "DOSAGE AND ADMINISTRATION"
+   ],
+   "label_section_ids": [
+    "sec-42",
+    "sec-43",
+    "s2p3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_KESIMPTA_188723#r2",
+   "letter_id": "2025-09-09_KESIMPTA_188723",
+   "record_kind": "claim",
+   "claim_text": "Treatment TIME Take it at home 1 MINUTE A MONTH.",
+   "location": "Frame seven, SUPER",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "The claims suggest the whole Kesimpta administration process takes one minute, oversimplifying the steps. The Instructions for Use require several detailed steps that take longer, the PI's Dosage and Administration says the first injection should be performed under the guidance of a healthcare professional, and the small SUPER on typical administration time does not cure this.",
+   "fda_quote": "The FDA-approved Instructions for Use for Kesimpta include a number of detailed steps required for proper administration of the product which take longer than “1 minute” to complete.",
+   "label_sections_cited": [
+    "Instructions for Use",
+    "DOSAGE AND ADMINISTRATION"
+   ],
+   "label_section_ids": [
+    "sec-42",
+    "sec-43",
+    "s2p3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_KESIMPTA_188723#r3",
+   "letter_id": "2025-09-09_KESIMPTA_188723",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Zooming effects (yoga class, train tunnel, microphone) and the celebrity scoring at air hockey during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., the zooming effect under the woman doing yoga and toward the yoga teacher, the zooming effect through the train tunnel and toward the father and child, the zooming effect with the microphone moving toward Jamie Lynn Sigler, and Jamie Lynn Sigler scoring the winning shot while playing air hockey with her family) during the presentation of the major statement interferes with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/6a8a3f53-2062-48ff-9dbe-b939df133ca3/v10.xml"
+}

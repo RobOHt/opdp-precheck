@@ -1,0 +1,17 @@
+{
+ "key": "fef2e011f4896ad1e60508282c23ce6cd21c402740f6e219d815c8bba9879636",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:08:51+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7835,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The tagline implies that REXULTI helps patients get back to daily life, but no passage in the PI reports a quality of life, functioning or patient-reported outcome. The PI's efficacy result is a change in the MADRS symptom score at Week 6, and the Medication Guide passages cover safety.\", \"suggestion\": \"Remove the tagline, or replace it with the approved indication: \\\"REXULTI is indicated as an adjunctive treatment for adults with major depressive disorder (MDD).\\\"\"}, {\"claim_id\": \"c18\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}], \"message\": \"The footnote accurately describes the population and duration of the pivotal efficacy studies: 6-week, placebo-controlled studies in adults with MDD treated adjunctively with an antidepressant. This is supported by P8.\", \"suggestion\": null}, {\"claim_id\": \"c19\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients\"}], \"message\": \"The footnote accurately describes the 6-week, adult, adjunctive-to-antidepressant study population, as stated in P8. The footnote itself makes no benefit claim, so it is supported on its own.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6386,
+  "output_tokens": 3021,
+  "cost_usd": 0.00286016,
+  "duration_ms": 15580
+ }
+}

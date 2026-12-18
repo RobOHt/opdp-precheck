@@ -1,0 +1,17 @@
+{
+ "key": "0dc4e32b9e7167239c2337317a84331bdb19bffd1350ed20089e173a630491d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:48+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2047,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only a benefit finding about maintained normal cortisol levels and includes no risk information to weigh against it.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no statement of what Recorlev is indicated for\", \"Population: adult patients with Cushing's syndrome\", \"Condition: endogenous hypercortisolemia\", \"Prior-treatment requirement: surgery is not an option or has not been curative\", \"Limitation of use: not approved for treatment of fungal infections\"], \"message\": \"The piece does not state an indication, so readers cannot tell the approved population or conditions of use. It should state the indication and the surgery-related prior-treatment requirement, and note that Recorlev is not approved for fungal infections.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2214,
+  "output_tokens": 716,
+  "cost_usd": 0.0009092,
+  "duration_ms": 5352
+ }
+}

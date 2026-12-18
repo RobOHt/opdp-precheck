@@ -1,0 +1,17 @@
+{
+ "key": "0087fdc696077ddf1cccdecb20d4a880cf6601d8e38d3f6e4931c8c3239c9ede",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:55+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 8238,
+ "text": "{\"claims\": [{\"text\": \"Being an adult with ADHD can be hard.\", \"kind\": \"other\"}, {\"text\": \"Harder than it needs to be.\", \"kind\": \"other\"}, {\"text\": \"But with Qelbree, your everyday can look a little less... ...everyday.\", \"kind\": \"quality_of_life\"}, {\"text\": \"ANOTHER KIND OF ADHD TREATMENT\", \"kind\": \"other\"}, {\"text\": \"NON-STIMULANT\", \"kind\": \"mechanism\"}, {\"text\": \"\\\"To do lists...\\\"\", \"kind\": \"quality_of_life\"}, {\"text\": \"“More like to-done lists!”\", \"kind\": \"quality_of_life\"}, {\"text\": \"For people with attention-deficit/hyperactivity disorder (ADHD) ages 6 years and older.\", \"kind\": \"indication\"}, {\"text\": \"Unlike most ADHD medications, Qelbree is not a stimulant.\", \"kind\": \"comparative\"}, {\"text\": \"It's a once-daily prescription ADHD medication for people 6 years and older...\", \"kind\": \"dosing\"}, {\"text\": \"manageable\", \"kind\": \"efficacy\"}, {\"text\": \"...that helps make symptoms manageable.\", \"kind\": \"efficacy\"}, {\"text\": \"Adult results were measured after 6 weeks of therapy.\", \"kind\": \"efficacy\"}, {\"text\": \"So you can show your day who's boss.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Help make ADHD symptoms manageable\", \"kind\": \"efficacy\"}, {\"text\": \"Commercially insured patients pay as little as $20 EACH MONTH FOR A YEAR\", \"kind\": \"other\"}, {\"text\": \"Ask your doctor if non-stimulant Qelbree can help make your ADHD symptoms manageable.\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5663,
+  "output_tokens": 615,
+  "cost_usd": 0.025514699999999998,
+  "duration_ms": 9736
+ }
+}

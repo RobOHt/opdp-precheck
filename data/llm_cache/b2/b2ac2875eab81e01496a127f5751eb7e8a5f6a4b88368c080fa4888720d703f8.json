@@ -1,0 +1,17 @@
+{
+ "key": "b2ac2875eab81e01496a127f5751eb7e8a5f6a4b88368c080fa4888720d703f8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4113,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Thromboembolism is a known adverse reaction of dexamethasone, including HEMADY.\"}, {\"passage\": \"P1\", \"quote\": \"The risk for venous and arterial thromboembolism increases significantly when dexamethasone is administered with anti-myeloma products (e.g., thalidomide, lenalidomide, pomalidomide, and carfilzomib).\"}, {\"passage\": \"P2\", \"quote\": \"Consider thromboprophylaxis based on an assessment of individual patients’ underlying risk factors and the anti-myeloma drugs.\"}], \"message\": \"The PI states that thromboembolism is a known adverse reaction of HEMADY and that its risk increases significantly with anti-myeloma products such as thalidomide, lenalidomide, pomalidomide and carfilzomib (P1). It also advises considering thromboprophylaxis based on individual risk factors and the anti-myeloma drugs (P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4917,
+  "output_tokens": 1151,
+  "cost_usd": 0.0014973100000000002,
+  "duration_ms": 7152
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "fd324ee5006876a881a08a191f3ecb2323312f2da1cd440479f88034ea83c7ac",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:10+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4113,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Thromboembolism is a known adverse reaction of dexamethasone, including HEMADY. The risk for venous and arterial thromboembolism increases significantly when dexamethasone is administered with anti-myeloma products (e.g., thalidomide, lenalidomide, pomalidomide, and carfilzomib).\"}, {\"passage\": \"P2\", \"quote\": \"Consider thromboprophylaxis based on an assessment of individual patients’ underlying risk factors and the anti-myeloma drugs.\"}], \"message\": \"The claim is a faithful statement of the PI's Warning 5.4: thromboembolism is a known adverse reaction, the risk increases significantly with anti-myeloma products named in the PI, and thromboprophylaxis should be considered based on individual risk factors and the anti-myeloma drugs. It is a risk statement and does not overstate benefit.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4895,
+  "output_tokens": 360,
+  "cost_usd": 0.0139954,
+  "duration_ms": 7329
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_CAMZYOS_188699",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Bristol Myers Squibb",
+  "brand": "CAMZYOS",
+  "generic": "mavacamten",
+  "letter_url": "https://www.fda.gov/media/188699/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television advertisement (TV ad) titled “TV 0:60 STORYBOARD: FEEL/SEE BASKETBALL” (3500-US-2500152)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188700/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_CAMZYOS_188699/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "669c936b-3ee6-4e36-8a22-79dd11b1255b",
+   "version": 8,
+   "published_date": "2025-05-01",
+   "effective_date": "20250417",
+   "path": "data/raw/labels/669c936b-3ee6-4e36-8a22-79dd11b1255b/v8.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard (five pages, no text layer). The continuation fragments “… and they can see.” and “And she can too.” are kept in the location of the claim they continue. The visuals quote spans a page break and is verified against data/cases/2025-09-09_CAMZYOS_188699/letter_text.txt (letter PDF text without page headers). The storyboard does ask viewers to tell their doctor about current or planned pregnancy; what it never says is that CAMZYOS may harm an unborn baby, which is the embryo-fetal toxicity content FDA finds missing. The VO “With CAMZYOS my symptoms have improved…” continues on the next storyboard page, so that claim is not contiguous on any one page.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "MS",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r1",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "Back to the game I love.",
+   "location": "VO, Frame 1",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With scenes of the patient playing basketball, being lightly tackled and lifting his daughter overhead, the claims suggest all patients with obstructive HCM can expect this level of activity with little or no limitation. The PI's Clinical Studies show only 37% of Camzyos patients (vs 17% on placebo) met the EXPLORER-HCM primary endpoint at week 30, and the “Individual results may vary.” disclaimer does not cure the impression.",
+   "fda_quote": "Therefore, claims and presentations implying that all patients can reasonably expect to perform this level of activity or functioning while being on treatment with Camzyos are misleading.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, EXPLORER-HCM"
+   ],
+   "label_section_ids": [
+    "ID_5003f458-f5b1-472a-9dda-132ae9eebeb3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r2",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "It’s great to be able to keep up with the guys again.",
+   "location": "VO, Frame 2",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With scenes of the patient playing basketball, being lightly tackled and lifting his daughter overhead, the claims suggest all patients with obstructive HCM can expect this level of activity with little or no limitation. The PI's Clinical Studies show only 37% of Camzyos patients (vs 17% on placebo) met the EXPLORER-HCM primary endpoint at week 30, and the “Individual results may vary.” disclaimer does not cure the impression.",
+   "fda_quote": "While treatment with Camzyos may help patients with HCM improve their functional capacity and symptoms, these data do not support implications that all patients can reasonably expect to perform the level of activity depicted in the TV ad or remain functional with little to no diminishment of or restrictions to daily activities while being on treatment with Camzyos.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, EXPLORER-HCM"
+   ],
+   "label_section_ids": [
+    "ID_5003f458-f5b1-472a-9dda-132ae9eebeb3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r3",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "With CAMZYOS my symptoms have improved and I can be more active now.",
+   "location": "VO, Frame 5",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With scenes of the patient playing basketball, being lightly tackled and lifting his daughter overhead, the claims suggest all patients with obstructive HCM can expect this level of activity with little or no limitation. The PI's Clinical Studies show only 37% of Camzyos patients (vs 17% on placebo) met the EXPLORER-HCM primary endpoint at week 30, and the “Individual results may vary.” disclaimer does not cure the impression.",
+   "fda_quote": "While treatment with Camzyos may help patients with HCM improve their functional capacity and symptoms, these data do not support implications that all patients can reasonably expect to perform the level of activity depicted in the TV ad or remain functional with little to no diminishment of or restrictions to daily activities while being on treatment with Camzyos.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, EXPLORER-HCM"
+   ],
+   "label_section_ids": [
+    "ID_5003f458-f5b1-472a-9dda-132ae9eebeb3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r4",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "It’s a difference I can feel…",
+   "location": "VO, Frames 6-8 (continues “… and they can see.” and “And she can too.”)",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With scenes of the patient playing basketball, being lightly tackled and lifting his daughter overhead, the claims suggest all patients with obstructive HCM can expect this level of activity with little or no limitation. The PI's Clinical Studies show only 37% of Camzyos patients (vs 17% on placebo) met the EXPLORER-HCM primary endpoint at week 30, and the “Individual results may vary.” disclaimer does not cure the impression.",
+   "fda_quote": "Therefore, claims and presentations implying that all patients can reasonably expect to perform this level of activity or functioning while being on treatment with Camzyos are misleading.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, EXPLORER-HCM"
+   ],
+   "label_section_ids": [
+    "ID_5003f458-f5b1-472a-9dda-132ae9eebeb3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r5",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "It’s great to be playing again.",
+   "location": "VO, Frame 19",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With scenes of the patient playing basketball, being lightly tackled and lifting his daughter overhead, the claims suggest all patients with obstructive HCM can expect this level of activity with little or no limitation. The PI's Clinical Studies show only 37% of Camzyos patients (vs 17% on placebo) met the EXPLORER-HCM primary endpoint at week 30, and the “Individual results may vary.” disclaimer does not cure the impression.",
+   "fda_quote": "Therefore, claims and presentations implying that all patients can reasonably expect to perform this level of activity or functioning while being on treatment with Camzyos are misleading.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES, EXPLORER-HCM"
+   ],
+   "label_section_ids": [
+    "ID_5003f458-f5b1-472a-9dda-132ae9eebeb3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r6",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "claim",
+   "claim_text": "CAMZYOS works by targeting what’s causing oHCM",
+   "location": "VO, Frame 9",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "“Targeting what's causing” is vague and suggests Camzyos corrects the underlying genetic defects that cause HCM, while the PI's Clinical Pharmacology describes mavacamten as an allosteric and reversible inhibitor selective for cardiac myosin.",
+   "fda_quote": "The phrase, “targeting what’s causing” is vague and misleadingly suggests that Camzyos works by correcting the underlying genetic defects that lead to HCM.",
+   "label_sections_cited": [
+    "CLINICAL PHARMACOLOGY"
+   ],
+   "label_section_ids": [
+    "ID_1c1fbc17-e5fa-43af-832c-5c68baf2cfdb"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r7",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The TV ad presents uses and benefits, but its major statement omits the embryo-fetal toxicity warning that the Medication Guide conveys (“Are pregnant or plan to become pregnant. CAMZYOS may harm your unborn baby”), which minimizes the risk.",
+   "fda_quote": "By omitting this material risk information, the TV ad minimizes the warning and precaution for embryo-fetal toxicity and creates a misleading impression of the drug’s safety.",
+   "label_sections_cited": [
+    "warning and precaution for embryo-fetal toxicity",
+    "Medication Guide"
+   ],
+   "label_section_ids": [
+    "ID_86086999-559c-4e90-b5f6-3df2784c66ac",
+    "ID_fd312b75-2fb4-40e7-810a-7b650c1ca7a8"
+   ],
+   "omitted_risks": [
+    "5.4 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r8",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement (text portion)",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "The font size and style, contrast with the background and placement on screen of the major statement text do not let it be read easily.",
+   "fda_quote": "In addition, the TV ad is misleading because the size and style of font, contrast with background, and placement on screen of the text portion of the major statement, do not allow the information to be read easily.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_CAMZYOS_188699#r9",
+   "letter_id": "2025-09-09_CAMZYOS_188699",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Frequent scene changes and compelling visuals (friends stretching, greetings in the park, petting a dog, basketball with his daughter) during the major statement interfere with its comprehension.",
+   "fda_quote": "Furthermore, the TV ad is misleading because of the frequent scene changes and compelling, attention-grabbing visuals (e.g., the male hero’s friends stretching and moving, the male hero greeting his friends in the park, the male hero’s wife and daughter petting a dog, the male hero playing basketball with his daughter) during the presentation of the major statement, which interfere with the comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/669c936b-3ee6-4e36-8a22-79dd11b1255b/v8.xml"
+}

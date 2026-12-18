@@ -1,0 +1,17 @@
+{
+ "key": "ff87419497018818af7a472d51c6ed3ed00192acc5a090edcabe57161980cb39",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:38:19+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 8698,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Fatal infections can happen, especially taken before or after other medicines that weaken the immune system.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"injection reactions, including swelling, itching, pain, skin redness, fever, headache, muscle pain, chills, tiredness.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Certain antibodies may decrease and should be monitored.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"It's not known if KESIMPTA will harm your unborn baby.\"}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims (\\\"POWER OF PROVEN RESULTS,\\\" \\\"Reduced RELAPSES,\\\" \\\"Slowed DISABILITY PROGRESSION,\\\" \\\"1 MINUTE A MONTH\\\") are delivered as large graphic supers with testimonial voice-over, while the risks appear only as legal supers with a rapid announcer voice-over, and the hypersensitivity risk is listed only as a contraindication and as a common side effect rather than as a warning of serious or life-threatening reactions.\"}, \"indication\": {\"statement\": \"KESIMPTA is used to treat adults with relapsing forms of multiple sclerosis (MS) including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease.\", \"missing\": [], \"message\": \"The piece's indication statement matches the PI on population (adults) and the disease types covered (relapsing forms of MS including CIS, RRMS, and active SPMS), with no omissions or broadening.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5455,
+  "output_tokens": 587,
+  "cost_usd": 0.0263916,
+  "duration_ms": 6564
+ }
+}

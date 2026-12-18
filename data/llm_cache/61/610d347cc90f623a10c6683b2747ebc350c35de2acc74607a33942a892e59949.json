@@ -1,0 +1,17 @@
+{
+ "key": "610d347cc90f623a10c6683b2747ebc350c35de2acc74607a33942a892e59949",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:12+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8272,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"In clinical trials in adults for weight reduction, 73% of WEGOVY-treated patients and 47% of patients receiving placebo reported gastrointestinal adverse reactions\"}, {\"passage\": \"P3\", \"quote\": \"In WEGOVY clinical trials in adults for weight reduction, severe gastrointestinal adverse reactions were reported more frequently among patients receiving WEGOVY (4.1%) than placebo (0.9%).\"}, {\"passage\": \"P8\", \"quote\": \"Permanent discontinuation of treatment as a result of a gastrointestinal adverse reaction occurred in 4.3% of WEGOVY-treated adult patients versus 0.7% of placebo-treated patients.\"}], \"message\": \"Each figure matches the PI's adult weight-reduction placebo-controlled trials, and the claim's comparator (placebo) is the one the PI reports. The claim drops the word \\\"permanent\\\" from the 4.3% discontinuation figure, which does not change the meaning, and it opens by saying medicines can have serious side effects, which does not minimize the risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6540,
+  "output_tokens": 2122,
+  "cost_usd": 0.00247941,
+  "duration_ms": 10915
+ }
+}

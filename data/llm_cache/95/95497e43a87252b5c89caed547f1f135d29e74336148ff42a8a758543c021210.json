@@ -1,0 +1,17 @@
+{
+ "key": "95497e43a87252b5c89caed547f1f135d29e74336148ff42a8a758543c021210",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2852,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"In patients with advanced or metastatic breast cancer, the most common (incidence ≥ 20%) adverse reactions, including laboratory abnormalities, are leukocytes decreased, neutrophils decreased, hemoglobin decreased\"}], \"message\": \"The claim matches the PI's list of most common adverse reactions (incidence ≥ 20%) in advanced or metastatic breast cancer, with lay terms for the lab abnormalities. The patient information section also lists decreased red blood cell counts, so that wording is faithful.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4437,
+  "output_tokens": 1704,
+  "cost_usd": 0.00161951,
+  "duration_ms": 8659
+ }
+}

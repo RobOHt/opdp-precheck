@@ -1,0 +1,17 @@
+{
+ "key": "547fa06aa5646a6a8f85cda3fbed092d8448d2ceb5c5954e5577546057c8f1a9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8444,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 57% of patients who received adagrasib.\"}, {\"passage\": \"P3\", \"quote\": \"Single agent use in NCSLC: The most common adverse reactions (≥ 25%) were nausea, diarrhea, vomiting, fatigue, musculoskeletal pain, hepatotoxicity, renal impairment, edema, dyspnea, and decreased appetite.\"}, {\"passage\": \"P11\", \"quote\": \"In this pooled safety population, the most common (≥ 25%) adverse reactions were nausea (70%), diarrhea (69%), vomiting (57%), fatigue (55%), musculoskeletal pain (38%), hepatotoxicity (37%), renal impairment (33%), edema (30%), dyspnea (26%), and decreased appetite (29%).\"}], \"message\": \"The 57% serious and 11% fatal adverse reaction figures match the PI, and P13 ties them to the KRYSTAL-1 NSCLC population (n=116). The ≥20% adverse reaction list, however, comes from the broader pooled population of NSCLC and other solid tumors (P1, P11), and the PI's NSCLC-specific list uses a ≥25% threshold (P3) that does not include cough, pneumonia, dizziness, constipation, abdominal pain or QTc prolongation.\", \"suggestion\": \"In KRYSTAL-1 NSCLC patients treated with KRAZATI (n=116), serious adverse reactions occurred in 57% and fatal adverse reactions in 11%. The most common adverse reactions (≥25%) were nausea, diarrhea, vomiting, fatigue, musculoskeletal pain, hepatotoxicity, renal impairment, edema, dyspnea, and decreased appetite.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6984,
+  "output_tokens": 3570,
+  "cost_usd": 0.0033464099999999997,
+  "duration_ms": 15586
+ }
+}

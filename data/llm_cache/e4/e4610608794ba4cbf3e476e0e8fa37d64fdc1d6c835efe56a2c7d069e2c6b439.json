@@ -1,0 +1,17 @@
+{
+ "key": "e4610608794ba4cbf3e476e0e8fa37d64fdc1d6c835efe56a2c7d069e2c6b439",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:53:07+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4498,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Elderly people with dementia-related psychosis who take medicines like Rexulti have an increased risk of death\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Elderly people with dementia-related psychosis who take medicines like Rexulti have an increased risk of death\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Rexulti and antidepressant medicines may increase suicidal thoughts and actions in some people 24 years of age and younger, especially within the first few months of treatment or when the dose is changed.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The risk statements appear in the running body text rather than a footer or link, but the excerpt contains no benefit claims, so comparability against benefit headlines cannot be confirmed from this text.\"}, \"indication\": {\"statement\": \"Rexulti is not approved for people with dementia-related psychosis without agitation that may happen with dementia due to Alzheimer's disease.\", \"missing\": [\"Adjunctive treatment of major depressive disorder (MDD) in adults\", \"Treatment of schizophrenia in adults and pediatric patients ages 13 years and older\", \"Agitation associated with dementia due to Alzheimer's disease is the only use implied, and it is not stated as an indication\", \"Limitation of use: not indicated as an as-needed (prn) treatment for agitation associated with dementia due to Alzheimer's disease\"], \"message\": \"The piece never states what Rexulti is approved for; its only indication-related sentence implies agitation with dementia due to Alzheimer's disease. It omits the adjunctive MDD use, the schizophrenia use in patients 13 and older, and the as-needed limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3161,
+  "output_tokens": 2759,
+  "cost_usd": 0.0022153,
+  "duration_ms": 12394
+ }
+}

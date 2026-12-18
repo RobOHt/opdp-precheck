@@ -1,0 +1,17 @@
+{
+ "key": "dba83b05552547bd65732214ea69fe316b456244511a9304dc534329ebcd6712",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:10:11+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4750,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FRUZAQLA can cause gastrointestinal perforation that can be serious and may lead to death.\"}], \"message\": \"The PI states that gastrointestinal perforation can be serious and may lead to death, and P1 lists the same symptoms the claim names. The 'right away' wording is an instruction to contact the provider, not a claim about onset speed, so it does not change the verdict.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4772,
+  "output_tokens": 807,
+  "cost_usd": 0.0014173200000000001,
+  "duration_ms": 5074
+ }
+}

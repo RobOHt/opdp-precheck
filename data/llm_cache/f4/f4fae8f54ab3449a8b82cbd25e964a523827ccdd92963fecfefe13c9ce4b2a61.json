@@ -1,0 +1,17 @@
+{
+ "key": "f4fae8f54ab3449a8b82cbd25e964a523827ccdd92963fecfefe13c9ce4b2a61",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4382,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common (≥15%) adverse reactions, including laboratory test abnormalities, were increased creatinine, dysuria, hematuria, urinary frequency, micturition urgency, urinary tract infection, increased potassium, musculoskeletal pain, chills and pyrexia.\"}, {\"passage\": \"P4\", \"quote\": \"Serious adverse reactions occurred in 16% of patients receiving ANKTIVA with BCG.\"}], \"message\": \"The claim reproduces the PI's list of adverse reactions occurring in at least 15% of patients and the 16% serious adverse reaction rate for ANKTIVA with BCG, matching the PI without minimizing risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5110,
+  "output_tokens": 295,
+  "cost_usd": 0.0142493,
+  "duration_ms": 9291
+ }
+}

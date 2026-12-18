@@ -1,0 +1,17 @@
+{
+ "key": "c75cff39eb094421fc53915bbe737309103fc5717ff49a00b7468f18e4955121",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:36:49+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 11393,
+ "text": "{\"claims\": [{\"text\": \"MANUFACTURING MATTERS- NOT ALLTOXINS ARE CREATED EQUAL\", \"kind\": \"comparative\"}, {\"text\": \"DO ACCESSORY PROTEINS MAKE A DIFFERENCE?\", \"kind\": \"efficacy\"}, {\"text\": \"Active accessory proteins may contribute to efficacy of botulinum toxin\", \"kind\": \"efficacy\"}, {\"text\": \"Nontoxin accessory proteins (NAPs) carry their weight- 750 kDa- of the complete active 900 kDa molecule\", \"kind\": \"mechanism\"}, {\"text\": \"THE PROCESS IS YOUR PRODUCT\", \"kind\": \"other\"}, {\"text\": \"Crystal formation may disrupt protein structure, resulting in more inactive protein and higher protein load which can increase risk of antibody formation after injection.2\", \"kind\": \"comparative\"}, {\"text\": \"Avoids crystal formation, helping maintain integrity of the toxin, including accessory proteins, for efficacy with less risk of antibody formation.²\", \"kind\": \"comparative\"}, {\"text\": \"In clinical studies, vacuum-dried toxin formulations produced no antibodies after exposure.ª\", \"kind\": \"safety\"}, {\"text\": \"ENSURE PATIENTS GET THE FULL BENEFITS OFTREATMENT\", \"kind\": \"efficacy\"}, {\"text\": \"Consistency and efficacy starts with manufacturing.\", \"kind\": \"efficacy\"}, {\"text\": \"Trust vacuum- dried Jeuveau®, a 900 kDa BoNT/A that utilizes the full complex with active accessory proteins for full efficacy.4\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6266,
+  "output_tokens": 592,
+  "cost_usd": 0.0278015,
+  "duration_ms": 5126
+ }
+}

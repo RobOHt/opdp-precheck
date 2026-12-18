@@ -1,0 +1,17 @@
+{
+ "key": "abb8ff457ed49284503caa9d05d1d378939ff7a7d5dfd7099c219e6dff18215b",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6233,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W N=431 n (%): 189 (43.9)\"}, {\"passage\": \"P4\", \"quote\": \"In both studies, treatment with BIMZELX resulted in significant improvement in disease activity, as measured by ACR, compared to placebo at Week 16 (see Table 4).\"}], \"message\": \"The ACR50 figures (43.9% vs 10.0% at Week 16 in biologic-naive adults, Trial PsA-1) match the PI's placebo-controlled comparison. But the lead-in, \\\"relief of joint pain and swelling,\\\" claims a symptom benefit. The PI reports ACR response as a measure of overall disease activity and gives no separate pain or swelling results.\", \"suggestion\": \"In a clinical study of adults with active psoriatic arthritis who had not taken a biologic, 43.9% of people taking BIMZELX achieved an ACR50 response at Week 16, compared with 10.0% taking placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6263,
+  "output_tokens": 1081,
+  "cost_usd": 0.026831599999999997,
+  "duration_ms": 11051
+ }
+}

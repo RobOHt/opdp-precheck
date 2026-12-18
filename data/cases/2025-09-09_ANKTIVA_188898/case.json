@@ -1,0 +1,83 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ANKTIVA_188898",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Altor BioScience, LLC, (an indirect wholly-owned subsidiary of ImmunityBio, Inc.)",
+  "brand": "ANKTIVA",
+  "generic": "nogapendekin alfa inbakicept-pmln",
+  "letter_url": "https://www.fda.gov/media/188898/download",
+  "material_type": "HCP webpage",
+  "material_description": "“Efficacy and Safety” webpage on the ANKTIVA Healthcare Provider Branded Website (ANK-00079-US-v4.0)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188893/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ANKTIVA_188898/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "eae31db8-3e7a-d9e0-708d-74419d1b50ff",
+   "version": 9,
+   "published_date": "2025-06-26",
+   "effective_date": "20250624",
+   "path": "data/raw/labels/eae31db8-3e7a-d9e0-708d-74419d1b50ff/v9.xml"
+  },
+  "in_scope": true,
+  "scope_note": "HCP webpage capture (one tall page, no text layer, OCR'd in strips with a layout-aware reading order). The claims keep the letter's nested bullet glyph 'o' between heading and value because the letter text prints it that way. The PI (section 14) describes QUILT-3.032 as a single-arm trial with complete response and duration of response endpoints, so the problem is visible from the PI.",
+  "categories": [
+   "EFF",
+   "SEC"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ANKTIVA_188898#r1",
+   "letter_id": "2025-09-09_ANKTIVA_188898",
+   "record_kind": "claim",
+   "claim_text": "% of Responders Who Were Cystectomy Free At 36 Months o 84%",
+   "location": "“Efficacy and Safety” webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpage presents 36-month cystectomy avoidance and disease-specific survival from an updated presentation of QUILT-3.032. Because QUILT-3.032 was a single-arm study and these are time-to-event endpoints, the results are uninterpretable and cannot be attributed to Anktiva rather than the natural history of the disease.",
+   "fda_quote": "These representations on the webpage misbrand Anktiva by misleadingly suggesting that QUILT-3.032 provided interpretable results regarding the effects of Anktiva on cystectomy avoidance and DSS, even though the design of the QUILT-3.032 study was not capable of establishing improvement on these time-to-event efficacy endpoints.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_ANKTIVA_188898#r2",
+   "letter_id": "2025-09-09_ANKTIVA_188898",
+   "record_kind": "claim",
+   "claim_text": "Disease-Specific Overall Survival at 36 Months o 99%",
+   "location": "“Efficacy and Safety” webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpage presents 36-month cystectomy avoidance and disease-specific survival from an updated presentation of QUILT-3.032. Because QUILT-3.032 was a single-arm study and these are time-to-event endpoints, the results are uninterpretable and cannot be attributed to Anktiva rather than the natural history of the disease.",
+   "fda_quote": "However, as QUILT-3.032 was designed as a single-arm study (i.e., with no comparator arm) and cystectomy avoidance and DSS are time-to-event efficacy endpoints, the reported cystectomy avoidance and DSS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Anktiva or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/eae31db8-3e7a-d9e0-708d-74419d1b50ff/v9.xml"
+}

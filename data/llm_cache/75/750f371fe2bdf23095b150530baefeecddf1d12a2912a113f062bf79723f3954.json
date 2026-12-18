@@ -1,0 +1,17 @@
+{
+ "key": "750f371fe2bdf23095b150530baefeecddf1d12a2912a113f062bf79723f3954",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:27+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3569,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Place the whole tablet on the tongue and allow it to disintegrate without chewing or crushing.\"}, {\"passage\": \"P3\", \"quote\": \"Take COTEMPLA XR-ODT right after opening the blister pack.\"}, {\"passage\": \"P5\", \"quote\": \"No liquid is needed to take the tablet.\"}], \"message\": \"The placement, no-chew and no-liquid instructions match the PI, but none of the cited passages says the drug is taken once daily in the morning or that it should always be taken with food or always without food, so those parts of the claim are unsupported as stated.\", \"suggestion\": \"Place the whole tablet on the tongue and allow it to disintegrate without chewing or crushing. Take it right after opening the blister pack. No liquid is needed to take the tablet. Add dosing time or food instructions only after checking them against the Dosage and Administration section of the full PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4276,
+  "output_tokens": 1532,
+  "cost_usd": 0.0016390200000000001,
+  "duration_ms": 8132
+ }
+}

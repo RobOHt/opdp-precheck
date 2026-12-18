@@ -1,0 +1,17 @@
+{
+ "key": "b0b70ff859f243fa3f7eb6a918a0bc2f6ed5bb8c4f4c37e96ffed82d4183364a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:09:25+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 7315,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Obtain ECGs to monitor the QTc at baseline, seven days after initiation, and periodically thereafter, and following any dose adjustments\"}], \"message\": \"The claim accurately summarizes the Boxed Warning for QT prolongation and sudden deaths, the electrolyte monitoring and correction requirement, the ECG schedule (baseline, 7 days after initiation, periodically, after dose adjustments), and the contraindication in patients with hypokalemia, hypomagnesemia, or long QT syndrome, as stated in P1, P2 and P3.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5806,
+  "output_tokens": 252,
+  "cost_usd": 0.00144092,
+  "duration_ms": 2812
+ }
+}

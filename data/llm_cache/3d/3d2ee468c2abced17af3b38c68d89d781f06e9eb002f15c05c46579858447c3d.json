@@ -1,0 +1,17 @@
+{
+ "key": "3d2ee468c2abced17af3b38c68d89d781f06e9eb002f15c05c46579858447c3d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6964,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Unscheduled bleeding was defined as bleeding or spotting that occurred on Day 4 through Day 24 of a 28-day cycle.\"}, {\"passage\": \"P1\", \"quote\": \"the proportion of subjects reporting unscheduled bleeding or spotting per 28-day cycle decreased over time: 30.3% at Cycle 1 versus 17.4% at Cycle 12.\"}], \"message\": \"The PI reports the same figures from C302 (US/CA) using the same definition of unscheduled bleeding (Day 4 through Day 24 of a 28-day cycle): 30.3% at Cycle 1 and 17.4% at Cycle 12. The claim matches the endpoint, time points and magnitude.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6027,
+  "output_tokens": 312,
+  "cost_usd": 0.0181547,
+  "duration_ms": 7754
+ }
+}

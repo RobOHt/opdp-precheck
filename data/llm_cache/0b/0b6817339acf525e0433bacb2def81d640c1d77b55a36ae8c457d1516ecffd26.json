@@ -1,0 +1,17 @@
+{
+ "key": "0b6817339acf525e0433bacb2def81d640c1d77b55a36ae8c457d1516ecffd26",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:31+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6941,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase. (1.1)\"}, {\"passage\": \"P2\", \"quote\": \"Adult patients with chronic phase (CP) and accelerated phase (AP) Ph+ CML resistant to or intolerant to prior therapy that included imatinib. (1.2)\"}], \"message\": \"The statement matches the PI's Indications and Usage: adults with newly diagnosed Ph+ CML in chronic phase, and adults with CP or AP Ph+ CML resistant to or intolerant of prior therapy that included imatinib. It keeps the adult population, the disease phases and the prior imatinib requirement.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6021,
+  "output_tokens": 320,
+  "cost_usd": 0.0182338,
+  "duration_ms": 4050
+ }
+}

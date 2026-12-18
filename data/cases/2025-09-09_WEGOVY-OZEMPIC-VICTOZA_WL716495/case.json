@@ -1,0 +1,201 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+  "date": "2025-09-09",
+  "letter_type": "warning",
+  "company": "Novo Nordisk Inc.",
+  "brand": "WEGOVY / OZEMPIC / VICTOZA",
+  "generic": "semaglutide; liraglutide",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/novo-nordisk-inc-716495-09092025",
+  "material_type": "online video (TV special)",
+  "material_description": "Direct-to-consumer video \"An Oprah Special: Shame, Blame, and the Weight Loss Revolution\" (ABC, March 18, 2024, then Hulu), featuring paid consultants of the company and a company executive, regarding Wegovy, Ozempic and Victoza.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188775/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+   "version": 11,
+   "published_date": "2025-08-29",
+   "effective_date": "20250801",
+   "path": "data/raw/labels/ee06186f-2aa3-4990-a760-757579d8f77b/v11.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Warning letter about a 42 minute TV special; the exhibit is the 18 page transcript FDA attached on the letter page as \"Promotional Material\" (text layer), which the curated letter list did not include; the transcript words the quoted statements slightly differently from the letter. The letter covers Wegovy, Ozempic and Victoza: records use the Wegovy label (primary); the Ozempic label (setid adec4fd2-6858-4c99-91d4-531f5f2a2d79, version 16) and Victoza label (setid 5a9ef4ea-c76a-4d34-a604-27c5b505f5a4, version 30) in force on the letter date hold the parallel sections, including the Victoza postmarketing MTC sentence and the Ozempic pen sharing warning FDA cites. FDA's footnotes say it used the March 2024 Wegovy, September 2023 Ozempic and July 2023 Victoza PIs; the pinned versions contain the same boxed warning, warnings and gastrointestinal adverse reaction text. The Form FDA 2253 submission failure is procedural and not recorded.",
+  "categories": [
+   "RISK"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r1",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video, side effects segment (33:35 to 37:47)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Dr. Velazquez mentions only patients with a history of medullary thyroid cancer, so the video omits the boxed warning's contraindication for patients with a personal or family history of MEN 2.",
+   "fda_quote": "First, the video omits an important concept from the boxed warning for these drugs; specifically the contraindication in patients with a personal or family history of MEN 2 due to the risk of thyroid c-cell tumors.",
+   "label_sections_cited": [
+    "boxed warning"
+   ],
+   "label_section_ids": [
+    "ID_0634da5d-29a6-4a49-806e-31698a265819"
+   ],
+   "omitted_risks": [
+    "WARNING: RISK OF THYROID C-CELL TUMORS",
+    "4 CONTRAINDICATIONS"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r2",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The video completely omits the Wegovy warnings for hypoglycemia, acute kidney injury, hypersensitivity reactions, diabetic retinopathy complications in type 2 diabetes, heart rate increase and suicidal behavior and ideation that the Wegovy Medication Guide describes, the Ozempic warnings for diabetic retinopathy complications, pen sharing, hypoglycemia, acute kidney injury and hypersensitivity, and similar Victoza warnings.",
+   "fda_quote": "Additionally, several warnings and precautions associated with Wegovy, Ozempic, and Victoza are completely omitted from the video.",
+   "label_sections_cited": [
+    "Wegovy Medication Guide, What are the possible side effects of WEGOVY?",
+    "Medication Guide, What are the possible side effects of VICTOZA?"
+   ],
+   "label_section_ids": [
+    "ID_d36187e5-20e0-4ffb-b127-5f6593b713ea"
+   ],
+   "omitted_risks": [
+    "5.4 Hypoglycemia",
+    "5.5 Acute Kidney Injury Due to Volume Depletion",
+    "5.7 Hypersensitivity Reactions",
+    "5.8 Diabetic Retinopathy Complications in Patients with Type 2 Diabetes",
+    "5.9 Heart Rate Increase",
+    "5.10 Suicidal Behavior and Ideation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r3",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "claim",
+   "claim_text": "There’s been a lot of hype around like pancreatitis, gallbladder complications, concerns for thyroid cancer. This has really not been shown in human studies that this is a downstream complication, and that really the risk is less than 1%.",
+   "location": "video, Dr. Velazquez, 37:00",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Calling pancreatitis, gallbladder complications and thyroid cancer 'hype' and 'not shown in human studies' minimizes the boxed warning and serious warnings: MTC cases have been reported after marketing (Victoza PI), the thyroid C-cell tumor risk is a class boxed warning, and acute pancreatitis, including fatal hemorrhagic or necrotizing pancreatitis, is a warning and precaution.",
+   "fda_quote": "These statements are also concerning because they misleadingly minimize the serious risks associated with Wegovy, Ozempic, and Victoza by suggesting that a patient does not need to be worried about the potential for developing “pancreatitis,” “gallbladder complications,” and “thyroid cancer” from treatment with Wegovy, Ozempic, and Victoza.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Acute Pancreatitis (Wegovy PI)",
+    "WARNINGS AND PRECAUTIONS, Risk of Thyroid C-cell Tumors (Victoza PI)"
+   ],
+   "label_section_ids": [
+    "ID_1f308454-493d-40b2-a3a5-1a5806534c65",
+    "ID_f2bce736-e8a5-453c-844c-87bf0c284f09"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r4",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "claim",
+   "claim_text": "If anybody has a history specifically of MTC... is very, very rare. So if they do have that, we are not prescribing that medication. So, we have to be able to keep up with knowing the data, and recognizing that it’s rare, but it’s there and we have to always screen.",
+   "location": "video, Dr. Velazquez, 37:19",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Calling MTC 'very, very rare' and 'rare, but it's there' suggests patients need not worry about thyroid cancer, although the thyroid C-cell tumor risk, including MTC and MEN 2, is a boxed warning across the GLP-1 class and MTC cases have been reported after marketing.",
+   "fda_quote": "While we acknowledge that current data is insufficient to establish or exclude a causal relationship between MTC and GLP-1s, it is misleading to describe this risk as having “…not been shown in human studies” and as “very, very rare” since the risk of thyroid C-cell tumors, including MTC and MEN 2, is a boxed warning across the entire GLP-1 pharmacological class.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Risk of Thyroid C-cell Tumors (Victoza PI)"
+   ],
+   "label_section_ids": [
+    "ID_f2bce736-e8a5-453c-844c-87bf0c284f09"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r5",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "claim",
+   "claim_text": "I think that they’ve gotten overhyped. Medicines have side effects, but the important part is that they’re mild to moderate in the research studies.",
+   "location": "video, Dr. Velazquez, 36:48",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Calling side effects 'overhyped' and 'mild to moderate' minimizes them: in the PIs gastrointestinal reactions were common and sometimes severe, more patients than on placebo stopped treatment because of them, and other severe reactions such as hypoglycemia were left out.",
+   "fda_quote": "These statements also minimize the risks by describing them as “mild to moderate,” when this has not been demonstrated.",
+   "label_sections_cited": [
+    "ADVERSE REACTIONS, Gastrointestinal Adverse Reactions (Wegovy, Ozempic and Victoza PIs)"
+   ],
+   "label_section_ids": [
+    "ID_2380cefa-97cb-4a62-8a29-963ed5283806"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495#r6",
+   "letter_id": "2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "video, 42 minutes with about four minutes of risk discussion near the end",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information is relegated to about four minutes near the end of a 42 minute video full of benefit representations, with no signal where to find more risk information, so it lacks prominence and readability comparable to the benefit information.",
+   "fda_quote": "Finally, the video is misleading because it fails to present information related to the side effects and contraindications for Wegovy, Ozempic, and Victoza with a prominence and readability reasonably comparable with the presentation of information relating to the benefits of Wegovy, Ozempic, and Victoza.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/ee06186f-2aa3-4990-a760-757579d8f77b/v11.xml"
+}

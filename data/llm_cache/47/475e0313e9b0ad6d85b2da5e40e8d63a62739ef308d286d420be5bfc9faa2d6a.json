@@ -1,0 +1,17 @@
+{
+ "key": "475e0313e9b0ad6d85b2da5e40e8d63a62739ef308d286d420be5bfc9faa2d6a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:30+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5449,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the dosing and efficacy-oriented content has no risk counterpart to be comparable with.\"}, \"indication\": {\"statement\": \"For adults with previously untreated systemic anaplastic large cell lymphoma or other CD30-expressing peripheral T-cell lymphomas\", \"missing\": [], \"message\": \"The piece gives no formal indication statement; it is a dosing excerpt whose opening clause implies the PI's first sales-indication population (adults, previously untreated, sALCL or other CD30-expressing PTCL with CHP), without broadening it. The PI's other indications are not described in the piece, so the piece should not be read as the drug's full indication set.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3611,
+  "output_tokens": 1793,
+  "cost_usd": 0.0019809000000000003,
+  "duration_ms": 9374
+ }
+}

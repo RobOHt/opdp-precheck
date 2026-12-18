@@ -1,0 +1,17 @@
+{
+ "key": "f1a1ae1c0ddcaf6f38b850a335d1450241513418f8301438a8d40c3b525e455f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:07:30+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7516,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"must_fix\", \"categories\": [\"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"It is used for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD).\"}], \"message\": \"The claim says an equivalent option to Adderall XR is available, but no PI passage names Adderall XR or describes any equivalence to it, and the savings and shortage statements are outside the PI. The PI supports only that the drug is used for the treatment of ADHD.\", \"suggestion\": \"ADZENYS XR-ODT is a central nervous system (CNS) stimulant indicated for the treatment of ADHD in patients 6 years and older.\"}, {\"claim_id\": \"c10\", \"verdict\": \"not_assessed\", \"severity\": \"review\", \"categories\": [], \"evidence\": [], \"message\": \"This footnote states the terms of a patient savings offer (the 30-day supply limit and the copay tier), a legal and program-terms line rather than a statement about the drug's clinical use. The 30-day term is a commercial condition that the PI does not address, so the reviewer should confirm it against the current program terms.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6382,
+  "output_tokens": 3390,
+  "cost_usd": 0.00294221,
+  "duration_ms": 16342
+ }
+}

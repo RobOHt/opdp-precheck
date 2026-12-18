@@ -1,0 +1,17 @@
+{
+ "key": "e0175bd4fd952c639cd0d118bdd2facba880c2819a78c9707a43414ca33b409b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:32+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4889,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"ZEPBOUND is contraindicated in patients with a personal or family history of MTC or in patients with MEN 2.\"}], \"message\": \"The PI supports the contraindication in patients with a personal or family history of MTC or MEN 2 and the statement that rat thyroid C-cell tumors leave human risk unknown. It does not direct clinicians to always screen for that history, so the 'always screen' instruction goes beyond the PI.\", \"suggestion\": \"Patients with a personal or family history of MTC, or with MEN 2, should not take ZEPBOUND. Ask about this history before prescribing, and counsel patients about the potential risk for MTC and the symptoms of thyroid tumors.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5287,
+  "output_tokens": 1461,
+  "cost_usd": 0.0018616600000000002,
+  "duration_ms": 8177
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d6199de47b4092617087638ceb6c76ce28e9cbe9adc3bea85ed1634c8c7cec58",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:13+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5561,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}, {\"passage\": \"P1\", \"quote\": \"a Phase 3, double-blind, randomized, placebo-controlled, multicenter, international, parallel-group trial in 251 adults with symptomatic NYHA class II and III obstructive HCM\"}], \"message\": \"The PI reports the same primary endpoint result at Week 30 (37% with CAMZYOS vs. 17% with placebo) in the same 251-adult, randomized, double-blind, placebo-controlled population. The comparison is to placebo within EXPLORER-HCM, which the PI describes, so no head-to-head reference is needed. Table 2 defines the responder endpoint through pVO2 and NYHA class change, so \\\"a combined measure of exercise capacity and symptoms\\\" is a faithful plain-language description.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5765,
+  "output_tokens": 830,
+  "cost_usd": 0.0223661,
+  "duration_ms": 10642
+ }
+}

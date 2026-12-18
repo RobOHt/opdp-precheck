@@ -1,0 +1,17 @@
+{
+ "key": "5e0ed70432855178854019ce80bb17c0454cae81eb2d7c7bfce5939fe624352f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:37+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7347,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"PLUVICTO involves contact with radioactivity, which may increase the risk for cancer and cause fetal harm.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"PLUVICTO can cause low levels of blood cell counts, kidney problems, and infertility.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"PLUVICTO can cause low levels of blood cell counts, kidney problems, and infertility.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"PLUVICTO involves contact with radioactivity, which may increase the risk for cancer and cause fetal harm.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"PLUVICTO can cause low levels of blood cell counts, kidney problems, and infertility.\"}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information appears only in brief, fast-changing on-screen disclaimers and closed captions, ending with a generic 'These are not all the risks... Talk with your doctor' line, while the benefit claims (the 'Everyday Victories' theme, 9.3 vs 5.6 months, and 49% tumor response) are the spot's main message and are presented more prominently.\"}, \"indication\": {\"statement\": \"PLUVICTO is a prescription treatment for adults with prostate-specific membrane antigen-positive metastatic castration-resistant prostate cancer (PSMA+ mCRPC) previously treated with hormone therapy.\", \"missing\": [\"Specifies only 'hormone therapy' rather than androgen receptor pathway inhibitor (ARPI) therapy, broadening the prior-treatment population\", \"Omits the requirement that the patient be considered appropriate to delay taxane-based chemotherapy, or have received prior taxane-based chemotherapy\", \"The caption 'after one hormone therapy and before chemotherapy' (frames 11-12) omits the alternative pathway of patients who have already received prior taxane-based chemotherapy\"], \"message\": \"The piece's indication is broader than the PI because it says 'hormone therapy' instead of ARPI therapy and omits the taxane-based chemotherapy condition, which is the key limit on who the drug is for. The 'before chemotherapy' framing also leaves out patients who have already had taxane chemotherapy.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5027,
+  "output_tokens": 3015,
+  "cost_usd": 0.0029047,
+  "duration_ms": 14672
+ }
+}

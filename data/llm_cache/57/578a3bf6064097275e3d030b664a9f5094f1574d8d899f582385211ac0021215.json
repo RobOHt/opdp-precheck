@@ -1,0 +1,17 @@
+{
+ "key": "578a3bf6064097275e3d030b664a9f5094f1574d8d899f582385211ac0021215",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5853,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Esophageal strictures occurred in 122 of 318 (38%) patients enrolled in three clinical studies of patients who received PHOTOFRIN with PDT to the esophagus.\"}], \"message\": \"The PI supports the claim: P1 states serious and sometimes fatal necrosis and perforation can occur and advises against starting PDT in patients with tumors eroding into the airway, and P3 reports strictures in 122 of 318 (38%) patients across three studies, with multiple dilations possibly required.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5626,
+  "output_tokens": 963,
+  "cost_usd": 0.00162471,
+  "duration_ms": 5839
+ }
+}

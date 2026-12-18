@@ -1,0 +1,17 @@
+{
+ "key": "d2e88e5892ed60199d0648508212d558ec70c951f72966b0edb0f9eaff1215ad",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:54+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3274,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"MONALEESA-2 (NCT01958021) was a randomized (1:1), double-blind, placebo-controlled, multicenter clinical study of KISQALI plus letrozole vs. placebo plus letrozole conducted in postmenopausal women (N = 668) with HR-positive, HER2-negative, advanced breast cancer who received no prior therapy for advanced disease.\"}], \"message\": \"The claim gives median survival of 63.9 months versus 51.4 months, but the MONALEESA-2 passages describe only the study design and population and report no survival result, so neither figure is supported by the PI. The comparison therefore has no support in the label.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4212,
+  "output_tokens": 1505,
+  "cost_usd": 0.00147802,
+  "duration_ms": 8063
+ }
+}

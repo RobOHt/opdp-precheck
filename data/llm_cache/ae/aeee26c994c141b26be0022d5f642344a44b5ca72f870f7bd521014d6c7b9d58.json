@@ -1,0 +1,17 @@
+{
+ "key": "aeee26c994c141b26be0022d5f642344a44b5ca72f870f7bd521014d6c7b9d58",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6140,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"A personal or family history of MTC or in patients with MEN 2 [see Warnings and Precautions (5.1)].\"}, {\"passage\": \"P3\", \"quote\": \"It is unknown whether WEGOVY causes thyroid C-cell tumors, including MTC, in humans, as human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined.\"}, {\"passage\": \"P1\", \"quote\": \"Cases of MTC in patients treated with liraglutide, another GLP-1 receptor agonist, have been reported in the postmarketing period; the data in these reports are insufficient to establish or exclude a causal relationship between MTC and GLP-1 receptor agonist use in humans.\"}], \"message\": \"The claim matches the PI: Wegovy is contraindicated in patients with a personal or family history of MTC or MEN 2, semaglutide caused thyroid C-cell tumors in rodents, human relevance is unknown, and postmarketing MTC cases were reported with liraglutide. Screening for that history follows from the contraindication and does not add a benefit claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5774,
+  "output_tokens": 432,
+  "cost_usd": 0.0183137,
+  "duration_ms": 4157
+ }
+}

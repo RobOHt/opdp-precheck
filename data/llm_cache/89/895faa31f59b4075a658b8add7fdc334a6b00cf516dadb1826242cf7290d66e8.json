@@ -1,0 +1,17 @@
+{
+ "key": "895faa31f59b4075a658b8add7fdc334a6b00cf516dadb1826242cf7290d66e8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:16:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 11395,
+ "text": "{\"judgments\": [{\"claim_id\": \"c2\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No listed PI passage addresses counterfeit products, online scams, or their health risks, so the PI neither supports nor contradicts this claim. A reference such as FDA counterfeit-drug warnings or market data would be needed to check it.\", \"suggestion\": null}, {\"claim_id\": \"c6\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\", \"IND\"], \"evidence\": [{\"passage\": \"P17\", \"quote\": \"to treat moderate to severe obstructive sleep apnea (OSA) in adults with obesity.\"}], \"message\": \"The claim implies a long, healthful, fulfilling life, but the PI reports no mortality or quality-of-life results. The approved uses are weight reduction and treatment of moderate to severe OSA in adults with obesity.\", \"suggestion\": \"Talk with your healthcare provider about a plan to manage your weight. ZEPBOUND is indicated, with a reduced-calorie diet and increased physical activity, to reduce excess body weight and maintain weight reduction long term in adults with obesity.\"}, {\"claim_id\": \"c12\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P26\", \"quote\": \"2.5 mg/0.5 mL single-dose vial 5 mg/0.5 mL single-dose vial 7.5 mg/0.5 mL single-dose vial\"}], \"message\": \"The PI lists single-dose vials, so the existence of Zepbound vials is supported. It does not describe LillyDirect or any dispensing channel, so the access claim needs a distribution or pharmacy reference.\", \"suggestion\": \"Talk with your healthcare provider about a prescription for ZEPBOUND. ZEPBOUND is available as single-dose vials and pens, and the prescriber can advise on how to obtain them.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7857,
+  "output_tokens": 2923,
+  "cost_usd": 0.00329051,
+  "duration_ms": 13480
+ }
+}

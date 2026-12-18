@@ -1,0 +1,116 @@
+{
+ "letter": {
+  "letter_id": "2024-08-29_UBRELVY_181754",
+  "date": "2024-08-29",
+  "letter_type": "untitled",
+  "company": "AbbVie, Inc.",
+  "brand": "UBRELVY",
+  "generic": "ubrogepant",
+  "letter_url": "https://www.fda.gov/media/181754/download",
+  "material_type": "TV ad",
+  "material_description": "DTC TV ad \"Serena TV :30\" (US-UBR-230259) featuring Serena Williams.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/181755/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2024-08-29_UBRELVY_181754/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "fd9f9458-fd96-4688-be3f-f77b3d1af6ab",
+   "version": 21,
+   "published_date": "2024-03-18",
+   "effective_date": "20230601",
+   "path": "data/raw/labels/fd9f9458-fd96-4688-be3f-f77b3d1af6ab/v21.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 3 page storyboard PDF with no text layer (OCR only).",
+  "categories": [
+   "EFF"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2024-08-29_UBRELVY_181754#r1",
+   "letter_id": "2024-08-29_UBRELVY_181754",
+   "record_kind": "claim",
+   "claim_text": "One dose works fast to eliminate migraine pain",
+   "location": "TV ad, Serena Williams voiceover, frame six",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "In the PI's trials only about 19% to 22% of patients were pain free 2 hours after one dose (78% to 81% were not), and the dosing section allows a second dose, so the claim overstates both speed and completeness of relief.",
+   "fda_quote": "In addition, the claim in frame six of the TV ad that “One dose works fast to eliminate migraine pain,” (emphasis added) misleadingly suggests that all patients who take Ubrelvy can expect their migraine pain to be eliminated after a single dose of Ubrelvy, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "DOSAGE AND ADMINISTRATION"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES",
+    "_2_1_Recommended_Dosage"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-29_UBRELVY_181754#r2",
+   "letter_id": "2024-08-29_UBRELVY_181754",
+   "record_kind": "claim",
+   "claim_text": "UBRELVY® QUICKLY ELIMINATES MIGRAINE PAIN",
+   "location": "TV ad, SUPER, frames five to seven",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Efficacy was established on pain freedom and most bothersome symptom freedom at 2 hours, achieved by only about 19% to 22% and 38% to 39% of patients, so quickly eliminating migraine pain was not demonstrated.",
+   "fda_quote": "This compelling before-and-after presentation in conjunction with claims such as, “One dose works fast to eliminate migraine pain” and “UBRELVY QUICKLY ELIMINATES MIGRAINE PAIN” (emphasis added) misleadingly suggests that Ubrelvy eliminates migraine pain and symptoms more quickly than was demonstrated in the clinical trials.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2024-08-29_UBRELVY_181754#r3",
+   "letter_id": "2024-08-29_UBRELVY_181754",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, frames one to seven (before and after visuals)",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "Serena Williams is shown in pain and shielding her eyes, then relaxed on a blue path immediately after the Ubrelvy logo appears, a before and after presentation that suggests faster and more complete relief than the trials showed.",
+   "fda_quote": "This compelling before-and-after presentation in conjunction with claims such as, “One dose works fast to eliminate migraine pain” and “UBRELVY QUICKLY ELIMINATES MIGRAINE PAIN” (emphasis added) misleadingly suggests that Ubrelvy eliminates migraine pain and symptoms more quickly than was demonstrated in the clinical trials.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/fd9f9458-fd96-4688-be3f-f77b3d1af6ab/v21.xml"
+}

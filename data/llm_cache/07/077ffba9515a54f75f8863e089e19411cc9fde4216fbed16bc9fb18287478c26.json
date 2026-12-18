@@ -1,0 +1,17 @@
+{
+ "key": "077ffba9515a54f75f8863e089e19411cc9fde4216fbed16bc9fb18287478c26",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:52+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2952,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The 7-cycle cumulative pregnancy rate was 13.7% (95% CI: 10.0%, 17.5%), excluding cycles with back-up contraception, cycles <21 days or >35 days in length and cycles in which no intercourse was reported.\"}], \"message\": \"The PI reports a 7-cycle typical use cumulative pregnancy rate of 13.7% from the primary efficacy analysis, so the claim matches the stated population, endpoint and time point.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4502,
+  "output_tokens": 687,
+  "cost_usd": 0.0011255599999999998,
+  "duration_ms": 4465
+ }
+}

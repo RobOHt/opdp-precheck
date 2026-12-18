@@ -1,0 +1,17 @@
+{
+ "key": "9fce64bff549d4bd80bf65f1ef2b55d46c389ed9114608de2a32aa268b2b8a69",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4698,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"LYTGOBI is indicated for the treatment of adult patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring fibroblast growth factor receptor 2 (FGFR2) gene fusions or other rearrangements [see Dosage and Administration (2.1)].\"}, {\"passage\": \"P5\", \"quote\": \"An FDA-approved test for detection of FGFR2 gene fusions or other rearrangements in patients with unresectable, locally advanced, or metastatic intrahepatic cholangiocarcinoma for selecting patients for treatment with LYTGOBI is not available.\"}], \"message\": \"The indication, population, line of therapy and accelerated approval basis match the PI. However, the claim tells prescribers to confirm the FGFR2 fusion before treatment without noting that the PI states no FDA-approved test is available for selecting patients, so the testing step reads as more straightforward than the PI shows.\", \"suggestion\": \"LYTGOBI is indicated for adult patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring FGFR2 gene fusions or other rearrangements. Confirm the presence of an FGFR2 gene fusion or other rearrangement before starting treatment; an FDA-approved test for selecting patients for LYTGOBI is not available. This indication is approved under accelerated approval based on overall response rate and duration of response, and continued approval may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5128,
+  "output_tokens": 2033,
+  "cost_usd": 0.00200001,
+  "duration_ms": 13565
+ }
+}

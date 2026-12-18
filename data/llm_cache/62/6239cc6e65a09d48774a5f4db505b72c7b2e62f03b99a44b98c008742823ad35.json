@@ -1,0 +1,17 @@
+{
+ "key": "6239cc6e65a09d48774a5f4db505b72c7b2e62f03b99a44b98c008742823ad35",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:28:58+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5254,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Another person should give you the injection in the back of your upper arm.\"}, {\"passage\": \"P1\", \"quote\": \"You or another person can inject the medicine in your stomach (abdomen) or thigh.\"}], \"message\": \"The claim says the patient injects Zepbound in the upper arm, but the PI says another person should give the injection in the back of the upper arm. The passages also do not address timing relative to meals or time of day, so that part cannot be verified from the PI.\", \"suggestion\": \"You or another person can inject Zepbound in your stomach (abdomen) or thigh. For an upper arm injection, another person should give the injection in the back of your upper arm. Change (rotate) your injection site each week.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4905,
+  "output_tokens": 1448,
+  "cost_usd": 0.00179852,
+  "duration_ms": 8161
+ }
+}

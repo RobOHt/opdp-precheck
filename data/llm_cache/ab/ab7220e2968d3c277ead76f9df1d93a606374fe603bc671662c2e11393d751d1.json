@@ -1,0 +1,17 @@
+{
+ "key": "ab7220e2968d3c277ead76f9df1d93a606374fe603bc671662c2e11393d751d1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:12+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2643,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only benefit/positioning headlines ('Bringing more to the table', 'Approved in certain upper GI cancers') with no risk information or boxed/safety content anywhere in the text.\"}, \"indication\": {\"statement\": \"APPROVED IN CERTAIN UPPER GI CANCERS\", \"missing\": [\"Specific cancer types (unresectable or metastatic ESCC; HER2-negative gastric/GEJ adenocarcinoma) are not named; 'upper GI cancers' is a broad umbrella\", \"Adult population not stated\", \"Line of therapy not stated (first-line vs. previously treated after prior systemic chemotherapy not including a PD-(L)1 inhibitor)\", \"PD-L1 expression requirement (≥1) not stated\", \"Disease stage (unresectable or metastatic) not stated\", \"HER2-negative status for gastric/GEJ not stated\", \"Required combination therapy (platinum-containing chemotherapy; platinum and fluoropyrimidine-based chemotherapy for G/GEJ) versus single-agent use in previously treated ESCC not stated\"], \"message\": \"The piece only says TEVIMBRA is approved in 'certain upper GI cancers' and omits the specific tumor types, population, line of therapy, PD-L1 and HER2 criteria, and combination requirements, so it effectively broadens the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2623,
+  "output_tokens": 579,
+  "cost_usd": 0.0144655,
+  "duration_ms": 5123
+ }
+}

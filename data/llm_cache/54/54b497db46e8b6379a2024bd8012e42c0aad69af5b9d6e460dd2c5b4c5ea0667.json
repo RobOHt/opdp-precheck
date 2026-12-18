@@ -1,0 +1,17 @@
+{
+ "key": "54b497db46e8b6379a2024bd8012e42c0aad69af5b9d6e460dd2c5b4c5ea0667",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:32:21+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4858,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Overall Survival | Median (months) (95% CI) | TEVIMBRA (N=256): 8.6 (7.5, 10.4) | ICC (N=256): 6.3 (5.3, 7)\"}, {\"passage\": \"P1\", \"quote\": \"multicenter, randomized (1:1), open-label trial in 512 adult patients with unresectable advanced or metastatic ESCC who progressed on or after prior systemic chemotherapy.\"}, {\"passage\": \"P2\", \"quote\": \"TEVIMBRA, as a single agent, is indicated for the treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor.\"}], \"message\": \"The median OS of 8.6 vs 6.3 months (HR 0.7, 95% CI 0.57-0.85, p=0.0001) matches Table 10 in P3 for the ITT population, which is the previously treated ESCC indication with investigator's choice chemotherapy as comparator. The 6.3-month figure is in P3, not absent from the PI as the measurement suggests, and the open-label design is disclosed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5155,
+  "output_tokens": 2282,
+  "cost_usd": 0.0022756200000000003,
+  "duration_ms": 10097
+ }
+}

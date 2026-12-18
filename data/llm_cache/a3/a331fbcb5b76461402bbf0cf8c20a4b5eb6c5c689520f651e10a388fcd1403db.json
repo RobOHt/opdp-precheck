@@ -1,0 +1,17 @@
+{
+ "key": "a331fbcb5b76461402bbf0cf8c20a4b5eb6c5c689520f651e10a388fcd1403db",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:24:21+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3790,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"A statistically significant difference favoring RYSTIGGO was observed in the MG-ADL total score change from baseline [-3.4 points in RYSTIGGO-treated group at either dose vs -0.8 points in the placebo-treated group (p<0.001)].\"}, {\"passage\": \"P1\", \"quote\": \"-5.4 points and -6.7 points in RYSTIGGO-treated group at ≈7 mg/kg and ≈10 mg/kg dose level, respectively, vs -1.9 points in the placebo-treated group (p<0.001)\"}], \"message\": \"The Day 43 LS mean changes and the statistically significant differences vs placebo match the PI for MG-ADL (primary endpoint) and QMG (reported as a significant difference in Study 1). The claim gives raw LS mean changes rather than the difference from placebo, which is accurate but not the only way the PI presents the result.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4884,
+  "output_tokens": 2238,
+  "cost_usd": 0.00214042,
+  "duration_ms": 10723
+ }
+}

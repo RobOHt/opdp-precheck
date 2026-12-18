@@ -1,0 +1,17 @@
+{
+ "key": "66d8f21b6da0ccb5c41874054a68f69c23dc801cd4ddd86a524c963c0382d442",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:01+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3617,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"SUP\", \"EFF\"], \"evidence\": [], \"message\": \"The tagline \\\"Bringing more to the table in upper GI cancers\\\" implies TEVIMBRA offers added benefit over other options, but no PI passage addresses a comparison or added benefit. Substantiation would need comparative data or other references outside the PI.\", \"suggestion\": \"Remove the implied comparative benefit, or state a benefit the PI supports, such as: TEVIMBRA is indicated for certain patients with unresectable or metastatic ESCC and G/GEJ adenocarcinoma, as described in the Indications and Usage.\"}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"TEVIMBRA is a medicine that may treat certain cancers by working with your immune system.\"}], \"message\": \"The statement \\\"Approved in certain upper GI cancers\\\" does not name the approved cancers or the limits in the Indications and Usage. The PI limits use to unresectable or metastatic ESCC (first-line with chemotherapy and PD-L1 \\u22651, or after prior chemotherapy without a PD-(L)1 inhibitor) and HER2-negative G/GEJ adenocarcinoma (first-line with chemotherapy and PD-L1 \\u22651).\", \"suggestion\": \"TEVIMBRA is approved for unresectable or metastatic ESCC (first-line with platinum-containing chemotherapy for tumors expressing PD-L1 \\u22651, or as a single agent after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor) and for first-line treatment of HER2-negative G/GEJ adenocarcinoma with platinum and fluoropyrimidine-based chemotherapy for tumors expressing PD-L1 \\u22651.\"}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"TEVIMBRA is a medicine that may treat certain cancers by working with your immune system.\"}], \"message\": \"The statement \\\"Approved in certain upper GI cancers\\\" does not name the approved cancers or the limits in the Indications and Usage. The PI limits use to unresectable or metastatic ESCC (first-line with chemotherapy and PD-L1 \\u22651, or after prior chemotherapy without a PD-(L)1 inhibitor) and HER2-negative G/GEJ adenocarcinoma (first-line with chemotherapy and PD-L1 \\u22651).\", \"suggestion\": \"TEVIMBRA is approved for unresectable or metastatic ESCC (first-line with platinum-containing chemotherapy for tumors expressing PD-L1 \\u22651, or as a single agent after prior systemic chemotherapy that did not include a PD-(L)1 inhibitor) and for first-line treatment of HER2-negative G/GEJ adenocarcinoma with platinum and fluoropyrimidine-based chemotherapy for tumors expressing PD-L1 \\u22651.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5000,
+  "output_tokens": 1107,
+  "cost_usd": 0.021937500000000002,
+  "duration_ms": 7337
+ }
+}

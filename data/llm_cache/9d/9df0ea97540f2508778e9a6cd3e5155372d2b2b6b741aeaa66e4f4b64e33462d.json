@@ -1,0 +1,17 @@
+{
+ "key": "9df0ea97540f2508778e9a6cd3e5155372d2b2b6b741aeaa66e4f4b64e33462d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:11+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5460,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only an efficacy claim with no risk information anywhere in the text, so risks have no prominence at all against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement: the piece never says what Adcetris is approved to treat\", \"Omits the other labeled indications, including classical Hodgkin lymphoma, pediatric high-risk cHL, post-auto-HSCT consolidation, relapsed or refractory cHL, pcALCL or CD30-expressing mycosis fungoides, and relapsed or refractory LBCL with lenalidomide and a rituximab product\", \"Does not state that the sALCL and PTCL indication is labeled only in combination with cyclophosphamide, doxorubicin, and prednisone; CHP appears only as trial context\", \"Does not state the adult age limit or the previously untreated line-of-therapy limit as labeled restrictions; these are only implied by the trial description\", \"Does not state the limitation to sALCL and CD30-expressing PTCL subtypes (AITL and PTCL-NOS), or the prior-therapy requirement for relapsed sALCL\"], \"message\": \"The piece contains no indication statement and no risk information. Its only content is trial efficacy data in previously untreated adults with sALCL or other CD30-expressing PTCL, which does not substitute for the labeled indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3599,
+  "output_tokens": 1854,
+  "cost_usd": 0.0020513,
+  "duration_ms": 9541
+ }
+}

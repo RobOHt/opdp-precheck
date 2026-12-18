@@ -1,0 +1,17 @@
+{
+ "key": "31a18f3bc94c06a4503f9ba3282484c52ed0fa2849e538814befebaad5480792",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:27+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5614,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Take first white active tablet on the first day of menses.\"}, {\"passage\": \"P1\", \"quote\": \"Tablets must be taken every day at about the same time of the day so that the interval between two tablets is always 24 hours.\"}, {\"passage\": \"P5\", \"quote\": \"SLYND consists of 24 white tablets each containing 4 mg of drospirenone and 4 green inert tablets.\"}], \"message\": \"The PI supports this Day 1 start instruction for females with no current hormonal contraception, including the 24 white active tablets (4 mg drospirenone), 4 green inert tablets, and the 24-hour interval between tablets. The claim is accurate as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5408,
+  "output_tokens": 1053,
+  "cost_usd": 0.00148101,
+  "duration_ms": 9381
+ }
+}

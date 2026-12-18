@@ -1,0 +1,17 @@
+{
+ "key": "301ea80b3c9e47f1da109c1278f51691eb93685c03c60be3b8f8b3bf6656a8f4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7263,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A dose-response relationship was shown between the two higher and the two lower doses.\"}], \"message\": \"The claim says a dose-response relationship was shown without limits, but the PI reports it only between the two higher and the two lower doses, and the second study gave inconsistent results on the primary efficacy parameters. The population, design and primary endpoint results are otherwise accurately described.\", \"suggestion\": \"In a double-blind, multi-site, crossover trial in 28 pediatric patients (approximately 5 months to 12 years of age) with confirmed CSID, a dose-response relationship was shown between the two higher and the two lower doses. The two higher doses were associated with significantly fewer total stools and higher proportions of patients with lower total symptom scores, the primary efficacy endpoints. A second study of similar design had inconsistent results on the primary efficacy parameters.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6071,
+  "output_tokens": 1758,
+  "cost_usd": 0.00211401,
+  "duration_ms": 12594
+ }
+}

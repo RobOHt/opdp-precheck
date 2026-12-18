@@ -1,0 +1,17 @@
+{
+ "key": "ef72762dbdcd7d4c819ba20132975e5579286bcd377672a9c126d282cc0a325b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5866,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}, {\"passage\": \"P6\", \"quote\": \"CAMZYOS may improve your symptoms and your ability to be active.\"}], \"message\": \"The 37% and 17% figures and the Week 30 primary endpoint match the PI, but the opening testimonial presents one patient's improvement as the typical result. The PI shows that 63% of patients taking CAMZYOS did not meet the primary endpoint, and the Medication Guide says CAMZYOS \\\"may improve\\\" symptoms and activity.\", \"suggestion\": \"In EXPLORER-HCM, 37% of patients taking CAMZYOS, compared with 17% taking placebo, met the primary endpoint, a combined measure of exercise capacity and NYHA class, at Week 30. CAMZYOS may improve your symptoms and your ability to be active.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6030,
+  "output_tokens": 2522,
+  "cost_usd": 0.00258766,
+  "duration_ms": 12836
+ }
+}

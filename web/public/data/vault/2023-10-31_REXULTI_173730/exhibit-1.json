@@ -1,0 +1,728 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "2d301358-6291-4ec1-bd87-37b4ad9bd850",
+  "version": 21,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 138942,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "b1fa59ff9e29c96e",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode and who had also demonstrated an",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 102136,
+      "text_end_index__sys": 102354
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 Use as an adjunctive therapy to antidepressants for the treatment of major depressive disorder (MDD) in adults (1, 14.1)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 120
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-r",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 103224,
+      "text_end_index__sys": 103495
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE along with antidepressant medicines to treat major depressive disorder (MDD) in adults",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 130059,
+      "text_end_index__sys": 130145
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Patients in Study 1 (NCT01360645) were randomized to REXULTI 2 mg once a day or placebo.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 102676,
+      "text_end_index__sys": 102764
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.12 Atypical antipsychotics may disrupt the body's ability to reduce core body temperature.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 49393,
+      "text_end_index__sys": 49480
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 REXULTI is indicated for:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1184,
+      "text_end_index__sys": 1209
+     }
+    }
+   ],
+   "anchor_keys": [
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S1#p8",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p2",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.12#p1",
+    "2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PARTIAL RESPONSE TO DEPRESSION TREATMENT?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       204.0,
+       789.5,
+       305.5,
+       789.5,
+       204.0,
+       776.5,
+       305.5,
+       776.5,
+       205.5,
+       777.5,
+       305.5,
+       777.5,
+       205.5,
+       767.5,
+       305.5,
+       767.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The headline invites viewers to self-identify with 'partial response to depression treatment' and does not state the indication. The PI supports REXULTI only as adjunctive treatment of MDD in adults, studied in patients with an inadequate response to antidepressant therapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       204.0,
+       789.5,
+       305.5,
+       789.5,
+       204.0,
+       776.5,
+       305.5,
+       776.5,
+       205.5,
+       777.5,
+       305.5,
+       777.5,
+       205.5,
+       767.5,
+       305.5,
+       767.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "If you're takingan antidepressant...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       413.5,
+       1029.0,
+       631.0,
+       1029.0,
+       413.5,
+       1017.5,
+       631.0,
+       1017.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S1#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): 'If you're taking an antidepressant' is broader than the indication, which is adjunctive treatment of MDD in adults. Nothing in this phrase limits the audience to adults with MDD, or to those with an inadequate response as studied.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       413.5,
+       1029.0,
+       631.0,
+       1029.0,
+       413.5,
+       1017.5,
+       631.0,
+       1017.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...but you're still masking your depression...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       413.5,
+       759.0,
+       673.0,
+       759.0,
+       413.5,
+       747.5,
+       673.0,
+       747.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim of 'masking your depression' is a lifestyle or patient-experience framing that the PI does not address; the PI reports only a clinician-rated MADRS change. The line implies that treatment will relieve masking of symptoms, which the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       413.5,
+       759.0,
+       673.0,
+       759.0,
+       413.5,
+       747.5,
+       673.0,
+       747.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...a partial response to your antidepressant.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       411.5,
+       1032.0,
+       673.0,
+       1032.0,
+       411.5,
+       1018.5,
+       673.0,
+       1018.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): 'Partial response' is a lay term the PI does not use. The PI describes patients with an inadequate response to 1 to 3 courses of antidepressant therapy plus 8 weeks of prospective treatment, so the term could be read more broadly than the studied population.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       411.5,
+       1032.0,
+       673.0,
+       1032.0,
+       411.5,
+       1018.5,
+       673.0,
+       1018.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Partial response happens when your antidepressant alone isn't enough.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       411.5,
+       780.0,
+       741.0,
+       780.0,
+       411.5,
+       766.5,
+       741.0,
+       766.5,
+       412.0,
+       767.5,
+       515.0,
+       767.5,
+       412.0,
+       754.5,
+       515.0,
+       754.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The statement that partial response 'happens when your antidepressant alone isn't enough' is a loose definition. The PI studied patients with inadequate response to prior and prospective antidepressant treatment, and the indication is adjunctive use in adults with MDD.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       411.5,
+       780.0,
+       741.0,
+       780.0,
+       411.5,
+       766.5,
+       741.0,
+       766.5,
+       412.0,
+       767.5,
+       515.0,
+       767.5,
+       412.0,
+       754.5,
+       515.0,
+       754.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Let's try adding REXULTI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       414.5,
+       521.0,
+       604.5,
+       521.0,
+       414.5,
+       509.5,
+       604.5,
+       509.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): 'Let's try adding REXULTI' conveys an add-on use but does not name MDD or adults. The PI supports REXULTI as adjunctive treatment of MDD in adults only for this use.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       414.5,
+       521.0,
+       604.5,
+       521.0,
+       414.5,
+       509.5,
+       604.5,
+       509.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "62% GREATER REDUCTION IN DEPRESSION SYMPTOMS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       124.5,
+       987.0,
+       176.5,
+       987.0,
+       124.5,
+       965.5,
+       176.5,
+       965.5,
+       175.5,
+       986.5,
+       284.0,
+       986.5,
+       175.5,
+       974.0,
+       284.0,
+       974.0,
+       174.5,
+       976.0,
+       284.0,
+       976.0,
+       174.5,
+       966.0,
+       284.0,
+       966.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The 62% figure is not found in the PI passages provided. The PI reports MADRS change from baseline to Week 6 as the primary endpoint and gives no 62% relative reduction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       124.5,
+       987.0,
+       176.5,
+       987.0,
+       124.5,
+       965.5,
+       176.5,
+       965.5,
+       175.5,
+       986.5,
+       284.0,
+       986.5,
+       175.5,
+       974.0,
+       284.0,
+       974.0,
+       174.5,
+       976.0,
+       284.0,
+       976.0,
+       174.5,
+       966.0,
+       284.0,
+       966.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "6 week study in adults, with ongoing symptoms of depression, still taking an antidepressant. Individual results may vary.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       131.0,
+       927.5,
+       296.5,
+       927.5,
+       131.0,
+       919.0,
+       296.5,
+       919.0,
+       138.5,
+       920.5,
+       291.0,
+       920.5,
+       138.5,
+       912.0,
+       291.0,
+       912.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The 6-week duration and adult population match the PI, but the line omits the placebo-controlled design and the requirement of an inadequate response to prior antidepressant therapy. 'Individual results may vary' does not cure the unsupported 62% claim above it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       131.0,
+       927.5,
+       296.5,
+       927.5,
+       131.0,
+       919.0,
+       296.5,
+       919.0,
+       138.5,
+       920.5,
+       291.0,
+       920.5,
+       138.5,
+       912.0,
+       291.0,
+       912.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...was proven to reduce depression symptoms 62% more than the antidepressant alone.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       409.0,
+       1040.5,
+       761.0,
+       1040.5,
+       409.0,
+       1027.0,
+       761.0,
+       1027.0,
+       409.0,
+       1028.0,
+       572.0,
+       1028.0,
+       409.0,
+       1015.5,
+       572.0,
+       1015.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The claim states a 62% greater reduction in depression symptoms than the antidepressant alone, but the PI reports no such figure; it describes only the MADRS change from baseline to Week 6 as the primary endpoint. \"Proven\" and the percentage comparison create an impression of magnitude that the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       409.0,
+       1040.5,
+       761.0,
+       1040.5,
+       409.0,
+       1027.0,
+       761.0,
+       1027.0,
+       409.0,
+       1028.0,
+       572.0,
+       1028.0,
+       409.0,
+       1015.5,
+       572.0,
+       1015.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The line implies patients will keep and extend improvement gained earlier, a benefit to daily life. None of the listed passages (P8 to P11) reports progress, functional or quality of life outcomes, so the PI does not support this implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       408.5,
+       779.5,
+       648.0,
+       779.5,
+       408.5,
+       766.5,
+       648.0,
+       766.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The tagline implies that treatment helps patients move forward in life, a functional or quality of life benefit. The listed passages (P10 to P14) report no functional or quality of life outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       141.5,
+       701.0,
+       294.5,
+       701.0,
+       141.5,
+       684.5,
+       294.5,
+       684.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When depression sets you back, keep moving forward.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       408.5,
+       784.0,
+       730.5,
+       784.0,
+       408.5,
+       771.0,
+       730.5,
+       771.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim implies REXULTI helps patients recover from setbacks and resume daily life, but the PI reports only a clinician-rated MADRS endpoint and no functional or quality of life benefit. It also gives no indication of the adjunctive use in adults with MDD.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       408.5,
+       784.0,
+       730.5,
+       784.0,
+       408.5,
+       771.0,
+       730.5,
+       771.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.12 Body Temperature Dysregulation from the PI, so it omits material risk information. Benefit claims (62% greater reduction, 'build on your progress') get dedicated headline frames, while most risks are delivered in a rapid AVO list (e.g., 'Increased cholesterol; weight gain;... high blood sugar; low white blood cells;...') with supers that do not match the spoken risk or that defer to REXULTI.com ('These are not all of the side effects'), so several risks get little prominence.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1188.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece never gives a formal indication statement; it implies adjunctive use with an antidepressant for partial responders but does not explicitly name major depressive disorder in adults as the indication.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1188.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "key": "80f4498764d94e2f9a09223d2d4a9aa659bf05430aea600bc7e5ee0f1469d984",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2658,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"JUBLIA may cause irritation at the treated site. The most common side effects include: ingrown toenail, redness, itching, swelling, burning or stinging, blisters, and pain.\"}], \"message\": \"The claim restates the Patient Information section, which says JUBLIA may cause irritation at the treated site and lists the same most common side effects. Nothing in the PI undercuts it, and it does not minimize the risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4460,
+  "output_tokens": 207,
+  "cost_usd": 0.0106865,
+  "duration_ms": 2818
+ }
+}

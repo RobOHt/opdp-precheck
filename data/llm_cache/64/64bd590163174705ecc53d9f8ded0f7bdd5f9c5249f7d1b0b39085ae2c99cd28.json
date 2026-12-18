@@ -1,0 +1,17 @@
+{
+ "key": "64bd590163174705ecc53d9f8ded0f7bdd5f9c5249f7d1b0b39085ae2c99cd28",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:18:05+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1942,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents an efficacy figure (36% ORR) with no risk information at all, so risks are not presented with any prominence relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Adult population (age limit not stated)\", \"Detection of the FGFR2 fusion or rearrangement by an FDA-approved test\", \"Accelerated approval basis and that continued approval may depend on confirmatory trial results\", \"The second indication: relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement\"], \"message\": \"The piece has no indication statement, only an efficacy result from a single-arm trial, so readers are not told what PEMAZYRE is approved for. It also omits the FGFR1-rearranged MLN indication entirely.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2193,
+  "output_tokens": 939,
+  "cost_usd": 0.0011936,
+  "duration_ms": 6175
+ }
+}

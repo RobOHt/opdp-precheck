@@ -1,0 +1,17 @@
+{
+ "key": "4cfa6161baa4f446d24f53736c1cf5c83cc35683a27df612b3ff1d15cdda9fb7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:05:38+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5785,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"SUP\", \"QOL\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you have vomiting or diarrhea for more than 1 day, your birth control pills may not work as well.\"}], \"message\": \"The PI does not describe a 24-hour missed pill window for SLYND or compare SLYND with combined oral contraceptives; the only related passage (P5) covers vomiting and diarrhea. \\\"Freedom\\\" is a patient-reported benefit, and the PI contains no patient-reported outcome data to support it.\", \"suggestion\": null}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Some females miss periods on hormonal birth control, even when they are not pregnant.\"}, {\"passage\": \"P1\", \"quote\": \"also called a POP (progestin only pill)\"}], \"message\": \"The PI shows that SLYND is progestin-only, which supports \\\"estrogen-free,\\\" but it also states that some females miss periods on hormonal birth control even when not pregnant. Presenting periods as predictably \\\"on a schedule\\\" omits that bleeding irregularity.\", \"suggestion\": \"Offer your patients an estrogen-free, progestin-only birth control pill. Bleeding patterns vary, and some patients may miss periods even when they are not pregnant.\"}, {\"claim_id\": \"c3\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"Your healthcare provider can suggest a different method of birth control.\"}], \"message\": \"The tagline implies SLYND suits every patient, but the PI lists conditions that warrant a different method (for example, the depression caution in P4) and states that a provider can suggest a different method. The claim should not imply universal suitability.\", \"suggestion\": \"Learn whether SLYND is an appropriate option for your patients. SLYND is indicated to prevent pregnancy in females of reproductive potential.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5449,
+  "output_tokens": 3589,
+  "cost_usd": 0.0033212999999999997,
+  "duration_ms": 17180
+ }
+}

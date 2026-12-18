@@ -1,0 +1,17 @@
+{
+ "key": "298a8fb5600d05089a56675a998791ca6c4d48e8559060055c06c255d056a5f7",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9069,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Subjects then entered a 1-week randomized, double-blind, parallel group treatment period with the individually optimized dose of COTEMPLA XR-ODT or placebo.\"}, {\"passage\": \"P8\", \"quote\": \"Table 3: Efficacy Analysis Results: SKAMP-Combined Scores Averaged Over Classroom Day in Patients with ADHD | Study 1 | Treatment Group: Cotempla XR-ODT (17.3-51.8 mg/day) | Baseline Score at Randomization (SD): 21.1 (9.56) | Pre-dose Score on Classroom Day (SD): 26.8 (11.52) | LS Mean (SE): 14.3 (1.07) | Placebo-subtracted Difference (95% CI): -11.0 (-13.9, -8.2)\"}, {\"passage\": \"P4\", \"quote\": \"The SKAMP-Combined scores test day average was statistically significantly lower (improved) with COTEMPLA XR-ODT compared to placebo (difference of -11 (95% CI: -13.9, -8.2)) (Table 3).\"}], \"message\": \"The claim matches the PI: the 87-child laboratory classroom study had an open-label optimization period followed by a 1-week randomized, double-blind period, and the SKAMP-Combined LS means were 14.3 with Cotempla XR-ODT versus 25.3 with placebo (lower is improved). The open-label phase is disclosed and the comparator is placebo, so the net impression is not broader than the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7055,
+  "output_tokens": 583,
+  "cost_usd": 0.025114400000000002,
+  "duration_ms": 6918
+ }
+}

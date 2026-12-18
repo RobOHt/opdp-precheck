@@ -1,0 +1,17 @@
+{
+ "key": "05146b46493e79f2d882b782fee472975a567372787bd08f54cfeaf27ea073c1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6021,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A double-blind, randomized, placebo-controlled, parallel-group study was conducted in pediatric patients 6 to 12 years of age (N=584)\"}, {\"passage\": \"P2\", \"quote\": \"Significant improvements on the ADHD-RS-IV, based upon teacher ratings of attention and hyperactivity, were observed for all doses compared to patients who received placebo\"}], \"message\": \"The PI supports this claim: a placebo-controlled study of 584 pediatric patients aged 6 to 12 with ADHD reported significant teacher-rated ADHD-RS-IV improvements at all doses over three weeks. The claim correctly identifies the studied product as MAS ER, and the population falls within the indication of patients 6 years and older.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5729,
+  "output_tokens": 1501,
+  "cost_usd": 0.00189756,
+  "duration_ms": 8446
+ }
+}

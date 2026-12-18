@@ -1,0 +1,17 @@
+{
+ "key": "b7718002e50d486f791419ba459615e6b5170375a8616a889c85265a23f4a4d0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:13:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2992,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"PLUVICTO can cause severe and life-threatening myelosuppression, including anemia, thrombocytopenia, leukopenia, and neutropenia.\"}, {\"passage\": \"P7\", \"quote\": \"One death occurred due to bone marrow failure during long-term follow-up in a patient who received PLUVICTO.\"}], \"message\": \"Describing the blood effects as \\\"low levels of blood cell counts\\\" understates the PI, which reports severe and life-threatening myelosuppression, including one death from bone marrow failure. None of the listed passages mention kidney problems, so that part of the claim has no support in the excerpts provided; the infertility statement is supported by P3 and P5.\", \"suggestion\": \"PLUVICTO can cause severe and life-threatening myelosuppression, including anemia, thrombocytopenia, leukopenia, and neutropenia, and may cause temporary or permanent infertility in males.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4669,
+  "output_tokens": 2231,
+  "cost_usd": 0.00194751,
+  "duration_ms": 10892
+ }
+}

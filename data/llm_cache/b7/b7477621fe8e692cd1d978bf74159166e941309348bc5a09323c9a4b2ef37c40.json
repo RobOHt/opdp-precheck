@@ -1,0 +1,17 @@
+{
+ "key": "b7477621fe8e692cd1d978bf74159166e941309348bc5a09323c9a4b2ef37c40",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:15+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 11439,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"The MCyR rate in 321 CML-CP patients was 51%.\"}, {\"passage\": \"P8\", \"quote\": \"The CCyR rate was 37%.\"}, {\"passage\": \"P1\", \"quote\": \"was a single-arm, open-label, multicenter study\"}], \"message\": \"The PI supports the claim as stated: the MCyR rate was 51% and the CCyR rate was 37% in 321 CML-CP patients resistant or intolerant to imatinib, from the single-arm, open-label Study A2101 at the DANZITEN 190 mg twice daily equivalent dose. The claim also discloses the single-arm, open-label design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7977,
+  "output_tokens": 1550,
+  "cost_usd": 0.0026037100000000004,
+  "duration_ms": 7587
+ }
+}

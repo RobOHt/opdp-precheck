@@ -1,0 +1,17 @@
+{
+ "key": "4d2a81f90592b8d9afa46dd6bf49bbdf69a8be7ad9c7a54ddd72ef28b77474cd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9674,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with and without cardiovascular risk factors, including patients age 50 years or younger, experienced these events.\"}], \"message\": \"The boxed warning covers AOEs, VTEs, heart failure and hepatotoxicity, with fatalities and monitoring or interruption instructions for each, as stated in the PI. The population flag is a false positive because this sentence describes safety risk, not an indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7440,
+  "output_tokens": 704,
+  "cost_usd": 0.00199411,
+  "duration_ms": 4973
+ }
+}

@@ -1,0 +1,2540 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+  "version": 23,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 151144,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "e4a13020f4c55a9e",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Tirzepatide decreases calorie intake. The effects are likely mediated by affecting appetite.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 39653,
+      "text_end_index__sys": 39745
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Weight Reduction and Long-Term Maintenance Studies in Adults with Obesity or Overweight Figure 6: Change in Body Weight (%) After 36-We",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 94964,
+      "text_end_index__sys": 95117
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6 The most common adverse reactions, reported in ≥5% of patients treated with ZEPBOUND are: nausea, diarrhea, vomiting, constipation, abdomi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 283
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 Use of ZEPBOUND has been associated with acute kidney injury, which can result from dehydration due to gastrointestinal adverse reaction",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 7376,
+      "text_end_index__sys": 7598
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE Medication Guide ZEPBOUND ® (ZEHP-bownd) (tirzepatide) injection, for subcutaneous use",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 126594,
+      "text_end_index__sys": 126680
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "SINGLE-DOSE PEN INSTRUCTIONS FOR USE Do not remove the pen from your skin until you hear the second loud click.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 142561,
+      "text_end_index__sys": 142635
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "SINGLE-DOSE VIAL INSTRUCTIONS FOR USE The needle should stay in your skin for at least 5 seconds to make sure you have injected all of your ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 148634,
+      "text_end_index__sys": 148741
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Tirzepatide lowers body weight with greater fat mass loss than lean mass loss.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 39574,
+      "text_end_index__sys": 39652
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Pharmacokinetics The impact of tirzepatide on gastric emptying was greatest after a single dose of 5 mg and diminished after subsequent",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 43585,
+      "text_end_index__sys": 43710
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ZEPBOUND® is a glucose-dependent insulinotropic polypeptide (GIP) receptor and glucagon-like peptide-1 (GLP-1) receptor agonist indicated ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 213
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.5 No overall differences in safety or effectiveness of ZEPBOUND have been observed between patients 65 years of age and older and younger ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 36252,
+      "text_end_index__sys": 36403
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Tirzepatide is a GIP receptor and GLP-1 receptor agonist.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 38868,
+      "text_end_index__sys": 38925
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Animal studies show that tirzepatide distributes to and activates neurons in brain regions involved in regulation of appetite and food ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 39409,
+      "text_end_index__sys": 39551
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Nonclinical studies suggest the addition of GIP may further contribute to the regulation of food intake.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 39200,
+      "text_end_index__sys": 39304
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Weight Reduction and Long-Term Maintenance Studies in Adults with Obesity or Overweight the average body weight loss due to lifestyle w",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 76199,
+      "text_end_index__sys": 76275
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Weight Reduction and Long-Term Maintenance Studies in Adults with Obesity or Overweight continued treatment with ZEPBOUND from randomiz",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 95778,
+      "text_end_index__sys": 95953
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE It is not known if ZEPBOUND is safe and effective for use in children.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 128012,
+      "text_end_index__sys": 128082
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 The 2.5 mg dosage is for treatment initiation and is not approved as a maintenance dosage.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1845,
+      "text_end_index__sys": 1935
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Weight Reduction and Long-Term Maintenance Studies in Adults with Obesity or Overweight at randomization (Week 36, after the open-label",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 93935,
+      "text_end_index__sys": 94065
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Across both trials, 4.8%, 6.3%, and 6.7% of patients treated with 5 mg, 10 mg, and 15 mg of ZEPBOUND, respect",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16807,
+      "text_end_index__sys": 17041
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience More patients receiving ZEPBOUND 5 mg (1.9%), ZEPBOUND 10 mg (3.3%), and ZEPBOUND 15 mg (4.3%) discontinued t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24139,
+      "text_end_index__sys": 24338
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.4 The safety and effectiveness of ZEPBOUND have not been established in pediatric patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 35897,
+      "text_end_index__sys": 35986
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE ZEPBOUND may cause serious side effects, including:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 132003,
+      "text_end_index__sys": 132054
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE ZEPBOUND may cause serious side effects, including:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 126750,
+      "text_end_index__sys": 126801
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including MTC, in humans as human relevance of tirzepatide-induced rodent t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5468,
+      "text_end_index__sys": 5649
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "WARNING: RISK OF THYROID C-CELL TUMORS It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including medullary thyroid carcinoma (M",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 171,
+      "text_end_index__sys": 381
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 There have been postmarketing reports of serious hypersensitivity reactions (e.g., anaphylaxis, angioedema) in patients treated with tir",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10484,
+      "text_end_index__sys": 10629
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 ZEPBOUND lowers blood glucose and can cause hypoglycemia.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11611,
+      "text_end_index__sys": 11668
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 12852,
+      "text_end_index__sys": 12960
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Suicidal behavior and ideation have been reported in clinical trials with other weight management products.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13282,
+      "text_end_index__sys": 13389
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 ZEPBOUND delays gastric emptying [see Clinical Pharmacology (12.2)].",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13796,
+      "text_end_index__sys": 13864
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ZEPBOUND® is indicated in combination with a reduced-calorie diet and increased physical activity:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1072,
+      "text_end_index__sys": 1170
+     }
+    }
+   ],
+   "anchor_keys": [
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s72#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s97#p3",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s27#p12",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s19#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s121#p72",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s122#p52",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s72#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s83#p4",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s3#p4",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s65#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p3",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s94#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s97#p6",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p11",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s6#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s96#p3",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s30#p3",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s32#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s64#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p36",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p2",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s17#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s2#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s22#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s23#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s24#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s25#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s26#p1",
+    "487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s3#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The claim says doctors describe these drugs as sparking a weight loss revolution, which implies broad, transformative efficacy and medical consensus. No PI passage bears on this, and the PI does not report physician opinion or a revolutionary effect. The boxed warning and other risks are not conveyed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       669.79,
+       517.68,
+       669.79,
+       90.0,
+       653.18,
+       517.68,
+       653.18,
+       90.0,
+       653.76,
+       210.96,
+       653.76,
+       90.0,
+       637.6,
+       210.96,
+       637.6
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "These drugs quiet the food noise or the cravings to eat.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       570.43,
+       481.68,
+       570.43,
+       90.0,
+       553.82,
+       481.68,
+       553.82,
+       90.0,
+       554.4,
+       165.96,
+       554.4,
+       90.0,
+       538.24,
+       165.96,
+       538.24
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s72#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim says these drugs quiet food noise and cravings. The PI says only that tirzepatide decreases calorie intake and that effects are likely mediated by affecting appetite. It reports no food noise or craving outcome. P6 was not in the listed passages for this claim, but it is the PI text that bears on it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       570.43,
+       481.68,
+       570.43,
+       90.0,
+       553.82,
+       481.68,
+       553.82,
+       90.0,
+       554.4,
+       165.96,
+       554.4,
+       90.0,
+       538.24,
+       165.96,
+       538.24
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "After a lifetime of obesity, I've lost 92 pounds by taking tirzepatide, also known as Mounjaro or Zepbound.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       528.67,
+       501.84,
+       528.67,
+       90.0,
+       512.06,
+       501.84,
+       512.06,
+       90.0,
+       512.64,
+       421.32,
+       512.64,
+       90.0,
+       496.48,
+       421.32,
+       496.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s97#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim presents a personal result of 92 pounds lost as an outcome of tirzepatide. The PI reports weight change as a percentage in study populations and does not report an absolute weight loss of this size. It also treats Mounjaro and Zepbound as the same product, but Zepbound is approved for weight reduction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       528.67,
+       501.84,
+       528.67,
+       90.0,
+       512.06,
+       501.84,
+       512.06,
+       90.0,
+       512.64,
+       421.32,
+       512.64,
+       90.0,
+       496.48,
+       421.32,
+       496.48
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP, PRE): The claim reports a loss of over 110 pounds on Wegovy, Mounjaro and a compounded semaglutide. The PI does not report this figure, and it concerns other products, including an unapproved compounded drug. Nothing in the listed passages bears on it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       486.91,
+       500.88,
+       486.91,
+       90.0,
+       470.3,
+       500.88,
+       470.3,
+       90.0,
+       470.88,
+       466.2,
+       470.88,
+       90.0,
+       454.72,
+       466.2,
+       454.72
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I have diarrhea, sulfur burps, and nausea. I lost all six pounds, but that was probably because of the vomiting. Hair loss is no joke.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       403.51,
+       522.96,
+       403.51,
+       90.0,
+       386.9,
+       522.96,
+       386.9,
+       90.0,
+       387.48,
+       509.4,
+       387.48,
+       90.0,
+       371.32,
+       509.4,
+       371.32
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s27#p12}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s19#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The patient names diarrhea, burps, nausea, vomiting and hair loss, which are listed common adverse reactions. But the first-person account conveys only a few of them and omits serious risks such as acute kidney injury from dehydration, and the boxed warning on thyroid C-cell tumors. The 6-pound figure is not in the PI, and the line implies weight loss came from vomiting rather than the drug.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       403.51,
+       522.96,
+       403.51,
+       90.0,
+       386.9,
+       522.96,
+       386.9,
+       90.0,
+       387.48,
+       509.4,
+       387.48,
+       90.0,
+       371.32,
+       509.4,
+       371.32
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim says the drug gives you your life and your brain back. The PI reports no cognitive, quality of life or daily-life benefit, and none of the listed passages bear on it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       90.0,
+       156.96,
+       504.24,
+       156.96,
+       90.0,
+       140.8,
+       504.24,
+       140.8,
+       90.0,
+       141.12,
+       118.68,
+       141.12,
+       90.0,
+       124.96,
+       118.68,
+       124.96
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim presents a 160 pound weight loss as a result of treatment, and the listed passages contain no weight loss figure. The PI reports average percent change in body weight in study populations, not a loss of this size, so the claim implies a typical outcome the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       294.79,
+       513.96,
+       294.79,
+       90.0,
+       278.18,
+       513.96,
+       278.18,
+       90.0,
+       278.76,
+       495.84,
+       278.76,
+       90.0,
+       262.6,
+       495.84,
+       262.6
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim says the patient's life is completely transformed within a year. The PI reports no quality of life or life-transformation outcome, and none of the listed passages bear on it. The product is also identified as Mounjaro, which is a different product.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       278.76,
+       495.84,
+       278.76,
+       90.0,
+       262.6,
+       495.84,
+       262.6,
+       90.0,
+       262.92,
+       517.08,
+       262.92,
+       90.0,
+       246.76,
+       517.08,
+       246.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So, this is Mounjaro. It is a weekly injection.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       246.96,
+       517.2,
+       246.96,
+       90.0,
+       230.8,
+       517.2,
+       230.8,
+       90.0,
+       231.12,
+       507.72,
+       231.12,
+       90.0,
+       214.96,
+       507.72,
+       214.96
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER): The claim identifies the product as Mounjaro, but this PI is for ZEPBOUND. The PI supports once-weekly dosing for ZEPBOUND but contains nothing about Mounjaro, so the product name is not supported by this PI and the statement can mislead about which drug and indication are being promoted.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       246.96,
+       517.2,
+       246.96,
+       90.0,
+       230.8,
+       517.2,
+       230.8,
+       90.0,
+       231.12,
+       507.72,
+       231.12,
+       90.0,
+       214.96,
+       507.72,
+       214.96
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "You'll see the medication going into your body and you'll hear 2 clicks and then I wait 10 seconds for it to make sure that all the medication went in",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       231.12,
+       507.72,
+       231.12,
+       90.0,
+       214.96,
+       507.72,
+       214.96,
+       90.0,
+       215.28,
+       514.92,
+       215.28,
+       90.0,
+       199.12,
+       514.92,
+       199.12,
+       90.0,
+       199.44,
+       519.24,
+       199.44,
+       90.0,
+       183.28,
+       519.24,
+       183.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s121#p72}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s122#p52}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The pen instructions say to wait for the second click, and the vial instructions say to keep the needle in at least 5 seconds. The claim describes a personal 10-second wait that the PI does not state, and it could be read as the instruction for use. It also appears next to a Mounjaro reference rather than ZEPBOUND.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       231.12,
+       507.72,
+       231.12,
+       90.0,
+       214.96,
+       507.72,
+       214.96,
+       90.0,
+       215.28,
+       514.92,
+       215.28,
+       90.0,
+       199.12,
+       514.92,
+       199.12,
+       90.0,
+       199.44,
+       519.24,
+       199.44,
+       90.0,
+       183.28,
+       519.24,
+       183.28
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "with a drastic amount of weight loss, there is bound to be loose skin.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       199.44,
+       519.24,
+       199.44,
+       90.0,
+       183.28,
+       519.24,
+       183.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s72#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK): The statement treats loose skin as an expected and acceptable result of weight loss. The PI does not discuss loose skin, and the claim describes a drastic weight loss that the PI does not report as an expected outcome. It also minimizes the PI's adverse reactions, such as hair loss associated with weight reduction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       90.0,
+       199.44,
+       519.24,
+       199.44,
+       90.0,
+       183.28,
+       519.24,
+       183.28
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim says all of the patient's health numbers are in the normal range, implying the drug normalizes them. None of the listed passages reports any lab or metabolic measure returning to normal, so the claim rests on a personal anecdote and the PI does not support it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       400.03,
+       510.72,
+       400.03,
+       90.0,
+       383.42,
+       510.72,
+       383.42,
+       90.0,
+       384.0,
+       517.44,
+       384.0,
+       90.0,
+       367.84,
+       517.44,
+       367.84
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Immediately, almost within days, that voice that I've had in my head since I always say my earliest memories, five years old.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       248.95,
+       523.08,
+       248.95,
+       90.0,
+       232.34,
+       523.08,
+       232.34,
+       90.0,
+       232.92,
+       518.64,
+       232.92,
+       90.0,
+       216.76,
+       518.64,
+       216.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s83#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim says the effect on thoughts about food began immediately, within days. The PI reports no time to onset for any effect on food thoughts or appetite, and reports no patient reported outcome on this. This is a single patient's experience presented as a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       248.95,
+       523.08,
+       248.95,
+       90.0,
+       232.34,
+       523.08,
+       232.34,
+       90.0,
+       232.92,
+       518.64,
+       232.92,
+       90.0,
+       216.76,
+       518.64,
+       216.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And all of a sudden I took this medication and it felt like I was freed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       169.44,
+       518.4,
+       169.44,
+       90.0,
+       153.28,
+       518.4,
+       153.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s3#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim says the medication made the patient feel \"freed\" from thoughts about food. The PI reports no patient-reported outcome on food preoccupation or psychological well-being, and it describes the drug as used with diet and physical activity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       169.44,
+       518.4,
+       169.44,
+       90.0,
+       153.28,
+       518.4,
+       153.28
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim says the drug freed the patient from constant thoughts about food, a patient reported benefit. The PI does not report data on food thoughts, cravings or this kind of quality of life outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       169.44,
+       518.4,
+       169.44,
+       90.0,
+       153.28,
+       518.4,
+       153.28,
+       90.0,
+       153.48,
+       521.76,
+       153.48,
+       90.0,
+       137.32,
+       521.76,
+       137.32
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim implies the drug restores normal hunger and fullness cues. The PI includes no data on hunger, fullness or eating behavior, so this effect is not supported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       90.0,
+       153.48,
+       521.76,
+       153.48,
+       90.0,
+       137.32,
+       521.76,
+       137.32,
+       90.0,
+       137.64,
+       294.72,
+       137.64,
+       90.0,
+       121.48,
+       294.72,
+       121.48
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim implies the drug ends food control over a patient's life. The PI reports no data on food preoccupation or similar quality of life outcomes, so the benefit is not supported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       705.48,
+       497.88,
+       705.48,
+       90.0,
+       689.32,
+       497.88,
+       689.32,
+       90.0,
+       689.64,
+       514.92,
+       689.64,
+       90.0,
+       673.48,
+       514.92,
+       673.48,
+       90.0,
+       673.68,
+       174.0,
+       673.68,
+       90.0,
+       657.52,
+       174.0,
+       657.52
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The difference between, for me, being on the medication is now I can eat a half a bagel and be fine, right?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       548.71,
+       523.68,
+       548.71,
+       90.0,
+       532.1,
+       523.68,
+       532.1,
+       90.0,
+       532.68,
+       325.92,
+       532.68,
+       90.0,
+       516.52,
+       325.92,
+       516.52
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s65#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim says that on the drug the patient can eat half a bagel and be fine, implying reduced appetite or portion size. The PI reports no data on food intake or appetite, so this is not supported, and it is an individual experience presented as a benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       548.71,
+       523.68,
+       548.71,
+       90.0,
+       532.1,
+       523.68,
+       532.1,
+       90.0,
+       532.68,
+       325.92,
+       532.68,
+       90.0,
+       516.52,
+       325.92,
+       516.52
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim says patients on the drug still want the food but want less of it, which is an effect on appetite or desire. The listed PI passages contain no data on appetite, cravings or food desire.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       490.92,
+       378.84,
+       490.92,
+       90.0,
+       474.76,
+       378.84,
+       474.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The statement makes an implied claim about how these medications affect appetite and food desire. The listed PI passages report no appetite, craving or food-desire outcomes, so the claim has no PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       90.0,
+       465.19,
+       511.32,
+       465.19,
+       90.0,
+       448.58,
+       511.32,
+       448.58,
+       90.0,
+       449.16,
+       358.32,
+       449.16,
+       90.0,
+       433.0,
+       358.32,
+       433.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The number of FDA-approved weight management medications cannot be checked in the ZEPBOUND PI, which does not list other approved products. An FDA approvals source would be needed to confirm 'seven'.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       282.43,
+       520.08,
+       282.43,
+       90.0,
+       265.82,
+       520.08,
+       265.82,
+       90.0,
+       266.4,
+       503.52,
+       266.4,
+       90.0,
+       250.24,
+       503.52,
+       250.24
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF): Calling these medications 'a new era for the treatment of obesity' implies a superiority or breakthrough claim over other treatments. The listed PI passages contain no comparative data and do not support this characterization.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       250.44,
+       480.0,
+       250.44,
+       90.0,
+       234.28,
+       480.0,
+       234.28,
+       90.0,
+       234.6,
+       520.8,
+       234.6,
+       90.0,
+       218.44,
+       520.8,
+       218.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When someone takes a GLP one receptor agonist or a GLP one medication, it is essentially copying what our normal GLP one hormone does in our body.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       145.51,
+       514.44,
+       145.51,
+       90.0,
+       128.9,
+       514.44,
+       128.9,
+       90.0,
+       129.36,
+       520.44,
+       129.36,
+       90.0,
+       113.2,
+       520.44,
+       113.2,
+       90.0,
+       113.52,
+       242.28,
+       113.52,
+       90.0,
+       97.36,
+       242.28,
+       97.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI describes tirzepatide as an agonist of both the GIP and GLP-1 receptors. Saying it 'essentially copies' the normal GLP-1 hormone leaves out the GIP receptor activity and presents the mechanism as simpler than the PI shows. The 'normal' flag is not a quality of life claim here.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       145.51,
+       514.44,
+       145.51,
+       90.0,
+       128.9,
+       514.44,
+       128.9,
+       90.0,
+       129.36,
+       520.44,
+       129.36,
+       90.0,
+       113.2,
+       520.44,
+       113.2,
+       90.0,
+       113.52,
+       242.28,
+       113.52,
+       90.0,
+       97.36,
+       242.28,
+       97.36
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF): The claim says the medication does what native GLP-1 does 'a little bit better,' which is a comparative efficacy or mechanism claim. No PI passage was retrieved for it, and the PI reports no comparison against native GLP-1.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       90.0,
+       87.6,
+       232.68,
+       87.6,
+       90.0,
+       71.44,
+       232.68,
+       71.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "What that means is it's working on the brain to help with reducing food noise.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       721.32,
+       466.08,
+       721.32,
+       90.0,
+       705.16,
+       466.08,
+       705.16
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI describes activation of brain appetite regions in animal studies and nonclinical suggestion of food intake regulation. It does not mention 'food noise' or show that this effect occurs in patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       721.32,
+       466.08,
+       721.32,
+       90.0,
+       705.16,
+       466.08,
+       705.16
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It's working directly on the gut to slow the digestion so that you're going to be noticing that you're feeling satiety faster, because right now we know from the science that individuals living with obesity, their GLP one is not working the way it should.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       695.4,
+       510.0,
+       695.4,
+       90.0,
+       679.24,
+       510.0,
+       679.24,
+       90.0,
+       679.56,
+       486.84,
+       679.56,
+       90.0,
+       663.4,
+       486.84,
+       663.4,
+       90.0,
+       663.72,
+       474.0,
+       663.72,
+       90.0,
+       647.56,
+       474.0,
+       647.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI says nothing about acting 'directly on the gut', feeling satiety faster, or GLP-1 not working properly in people with obesity. Its mechanism text covers receptor activation and appetite regulation, and the 'faster' language implies an onset the PI does not report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       695.4,
+       510.0,
+       695.4,
+       90.0,
+       679.24,
+       510.0,
+       679.24,
+       90.0,
+       679.56,
+       486.84,
+       679.56,
+       90.0,
+       663.4,
+       486.84,
+       663.4,
+       90.0,
+       663.72,
+       474.0,
+       663.72,
+       90.0,
+       647.56,
+       474.0,
+       647.56
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And so now we're enhancing that by taking the medication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       637.8,
+       377.88,
+       637.8,
+       90.0,
+       621.64,
+       377.88,
+       621.64
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The claim implies the drug enhances a deficient GLP-1 system in obesity. The PI describes receptor agonism but does not show that GLP-1 function is impaired in obesity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       637.8,
+       377.88,
+       637.8,
+       90.0,
+       621.64,
+       377.88,
+       621.64
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And so it allows for it to basically do the lock and key situation where you have a hormone that is the key and the receptor which is the lock and allowing it to bind to different organs to reprogram it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       612.0,
+       484.44,
+       612.0,
+       90.0,
+       595.84,
+       484.44,
+       595.84,
+       90.0,
+       596.16,
+       494.64,
+       596.16,
+       90.0,
+       580.0,
+       494.64,
+       580.0,
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s71#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI supports receptor binding and activation. It does not say the drug binds to different organs to 'reprogram' them, which implies a broader and more lasting effect than the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       612.0,
+       484.44,
+       612.0,
+       90.0,
+       595.84,
+       484.44,
+       595.84,
+       90.0,
+       596.16,
+       494.64,
+       596.16,
+       90.0,
+       580.0,
+       494.64,
+       580.0,
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Essentially, we're seeing double the amount of weight loss you can achieve with this class of medications compared to what we've had in our toolbox for the last several decades. In combination, of course, with a healthy lifestyle.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04,
+       90.0,
+       564.36,
+       508.08,
+       564.36,
+       90.0,
+       548.2,
+       508.08,
+       548.2,
+       90.0,
+       548.52,
+       512.88,
+       548.52,
+       90.0,
+       532.36,
+       512.88,
+       532.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s94#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, EFF): The claim says this class gives double the weight loss of older medications, but the PI describes only placebo-controlled studies and contains no comparison with earlier weight-loss drugs. Checking it would need head-to-head or comparative literature on the older medications.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       580.2,
+       509.04,
+       580.2,
+       90.0,
+       564.04,
+       509.04,
+       564.04,
+       90.0,
+       564.36,
+       508.08,
+       564.36,
+       90.0,
+       548.2,
+       508.08,
+       548.2,
+       90.0,
+       548.52,
+       512.88,
+       548.52,
+       90.0,
+       532.36,
+       512.88,
+       532.36
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says earlier obesity medications were used for 10-20 years and were only a little less effective. The PI has no history of earlier drugs and no comparison with them, so it cannot confirm or contradict this. Checking it would need published comparative efficacy data and approval history.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       413.28,
+       502.08,
+       413.28,
+       90.0,
+       397.12,
+       502.08,
+       397.12,
+       90.0,
+       397.44,
+       485.04,
+       397.44,
+       90.0,
+       381.28,
+       485.04,
+       381.28
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies reduced preoccupation with food, a patient-reported benefit. None of the listed passages reports such an outcome, and the PI does not include a food-thought or appetite symptom result.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       90.0,
+       182.88,
+       517.68,
+       182.88,
+       90.0,
+       166.72,
+       517.68,
+       166.72
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Yeah, the data would support that. I mean, we have good trials showing that when these patients stop the medication, the disease comes back.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       544.51,
+       524.04,
+       544.51,
+       90.0,
+       527.9,
+       524.04,
+       527.9,
+       90.0,
+       528.48,
+       498.0,
+       528.48,
+       90.0,
+       512.32,
+       498.0,
+       512.32,
+       90.0,
+       512.83,
+       507.24,
+       512.83,
+       90.0,
+       496.22,
+       507.24,
+       496.22
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s97#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The claim says trials show the disease comes back when patients stop the medication, but the passages listed report no data on relapse after discontinuation. The PI shows only that continued treatment kept the weight reduction compared with placebo, and it does not call obesity a disease that returns.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       544.51,
+       524.04,
+       544.51,
+       90.0,
+       527.9,
+       524.04,
+       527.9,
+       90.0,
+       528.48,
+       498.0,
+       528.48,
+       90.0,
+       512.32,
+       498.0,
+       512.32,
+       90.0,
+       512.83,
+       507.24,
+       512.83,
+       90.0,
+       496.22,
+       507.24,
+       496.22
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Last year, for the first time, the American Academy of Pediatrics recommended the use of weight loss medications for children ages 12 years or older for the treatment of obesity, along with healthy eating and exercise.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       208.87,
+       515.52,
+       208.87,
+       90.0,
+       192.26,
+       515.52,
+       192.26,
+       90.0,
+       192.84,
+       519.24,
+       192.84,
+       90.0,
+       176.68,
+       519.24,
+       176.68,
+       90.0,
+       177.0,
+       521.76,
+       177.0,
+       90.0,
+       160.84,
+       521.76,
+       160.84
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (IND, SUP): The statement promotes weight-loss medication for children 12 and older, but ZEPBOUND is indicated only for adults and the PI says safety and effectiveness in children are not known. The AAP recommendation and the 'first time' claim are outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       90.0,
+       208.87,
+       515.52,
+       208.87,
+       90.0,
+       192.26,
+       515.52,
+       192.26,
+       90.0,
+       192.84,
+       519.24,
+       192.84,
+       90.0,
+       176.68,
+       519.24,
+       176.68,
+       90.0,
+       177.0,
+       521.76,
+       177.0,
+       90.0,
+       160.84,
+       521.76,
+       160.84
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Because Mounjaro and Zepbound are not approved for adolescence, Maggie's parents pay out of pocket for Maggie’s Victoza.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       90.0,
+       470.88,
+       464.4,
+       470.88,
+       90.0,
+       454.72,
+       464.4,
+       454.72,
+       90.0,
+       455.04,
+       513.48,
+       455.04,
+       90.0,
+       438.88,
+       513.48,
+       438.88
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s6#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim says the drug completely changed the patient's relationship with food and entire life. None of the listed passages report quality of life, eating behavior or life-change outcomes, so the PI does not support this testimonial claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       522.79,
+       516.96,
+       522.79,
+       90.0,
+       506.18,
+       516.96,
+       506.18,
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I'm down now to 308 pounds, which is 85 pounds total, 55 I've started.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6,
+       90.0,
+       490.92,
+       384.48,
+       490.92,
+       90.0,
+       474.76,
+       384.48,
+       474.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s96#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim gives one patient's individual weight loss (85 pounds) as a result, which implies a typical outcome. The PI reports mean group results from controlled studies, not individual results, and does not report the 308 pound figure or an 85 pound loss.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 13,
+      "coordinates__sys": [
+       90.0,
+       506.76,
+       522.96,
+       506.76,
+       90.0,
+       490.6,
+       522.96,
+       490.6,
+       90.0,
+       490.92,
+       384.48,
+       490.92,
+       90.0,
+       474.76,
+       384.48,
+       474.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A comprehensive study on this class of medicines found that nearly 17% of patients discontinued medication because of side effects.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       705.67,
+       506.64,
+       705.67,
+       90.0,
+       689.06,
+       506.64,
+       689.06,
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s30#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, QNT): The claim cites nearly 17% discontinuing because of side effects from a study of the drug class, but the PI reports 4.8% to 6.7% of ZEPBOUND-treated patients discontinuing due to adverse reactions. The 17% figure is not in the PI for the drug (the 17.5% in P34 refers to patients who did not reach the 5% weight reduction randomization criterion). The figure cannot be attributed to ZEPBOUND, and the claim does not match the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       705.67,
+       506.64,
+       705.67,
+       90.0,
+       689.06,
+       506.64,
+       689.06,
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Now, the vast majority of which were gastro intestinal",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48,
+       90.0,
+       673.68,
+       513.84,
+       673.68,
+       90.0,
+       657.52,
+       513.84,
+       657.52
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s32#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The PI shows gastrointestinal reactions were the most common reason for discontinuing due to adverse reactions (\"the majority\" of discontinuations were during the first few months due to gastrointestinal adverse reactions), which is consistent with the claim. But the claim applies to the 17% figure, which the PI does not report, and it is silent on other risks (hypersensitivity, acute kidney injury, boxed warning for thyroid C-cell tumors).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       689.64,
+       517.44,
+       689.64,
+       90.0,
+       673.48,
+       517.44,
+       673.48,
+       90.0,
+       673.68,
+       513.84,
+       673.68,
+       90.0,
+       657.52,
+       513.84,
+       657.52
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So we have extensive safety and efficacy data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       536.76,
+       499.56,
+       536.76,
+       90.0,
+       520.6,
+       499.56,
+       520.6,
+       90.0,
+       520.92,
+       510.12,
+       520.92,
+       90.0,
+       504.76,
+       510.12,
+       504.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s64#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The claim of extensive safety and efficacy data comes from the GLP-1 class history in type 2 diabetes, not Zepbound. The PI reports safety from two placebo-controlled trials with up to 72 weeks of treatment, and notes that safety and effectiveness are not established in pediatric patients, so \"extensive\" broadens what the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       536.76,
+       499.56,
+       536.76,
+       90.0,
+       520.6,
+       499.56,
+       520.6,
+       90.0,
+       520.92,
+       510.12,
+       520.92,
+       90.0,
+       504.76,
+       510.12,
+       504.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, OTHER): The claim that these drugs have a good track record is a general safety assurance. No PI passage supports it, and it minimizes the boxed warning for thyroid C-cell tumors and other risks in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 15,
+      "coordinates__sys": [
+       90.0,
+       520.92,
+       510.12,
+       520.92,
+       90.0,
+       504.76,
+       510.12,
+       504.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK): The statement that concerns about these medicines are 'overhyped' minimizes risk. No retrieved PI passage supports it, and the PI carries a Boxed Warning for thyroid C-cell tumors and other serious risks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       419.35,
+       494.64,
+       419.35,
+       90.0,
+       402.74,
+       494.64,
+       402.74,
+       90.0,
+       403.32,
+       518.04,
+       403.32,
+       90.0,
+       387.16,
+       518.04,
+       387.16
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Medicines have side effects, but the important part is that they're mild to moderate in the research studies.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       403.32,
+       518.04,
+       403.32,
+       90.0,
+       387.16,
+       518.04,
+       387.16,
+       90.0,
+       387.48,
+       262.32,
+       387.48,
+       90.0,
+       371.32,
+       262.32,
+       371.32
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p36}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s120#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK): The claim says side effects are mild to moderate, but the PI lists serious side effects, including thyroid tumors, pancreatitis and serious allergic reactions. The listed passages do not support a general statement that side effects are mild to moderate.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       403.32,
+       518.04,
+       403.32,
+       90.0,
+       387.16,
+       518.04,
+       387.16,
+       90.0,
+       387.48,
+       262.32,
+       387.48,
+       90.0,
+       371.32,
+       262.32,
+       371.32
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So there this is really not been shown in human studies that this is a downstream complication and that really that the risk is less than one percent.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       288.12,
+       515.64,
+       288.12,
+       90.0,
+       271.96,
+       515.64,
+       271.96,
+       90.0,
+       272.16,
+       505.56,
+       272.16,
+       90.0,
+       256.0,
+       505.56,
+       256.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s17#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, QNT): The claim says human studies have not shown these complications and the risk is under one percent. The PI says the human thyroid risk is unknown, and it reports no overall risk figure of under 1%. For pancreatitis, the OSA studies showed 0.84 per 100 years on ZEPBOUND versus 0 on placebo.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       288.12,
+       515.64,
+       288.12,
+       90.0,
+       271.96,
+       515.64,
+       271.96,
+       90.0,
+       272.16,
+       505.56,
+       272.16,
+       90.0,
+       256.0,
+       505.56,
+       256.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "medullary thyroid cancer is very, very rare.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       224.64,
+       524.64,
+       224.64,
+       90.0,
+       208.48,
+       524.64,
+       208.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): Calling medullary thyroid cancer 'very, very rare' plays down the boxed warning. The PI gives no incidence of MTC and says it is unknown whether ZEPBOUND causes it in humans, and that it is contraindicated in patients with a history of MTC or MEN 2.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       90.0,
+       224.64,
+       524.64,
+       224.64,
+       90.0,
+       208.48,
+       524.64,
+       208.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "They're seeing treatments that are showing this efficacy and so they're going out and they're speaking to their physicians.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 17,
+      "coordinates__sys": [
+       90.0,
+       248.76,
+       509.52,
+       248.76,
+       90.0,
+       232.6,
+       509.52,
+       232.6,
+       90.0,
+       232.92,
+       467.64,
+       232.92,
+       90.0,
+       216.76,
+       467.64,
+       216.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:487cd7e7-434c-4925-99fa-aa80b1cc776b:v23:s97#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim refers to 'this efficacy' with no stated result. The PI shows weight reduction compared with placebo, in combination with diet and physical activity, and the claim gives no specific result or limit on who it applies to. The claim about patients seeking out physicians is demand data outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 17,
+      "coordinates__sys": [
+       90.0,
+       248.76,
+       509.52,
+       248.76,
+       90.0,
+       232.6,
+       509.52,
+       232.6,
+       90.0,
+       232.92,
+       467.64,
+       232.92,
+       90.0,
+       216.76,
+       467.64,
+       216.76
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.3 Acute Kidney Injury, 5.6 Hypersensitivity Reactions, 5.7 Hypoglycemia, 5.8 Diabetic Retinopathy Complications in Patients with Type 2 Diabetes Mellitus, 5.9 Suicidal Behavior and Ideation, 5.10 Pulmonary Aspiration During General Anesthesia or Deep Sedation from the PI, so it omits material risk information. Benefits (dramatic weight loss, normal labs, freedom from food noise) run through most of the transcript, while risks get one brief segment that downplays them ('overhyped', 'less than one percent'), omits several serious risks, and never states the boxed warning in full.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece never states Zepbound's approved indication. It gives only a generic claim that FDA-approved drugs treat obesity, and leaves out the overweight-with-comorbidity and sleep apnea indications, the adult population, the diet and exercise requirement, and the GLP-1 coadministration limitation.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

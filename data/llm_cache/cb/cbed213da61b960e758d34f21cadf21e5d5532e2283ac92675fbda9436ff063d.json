@@ -1,0 +1,17 @@
+{
+ "key": "cbed213da61b960e758d34f21cadf21e5d5532e2283ac92675fbda9436ff063d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:42+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7470,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P4\", \"quote\": \"Treatment Group: REXULTI (3 mg/day) + ADT | N: 213 | Mean Baseline Score (SD): 26.5 (5.3) | LS Mean Change from Baseline (SE): -8.3 (0.5) | Placebo-subtracted Difference (95% CI): -2.0 (-3.4, -0.5)\"}], \"message\": \"The PI supports this claim as stated: at Week 6 in the two placebo-controlled studies, LS mean MADRS change was -8.4 with Rexulti 2 mg versus -5.2 with placebo, and -8.3 with Rexulti 3 mg versus -6.3 with placebo, with placebo-subtracted differences of -3.2 and -2.0 points. The claim reports the least-squares means as averages, which is an acceptable plain-language rewording.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6525,
+  "output_tokens": 2367,
+  "cost_usd": 0.0025767100000000003,
+  "duration_ms": 11932
+ }
+}

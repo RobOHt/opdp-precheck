@@ -1,0 +1,17 @@
+{
+ "key": "51f4256ebf83aa99b782122225909b9f498f8d7649cb8c33622fff031d7d5072",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:29:55+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4929,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"In a pool of Study 1 and 2, gastrointestinal adverse reactions occurred more frequently among patients receiving ZEPBOUND (5 mg 56%, 10 mg 56%, 15 mg 56%) than placebo (30%).\"}, {\"passage\": \"P2\", \"quote\": \"severe gastrointestinal adverse reactions were reported more frequently among patients receiving ZEPBOUND (5 mg 1.7%, 10 mg 2.5%, 15 mg 3.1%) than placebo (1%).\"}, {\"passage\": \"P1\", \"quote\": \"More patients receiving ZEPBOUND 5 mg (1.9%), ZEPBOUND 10 mg (3.3%), and ZEPBOUND 15 mg (4.3%) discontinued treatment due to gastrointestinal adverse reactions than patients receiving placebo (0.5%).\"}], \"message\": \"The PI reports the same placebo-controlled figures from the pooled weight-reduction studies: 56% vs 30% for gastrointestinal adverse reactions, severe reactions at 1.7% to 3.1% vs 1%, and discontinuations at 1.9% to 4.3% vs 0.5%. The claim's ranges and comparator match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4887,
+  "output_tokens": 1485,
+  "cost_usd": 0.00166802,
+  "duration_ms": 7173
+ }
+}

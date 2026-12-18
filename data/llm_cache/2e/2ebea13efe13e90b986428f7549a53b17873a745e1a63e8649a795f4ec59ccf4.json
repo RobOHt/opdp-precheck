@@ -1,0 +1,17 @@
+{
+ "key": "2ebea13efe13e90b986428f7549a53b17873a745e1a63e8649a795f4ec59ccf4",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:27+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4725,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Scheduled Rate and 95% CI (%): 26.4 (23.2, 29.7)\"}, {\"passage\": \"P1\", \"quote\": \"The percentages of females with scheduled and unscheduled bleeding or spotting generally decreased through Cycle 10 and were maintained at a consistent level thereafter.\"}], \"message\": \"The figures match the PI, but the claim presents them as a simple decline without the context that the PI reports bleeding or spotting remained common, with unscheduled bleeding at 40.3% in Cycle 13 and 47.4% in Cycle 6 (P9), and that the study is a single adult trial (CF111/303) with no comparator. The claim also omits that the PI reports bleeding in adolescents where unscheduled bleeding was maintained at about 52% (P2), which is not the same population.\", \"suggestion\": \"In adult females in Study CF111/303, the percentage with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13, while unscheduled bleeding or spotting decreased from 61% to 40%. Bleeding and spotting are common with SLYND, and bleeding patterns may remain irregular throughout use.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5463,
+  "output_tokens": 474,
+  "cost_usd": 0.0013220100000000002,
+  "duration_ms": 8012
+ }
+}

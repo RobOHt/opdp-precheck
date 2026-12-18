@@ -1,0 +1,17 @@
+{
+ "key": "d4283679d96aa4fc33b820aaabda2c28c38edcc6773782907935bf9151b1b9f1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:39+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6055,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"MG-ADL Total Score | Difference from placebo (95% CI) | RYSTIGGO ≈7mg/kg N = 66: -2.6 (-4.1, -1.2) | RYSTIGGO ≈10mg/kg N = 67: -2.6 (-4.0, -1.2) | Placebo N = 67: -\"}, {\"passage\": \"P2\", \"quote\": \"MG-ADL Total Score | p-value | RYSTIGGO ≈7mg/kg N = 66: <0.001 | RYSTIGGO ≈10mg/kg N = 67: <0.001 | Placebo N = 67: -\"}, {\"passage\": \"P9\", \"quote\": \"The efficacy of RYSTIGGO for the treatment of generalized myasthenia gravis (gMG) in adults who are anti-AChR antibody positive or anti-MuSK antibody positive was established in a multicenter, randomized, double-blind, placebo-controlled study (Study 1; NCT03971422).\"}], \"message\": \"The PI reports a placebo-adjusted MG-ADL change from baseline to Day 43 of -2.6 at both ≈7 mg/kg (95% CI -4.1, -1.2) and ≈10 mg/kg (95% CI -4.0, -1.2), p<0.001, in 200 randomized adults in a randomized, double-blind, placebo-controlled study. The population, endpoint, time point, magnitude and comparator match the claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6470,
+  "output_tokens": 562,
+  "cost_usd": 0.0224562,
+  "duration_ms": 4630
+ }
+}

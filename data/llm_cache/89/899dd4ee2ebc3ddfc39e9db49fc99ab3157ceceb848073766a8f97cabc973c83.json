@@ -1,0 +1,17 @@
+{
+ "key": "899dd4ee2ebc3ddfc39e9db49fc99ab3157ceceb848073766a8f97cabc973c83",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4510,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Overall, the percentage of females with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13.\"}, {\"passage\": \"P1\", \"quote\": \"Similarly, the overall percentage of females with unscheduled bleeding or spotting decreased from 61% in Cycle 1 to 40% in Cycle 13.\"}, {\"passage\": \"P2\", \"quote\": \"bleeding data were generally consistent with those from Study CF111/303 in adult females.\"}], \"message\": \"The PI reports the same figures for adult females: scheduled bleeding or spotting fell from 81% to 26% and unscheduled from 61% to 40% between Cycles 1 and 13, and P2 identifies these results with Study CF111/303 in adult females. The claim matches the population, endpoints, time points and magnitudes.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5326,
+  "output_tokens": 1622,
+  "cost_usd": 0.00187636,
+  "duration_ms": 9625
+ }
+}

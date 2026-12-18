@@ -1,0 +1,17 @@
+{
+ "key": "d2634905a533258a7c932e0d4e67723084a28f8212369a87576e14acfe9d353f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:30+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5636,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"was a multicenter, randomized (1:1), open-label trial in 512 adult patients\"}, {\"passage\": \"P6\", \"quote\": \"Overall Survival | Median (months) (95% CI) | TEVIMBRA (N=256): 8.6 (7.5, 10.4) | ICC (N=256): 6.3 (5.3, 7)\"}, {\"passage\": \"P3\", \"quote\": \"Overall Survival | Hazard ratio (95% CI) | TEVIMBRA (N=256): 0.7 (0.57, 0.85)\"}, {\"passage\": \"P5\", \"quote\": \"Overall Survival | p-value | TEVIMBRA (N=256): 0.0001\"}, {\"passage\": \"P9\", \"quote\": \"Recommended Dosage of TEVIMBRA: 150 mg every 2 weeks OR 200 mg every 3 weeks OR 300 mg every 4 weeks OR 400 mg every 6 weeks\"}], \"message\": \"The PI supports this claim as stated: RATIONALE-302 was a randomized, open-label trial in 512 adults with ESCC after prior chemotherapy, with median OS of 8.6 vs 6.3 months, HR 0.7 (0.57, 0.85) and p=0.0001 against investigator's choice chemotherapy (ICC). The 200 mg every 3 weeks dose is a listed option in Table 1. The open-label design is disclosed, and the comparison is a randomized comparison against chemotherapy that the PI reports, so the flags on comparative language and open-label design do not change the verdict.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5969,
+  "output_tokens": 2488,
+  "cost_usd": 0.00248006,
+  "duration_ms": 11656
+ }
+}

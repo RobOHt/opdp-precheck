@@ -1,0 +1,17 @@
+{
+ "key": "3b7595c150abb84ceb3a8fb1934d1f4148f701269989a8cc88882ec9533e5752",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:20:30+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4225,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PLUVICTO is indicated for the treatment of adult patients with prostate-specific membrane antigen (PSMA)-positive metastatic castration-resistant prostate cancer (mCRPC) who have been treated with androgen receptor pathway inhibitor (ARPI) therapy, and\"}, {\"passage\": \"P2\", \"quote\": \"Patients were required to have PSMA-positive mCRPC defined as having at least one tumor lesion (soft tissue or bone) with gallium Ga 68 gozetotide uptake greater than in normal liver.\"}], \"message\": \"The indication statement matches P1 and P3 for population and line of therapy. The statement that the doctor will use a PSMA PET scan to check PSMA status is not stated in the provided passages, which show only that the trial defined PSMA-positivity by gallium Ga 68 gozetotide uptake greater than normal liver; the full PI's patient selection section is needed to confirm the testing requirement.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4614,
+  "output_tokens": 2370,
+  "cost_usd": 0.0021328199999999997,
+  "duration_ms": 13290
+ }
+}

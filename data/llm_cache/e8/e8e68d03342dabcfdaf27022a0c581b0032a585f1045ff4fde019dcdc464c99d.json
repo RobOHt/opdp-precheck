@@ -1,0 +1,17 @@
+{
+ "key": "e8e68d03342dabcfdaf27022a0c581b0032a585f1045ff4fde019dcdc464c99d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:56:31+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1221,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy benefit data and includes no risk information, so risks are not presented with any prominence relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of what UBRELVY is indicated for\", \"Acute treatment of migraine only\", \"Migraine with or without aura\", \"Adult population only\", \"Not indicated for preventive treatment of migraine\"], \"message\": \"The piece has no indications statement; the reference to adults treating a migraine with moderate to severe pain describes the study population, not the approved indication. Consumers would not learn the acute-only use, the adult population, or that the drug is not for prevention.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1886,
+  "output_tokens": 617,
+  "cost_usd": 0.0009044000000000001,
+  "duration_ms": 5009
+ }
+}

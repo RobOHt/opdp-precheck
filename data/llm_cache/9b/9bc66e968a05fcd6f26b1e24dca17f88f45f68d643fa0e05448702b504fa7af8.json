@@ -1,0 +1,17 @@
+{
+ "key": "9bc66e968a05fcd6f26b1e24dca17f88f45f68d643fa0e05448702b504fa7af8",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4676,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"RECORLEV is a prescription medicine used to treat high cortisol (endogenous hypercortisolemia) levels in adult patients with Cushing\\u2019s syndrome (CS) who cannot have surgery or who have had surgery that did not cure their Cushing's syndrome.\"}, {\"passage\": \"P3\", \"quote\": \"RECORLEV is not approved for the treatment of fungal infections.\"}], \"message\": \"The claim is a faithful lay restatement of the Medication Guide and Indications and Usage: adults with Cushing's syndrome and endogenous hypercortisolemia for whom surgery is not an option or has not been curative, plus the fungal infection limitation. The word \\\"cure\\\" appears only in describing prior surgery and does not make an efficacy claim for the drug.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5160,
+  "output_tokens": 330,
+  "cost_usd": 0.0148296,
+  "duration_ms": 7558
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_FYARRO_188963",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Aadi Bioscience",
+  "brand": "FYARRO",
+  "generic": "sirolimus protein-bound particles for injectable suspension (albumin-bound)",
+  "letter_url": "https://www.fda.gov/media/188963/download",
+  "material_type": "HCP webpage",
+  "material_description": "“Efficacy Data” webpage on the FYARRO Branded Healthcare Provider Website (US-FYA-2300007)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188964/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_FYARRO_188963/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "0f9bb784-53e2-46f9-a65d-1c6c2a230eaf",
+   "version": 6,
+   "published_date": "2024-10-30",
+   "effective_date": "20241028",
+   "path": "data/raw/labels/0f9bb784-53e2-46f9-a65d-1c6c2a230eaf/v6.xml"
+  },
+  "in_scope": true,
+  "scope_note": "HCP webpage capture shrunk onto one letter-size page (no text layer, OCR'd in strips with a layout-aware reading order). The PI (14.1) describes AMPECT as a single-arm trial with overall response rate and duration of response endpoints, so the stable disease, DCR, PFS and OS problems are visible from the PI. The response bar graphic and the waterfall plot are recorded as presentations because FDA describes them rather than quoting claim text. The capture's fine print (the DCR definition and the PFS and OS medians with confidence intervals) is too small to read reliably, so those claims stay below the OCR threshold (claim_in_exhibit false).",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r1",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "“Efficacy Data” webpage, response bar (7% CR, 32% PR, 52% SD, 10% PD)",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "Fyarro was approved on overall response rate and duration of response from AMPECT, a single-arm trial. Without a comparator, stable disease, alone or inside a disease control rate, cannot be attributed to the drug rather than the natural history of PEComa, so the DCR calculation is unsupported; the post hoc and natural course disclaimers do not cure this.",
+   "fda_quote": "An assessment of delay in time to disease progression in patients treated with Fyarro (i.e., an assessment of SD) would need to be based on the results of a randomized controlled trial.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r2",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "claim",
+   "claim_text": "DISEASE CONTROL RATE 71% of patients with a confirmed response or with SD of ≥12 weeks’ duration (95% Cl: 52%, 85.8%)",
+   "location": "“Efficacy Data” webpage",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "Fyarro was approved on overall response rate and duration of response from AMPECT, a single-arm trial. Without a comparator, stable disease, alone or inside a disease control rate, cannot be attributed to the drug rather than the natural history of PEComa, so the DCR calculation is unsupported; the post hoc and natural course disclaimers do not cure this.",
+   "fda_quote": "Consequently, the DCR calculations, which are based on a composite that includes SD data, are not supported by the data cited.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r3",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "“Efficacy Data” webpage, waterfall plot titled “TARGET LESION CHANGES AT STUDY-END ANALYSIS (N=31)” with SD and PD in the “BEST OVERALL RESPONSE” legend",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "Fyarro was approved on overall response rate and duration of response from AMPECT, a single-arm trial. Without a comparator, stable disease, alone or inside a disease control rate, cannot be attributed to the drug rather than the natural history of PEComa, so the DCR calculation is unsupported; the post hoc and natural course disclaimers do not cure this.",
+   "fda_quote": "Because AMPECT was designed as a single-arm trial, the study did not establish that the SD result, whether considered alone or as a component of DCR, was attributable to the effect of the drug; for example, the result may instead reflect the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r4",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "claim",
+   "claim_text": "FYARRO goes the distance for patients with PEComa",
+   "location": "“Efficacy Data” webpage, above the Kaplan-Meier graphs",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpage presents Kaplan-Meier PFS and OS results from AMPECT with the claim that Fyarro goes the distance. Because AMPECT was a single-arm trial and PFS and OS are time-to-event endpoints, the results are uninterpretable and cannot establish a survival benefit; the single-arm footnote does not cure this.",
+   "fda_quote": "The claim that, “FYARRO goes the distance for patients with PEComa” presented in conjunction with these endpoints furthers the misleading suggestion that a survival benefit (i.e., improvement in PFS and OS) has been established with Fyarro treatment.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r5",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "claim",
+   "claim_text": "~1 YEAR (10.6 months; 95% CI: 5.5, 41.2 months)",
+   "location": "Kaplan-Meier graph titled “MEDIAN PFS”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpage presents Kaplan-Meier PFS and OS results from AMPECT with the claim that Fyarro goes the distance. Because AMPECT was a single-arm trial and PFS and OS are time-to-event endpoints, the results are uninterpretable and cannot establish a survival benefit; the single-arm footnote does not cure this.",
+   "fda_quote": "These parts of the webpage misbrand Fyarro by misleadingly suggesting that AMPECT provided interpretable results regarding the effects of Fyarro on PFS and OS endpoints, even though the design of the AMPECT study was not capable of establishing improvement on time-to-event efficacy endpoints such as PFS or OS.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_FYARRO_188963#r6",
+   "letter_id": "2025-09-09_FYARRO_188963",
+   "record_kind": "claim",
+   "claim_text": ">4 YEARS (53.1 months; 95% CI: 22.2 months to not reached)",
+   "location": "Kaplan-Meier graph titled “MEDIAN OS”",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "The webpage presents Kaplan-Meier PFS and OS results from AMPECT with the claim that Fyarro goes the distance. Because AMPECT was a single-arm trial and PFS and OS are time-to-event endpoints, the results are uninterpretable and cannot establish a survival benefit; the single-arm footnote does not cure this.",
+   "fda_quote": "However, because AMPECT was designed as a single-arm trial (i.e., with no comparator arm), and PFS and OS are time-to-event efficacy endpoints, the reported PFS and OS results are uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Fyarro or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/0f9bb784-53e2-46f9-a65d-1c6c2a230eaf/v6.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e010e3837d6dffdbdfe997515414f466041b9fa83c872e4e02e0f23284e3b0d7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6811,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SEC\", \"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Supportive evidence of efficacy was obtained from Study 2 which was a multicenter, single-arm, open-label study\"}], \"message\": \"The claim presents the 94-patient single-arm, open-label Study 2 result as the study's main measure, but the PI describes Study 2 only as supportive evidence, and the PI's primary result is the 30.9% normal mUFC figure in that supportive study. The claim should also say urinary free cortisol (mUFC) rather than 'cortisol levels'.\", \"suggestion\": \"In a single-arm, open-label supportive study (Study 2) of 94 adults, 29 patients (30.9%) had normal urinary free cortisol (mUFC at or below the upper limit of normal) at the end of the 6-month maintenance phase without a dose increase. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5976,
+  "output_tokens": 2856,
+  "cost_usd": 0.00265951,
+  "duration_ms": 14661
+ }
+}

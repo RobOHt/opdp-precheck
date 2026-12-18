@@ -1,0 +1,17 @@
+{
+ "key": "fb235cb32707cb423a46a193877f4666fbd9cfc6708f7170ec086b90b2e98489",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:57:13+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1050,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only efficacy figures with no risk information, so risk information has no prominence to compare against the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state the indication: acute treatment of migraine with or without aura\", \"Does not state the population limit: adults only\", \"Does not state the limitation of use: not indicated for preventive treatment of migraine\"], \"message\": \"The piece makes no statement of what Ubrelvy is indicated for, so readers cannot tell the approved use, the adult population, or that it is not for migraine prevention. The efficacy claim about pain freedom at 2 hours implies acute use but does not state it.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1833,
+  "output_tokens": 598,
+  "cost_usd": 0.0008876,
+  "duration_ms": 5148
+ }
+}

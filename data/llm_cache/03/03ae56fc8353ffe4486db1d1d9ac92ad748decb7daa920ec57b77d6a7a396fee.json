@@ -1,0 +1,17 @@
+{
+ "key": "03ae56fc8353ffe4486db1d1d9ac92ad748decb7daa920ec57b77d6a7a396fee",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:16+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3618,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Mavacamten is an allosteric and reversible inhibitor selective for cardiac myosin.\"}, {\"passage\": \"P1\", \"quote\": \"In HCM patients, myosin inhibition with mavacamten reduces dynamic LVOT obstruction and improves cardiac filling pressures.\"}, {\"passage\": \"P3\", \"quote\": \"CAMZYOS is a cardiac myosin inhibitor indicated for the treatment of adults with symptomatic New York Heart Association (NYHA) class II-III obstructive hypertrophic cardiomyopathy (HCM) to improve functional capacity and symptoms.\"}], \"message\": \"The mechanism wording is supported by P1, but the claim says 'people with HCM' where the indication is limited to symptomatic NYHA class II-III obstructive HCM, so it broadens the population the LVOT effect applies to. The PI does not show a reduction in LVOT obstruction for nonobstructive HCM or for NYHA class I patients.\", \"suggestion\": \"CAMZYOS is a selective, reversible cardiac myosin inhibitor that reduces dynamic LVOT obstruction in adults with symptomatic NYHA class II-III obstructive hypertrophic cardiomyopathy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4782,
+  "output_tokens": 1701,
+  "cost_usd": 0.00178406,
+  "duration_ms": 8418
+ }
+}

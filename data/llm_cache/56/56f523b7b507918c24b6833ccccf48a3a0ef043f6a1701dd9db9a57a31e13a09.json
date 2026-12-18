@@ -1,0 +1,17 @@
+{
+ "key": "56f523b7b507918c24b6833ccccf48a3a0ef043f6a1701dd9db9a57a31e13a09",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:55+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5005,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Drug-resistant HIV-1 variants have been identified with use of APRETUDE for HIV-1 PrEP by individuals with undiagnosed HIV-1 infection.\"}, {\"passage\": \"P4\", \"quote\": \"You must be HIV-1 negative to start APRETUDE.\"}, {\"passage\": \"P1\", \"quote\": \"Individuals who acquire HIV-1 while receiving APRETUDE for PrEP must transition to a complete HIV-1 treatment regimen.\"}], \"message\": \"Each part of the claim matches the PI: drug-resistant HIV-1 variants were identified in individuals with undiagnosed infection, a negative test is required before starting, testing is repeated with each injection, and those who acquire HIV-1 must transition to a complete treatment regimen.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5490,
+  "output_tokens": 1112,
+  "cost_usd": 0.00163266,
+  "duration_ms": 6237
+ }
+}

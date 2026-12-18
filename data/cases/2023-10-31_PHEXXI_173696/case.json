@@ -1,0 +1,83 @@
+{
+ "letter": {
+  "letter_id": "2023-10-31_PHEXXI_173696",
+  "date": "2023-10-31",
+  "letter_type": "untitled",
+  "company": "Evofem Biosciences",
+  "brand": "PHEXXI",
+  "generic": "lactic acid, citric acid, and potassium bitartrate",
+  "letter_url": "https://www.fda.gov/media/173696/download",
+  "material_type": "brochure",
+  "material_description": "A direct-to-consumer brochure, \"Digital Patient Brochure - April 2022\" (EVFM-US-001962), for PHEXXI vaginal gel.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/173695/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2023-10-31_PHEXXI_173696/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "173ff411-7227-47b0-94dc-844e1ebaf14e",
+   "version": 6,
+   "published_date": "2022-02-16",
+   "effective_date": "20220211",
+   "path": "data/raw/labels/173ff411-7227-47b0-94dc-844e1ebaf14e/v6.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The letter's first page is an image (read from the PDF); it holds only the introduction and background. Exhibit has no text layer (OCR only).",
+  "categories": [
+   "EFF",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2023-10-31_PHEXXI_173696#r1",
+   "letter_id": "2023-10-31_PHEXXI_173696",
+   "record_kind": "claim",
+   "claim_text": "And in a separate analysis 99% of pregnancies were prevented per act of sex (101 pregnancies over 24,289 acts of sex).",
+   "location": "page three of the brochure",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 99% rests on a per act of intercourse analysis, which is not a validated contraceptive efficacy measure and ignores the fertile window, while the PI reports a 13.7% seven cycle cumulative pregnancy rate (86% prevention) and a Pearl Index of 27.5 (72.5% prevention).",
+   "fda_quote": "These claims create a misleading impression by overstating the efficacy of Phexxi.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-10-31_PHEXXI_173696#r2",
+   "letter_id": "2023-10-31_PHEXXI_173696",
+   "record_kind": "claim",
+   "claim_text": "This means Phexxi prevented pregnancy 99% of the time.",
+   "location": "page three of the brochure",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 99% rests on a per act of intercourse analysis, which is not a validated contraceptive efficacy measure and ignores the fertile window, while the PI reports a 13.7% seven cycle cumulative pregnancy rate (86% prevention) and a Pearl Index of 27.5 (72.5% prevention).",
+   "fda_quote": "These claims create a misleading impression by overstating the efficacy of Phexxi.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/173ff411-7227-47b0-94dc-844e1ebaf14e/v6.xml"
+}

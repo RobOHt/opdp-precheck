@@ -1,0 +1,17 @@
+{
+ "key": "2dd70bddc8eaa22af971e60564fa6dd4d67f4995220689267a863742efb88b90",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:33+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5269,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"taking medicines known as a strong CYP3A4 inhibitor, such as ketoconazole, clarithromycin, or itraconazole.\"}, {\"passage\": \"P6\", \"quote\": \"allergic to ubrogepant or any of the ingredients in UBRELVY.\"}, {\"passage\": \"P3\", \"quote\": \"Hypersensitivity reactions, including anaphylaxis, dyspnea, facial or throat edema, rash, urticaria, and pruritus, have been reported with use of UBRELVY.\"}, {\"passage\": \"P3\", \"quote\": \"Hypersensitivity reactions can occur minutes, hours, or days after administration.\"}, {\"passage\": \"P2\", \"quote\": \"The most common adverse reactions (at least 2% and greater than placebo) were nausea and somnolence.\"}, {\"passage\": \"P12\", \"quote\": \"Nausea | Placebo (N= 984) %: 2 | UBRELVY 50 mg (N=954) %: 2 | UBRELVY 100 mg (N=485) %: 4\"}], \"message\": \"Each part of the claim matches the PI: the strong CYP3A4 inhibitor and prior-allergy warnings (P6, P7), the minutes-to-days timing and anaphylaxis, dyspnea and edema reactions (P3), and nausea and somnolence as the most common adverse reactions at least 2% and greater than placebo (P2). In Table 2 the 50 mg nausea rate (2%) equals placebo (2%), so the parenthetical reflects the PI's overall criterion rather than every dose, which the PI's own wording already does.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5525,
+  "output_tokens": 3922,
+  "cost_usd": 0.0030520600000000005,
+  "duration_ms": 18971
+ }
+}

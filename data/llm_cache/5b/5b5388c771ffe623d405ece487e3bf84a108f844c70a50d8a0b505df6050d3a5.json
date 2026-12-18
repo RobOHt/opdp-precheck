@@ -1,0 +1,17 @@
+{
+ "key": "5b5388c771ffe623d405ece487e3bf84a108f844c70a50d8a0b505df6050d3a5",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4593,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"AUVI-Q may cause serious side effects.\"}, {\"passage\": \"P1\", \"quote\": \"If you accidentally inject AUVI-Q into any other part of your body, go to the nearest hospital emergency room right away.\"}, {\"passage\": \"P2\", \"quote\": \"Rarely, patients who use AUVI-Q may develop infections at the injection site within a few days of an injection. Some of these infections can be serious.\"}, {\"passage\": \"P5\", \"quote\": \"Adverse reactions to epinephrine include anxiety, apprehensiveness, restlessness, tremor, weakness, dizziness, sweating, palpitations, pallor, nausea and vomiting, headache, and/or respiratory difficulties. (6)\"}], \"message\": \"The claim follows the PI's safety language: serious side effects, outer-thigh-only injection with the emergency room instruction for accidental injection, rare and sometimes serious injection-site infections, and the listed adverse reactions. The timing flag does not apply, because \\\"right away\\\" and \\\"fast\\\" refer to the emergency room instruction and to heartbeat, not to onset of efficacy. The PI passages shown cut off the list of sites not to inject, so veins and buttocks are not visible in them, but fingers, toes, hands and feet are.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5096,
+  "output_tokens": 854,
+  "cost_usd": 0.0197687,
+  "duration_ms": 10184
+ }
+}

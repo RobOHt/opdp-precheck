@@ -1,0 +1,17 @@
+{
+ "key": "3de8d19cc11034d9a2c5fc715b923a26832a050b7116237c786dbb6dfce3431a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:30+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9462,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"The efficacy endpoint in CML-CP was unconfirmed major cytogenetic response (MCyR) which included complete and partial cytogenetic responses.\"}, {\"passage\": \"P6\", \"quote\": \"The MCyR rate in 321 CML-CP patients was 51%.\"}], \"message\": \"The PI reports an unconfirmed MCyR rate of 51% and a CCyR rate of 37% in 321 CML-CP patients from Study A2101, a single-arm, open-label study of Tasigna at the DANZITEN 190 mg twice daily equivalent dose. The claim states the same endpoints, population, dose equivalence and study design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7223,
+  "output_tokens": 1497,
+  "cost_usd": 0.00237156,
+  "duration_ms": 8120
+ }
+}

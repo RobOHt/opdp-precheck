@@ -1,0 +1,896 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "17a914c1-e54b-4b50-965d-b0fd9111bba4",
+  "version": 8,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 35272,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "d4942d22f35e64db",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The primary efficacy endpoint was measured at Day 30 and was defined as the proportion of subjects achieving ≥2-grade improvement from ba",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24858,
+      "text_end_index__sys": 25018
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 PrabotulinumtoxinA-xvfs is a 900 kDa botulinum toxin type A, produced from fermentation of Clostridium botulinum.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 21621,
+      "text_end_index__sys": 21734
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 The potency Units of JEUVEAU are specific to the preparation and assay method utilized.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6879,
+      "text_end_index__sys": 6966
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.2 Among 1,414 subjects treated with prabotulinumtoxinA-xvfs, 2 subjects were found to have pre-existing antibodies and 2 subjects had trea",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16832,
+      "text_end_index__sys": 16994
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.2 comparison of the incidence of antibodies to prabotulinumtoxinA-xvfs in the studies described below, with the incidence of antibodies in",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16457,
+      "text_end_index__sys": 16648
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 An effective dose for facial lines is determined by gross observation of the patient’s ability to activate the superficial muscles injec",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 4018,
+      "text_end_index__sys": 4158
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 Each vial of JEUVEAU (prabotulinumtoxinA-xvfs) for injection contains 100 Units of botulinum toxin type A neurotoxin complex, human serum",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 22222,
+      "text_end_index__sys": 22462
+     }
+    }
+   ],
+   "anchor_keys": [
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_b8986195-93aa-45ff-859f-5f6a4d5b0708#p3",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_1fff30d5-c85c-40d6-b7a0-fd110beefa1c#p1",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_fc43e1f0-15ca-45ac-a5c3-d2eae32aa200#p1",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p2",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p1",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_e1c9d779-6385-4f5d-b777-5b110a25d292#p1",
+    "17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_1fff30d5-c85c-40d6-b7a0-fd110beefa1c#p3"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim implies that Jeuveau's manufacturing makes it better than other botulinum toxins, but the PI contains no comparative data on manufacturing or product quality. Support would require head-to-head or manufacturing comparison data outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       60.31,
+       4449.85,
+       478.89,
+       4449.85,
+       60.31,
+       4417.28,
+       478.89,
+       4417.28,
+       61.52,
+       4416.07,
+       357.06,
+       4416.07,
+       61.52,
+       4387.12,
+       357.06,
+       4387.12,
+       61.52,
+       4387.12,
+       299.16,
+       4387.12,
+       61.52,
+       4356.97,
+       299.16,
+       4356.97
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DO ACCESSORY PROTEINS MAKE A DIFFERENCE?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       62.73,
+       4331.63,
+       476.48,
+       4331.63,
+       62.73,
+       4303.89,
+       476.48,
+       4303.89,
+       63.93,
+       4303.89,
+       226.78,
+       4303.89,
+       63.93,
+       4279.76,
+       226.78,
+       4279.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_b8986195-93aa-45ff-859f-5f6a4d5b0708#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The question implies accessory proteins improve outcomes with Jeuveau, but the PI reports no data on accessory proteins and their effect on efficacy or any clinical difference. The PI efficacy endpoint is Glabellar Line Scale improvement, not a protein-related comparison.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       62.73,
+       4331.63,
+       476.48,
+       4331.63,
+       62.73,
+       4303.89,
+       476.48,
+       4303.89,
+       63.93,
+       4303.89,
+       226.78,
+       4303.89,
+       63.93,
+       4279.76,
+       226.78,
+       4279.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Active accessory proteins may contribute to efficacy of botulinum toxin",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       329.31,
+       4162.76,
+       524.73,
+       4162.76,
+       329.31,
+       4138.63,
+       524.73,
+       4138.63,
+       324.49,
+       4138.63,
+       528.35,
+       4138.63,
+       324.49,
+       4118.12,
+       528.35,
+       4118.12,
+       358.26,
+       4115.71,
+       500.6,
+       4115.71,
+       358.26,
+       4095.21,
+       500.6,
+       4095.21
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_b8986195-93aa-45ff-859f-5f6a4d5b0708#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report that accessory proteins contribute to efficacy; efficacy is shown only as GLS improvement in placebo-controlled trials. \"May\" does not cure a benefit claim the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       329.31,
+       4162.76,
+       524.73,
+       4162.76,
+       329.31,
+       4138.63,
+       524.73,
+       4138.63,
+       324.49,
+       4138.63,
+       528.35,
+       4138.63,
+       324.49,
+       4118.12,
+       528.35,
+       4118.12,
+       358.26,
+       4115.71,
+       500.6,
+       4115.71,
+       358.26,
+       4095.21,
+       500.6,
+       4095.21
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Nontoxin accessory proteins (NAPs) carry their weight- 750 kDa- of the complete active 900 kDa molecule",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       4009.56,
+       528.35,
+       4009.56,
+       61.52,
+       3992.67,
+       528.35,
+       3992.67,
+       60.31,
+       3995.08,
+       165.26,
+       3995.08,
+       60.31,
+       3976.99,
+       165.26,
+       3976.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_1fff30d5-c85c-40d6-b7a0-fd110beefa1c#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI describes Jeuveau as a 900 kDa botulinum toxin type A but does not state that 750 kDa of it is nontoxin accessory proteins or that they are active. The nearby text implies the accessory proteins contribute to efficacy, which the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       4009.56,
+       528.35,
+       4009.56,
+       61.52,
+       3992.67,
+       528.35,
+       3992.67,
+       60.31,
+       3995.08,
+       165.26,
+       3995.08,
+       60.31,
+       3976.99,
+       165.26,
+       3976.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "THE PROCESS IS YOUR PRODUCT",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       74.79,
+       3530.67,
+       458.38,
+       3530.67,
+       74.79,
+       3506.54,
+       458.38,
+       3506.54
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_fc43e1f0-15ca-45ac-a5c3-d2eae32aa200#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER): The tagline implies that Jeuveau's manufacturing process determines its performance, but the PI reports no data linking process to clinical outcomes. The PI only notes that potency units are specific to its assay and preparation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       74.79,
+       3530.67,
+       458.38,
+       3530.67,
+       74.79,
+       3506.54,
+       458.38,
+       3506.54
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Crystal formation may disrupt protein structure, resulting in more inactive protein and higher protein load which can increase risk of antibody formation after injection.2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.82,
+       3434.17,
+       287.09,
+       3434.17,
+       80.82,
+       3413.66,
+       287.09,
+       3413.66,
+       88.06,
+       3416.07,
+       285.89,
+       3416.07,
+       88.06,
+       3397.98,
+       285.89,
+       3397.98,
+       107.36,
+       3401.6,
+       285.89,
+       3401.6,
+       107.36,
+       3382.3,
+       285.89,
+       3382.3,
+       82.03,
+       3385.92,
+       287.09,
+       3385.92,
+       82.03,
+       3365.41,
+       287.09,
+       3365.41,
+       117.01,
+       3369.03,
+       285.89,
+       3369.03,
+       117.01,
+       3350.93,
+       285.89,
+       3350.93,
+       106.15,
+       3354.55,
+       284.68,
+       3354.55,
+       106.15,
+       3332.84,
+       284.68,
+       3332.84
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, RISK, OTHER): The PI says nothing about freeze-drying, crystal formation or protein load, and implies a comparative immunogenicity advantage the PI does not support. It reports treatment-emergent antibodies with Jeuveau and warns that comparisons across products may be misleading.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.82,
+       3434.17,
+       287.09,
+       3434.17,
+       80.82,
+       3413.66,
+       287.09,
+       3413.66,
+       88.06,
+       3416.07,
+       285.89,
+       3416.07,
+       88.06,
+       3397.98,
+       285.89,
+       3397.98,
+       107.36,
+       3401.6,
+       285.89,
+       3401.6,
+       107.36,
+       3382.3,
+       285.89,
+       3382.3,
+       82.03,
+       3385.92,
+       287.09,
+       3385.92,
+       82.03,
+       3365.41,
+       287.09,
+       3365.41,
+       117.01,
+       3369.03,
+       285.89,
+       3369.03,
+       117.01,
+       3350.93,
+       285.89,
+       3350.93,
+       106.15,
+       3354.55,
+       284.68,
+       3354.55,
+       106.15,
+       3332.84,
+       284.68,
+       3332.84
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Avoids crystal formation, helping maintain integrity of the toxin, including accessory proteins, for efficacy with less risk of antibody formation.²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       311.22,
+       3200.15,
+       539.2,
+       3200.15,
+       311.22,
+       3174.82,
+       539.2,
+       3174.82,
+       312.42,
+       3179.64,
+       521.11,
+       3179.64,
+       312.42,
+       3161.55,
+       521.11,
+       3161.55,
+       311.22,
+       3165.17,
+       536.79,
+       3165.17,
+       311.22,
+       3144.66,
+       536.79,
+       3144.66,
+       312.42,
+       3148.28,
+       538.0,
+       3148.28,
+       312.42,
+       3130.19,
+       538.0,
+       3130.19,
+       310.01,
+       3135.01,
+       395.66,
+       3135.01,
+       310.01,
+       3112.09,
+       395.66,
+       3112.09
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF, RISK): The claim says vacuum-drying gives better efficacy and less antibody risk than other formulations. The PI has no comparative data, reports treatment-emergent antibodies with Jeuveau, and cautions against cross-product antibody comparisons.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       311.22,
+       3200.15,
+       539.2,
+       3200.15,
+       311.22,
+       3174.82,
+       539.2,
+       3174.82,
+       312.42,
+       3179.64,
+       521.11,
+       3179.64,
+       312.42,
+       3161.55,
+       521.11,
+       3161.55,
+       311.22,
+       3165.17,
+       536.79,
+       3165.17,
+       311.22,
+       3144.66,
+       536.79,
+       3144.66,
+       312.42,
+       3148.28,
+       538.0,
+       3148.28,
+       312.42,
+       3130.19,
+       538.0,
+       3130.19,
+       310.01,
+       3135.01,
+       395.66,
+       3135.01,
+       310.01,
+       3112.09,
+       395.66,
+       3112.09
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In clinical studies, vacuum-dried toxin formulations produced no antibodies after exposure.ª",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       311.22,
+       3102.44,
+       533.17,
+       3102.44,
+       311.22,
+       3080.73,
+       533.17,
+       3080.73,
+       312.42,
+       3084.35,
+       528.35,
+       3084.35,
+       312.42,
+       3065.05,
+       528.35,
+       3065.05,
+       311.22,
+       3072.29,
+       500.6,
+       3072.29,
+       311.22,
+       3046.95,
+       500.6,
+       3046.95
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_496ceb97-3ee3-4880-a94d-5e782b1191b4#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, SUP): The claim says vacuum-dried formulations produced no antibodies, but the PI reports 2 subjects with treatment-emergent antibodies among those treated with Jeuveau, which is vacuum-dried. This contradicts the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       311.22,
+       3102.44,
+       533.17,
+       3102.44,
+       311.22,
+       3080.73,
+       533.17,
+       3080.73,
+       312.42,
+       3084.35,
+       528.35,
+       3084.35,
+       312.42,
+       3065.05,
+       528.35,
+       3065.05,
+       311.22,
+       3072.29,
+       500.6,
+       3072.29,
+       311.22,
+       3046.95,
+       500.6,
+       3046.95
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ENSURE PATIENTS GET THE FULL BENEFITS OFTREATMENT",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2976.99,
+       439.08,
+       2976.99,
+       61.52,
+       2951.66,
+       439.08,
+       2951.66,
+       61.52,
+       2951.66,
+       359.47,
+       2951.66,
+       61.52,
+       2926.33,
+       359.47,
+       2926.33
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_e1c9d779-6385-4f5d-b777-5b110a25d292#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The claim implies that patients will get the 'full benefits' of treatment, but the PI does not define or report 'full benefits.' The PI reports temporary improvement in glabellar lines, with effective dose varying by individual, and the Boxed Warning and serious side effect information are not reflected.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2976.99,
+       439.08,
+       2976.99,
+       61.52,
+       2951.66,
+       439.08,
+       2951.66,
+       61.52,
+       2951.66,
+       359.47,
+       2951.66,
+       61.52,
+       2926.33,
+       359.47,
+       2926.33
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Consistency and efficacy starts with manufacturing.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2910.65,
+       513.87,
+       2910.65,
+       61.52,
+       2891.34,
+       513.87,
+       2891.34
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_b8986195-93aa-45ff-859f-5f6a4d5b0708#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The claim implies that manufacturing gives Jeuveau consistent and superior efficacy, but the PI reports no data on consistency of effect or on any link between manufacturing and efficacy. The PI reports only the Day 30 responder rate on the Glabellar Line Scale in two trials.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2910.65,
+       513.87,
+       2910.65,
+       61.52,
+       2891.34,
+       513.87,
+       2891.34
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Trust vacuum- dried Jeuveau®, a 900 kDa BoNT/A that utilizes the full complex with active accessory proteins for full efficacy.4",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2910.65,
+       513.87,
+       2910.65,
+       61.52,
+       2891.34,
+       513.87,
+       2891.34,
+       61.52,
+       2893.76,
+       518.7,
+       2893.76,
+       61.52,
+       2874.46,
+       518.7,
+       2874.46,
+       61.52,
+       2876.87,
+       347.41,
+       2876.87,
+       61.52,
+       2857.57,
+       347.41,
+       2857.57
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:17a914c1-e54b-4b50-965d-b0fd9111bba4:v8:ID_1fff30d5-c85c-40d6-b7a0-fd110beefa1c#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP, ADM): The PI describes a vacuum-dried 900 kDa neurotoxin complex but does not say the accessory proteins are active or that they produce full efficacy. The claim also implies a manufacturing-based efficacy advantage the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       61.52,
+       2910.65,
+       513.87,
+       2910.65,
+       61.52,
+       2891.34,
+       513.87,
+       2891.34,
+       61.52,
+       2893.76,
+       518.7,
+       2893.76,
+       61.52,
+       2874.46,
+       518.7,
+       2874.46,
+       61.52,
+       2876.87,
+       347.41,
+       2876.87,
+       61.52,
+       2857.57,
+       347.41,
+       2857.57
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

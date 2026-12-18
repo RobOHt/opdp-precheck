@@ -1,0 +1,17 @@
+{
+ "key": "2b96c8014a1ec3a8dd36e3c96330cdb5831e87d61bfecbeaff20c45911636247",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:16+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5084,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"SEC\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The efficacy results from a pre-specified subgroup analysis of 495 patients who had received KISQALI or placebo with NSAI plus goserelin are summarized in Table 20\"}, {\"passage\": \"P4\", \"quote\": \"Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR)\"}], \"message\": \"The overall survival figures (median not reached vs 40.7 months, HR 0.699, 95% CI 0.501 to 0.976) appear in the PI, and the claim correctly labels them as a subgroup analysis. The PI reports this overall survival result only for the 495-patient NSAI subgroup, so the claim should not read as a general overall survival finding for the trial population.\", \"suggestion\": \"In a pre-specified subgroup analysis of 495 pre/perimenopausal women receiving an NSAI and goserelin in MONALEESA-7, median overall survival was not reached with KISQALI vs 40.7 months with placebo (hazard ratio 0.699; 95% CI: 0.501, 0.976). Overall survival for the full trial population is not reported in the prescribing information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5623,
+  "output_tokens": 3052,
+  "cost_usd": 0.0026765599999999997,
+  "duration_ms": 15315
+ }
+}

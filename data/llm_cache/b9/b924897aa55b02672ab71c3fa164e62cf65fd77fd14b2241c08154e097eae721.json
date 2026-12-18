@@ -1,0 +1,17 @@
+{
+ "key": "b924897aa55b02672ab71c3fa164e62cf65fd77fd14b2241c08154e097eae721",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:08:31+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2788,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents benefit claims such as estrogen-free, a 24-hour missed pill window, and comparability to combined oral contraceptives, while none of the nine PI risks appear anywhere in the text, so risk information is absent rather than merely less prominent.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is given, so the population of females of reproductive potential is not stated.\", \"The piece does not state that SLYND is indicated to prevent pregnancy; it refers only to 'birth control' and 'birth control options' in general terms.\"], \"message\": \"The piece contains no Indications and Usage statement and does not specify the population the product is for. Its only description of use, 'birth control,' is a general reference that does not state the PI's indication or population.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2475,
+  "output_tokens": 1312,
+  "cost_usd": 0.0014065,
+  "duration_ms": 8138
+ }
+}

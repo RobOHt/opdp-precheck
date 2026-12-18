@@ -1,0 +1,100 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ZEPBOUND_WL716462",
+  "date": "2025-09-09",
+  "letter_type": "warning",
+  "company": "Eli Lilly and Company",
+  "brand": "ZEPBOUND",
+  "generic": "tirzepatide",
+  "letter_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eli-lilly-and-company-716462-09092025",
+  "material_type": "online video (interview)",
+  "material_description": "Direct-to-consumer online video of an interview with Eli Lilly representatives, posted on okcfox.com (Fox25 \"Living Oklahoma\", July 11, 2025).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188774/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_ZEPBOUND_WL716462/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+   "version": 23,
+   "published_date": "2025-07-25",
+   "effective_date": "20250707",
+   "path": "data/raw/labels/487cd7e7-434c-4925-99fa-aa80b1cc776b/v23.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Warning letter; the exhibit is the 2 page video script FDA attached on the letter page as \"Promotional Material\" (text layer), which the curated letter list did not include. The letter also cites failure to submit the video under Form FDA 2253 (21 CFR 314.81(b)(3)(i)), a procedural violation that is not recorded.",
+  "categories": [
+   "RISK",
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ZEPBOUND_WL716462#r1",
+   "letter_id": "2025-09-09_ZEPBOUND_WL716462",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video (interview)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The interview makes claims about obesity and the benefits of Zepbound (safe, effective, authentic medicine available through LillyDirect) but entirely omits risk information, which is especially concerning given the boxed warning for thyroid C-cell tumors.",
+   "fda_quote": "The video, however, entirely omits risk information.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "WARNING: RISK OF THYROID C-CELL TUMORS",
+    "4 CONTRAINDICATIONS",
+    "5.1 Risk of Thyroid C-Cell Tumors",
+    "5.2 Severe Gastrointestinal Adverse Reactions",
+    "5.3 Acute Kidney Injury",
+    "5.4 Acute Gallbladder Disease",
+    "5.5 Acute Pancreatitis",
+    "5.6 Hypersensitivity Reactions",
+    "5.7 Hypoglycemia",
+    "5.8 Diabetic Retinopathy Complications in Patients with Type 2 Diabetes Mellitus",
+    "5.9 Suicidal Behavior and Ideation",
+    "5.10 Pulmonary Aspiration During General Anesthesia or Deep Sedation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ZEPBOUND_WL716462#r2",
+   "letter_id": "2025-09-09_ZEPBOUND_WL716462",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "video (interview)",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "The video omits the limitations of use (coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended), creating a misleading suggestion about the approved indication and use.",
+   "fda_quote": "By failing to disclose the limitations of use associated with Zepbound, the video creates a misleading suggestion about the FDA-approved indication and use for Zepbound.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "s4"
+   ],
+   "omitted_risks": [
+    "1 INDICATIONS AND USAGE"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/487cd7e7-434c-4925-99fa-aa80b1cc776b/v23.xml"
+}

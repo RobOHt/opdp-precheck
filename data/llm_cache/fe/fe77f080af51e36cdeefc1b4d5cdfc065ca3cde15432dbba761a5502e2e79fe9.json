@@ -1,0 +1,17 @@
+{
+ "key": "fe77f080af51e36cdeefc1b4d5cdfc065ca3cde15432dbba761a5502e2e79fe9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:52+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5145,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"After the 2 initiation injection doses given consecutively 1 month apart, the recommended continuation injection dose of APRETUDE is a single 600-mg (3-mL) intramuscular injection of APRETUDE every 2 months\"}, {\"passage\": \"P1\", \"quote\": \"APRETUDE is initially given as an injection into the muscle of your buttock 1 time every month for the first 2 months, then as an injection 1 time every 2 months.\"}, {\"passage\": \"P5\", \"quote\": \"Get tested for HIV-1 with each APRETUDE injection or when your healthcare provider tells you.\"}], \"message\": \"The PI supports the dosing: two initiation injections 1 month apart, then a 600-mg gluteal intramuscular injection every 2 months (P1, P2). The pre-initiation HIV-1 test requirement is in the Indications and Boxed Warning, which are not among the listed passages; P5 supports testing with each injection.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5291,
+  "output_tokens": 1555,
+  "cost_usd": 0.0017947599999999998,
+  "duration_ms": 8028
+ }
+}

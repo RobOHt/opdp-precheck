@@ -1,0 +1,17 @@
+{
+ "key": "f6c1f3858eee527a3f39fde96171ca5710ed009ba3bc12580915153f27eaed2f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:33:33+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6601,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The ads make benefit and convenience claims (equivalent to Adderall XR, no co-pay, no pre-authorization, savings) while no risk information is stated, and 'Side Effects' and 'Important Safety Info' appear only as links or navigation labels.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No statement of indication is given beyond 'for ADHD'\", \"Patient population (patients 6 years and older) omitted\", \"Does not identify the drug as a CNS stimulant\", \"Implies equivalence/interchangeability with Adderall XR, which the PI does not support, and promotes use for people affected by the Adderall shortage without limitation\"], \"message\": \"The piece only says 'for ADHD' and never states the approved population (patients 6 years and older) or that the drug is a CNS stimulant. It also claims to be an 'Equivalent option' or 'comparable option' to Adderall XR, a claim that goes beyond the PI's indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4364,
+  "output_tokens": 579,
+  "cost_usd": 0.0216036,
+  "duration_ms": 9670
+ }
+}

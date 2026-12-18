@@ -1,0 +1,108 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_QELBREE_188725",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Supernus Pharmaceuticals, Inc.",
+  "brand": "QELBREE",
+  "generic": "viloxazine extended-release capsules",
+  "letter_url": "https://www.fda.gov/media/188725/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement \"Turn the Tables\" (TV ad), QBE.20210148.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188726/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_QELBREE_188725/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "aedf408d-0f84-418d-9416-7c39ddb0d29a",
+   "version": 11,
+   "published_date": "2025-08-18",
+   "effective_date": "20250815",
+   "path": "data/raw/labels/aedf408d-0f84-418d-9416-7c39ddb0d29a/v11.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad whose findings all depend on visuals (children shown free of ADHD symptoms after Qelbree, scene changes and smiling protagonists during the major statement), so every record is a presentation; the storyboard exhibit was downloaded (text layer). FDA treats the audio claim \"Qelbree helps make ADHD symptoms manageable\" as an insufficient mitigating statement, not as a violation.",
+  "categories": [
+   "EFF",
+   "RISK",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_QELBREE_188725#r1",
+   "letter_id": "2025-09-09_QELBREE_188725",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, frames showing the three children before and after Qelbree is introduced",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "After Qelbree is introduced the three children no longer show ADHD symptoms, suggesting complete resolution; in the PI's pediatric studies (Table 4) ADHD-RS-5 scores fell 16.0 to 17.7 points with Qelbree versus 10.9 to 11.7 with placebo from baselines of 39.4 to 45, and the 'manageable' and 'Individual results may vary' statements do not mitigate this.",
+   "fda_quote": "These presentations misleadingly suggest that Qelbree provides a greater magnitude of benefit in the treatment of ADHD than has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES (Table 4)"
+   ],
+   "label_section_ids": [
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_QELBREE_188725#r2",
+   "letter_id": "2025-09-09_QELBREE_188725",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Frequent scene changes during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because frequent scene changes during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_QELBREE_188725#r3",
+   "letter_id": "2025-09-09_QELBREE_188725",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, serious risk presentation with happy, smiling protagonists",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Presenting the serious risks of Qelbree alongside happy, smiling protagonists minimizes those risks.",
+   "fda_quote": "Additionally, the presentation of the serious risks associated with Qelbree juxtaposed with happy, smiling protagonists minimizes the risks of the drug.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/aedf408d-0f84-418d-9416-7c39ddb0d29a/v11.xml"
+}

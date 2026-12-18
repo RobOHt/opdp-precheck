@@ -1,0 +1,17 @@
+{
+ "key": "e97535b2e0c211e3bb84a79c31d31ae6307d1dab3eeecc7edfcd6c29134ef686",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:58:37+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2083,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so none of the three PI risks receives any prominence against its indication statement.\"}, \"indication\": {\"statement\": \"LYTGOBI is indicated for adult patients with previously treated, unresectable, locally advanced or metastatic intrahepatic cholangiocarcinoma harboring FGFR2 gene fusions or other rearrangements; confirm the presence of an FGFR2 gene fusion or other rearrangement before starting treatment. This indication is approved under accelerated approval based on overall response rate and duration of response, and continued approval may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).\", \"missing\": [], \"message\": \"The piece matches the PI indication on population, prior-treatment requirement, tumor type, FGFR2 biomarker, and accelerated approval status with confirmatory-trial contingency. It omits no limits and broadens nothing.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2192,
+  "output_tokens": 1096,
+  "cost_usd": 0.0012011,
+  "duration_ms": 6434
+ }
+}

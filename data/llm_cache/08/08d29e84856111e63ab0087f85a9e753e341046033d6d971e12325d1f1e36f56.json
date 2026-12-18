@@ -1,0 +1,17 @@
+{
+ "key": "08d29e84856111e63ab0087f85a9e753e341046033d6d971e12325d1f1e36f56",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5169,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The major efficacy outcome measure was radiographic progression-free survival (rPFS) as determined by blinded independent central review (BICR) per Prostate Cancer Working Group 3 (PCWG3)-modified Response Evaluation Criteria in Solid Tumors (RECIST) v1.1 criteria.\"}], \"message\": \"The claim implies that every day without cancer progression is a meaningful benefit for patients taking PLUVICTO. The PI reports rPFS as a measured outcome but does not describe a patient benefit in terms of days without progression, and it says nothing about daily life or symptom benefit. The open-label VISION design (P7) also limits how far the result can be read.\", \"suggestion\": \"State the rPFS result as the PI reports it, with the population (PSMA-positive mCRPC previously treated with ARPI therapy and taxane-based chemotherapy) and the comparator (BSoC alone), and do not imply a benefit for each day without progression.\"}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The line \\\"...IS a victory\\\" implies that treatment brings a personal win or a benefit to daily life. No passage retrieved for this claim bears on it, and the PI provided reports no quality of life or patient reported outcome. The Hall of Fame sponsorship text nearby is not itself a drug claim, but the tagline is judged by what it implies.\", \"suggestion\": \"Remove the tagline, or replace it with a claim limited to outcomes the PI reports, such as rPFS or overall survival in the approved population.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5513,
+  "output_tokens": 624,
+  "cost_usd": 0.0191766,
+  "duration_ms": 6066
+ }
+}

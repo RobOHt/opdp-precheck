@@ -1,0 +1,17 @@
+{
+ "key": "ba61078ca9fb2b82e55a50a5260481b736cd1322dad03ee56113b977a7d96d05",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:21+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4258,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"have any heart problems, including a condition called long QT syndrome.\"}], \"message\": \"The liver and QT risks named in the claim are supported by the PI, but the claim presents monitoring as the safeguard and omits that RECORLEV is contraindicated in patients with certain liver and heart conditions and must be interrupted or stopped when signs of hepatotoxicity or QTcF prolongation appear.\", \"suggestion\": \"Recorlev can cause serious side effects, including liver damage (hepatotoxicity) and QT prolongation, which can cause irregular heartbeats that can be life threatening. Recorlev is not for people with certain liver or heart conditions, including long QT syndrome. Some people treated with ketoconazole, a medicine like the active ingredient in Recorlev, had serious liver problems that required a liver transplant or led to death. Your healthcare provider will do liver tests and check your heart with an ECG before and during treatment, and will stop Recorlev if signs of liver problems or a dangerous heart rhythm change appear.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4526,
+  "output_tokens": 2117,
+  "cost_usd": 0.0020066199999999998,
+  "duration_ms": 10640
+ }
+}

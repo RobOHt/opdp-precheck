@@ -1,0 +1,17 @@
+{
+ "key": "0d3cd404e5cb8fb34d795f5b0e4627668ae369876d451853b6a900497a50443f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:28+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 7352,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Cohort T315I Cohort (N = 64): 70%\"}, {\"passage\": \"P4\", \"quote\": \"The major efficacy outcome measure was ≤1% BCR::ABL1 at 12 months.\"}, {\"passage\": \"P4\", \"quote\": \"Only the efficacy results for the recommended starting dose of 45 mg are described below.\"}], \"message\": \"The 70% MCyR and 66% CCyR figures match the T315I cohort of PACE in P1, but the passages do not give a 12-month time point or a primary endpoint for those rates. The 12-month endpoint and the 45 mg starting dose appear in P4, which describes OPTIC, not PACE.\", \"suggestion\": \"In the single-arm, open-label PACE trial, 70% (95% CI: 58%, 81%) of 64 patients with T315I-positive chronic phase CML resistant or intolerant to a prior kinase inhibitor achieved major cytogenetic response, and 66% achieved complete cytogenetic response.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6027,
+  "output_tokens": 2579,
+  "cost_usd": 0.00265312,
+  "duration_ms": 12366
+ }
+}

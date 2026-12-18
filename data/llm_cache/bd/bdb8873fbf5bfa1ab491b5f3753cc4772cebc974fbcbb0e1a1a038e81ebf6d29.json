@@ -1,0 +1,17 @@
+{
+ "key": "bdb8873fbf5bfa1ab491b5f3753cc4772cebc974fbcbb0e1a1a038e81ebf6d29",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:23+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5340,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The primary efficacy analyses were conducted in patients who treated a migraine with moderate to severe pain.\"}, {\"passage\": \"P4\", \"quote\": \"Most Bothersome Symptom Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 38.6 | Study 1 UBRELVY 100 mg: 37.7 | Study 1 Placebo: 27.8 | Study 2 UBRELVY 50 mg: 38.9 | Study 2 Placebo: 27.4\"}], \"message\": \"The PI reports most bothersome symptom freedom at 2 hours for UBRELVY 50 mg at 38.6% (Study 1) and 38.9% (Study 2) versus placebo at 27.8% and 27.4%, in trials whose primary efficacy analyses enrolled patients treating moderate to severe pain. The claim matches these figures, endpoint, time point and comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6050,
+  "output_tokens": 1918,
+  "cost_usd": 0.00221526,
+  "duration_ms": 9693
+ }
+}

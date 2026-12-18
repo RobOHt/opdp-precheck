@@ -1,0 +1,17 @@
+{
+ "key": "2323f3866aac755a00233432c1953fbe0f26517705caf0458d019cd5514bc337",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:22+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3274,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"NEXTSTELLIS is indicated for use by females of reproductive potential to prevent pregnancy.\"}, {\"passage\": \"P1\", \"quote\": \"NEXTSTELLIS may be less effective in females with a BMI ≥ 30 kg/m2.\"}], \"message\": \"The indication and the BMI limitation of use match the PI's Indications and Usage, including the reduced-effectiveness statement for females with BMI of 30 kg/m2 or higher and the association with increasing BMI. The claim states the limitation in full, so nothing is omitted.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4727,
+  "output_tokens": 951,
+  "cost_usd": 0.00131461,
+  "duration_ms": 6304
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0f3cf487b28b32a98aa5b80ec98cfb1a0c3f09bc946f7b0359f38519329fc918",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:41:57+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 10845,
+ "text": "{\"claims\": [{\"text\": \"Is your chronic graft-versus-host disease (GVHD) holding you back?\", \"kind\": \"quality_of_life\"}, {\"text\": \"A CHANCE TO STAY ONE STEP AHEAD WITH NIKTIMVO\", \"kind\": \"other\"}, {\"text\": \"Niktimvo is the FIRST and ONLY treatment that takes a different approach to treat chronic GVHD in people who weigh at least 88.2 pounds (40 kg) and received at least 2 prior treatments that did not work.\", \"kind\": \"comparative\"}, {\"text\": \"Niktimvo may offer fast and lasting responses\", \"kind\": \"efficacy\"}, {\"text\": \"in a study of people experiencing chronic GVHD symptoms after taking at least 2 therapies, Niktimvo™ (axatilimab-csfr) delivered fast and lasting responses\", \"kind\": \"efficacy\"}, {\"text\": \"Niktimvo was studied in 79 people who had received a stem cell transplant, received at least 2 prior treatments for chronic graft-versus-host disease (GVHD), and weighed at least 88.2 pounds (4O kg).\", \"kind\": \"other\"}, {\"text\": \"Most people achieved a response with Niktimvo\", \"kind\": \"efficacy\"}, {\"text\": \"75% of people (59 out of 79) experienced a response\", \"kind\": \"efficacy\"}, {\"text\": \"Some people saw a fast response\", \"kind\": \"efficacy\"}, {\"text\": \"Of the people who responded to treatment, half saw their first response in 6 weeks or less\", \"kind\": \"efficacy\"}, {\"text\": \"The time to first response ranged from 4 weeks to 22 weeks.\", \"kind\": \"efficacy\"}, {\"text\": \"Niktimvo provided lasting responses\", \"kind\": \"efficacy\"}, {\"text\": \"More than half (60%) of the people who showed a response to Niktimvo continued to respond for at least 1 year\", \"kind\": \"efficacy\"}, {\"text\": \"People achieved responses in multiple affected organs\", \"kind\": \"efficacy\"}, {\"text\": \"Niktimvo offered symptom improvement\", \"kind\": \"quality_of_life\"}, {\"text\": \"44 out of 79 people who received Niktimvo (56%) reported improvement in the specific chronic GVHD symptoms assessed in the study.\", \"kind\": \"quality_of_life\"}, {\"text\": \"Niktimvo may provide fast and lasting responses across a range of affected organs\", \"kind\": \"efficacy\"}, {\"text\": \"If you continue to experience chronic GVHD symptoms, ask your doctor if it's time for Niktimvo\", \"kind\": \"other\"}, {\"text\": \"IncyteCARES is here to support you through every step of your journey with Niktimvo.\", \"kind\": \"other\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6113,
+  "output_tokens": 935,
+  "cost_usd": 0.030588000000000004,
+  "duration_ms": 6501
+ }
+}

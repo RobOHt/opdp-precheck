@@ -1,0 +1,17 @@
+{
+ "key": "68b8811c2cd7c6ab1288bbde47d9487f3e44fb9a9d89f544f0919893b629660c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:06:22+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3584,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QOL\", \"EFF\", \"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}], \"message\": \"The testimonial presents one patient's symptom and activity improvement as the expected experience, but the PI reports only that 37% of CAMZYOS patients versus 17% of placebo patients met a Week 30 primary endpoint (responders, per Table 2). The cited passages do not define the endpoint's components, and the claim omits the boxed warning for heart failure.\", \"suggestion\": \"In a clinical trial (EXPLORER-HCM), 37% of patients taking CAMZYOS, compared with 17% taking placebo, met the primary endpoint at Week 30. Individual results vary. CAMZYOS has a boxed warning for heart failure; see full Prescribing Information.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4439,
+  "output_tokens": 2402,
+  "cost_usd": 0.00215712,
+  "duration_ms": 13731
+ }
+}

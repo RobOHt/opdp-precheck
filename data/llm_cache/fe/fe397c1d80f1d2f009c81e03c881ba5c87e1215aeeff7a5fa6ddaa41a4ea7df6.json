@@ -1,0 +1,17 @@
+{
+ "key": "fe397c1d80f1d2f009c81e03c881ba5c87e1215aeeff7a5fa6ddaa41a4ea7df6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:44+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7668,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with and without cardiovascular risk factors, including patients age 50 years or younger, experienced these events.\"}, {\"passage\": \"P2\", \"quote\": \"Hepatotoxicity, liver failure and death have occurred in ICLUSIG-treated patients.\"}, {\"passage\": \"P3\", \"quote\": \"Heart failure, including fatalities, occurred in ICLUSIG-treated patients.\"}, {\"passage\": \"P4\", \"quote\": \"Venous thromboembolic events (VTEs) have occurred in ICLUSIG-treated patients.\"}], \"message\": \"The claim accurately lists the four Boxed Warning risks, the fatalities, the occurrence in patients with and without cardiovascular risk factors (including age 50 years or younger), and the monitoring and interruption instructions, all as stated in the PI. The 'age 50' flag concerns the warning's population, not the indication, so it does not broaden the indication.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6273,
+  "output_tokens": 1099,
+  "cost_usd": 0.0018512599999999998,
+  "duration_ms": 6261
+ }
+}

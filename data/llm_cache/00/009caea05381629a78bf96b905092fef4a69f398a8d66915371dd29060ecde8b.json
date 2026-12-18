@@ -1,0 +1,17 @@
+{
+ "key": "009caea05381629a78bf96b905092fef4a69f398a8d66915371dd29060ecde8b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:10:23+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6862,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Can cause rapid or irregular heartbeat\"}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"psychosis\"}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only risk language is a brief line in a third-party drug information panel and a \\\"Important Safety Info\\\" link, while the sponsored ads lead with benefit and access headlines such as \\\"Works Fast\\\" and \\\"Concerta Substitute,\\\" and the boxed warning is not shown.\"}, \"indication\": {\"statement\": \"It can treat ADHD and narcolepsy.\", \"missing\": [\"Age limit: the PI limits use to pediatric patients 6 to 17 years of age, but the piece only says \\\"your child\\\" with no age range\", \"Narcolepsy: not an indication for Cotempla XR-ODT, so including it broadens the stated uses\", \"ADHD population limit: the piece does not state that the drug is indicated for ADHD in pediatric patients\"], \"message\": \"The piece presents the drug as treating ADHD and narcolepsy, but the PI indication is ADHD only in patients 6 to 17 years old. The narcolepsy claim appears in a general methylphenidate panel rather than sponsor copy, though it still falls under the piece as shown and should be removed or corrected.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4528,
+  "output_tokens": 3546,
+  "cost_usd": 0.0031768,
+  "duration_ms": 16893
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "090255b1bf7295ae57ccb228c2567c3606b70cb30046e4d8920e96d4ce36fd6a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:47:37+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 9139,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The cited PI passages cover injection technique, storage and disposal, and none of them address price or out-of-pocket cost, so the \\\"$0\\\" claim cannot be checked against the PI. Verification would need the program's eligibility terms and claims or pricing data, and the headline should carry the \\\"eligible commercially-insured patients\\\" and \\\"Limitations apply\\\" qualifiers.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [], \"message\": \"The PI's Indications and Usage section states that KESIMPTA is indicated for relapsing forms of multiple sclerosis, including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults, so \\\"RMS\\\" matches the labeled indication. That section is not among the passages listed for this claim (P6 to P10), so no passage handle is available to cite it.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6435,
+  "output_tokens": 2095,
+  "cost_usd": 0.00253202,
+  "duration_ms": 15588
+ }
+}

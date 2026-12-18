@@ -1,0 +1,17 @@
+{
+ "key": "fd011dd79f69ae26086058f77bb495e713b46db458377efd2286ae292d753a79",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:21:53+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4593,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Adverse reactions to epinephrine include anxiety, apprehensiveness, restlessness, tremor, weakness, dizziness, sweating, palpitations, pallor, nausea and vomiting, headache, and/or respiratory difficulties.\"}], \"message\": \"Most of this safety text matches the PI: 'may cause serious side effects' (P6), the outer-thigh-only instruction (P4), the ER instruction for accidental injection (P1), and rare serious injection-site infections (P2). The word 'Common' is not supported by the cited passages, which list adverse reactions without frequencies, and veins and buttocks do not appear in them, so confirm these against the full Section 6 and injection-site text before publishing.\", \"suggestion\": \"Auvi-Q may cause serious side effects. Inject it only into the middle of the outer thigh. Do not inject it into any other part of your body, and if you accidentally inject it elsewhere, go to the nearest hospital emergency room right away. Rarely, infections can develop at the injection site within a few days of an injection, and some can be serious. Side effects can include a fast, irregular, or pounding heartbeat, sweating, shakiness, headache, paleness, anxiety, weakness, dizziness, nausea and vomiting, and breathing problems.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5114,
+  "output_tokens": 2500,
+  "cost_usd": 0.0022010099999999998,
+  "duration_ms": 12192
+ }
+}

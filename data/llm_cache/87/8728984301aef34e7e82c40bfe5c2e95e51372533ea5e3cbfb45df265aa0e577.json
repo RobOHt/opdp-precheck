@@ -1,0 +1,17 @@
+{
+ "key": "8728984301aef34e7e82c40bfe5c2e95e51372533ea5e3cbfb45df265aa0e577",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:47:46+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7315,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"SEC\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Supportive evidence of efficacy was obtained from Study 2 which was a multicenter, single-arm, open-label study\"}, {\"passage\": \"P1\", \"quote\": \"Out of the 94 patients who enrolled in Study 2, 63 (67%) patients had normal mUFC at the end of the titration phase, 29 (30.9%) patients had normal mUFC at the end of the maintenance phase without any dose increase during the maintenance phase\"}], \"message\": \"The claim presents the 30.9% result as the study's main measure, but the PI attributes the 94-patient result to Study 2, which it describes as single-arm, open-label supportive evidence. The PI's primary-endpoint language (P3) does not name the study, so the claim should identify the result as supportive and single-arm, not primary. The 30.9% (29 of 94) figure also uses all enrolled patients as the denominator, although only 77 entered maintenance (P9), and the measure is urinary free cortisol (mUFC), not serum cortisol.\", \"suggestion\": \"In a single-arm, open-label supportive study of 94 adults with Cushing's syndrome, 29 of 94 patients (30.9%) had urinary free cortisol at or below the upper limit of normal at the end of the 6-month maintenance phase without a dose increase. Because 51% of patients discontinued treatment prematurely, these results should be interpreted with caution.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6100,
+  "output_tokens": 3552,
+  "cost_usd": 0.00305216,
+  "duration_ms": 17506
+ }
+}

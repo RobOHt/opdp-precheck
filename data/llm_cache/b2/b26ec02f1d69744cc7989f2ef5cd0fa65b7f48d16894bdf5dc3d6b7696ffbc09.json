@@ -1,0 +1,17 @@
+{
+ "key": "b26ec02f1d69744cc7989f2ef5cd0fa65b7f48d16894bdf5dc3d6b7696ffbc09",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:54:41+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 718,
+ "text": "{\"claims\": [{\"text\": \"BRINGING MORETO THETABLE INUPPER GICANCERS\", \"kind\": \"other\"}, {\"text\": \"GRINGNG MORETO THETABLE\", \"kind\": \"other\"}, {\"text\": \"APPROVED IN CERTAIN UPPER GI CANCERS\", \"kind\": \"indication\"}, {\"text\": \"APPROVED IN CERTAIN UPPERGICANCERS\", \"kind\": \"indication\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2307,
+  "output_tokens": 1965,
+  "cost_usd": 0.00156428,
+  "duration_ms": 11858
+ }
+}

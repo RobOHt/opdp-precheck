@@ -1,0 +1,17 @@
+{
+ "key": "6f2a50ecdb8088ba60b3430e656dbedc899ea81eb31ff47aef23a3c33a351a9c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6328,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}, {\"passage\": \"P7\", \"quote\": \"Pain freedom was defined as a reduction of moderate or severe headache pain to no pain\"}], \"message\": \"The PI reports pain freedom at 2 hours (a primary endpoint) of 19.2% and 21.8% with UBRELVY 50 mg versus 11.8% and 14.3% with placebo in Studies 1 and 2. The comparison is to placebo within the same trials, not to another drug, and 'free of migraine pain' matches the PI's definition of pain freedom, so the claim reflects the PI as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6533,
+  "output_tokens": 381,
+  "cost_usd": 0.0209536,
+  "duration_ms": 6819
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "letter": {
+  "letter_id": "2026-02-26_OZEMPIC_191387",
+  "date": "2026-02-26",
+  "letter_type": "untitled",
+  "company": "Novo Nordisk Inc.",
+  "brand": "OZEMPIC",
+  "generic": "semaglutide",
+  "letter_url": "https://www.fda.gov/media/191387/download",
+  "material_type": "online video",
+  "material_description": "DTC online video (US25OZM01130) in which an “Ozempic” character and an “other GLP-1s” character compare FDA-approved uses",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+   "version": 18,
+   "published_date": "2026-01-26",
+   "effective_date": "20251014",
+   "path": "data/raw/labels/adec4fd2-6858-4c99-91d4-531f5f2a2d79/v18.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Online video with no exhibit attached. Label pinned to the Ozempic injection SPL; the brand search also returns an oral semaglutide SPL, which is a different product.",
+  "categories": [
+   "RISK",
+   "IND",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-02-26_OZEMPIC_191387#r1",
+   "letter_id": "2026-02-26_OZEMPIC_191387",
+   "record_kind": "claim",
+   "claim_text": "for adults with type 2 diabetes, Ozempic is the GLP-1 with the most FDA-approved uses",
+   "location": "VO (Stan), 00:14",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Implies every adult with type 2 diabetes is a candidate for all of Ozempic's indications, but the cardiovascular and kidney indications require established cardiovascular disease or chronic kidney disease; the full indications in later SUPERs do not cure the voiceover.",
+   "fda_quote": "The claim, “for adults with type 2 diabetes, Ozempic is the GLP-1 with the most FDA-approved uses” is misleading because it implies that all patients with type 2 diabetes are candidates for all the FDA-approved indications for Ozempic, when this is not the case without the presence of concurrent disease states.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "ID_bdb8b7d4-0c49-4b91-83f2-466d5e472773"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-02-26_OZEMPIC_191387#r2",
+   "letter_id": "2026-02-26_OZEMPIC_191387",
+   "record_kind": "claim",
+   "claim_text": "There’s Only One Ozempic",
+   "location": "music at the start and on-screen claim at 1:07",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Part of a comparative framing, with a comedic bird-calling bit and an orange versus gray shirt contrast, that presents Ozempic as superior to other GLP-1s for type 2 diabetes, while the cardiovascular and kidney indications rest on placebo-controlled trials not designed to show superiority.",
+   "fda_quote": "The totality of these claims and presentations create a misleading impression by framing Ozempic as superior to other glucagon-like peptide 1 receptor agonists (GLP-1s) for type 2 diabetes.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "ID_f7a9d7f8-a781-4240-9ab8-150db76ef46f"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-02-26_OZEMPIC_191387#r3",
+   "letter_id": "2026-02-26_OZEMPIC_191387",
+   "record_kind": "claim",
+   "claim_text": "Well, I see you don’t have as many FDA-approved uses as Ozempic.",
+   "location": "VO (Stan), 00:49",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "Part of a comparative framing, with a comedic bird-calling bit and an orange versus gray shirt contrast, that presents Ozempic as superior to other GLP-1s for type 2 diabetes, while the cardiovascular and kidney indications rest on placebo-controlled trials not designed to show superiority.",
+   "fda_quote": "The totality of these claims and presentations create a misleading impression by framing Ozempic as superior to other glucagon-like peptide 1 receptor agonists (GLP-1s) for type 2 diabetes.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "ID_f7a9d7f8-a781-4240-9ab8-150db76ef46f"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-02-26_OZEMPIC_191387#r4",
+   "letter_id": "2026-02-26_OZEMPIC_191387",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "characters and comedic device, 00:07 to 1:06",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The bird-calling gag suggests competitor GLP-1s are not worth discussing, and the bright orange shirt of the “Ozempic” character against the dull gray shirt of “other GLP-1s” adds a visual cue of superiority.",
+   "fda_quote": "The superiority implication is further compounded by the visual representation of the characters.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-02-26_OZEMPIC_191387#r5",
+   "letter_id": "2026-02-26_OZEMPIC_191387",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "end of video, after 1:07",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information follows the logo and closing jingle, which signal the end of the ad, with nothing to tell viewers that risk information follows, so the risks are minimized; the link to the PI and Medication Guide does not cure this.",
+   "fda_quote": "The overall effect of disclosing risk information in this manner undermines the communication of risk information and thereby misleadingly minimizes the risks associated with the use of Ozempic.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/adec4fd2-6858-4c99-91d4-531f5f2a2d79/v18.xml"
+}

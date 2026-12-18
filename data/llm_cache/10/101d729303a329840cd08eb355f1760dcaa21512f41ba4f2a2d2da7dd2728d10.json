@@ -1,0 +1,17 @@
+{
+ "key": "101d729303a329840cd08eb355f1760dcaa21512f41ba4f2a2d2da7dd2728d10",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:36:26+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5771,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only an approval statement and no risk information at all, so there is no risk content to weigh against the benefit claim.\"}, \"indication\": {\"statement\": \"ADCETRIS plus CHP (cyclophosphamide, doxorubicin, and prednisone) is approved for adults with previously untreated systemic anaplastic large cell lymphoma or other CD30-expressing peripheral T-cell lymphomas, including angioimmunoblastic T-cell lymphoma and peripheral T-cell lymphoma not otherwise specified.\", \"missing\": [], \"message\": \"The statement matches the PI's indication for previously untreated sALCL or other CD30-expressing PTCL in combination with CHP, including the adult population and the line-of-therapy limit. The piece does not broaden the indication, though it covers only one of ADCETRIS's labeled indications.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3727,
+  "output_tokens": 1267,
+  "cost_usd": 0.0018650000000000001,
+  "duration_ms": 6668
+ }
+}

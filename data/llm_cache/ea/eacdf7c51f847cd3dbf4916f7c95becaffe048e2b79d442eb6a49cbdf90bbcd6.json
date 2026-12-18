@@ -1,0 +1,17 @@
+{
+ "key": "eacdf7c51f847cd3dbf4916f7c95becaffe048e2b79d442eb6a49cbdf90bbcd6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3635,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"CAMZYOS® is indicated for the treatment of adults with symptomatic New York Heart Association (NYHA) class II-III obstructive hypertrophic cardiomyopathy (HCM) to improve functional capacity and symptoms.\"}], \"message\": \"The claim matches the Indications and Usage: adults with symptomatic NYHA class II-III obstructive HCM, to improve functional capacity and symptoms. The population and NYHA limits are stated in full.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4854,
+  "output_tokens": 567,
+  "cost_usd": 0.00119461,
+  "duration_ms": 4185
+ }
+}

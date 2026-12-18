@@ -1,0 +1,17 @@
+{
+ "key": "ff3e88045c52d5bee5b0733f20a6c09e185aaceaa4c28e0341f5fb8d7f0a327c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:28+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7470,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P4\", \"quote\": \"Treatment Group: REXULTI (3 mg/day) + ADT | N: 213 | Mean Baseline Score (SD): 26.5 (5.3) | LS Mean Change from Baseline (SE): -8.3 (0.5) | Placebo-subtracted Difference (95% CI): -2.0 (-3.4, -0.5)\"}, {\"passage\": \"P2\", \"quote\": \"Treatment Group: Placebo + ADT | N: 203 | Mean Baseline Score (SD): 26.5 (5.2) | LS Mean Change from Baseline (SE): -6.3 (0.5) | Placebo-subtracted Difference (95% CI): --\"}], \"message\": \"The PI supports the claim as stated. The comparison is against placebo plus antidepressant, which the PI reports in Table 12. Week 6 MADRS changes were -8.4 vs -5.2 for 2 mg in Study 1 and -8.3 vs -6.3 for 3 mg in Study 2, and the placebo-subtracted differences exclude zero. The claim limits itself to the 2 mg and 3 mg doses and does not imply the 1 mg dose worked. The population matches the PI's adults with an inadequate response to antidepressant therapy.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6503,
+  "output_tokens": 1166,
+  "cost_usd": 0.028653199999999997,
+  "duration_ms": 11565
+ }
+}

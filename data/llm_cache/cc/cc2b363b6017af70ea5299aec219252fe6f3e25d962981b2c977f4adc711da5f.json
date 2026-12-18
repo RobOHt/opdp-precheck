@@ -1,0 +1,17 @@
+{
+ "key": "cc2b363b6017af70ea5299aec219252fe6f3e25d962981b2c977f4adc711da5f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:35+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 2355,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Study 3 (NCT03855137) included randomization of patients to QULIPTA 60 mg once daily (N = 262) or placebo (N = 259) for 12 weeks.\"}, {\"passage\": \"P1\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"The passages support the prescription status, the adult preventive indication, and the once-daily dosing used in Study 3, but none of the listed passages describes the dosage form as a tablet. Confirm the \\\"tablet\\\" wording against the PI's Dosage Forms and Strengths section (section 3).\", \"suggestion\": \"Qulipta is a prescription medicine used for the preventive treatment of migraine in adults, taken once daily.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4222,
+  "output_tokens": 1255,
+  "cost_usd": 0.0013297600000000001,
+  "duration_ms": 7418
+ }
+}

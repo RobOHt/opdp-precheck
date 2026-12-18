@@ -1,0 +1,17 @@
+{
+ "key": "e74958943c10dbd9d9c0a8eb0e8e8d379251d3550e5cc12c515f3167f5e7a567",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:01+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6688,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P4\", \"quote\": \"Treatment Group: REXULTI (3 mg/day) + ADT | N: 213 | Mean Baseline Score (SD): 26.5 (5.3) | LS Mean Change from Baseline (SE): -8.3 (0.5) | Placebo-subtracted Difference (95% CI): -2.0 (-3.4, -0.5)\"}], \"message\": \"The PI's Table 12 reports MADRS changes of -8.4 (Rexulti 2 mg) versus -5.2 (placebo) and -8.3 (Rexulti 3 mg) versus -6.3 (placebo) at Week 6 in adjunctive MDD, with placebo-subtracted differences of -3.2 and -2.0 whose confidence intervals exclude zero. The comparison is against placebo, which the PI reports, so the comparative language is supported.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6151,
+  "output_tokens": 2898,
+  "cost_usd": 0.00272026,
+  "duration_ms": 13663
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "0f123a9e20bbe9f7a0904f950fddc7a80d325649a03543e3a8f22717d8cbb9cb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:08+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7447,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Medicines like REXULTI can raise the risk of death in elderly people who have lost touch with reality (psychosis) due to confusion and memory loss (dementia).\"}, {\"passage\": \"P2\", \"quote\": \"REXULTI is not approved for the treatment of people with dementia-related psychosis without agitation that may happen with dementia due to Alzheimer's disease.\"}, {\"passage\": \"P1\", \"quote\": \"REXULTI and antidepressant medicines may increase suicidal thoughts and actions in some people 24 years of age and younger, especially within the first few months of treatment or when the dose is changed.\"}], \"message\": \"The PI supports each risk statement as written: increased risk of death in elderly patients with dementia-related psychosis, the limit to agitation associated with Alzheimer's disease, and suicidal thoughts and actions in patients 24 years and younger, especially early in treatment or with dose changes. The 'older adults' flag does not apply because the claim uses 'Elderly people', which matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6142,
+  "output_tokens": 2132,
+  "cost_usd": 0.0023415600000000003,
+  "duration_ms": 18025
+ }
+}

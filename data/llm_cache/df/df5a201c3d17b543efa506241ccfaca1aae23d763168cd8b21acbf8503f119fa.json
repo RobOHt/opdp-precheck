@@ -1,0 +1,17 @@
+{
+ "key": "df5a201c3d17b543efa506241ccfaca1aae23d763168cd8b21acbf8503f119fa",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:29:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3780,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"a risk of thyroid C-cell tumors (tirzepatide causes them in rats, and it is unknown whether Zepbound causes them, including medullary thyroid carcinoma, in humans)\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"a risk of thyroid C-cell tumors (tirzepatide causes them in rats, and it is unknown whether Zepbound causes them, including medullary thyroid carcinoma, in humans)\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"severe stomach problems\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"kidney problems (acute kidney injury) that can result from dehydration caused by nausea, vomiting, or diarrhea\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"gallbladder problems\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"inflammation of the pancreas (acute pancreatitis)\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"serious allergic reactions\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"low blood sugar\"}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The risks appear only as one dense run-on sentence with parenthetical asides, and the piece shows no benefit claims to compare against, so prominence parity cannot be established from the text.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no indication statement at all, so the adult population is not identified\", \"Chronic weight reduction and maintenance in adults with obesity, or adults with overweight plus at least one weight-related comorbid condition, is not stated\", \"The obstructive sleep apnea indication in adults with obesity is not stated\", \"Use in combination with a reduced-calorie diet and increased physical activity is not stated\", \"The limitation against coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not stated\"], \"message\": \"The piece does not say what Zepbound is indicated for, so the weight-management and obstructive sleep apnea indications, the adult population, and the diet and activity requirement are all absent. It should add an accurate indication statement that includes the limitation on combining with other GLP-1 products.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2929,
+  "output_tokens": 2277,
+  "cost_usd": 0.0020039,
+  "duration_ms": 10206
+ }
+}

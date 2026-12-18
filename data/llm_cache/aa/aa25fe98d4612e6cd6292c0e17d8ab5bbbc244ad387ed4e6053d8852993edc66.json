@@ -1,0 +1,17 @@
+{
+ "key": "aa25fe98d4612e6cd6292c0e17d8ab5bbbc244ad387ed4e6053d8852993edc66",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:27+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4555,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows only benefit-oriented headlines and imagery and a single indication line, with no risk statement anywhere in the visible text, so risk information is not presented at all, let alone with comparable prominence.\"}, \"indication\": {\"statement\": \"Esophogeai Cancer. Palliation of petients witht completely abstructing asophagea cancer, or of patients with partially obstructing esophageai cancer who; int the apinion of their physician; cannot be satisfoetarlly treoted with Nd YAG laser herapy\", \"missing\": [\"Endobronchial non-small-cell lung cancer indications are omitted: treatment of microinvasive endobronchial NSCLC in patients for whom surgery and radiotherapy are not indicated, and reduction of obstruction and palliation of symptoms in completely or partially obstructing endobronchial NSCLC.\", \"Ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy is omitted.\"], \"message\": \"The piece states only the esophageal cancer palliation indication, which is accurately described in consumer terms. It omits the two other PI indications (endobronchial NSCLC and Barrett's esophagus high-grade dysplasia) and therefore presents a narrower indication than the PI.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3389,
+  "output_tokens": 1731,
+  "cost_usd": 0.0019038,
+  "duration_ms": 8982
+ }
+}

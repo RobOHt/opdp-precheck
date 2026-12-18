@@ -1,0 +1,17 @@
+{
+ "key": "74c2447fdd83bf1824ec56382a85fe95d358f25ddd7f022ff100768997f2b42f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:03+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8720,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The interim analysis showed a 45% decrease in UPCR at Week 36 relative to baseline for patients treated with FILSPARI compared to a 15% decrease for patients treated with irbesartan resulting in a 35% reduction in the ratio of mean UPCR (95% CI: 23% to 45% reduction; p<0.0001).\"}, {\"passage\": \"P2\", \"quote\": \"in adults with biopsy-proven primary IgAN, eGFR ≥30 mL/min/1.73 m2, and total urine protein ≥1.0 g/day on a stable dose of maximally-tolerated RAS inhibitor treatment.\"}], \"message\": \"The claim matches the PI: the prespecified primary endpoint interim analysis of 281 patients showed a 45% vs 15% UPCR decrease at Week 36 (35% reduction in ratio of mean UPCR, 95% CI 23% to 45%, p<0.0001). The comparator is irbesartan in an active-controlled trial, as stated, and the interim analysis is the PI's own primary endpoint, so it is not presented as more than it is.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6883,
+  "output_tokens": 440,
+  "cost_usd": 0.0230121,
+  "duration_ms": 4257
+ }
+}

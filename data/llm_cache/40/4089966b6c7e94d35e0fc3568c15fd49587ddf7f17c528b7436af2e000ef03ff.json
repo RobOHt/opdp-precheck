@@ -1,0 +1,17 @@
+{
+ "key": "4089966b6c7e94d35e0fc3568c15fd49587ddf7f17c528b7436af2e000ef03ff",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:49:40+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4185,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FRUZAQLA can cause gastrointestinal perforation that can be serious and may lead to death.\"}, {\"passage\": \"P4\", \"quote\": \"severe stomach (abdominal) pain or stomach pain that does not go away\"}], \"message\": \"The perforation risk, its seriousness and fatal potential, and the symptoms of blood in the stool, black stool, and severe or persistent stomach pain match P1 to P4. The symptoms of vomiting, vomiting blood, fever or chills, and nausea do not appear in the passages provided, so they need to be confirmed against the full Patient Information section.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5042,
+  "output_tokens": 1776,
+  "cost_usd": 0.00188436,
+  "duration_ms": 10420
+ }
+}

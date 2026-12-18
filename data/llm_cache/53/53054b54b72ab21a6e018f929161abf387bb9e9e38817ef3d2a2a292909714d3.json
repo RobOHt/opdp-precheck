@@ -1,0 +1,17 @@
+{
+ "key": "53054b54b72ab21a6e018f929161abf387bb9e9e38817ef3d2a2a292909714d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:18:32+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3874,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece states only benefit claims for endobronchial NSCLC and includes no risk information at all, so risks cannot be given prominence comparable to the benefits.\"}, \"indication\": {\"statement\": \"In endobronchial NSCLC, Photofrin PDT is indicated to treat microinvasive disease in patients for whom surgery and radiotherapy are not indicated, and to reduce obstruction and palliate symptoms in patients with completely or partially obstructing tumors.\", \"missing\": [\"Palliation of patients with completely obstructing esophageal cancer, or partially obstructing esophageal cancer that cannot be satisfactorily treated with Nd:YAG laser therapy in the opinion of the healthcare provider\", \"Ablation of high-grade dysplasia in Barrett's esophagus patients who do not undergo esophagectomy\"], \"message\": \"The piece covers only the two endobronchial NSCLC indications, and its wording of those matches the PI limits. It omits the esophageal cancer palliation indication and the Barrett's esophagus high-grade dysplasia ablation indication entirely.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2932,
+  "output_tokens": 1525,
+  "cost_usd": 0.0017035000000000002,
+  "duration_ms": 7421
+ }
+}

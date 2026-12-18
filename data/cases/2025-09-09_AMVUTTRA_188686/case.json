@@ -1,0 +1,136 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_AMVUTTRA_188686",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Alnylam Pharmaceuticals, Inc.",
+  "brand": "AMVUTTRA",
+  "generic": "vutrisiran",
+  "letter_url": "https://www.fda.gov/media/188686/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement (AMV-USA-00862) (TV ad)",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "8db0facb-81b6-4006-9239-27dc6409c5d3",
+   "version": 7,
+   "published_date": "2025-03-31",
+   "effective_date": "20250325",
+   "path": "data/raw/labels/8db0facb-81b6-4006-9239-27dc6409c5d3/v7.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached by FDA, so there is no readable piece; out of scope. The pinned PI text reports only between-arm differences for 6-MWT and KCCQ-OS, so FDA's point that both arms kept worsening, and its facts on TTR reduction timing and first assessment times, are not in the PI.",
+  "categories": [
+   "EFF",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_AMVUTTRA_188686#r1",
+   "letter_id": "2025-09-09_AMVUTTRA_188686",
+   "record_kind": "claim",
+   "claim_text": "ATTR-CM can make it feel like you’re missing out. But with Amvuttra, you don’t just get a prescription, you get a ticket. One that may take you on a different journey.",
+   "location": "Audio voiceover (VO) 00:00-00:10",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of two patients traveling and celebrating with family, the claims suggest Amvuttra lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA notes that 6-MWT and KCCQ-OS kept worsening in both arms through month 30, with only a slower decline on Amvuttra.",
+   "fda_quote": "ATTR-CM is a chronic and progressively debilitating disease, and while treatment with Amvuttra may slow the progression of symptoms or functional decline, these data do not support suggestions that treatment with Amvuttra will relieve patients of concerns or burdens in their daily lives related to ATTR-CM, return them to a state prior to their diagnosis with ATTR-CM, or broadly improve their overall quality of life.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_AMVUTTRA_188686#r2",
+   "letter_id": "2025-09-09_AMVUTTRA_188686",
+   "record_kind": "claim",
+   "claim_text": "…so you can choose your adventure, whether it’s out there or right here.",
+   "location": "VO 00:30-00:37",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of two patients traveling and celebrating with family, the claims suggest Amvuttra lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA notes that 6-MWT and KCCQ-OS kept worsening in both arms through month 30, with only a slower decline on Amvuttra.",
+   "fda_quote": "The totality of these claims and presentations also misleadingly suggests that treatment with Amvuttra will broadly improve a patient’s overall quality of life when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_AMVUTTRA_188686#r3",
+   "letter_id": "2025-09-09_AMVUTTRA_188686",
+   "record_kind": "claim",
+   "claim_text": "Don’t let ATTR-CM decide where tomorrow takes you….Amvuttra. Just the ticket for ATTR-CM.",
+   "location": "VO 00:49-00:52; 00:56-01:00",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With scenes of two patients traveling and celebrating with family, the claims suggest Amvuttra lets patients be carefree about ATTR-CM, live as before diagnosis and broadly improve their quality of life. FDA notes that 6-MWT and KCCQ-OS kept worsening in both arms through month 30, with only a slower decline on Amvuttra.",
+   "fda_quote": "ATTR-CM is a chronic and progressively debilitating disease, and while treatment with Amvuttra may slow the progression of symptoms or functional decline, these data do not support suggestions that treatment with Amvuttra will relieve patients of concerns or burdens in their daily lives related to ATTR-CM, return them to a state prior to their diagnosis with ATTR-CM, or broadly improve their overall quality of life.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.2"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_AMVUTTRA_188686#r4",
+   "letter_id": "2025-09-09_AMVUTTRA_188686",
+   "record_kind": "claim",
+   "claim_text": "It works to rapidly knock down TTR at the source",
+   "location": "VO 00:15-00:18, with SUPER: In ATTR-CM, TTR protein can misfold and build up in the body, causing symptoms.",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The claim suggests Amvuttra quickly reduces TTR and so works fast. Maximum TTR reduction came by week six, while mortality and urgent heart failure outcomes were first assessed at three months and functional capacity and health status at six months, so leaving out these timeframes overstates how soon patients benefit.",
+   "fda_quote": "By omitting material information explaining these timeframes, the TV ad misleadingly suggests that Amvuttra has a faster onset of effect than what has been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/8db0facb-81b6-4006-9239-27dc6409c5d3/v7.xml"
+}

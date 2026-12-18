@@ -1,0 +1,17 @@
+{
+ "key": "f9c6366d0c0aa5f401468d0e1b313c8ccbdde1f71a41801ae2dfc7553d835522",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:59+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4135,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The most common adverse reactions (reported in at least 10% of patients treated with RYSTIGGO) were headache, infections, diarrhea, pyrexia, hypersensitivity reactions, and nausea.\"}, {\"passage\": \"P1\", \"quote\": \"RYSTIGGO may increase the risk of infection\"}], \"message\": \"The PI lists headache, infections, diarrhea, pyrexia, hypersensitivity reactions, and nausea as the most common adverse reactions (at least 10% of RYSTIGGO-treated patients), and P1 supports the infection risk, delay, and monitoring language, so the claim matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4905,
+  "output_tokens": 283,
+  "cost_usd": 0.00105386,
+  "duration_ms": 8057
+ }
+}

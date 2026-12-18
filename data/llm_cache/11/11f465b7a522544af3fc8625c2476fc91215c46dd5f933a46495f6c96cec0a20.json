@@ -1,0 +1,17 @@
+{
+ "key": "11f465b7a522544af3fc8625c2476fc91215c46dd5f933a46495f6c96cec0a20",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:11:52+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 9481,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Pay attention to changes in your mood, behavior, thoughts, or feelings within the first few months of treatment or when the dose is changed, as medications like Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Pay attention to changes in your mood, behavior, thoughts, or feelings within the first few months of treatment or when the dose is changed, as medications like Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Qelbree can increase heart rate and blood pressure and may cause manic episodes in patients with bipolar disorder.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Qelbree can increase heart rate and blood pressure and may cause manic episodes in patients with bipolar disorder.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Qelbree may cause sleepiness or fatigue, so use caution before driving or operating heavy machinery.\"}], \"prominence\": {\"comparable\": false, \"note\": \"Risk information appears only as small on-screen supers with no risk headline or boxed-warning treatment, while benefit claims such as \\\"manageable\\\" and \\\"$20 EACH MONTH\\\" are headlines and voiceover.\"}, \"indication\": {\"statement\": \"For people with attention-deficit/hyperactivity disorder (ADHD) ages 6 years and older.\", \"missing\": [], \"message\": \"The piece states the age limit of 6 years and older and does not broaden the indication. Its statement that safety and effectiveness are not known under age 6 is consistent with the PI.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5725,
+  "output_tokens": 2073,
+  "cost_usd": 0.0027605000000000004,
+  "duration_ms": 14865
+ }
+}

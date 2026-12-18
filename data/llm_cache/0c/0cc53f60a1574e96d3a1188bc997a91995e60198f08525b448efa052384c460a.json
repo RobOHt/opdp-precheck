@@ -1,0 +1,17 @@
+{
+ "key": "0cc53f60a1574e96d3a1188bc997a91995e60198f08525b448efa052384c460a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:58+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8013,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"EFF\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with relapsed or refractory (R/R) follicular lymphoma (FL) whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies.\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 34% (22%, 48%)\"}], \"message\": \"The figures match Table 9, but the claim presents results for EZH2 wild-type patients, a population outside the labeled indication, which covers only EZH2-mutant R/R FL. The claim also omits the 95% CI for the wild-type response rate and the median duration of response, which was 13.0 months with a CI of 5.6 to not estimable.\", \"suggestion\": \"In an open-label, single-arm cohort of adult patients with EZH2-mutant R/R FL who had received at least 2 prior systemic therapies, 69% (95% CI 53%, 82%) had an objective response, including 12% complete response and 57% partial response.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6823,
+  "output_tokens": 2057,
+  "cost_usd": 0.00259131,
+  "duration_ms": 10761
+ }
+}

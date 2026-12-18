@@ -1,0 +1,17 @@
+{
+ "key": "05090429e4f00eebe8a433da8637e2259d0c5d9fe3cef9ca73c3b2c237d273c9",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:56+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 10181,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QNT\", \"RISK\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 57% of patients who received adagrasib.\"}, {\"passage\": \"P13\", \"quote\": \"Patients received adagrasib 600 mg orally twice daily (n = 116).\"}, {\"passage\": \"P1\", \"quote\": \"The most common adverse reactions (≥ 20%) were diarrhea, nausea, fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema, decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc interval prolongation.\"}, {\"passage\": \"P11\", \"quote\": \"Among 366 patients who received adagrasib, 39% of patients were exposed for 6 months or longer and 12% were exposed for greater than one year.\"}], \"message\": \"The claim attributes the 57% serious and 11% fatal adverse reaction rates to the KRYSTAL-1 NSCLC group (n=116). The PI reports these rates for 'patients who received adagrasib' without tying them to that group, and the pooled safety population in P11 is 366 patients, with a different exposure profile. The PI passages do not link the 57% and 11% figures to n=116, so the denominator is not supported as stated. The adverse reaction list does match the PI's ≥20% list for the NSCLC population.\", \"suggestion\": \"Report the serious (57%) and fatal (11%) adverse reaction rates as the PI states them, without attributing them to the n=116 NSCLC group unless the PI links them to that population, and keep the ≥20% adverse reaction list as written in the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7731,
+  "output_tokens": 614,
+  "cost_usd": 0.028203399999999997,
+  "duration_ms": 10670
+ }
+}

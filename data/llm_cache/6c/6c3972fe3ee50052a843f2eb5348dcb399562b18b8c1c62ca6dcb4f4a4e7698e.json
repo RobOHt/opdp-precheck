@@ -1,0 +1,17 @@
+{
+ "key": "6c3972fe3ee50052a843f2eb5348dcb399562b18b8c1c62ca6dcb4f4a4e7698e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:17+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3515,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"a single-arm, multi-center trial in 83 adults with BCG-unresponsive\"}, {\"passage\": \"P2\", \"quote\": \"Complete Response Rate (95% CI) | INLEXZO N=83: 82% (72, 90)\"}, {\"passage\": \"P4\", \"quote\": \"Based on patients (n=68) with a complete response at any time; reflects period from the time complete response was achieved.\"}, {\"passage\": \"P5\", \"quote\": \"% (n) with duration ≥12 months | INLEXZO N=83: 51% (35)\"}], \"message\": \"The PI reports an 82% (72, 90) complete response rate in the 83-patient single-arm cohort. P4 defines the durability figure as based on the 68 patients with a complete response, which matches the claim's denominator. The claim discloses the single-arm design, so it is supported. The table's N=83 column header is a labeling quirk, but the claim's wording is consistent with P4.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4823,
+  "output_tokens": 1438,
+  "cost_usd": 0.00163651,
+  "duration_ms": 10756
+ }
+}

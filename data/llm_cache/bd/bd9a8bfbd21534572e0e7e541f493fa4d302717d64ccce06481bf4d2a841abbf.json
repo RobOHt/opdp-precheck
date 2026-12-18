@@ -1,0 +1,17 @@
+{
+ "key": "bd9a8bfbd21534572e0e7e541f493fa4d302717d64ccce06481bf4d2a841abbf",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:29+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4179,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"RISK\", \"QNT\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Dry Mouth | Placebo (N= 984) %: 1 | UBRELVY 50 mg (N=954) %: <1 | UBRELVY 100 mg (N=485) %: 2\"}, {\"passage\": \"P8\", \"quote\": \"Nausea | Placebo (N= 984) %: 2 | UBRELVY 50 mg (N=954) %: 2 | UBRELVY 100 mg (N=485) %: 4\"}, {\"passage\": \"P2\", \"quote\": \"Hypersensitivity reactions can occur minutes, hours, or days after administration.\"}], \"message\": \"The claim's own criterion (at least 2% and more often than placebo) also applies to dry mouth, which the PI reports at 2% on the 100 mg dose versus 1% with placebo, so the list omits a qualifying reaction; nausea is 2% on the 50 mg dose, the same as placebo, and the rates apply to specific doses. The strong CYP3A4 inhibitor statement and the serious allergic reaction contraindication cannot be checked against the passages provided and need PI Section 4 and the drug interaction section.\", \"suggestion\": \"The most common side effects on the 100 mg dose (at least 2% and more often than with placebo) were nausea (4% vs 2%), somnolence (3% vs 1%) and dry mouth (2% vs 1%). Allergic reactions, including anaphylaxis, trouble breathing, and swelling of the face or throat, can happen minutes, hours, or days after taking Ubrelvy.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5043,
+  "output_tokens": 3383,
+  "cost_usd": 0.00266946,
+  "duration_ms": 14915
+ }
+}

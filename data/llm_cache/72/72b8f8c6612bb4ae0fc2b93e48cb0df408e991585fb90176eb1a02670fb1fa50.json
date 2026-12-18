@@ -1,0 +1,17 @@
+{
+ "key": "72b8f8c6612bb4ae0fc2b93e48cb0df408e991585fb90176eb1a02670fb1fa50",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:20:06+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6137,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Table 10: Efficacy Results in VISION | Median, months (95% CI) | PLUVICTO plus BSoC: 15.3 (14.2, 16.9) | BSoC: 11.3 (9.8, 13.5)\"}], \"message\": \"The medians of 15.3 months (PLUVICTO plus BSoC) and 11.3 months (BSoC alone) match Table 10 for the VISION population previously treated with an ARPI and taxane, versus BSoC. The quoted row does not name the endpoint, so the word 'lived' assumes the table reports overall survival; confirm the endpoint label in the full Table 10.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5409,
+  "output_tokens": 2044,
+  "cost_usd": 0.00221612,
+  "duration_ms": 11280
+ }
+}

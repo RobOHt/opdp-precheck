@@ -1,0 +1,17 @@
+{
+ "key": "0fde2162447e6cea126ed401b549e9b187b62aa849c1c1f682f112583896e21f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:34+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3656,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FRUZAQLA is indicated for the treatment of adult patients with metastatic colorectal cancer (mCRC) who have been previously treated with fluoropyrimidine‑, oxaliplatin‑, and irinotecan‑based chemotherapy, an anti‑VEGF therapy, and, if RAS wild‑type and medically appropriate, an anti-EGFR therapy.\"}], \"message\": \"The claim restates the Indications and Usage population (adults with metastatic colorectal cancer previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy) in plain language, and the PI supports it as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4830,
+  "output_tokens": 1355,
+  "cost_usd": 0.0016196599999999998,
+  "duration_ms": 7009
+ }
+}

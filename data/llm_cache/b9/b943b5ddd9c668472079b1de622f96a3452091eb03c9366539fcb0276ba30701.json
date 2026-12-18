@@ -1,0 +1,17 @@
+{
+ "key": "b943b5ddd9c668472079b1de622f96a3452091eb03c9366539fcb0276ba30701",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:40:57+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 11427,
+ "text": "{\"judgments\": [{\"claim_id\": \"c2\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"EFF\", \"OTHER\"], \"evidence\": [], \"message\": \"The statement that effective tools exist and that obesity is a chronic disease needing long-term management is general disease-state language that the PI does not address. The PI indicates ZEPBOUND with a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity, or overweight with a comorbidity, but no passage listed states obesity is a chronic disease or compares it with hypertension or high cholesterol. Next to a prescription drug, it implies the drug is an effective long-term tool, so the net impression needs review against non-PI sources and the weight-reduction indication.\", \"suggestion\": \"Tie any efficacy statement to the indication and results in the PI, for example that ZEPBOUND is indicated with a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or overweight with at least one weight-related comorbid condition.\"}, {\"claim_id\": \"c3\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P23\", \"quote\": \"to treat moderate to severe obstructive sleep apnea (OSA) in adults with obesity.\"}], \"message\": \"The claim says a sustainable plan will let patients effectively treat obesity and live a long, healthful, fulfilling life. The PI reports no survival, longevity or quality of life outcome, and its listed passages give no evidence for this benefit. A general plan statement beside a prescription drug still implies a benefit to the patient's life.\", \"suggestion\": \"Remove the long, healthful, fulfilling life language, or limit the statement to the PI's indication: reducing excess body weight and maintaining weight reduction long term with diet and physical activity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 7786,
+  "output_tokens": 663,
+  "cost_usd": 0.028932199999999998,
+  "duration_ms": 5893
+ }
+}

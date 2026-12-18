@@ -1,0 +1,17 @@
+{
+ "key": "655c185da20eda01f35dd345700e0929515078c31750f15bae41c51ac6af2289",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:35:33+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3349,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not address the cost of Phexxi or any savings program, so the offer of a free first prescription cannot be checked against it. The eligibility terms, the consultation fee and the free-prescription offer need to be confirmed against the program's own documentation, and the consultation fee should be stated near the headline \\\"FREE\\\" claim.\", \"suggestion\": null}, {\"claim_id\": \"c34\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing information, so the claim that refills \\\"may be as little as $25\\\" rests on program terms outside the PI. The price and its conditions need to be confirmed against the savings program documentation before the claim runs.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4726,
+  "output_tokens": 1018,
+  "cost_usd": 0.00136266,
+  "duration_ms": 6880
+ }
+}

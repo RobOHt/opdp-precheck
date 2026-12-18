@@ -1,0 +1,17 @@
+{
+ "key": "ed1876beca5bfb3de68ccc45600e1a809bbd9b200111f483968811dc791a3534",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:19:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4846,
+ "text": "{\"judgments\": [{\"claim_id\": \"c107\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Recommended dosage is 13.5 mg orally once daily for 14 consecutive days followed by 7 days off therapy in 21-day cycles.\"}], \"message\": \"The 21-day cycle of 14 days on and 7 days off is supported by the PI. None of the listed passages states that the drug can be taken with or without food, so that part of the claim cannot be checked here and needs the full PI's dosing or patient information text.\", \"suggestion\": \"Taken once daily for 14 days, followed by 7 days off, in 21-day cycles. Confirm the food instruction against the full PI before using the phrase \\\"with or without food.\\\"\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5309,
+  "output_tokens": 1348,
+  "cost_usd": 0.00173481,
+  "duration_ms": 9518
+ }
+}

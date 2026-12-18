@@ -1,0 +1,17 @@
+{
+ "key": "da4d4478b731ae3255cf7b5e01bb7a562f64714ba0963662c312a0ec3410537e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:29+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4599,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Inject a dose of 0.1 mL (4 Units) intramuscularly into each of five sites: the inferomedial and superior middle of each corrugator, and one in the mid-line of the procerus muscle for a total dose of 20 Units\"}, {\"passage\": \"P3\", \"quote\": \"Retreatment of JEUVEAU should be administered no more frequently than every three months.\"}], \"message\": \"The PI supports the dosing as stated: 0.1 mL (4 Units) at five sites (two per corrugator, one in the procerus) for a total of 20 Units, with retreatment no more frequently than every three months. The PI does not state that JEUVEAU Units are not interchangeable with other botulinum toxin products, and that sentence is not supported by the passages provided, so it should be verified against the PI's dosing or interchangeability language or removed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4640,
+  "output_tokens": 339,
+  "cost_usd": 0.00101912,
+  "duration_ms": 3229
+ }
+}

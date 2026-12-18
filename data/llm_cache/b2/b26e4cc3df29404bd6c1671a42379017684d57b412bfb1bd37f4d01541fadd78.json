@@ -1,0 +1,17 @@
+{
+ "key": "b26e4cc3df29404bd6c1671a42379017684d57b412bfb1bd37f4d01541fadd78",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:46:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8977,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients weighing 15 kg and less:8,500 International Units (1 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P2\", \"quote\": \"Patients weighing more than 15 kg:17,000 International Units (2 mL) administered orally with each meal or snack.\"}, {\"passage\": \"P3\", \"quote\": \"Mix Sucraid with cold or room temperature water, milk or infant formula prior to administration.\"}, {\"passage\": \"P10\", \"quote\": \"Administer half of the dose at the beginning of the meal or snack and the other half of the dose during the meal or snack.\"}], \"message\": \"The PI's Dosage and Administration section supports each element of the claim: the weight-based doses of 8,500 IU (1 mL) and 17,000 IU (2 mL) with each meal or snack, mixing in cold or room temperature water, milk, or infant formula, and the half-at-start, half-during administration. The \\\"15 kg\\\" threshold comes from the dosing section, not the indication, so it does not broaden the population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6751,
+  "output_tokens": 1675,
+  "cost_usd": 0.0022711100000000002,
+  "duration_ms": 13899
+ }
+}

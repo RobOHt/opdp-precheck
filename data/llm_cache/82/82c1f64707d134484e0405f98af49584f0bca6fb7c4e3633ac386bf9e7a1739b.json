@@ -1,0 +1,17 @@
+{
+ "key": "82c1f64707d134484e0405f98af49584f0bca6fb7c4e3633ac386bf9e7a1739b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:04+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3486,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Hepatitis B virus becoming active again (called reactivation) may cause serious liver problems, including liver failure or death.\"}, {\"passage\": \"P1\", \"quote\": \"Serious, including life-threatening or fatal, bacterial, fungal, and new or reactivated viral infections have been observed during and following completion of treatment with anti-CD20 B-cell depleting therapies.\"}], \"message\": \"The infection, screening and dose-delay statements are supported by P1, P4 and P2. The hepatitis B screening sentence, however, does not say that HBV reactivation can cause serious liver problems, including liver failure or death, so the screening step reads as more reassuring than the PI supports.\", \"suggestion\": \"Your healthcare provider will screen you for hepatitis B before you start. Hepatitis B can become active again during or after treatment with Kesimpta, which may cause serious liver problems, including liver failure or death. Your provider should delay your Kesimpta dose if you have an active infection until it is gone.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4557,
+  "output_tokens": 2085,
+  "cost_usd": 0.0017500600000000001,
+  "duration_ms": 12177
+ }
+}

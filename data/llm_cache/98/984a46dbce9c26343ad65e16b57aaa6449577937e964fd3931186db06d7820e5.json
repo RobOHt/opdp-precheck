@@ -1,0 +1,17 @@
+{
+ "key": "984a46dbce9c26343ad65e16b57aaa6449577937e964fd3931186db06d7820e5",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3733,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"ANKTIVA in combination with Bacillus Calmette-Guérin (BCG) is indicated for the treatment of adult patients with BCG-unresponsive nonmuscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors.\"}], \"message\": \"The claim matches Indications and Usage: use with BCG, adults, BCG-unresponsive NMIBC with CIS with or without papillary tumors. No population, line of therapy or combination requirement is dropped.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4870,
+  "output_tokens": 249,
+  "cost_usd": 0.0126962,
+  "duration_ms": 3780
+ }
+}

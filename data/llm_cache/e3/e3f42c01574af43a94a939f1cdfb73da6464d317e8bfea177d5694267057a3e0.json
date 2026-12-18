@@ -1,0 +1,17 @@
+{
+ "key": "e3f42c01574af43a94a939f1cdfb73da6464d317e8bfea177d5694267057a3e0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:49+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3278,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common side effects of ZEPBOUND include:\"}], \"message\": \"The linked passages support only stomach (abdominal) pain and injection site reactions from this list. The 5% threshold, nausea, diarrhea, vomiting, constipation, indigestion, fatigue, allergic reactions, belching, hair loss and heartburn are not in these passages, so they need the full adverse reaction table to check. The claim also omits the 'greater than placebo' criterion the label uses and leaves out kidney problems, which the Medication Guide lists in the same section.\", \"suggestion\": \"The most common side effects of Zepbound reported in at least 5% of people and more often than with placebo include nausea, diarrhea, vomiting, constipation, stomach (abdominal) pain, and injection site reactions. Check the full list against the Adverse Reactions table before use, and add kidney problems (dehydration-related) to the list if the Medication Guide supports it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4609,
+  "output_tokens": 1963,
+  "cost_usd": 0.00179036,
+  "duration_ms": 10291
+ }
+}

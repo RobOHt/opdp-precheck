@@ -1,0 +1,17 @@
+{
+ "key": "25b2e964079b17e3ef236ee8f373d28322a741da684ce00bb0500a97ee7fdc2f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9592,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"PRE\", \"IND\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"TAZVERIK is indicated for the treatment of adult patients with relapsed or refractory (R/R) follicular lymphoma (FL) whose tumors are positive for an EZH2 mutation as detected by an FDA-approved test and who have received at least 2 prior systemic therapies.\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 34% (22%, 48%)\"}], \"message\": \"The figures match the PI, but they describe EZH2 wild-type patients, who are outside the indication, which covers only EZH2 mutation-positive R/R FL. Presenting this response and duration data promotes an unapproved use and implies a benefit the label does not grant.\", \"suggestion\": \"Remove the EZH2 wild-type results. Limit any efficacy statement to adult patients with R/R FL whose tumors are EZH2 mutation-positive, after at least 2 prior systemic therapies, noting the accelerated approval basis.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7516,
+  "output_tokens": 2016,
+  "cost_usd": 0.00272561,
+  "duration_ms": 10639
+ }
+}

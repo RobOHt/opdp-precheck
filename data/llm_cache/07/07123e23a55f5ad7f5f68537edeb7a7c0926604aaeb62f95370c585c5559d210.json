@@ -1,0 +1,17 @@
+{
+ "key": "07123e23a55f5ad7f5f68537edeb7a7c0926604aaeb62f95370c585c5559d210",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:10:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5040,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not address pricing or copay assistance, so this claim depends on program terms outside the PI. The asterisked footnote is cut off on the page, and it must state the eligibility limits (for example, commercially insured patients only) in full before submission.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adults to reduce cardiovascular death and cardiovascular-related hospitalization.\"}, {\"passage\": \"P3\", \"quote\": \"It is not known if ATTRUBY is safe and effective in children.\"}], \"message\": \"\\\"Right for you\\\" for anyone with ATTR-cardiac amyloidosis implies a broader population than the indication, which is limited to adults with ATTR-CM to reduce cardiovascular death and cardiovascular-related hospitalization. The PI states that safety and effectiveness in children are not known.\", \"suggestion\": \"If you have ATTR-cardiac amyloidosis (transthyretin-mediated cardiomyopathy), ask your cardiologist whether Attruby, which is indicated in adults to reduce cardiovascular death and cardiovascular-related hospitalization, may be right for you.\"}, {\"claim_id\": \"c19\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Figure 3: Time to First All-cause Mortality or Cardiovascular-Related Hospitalization over Month 30, mITT Population\"}], \"message\": \"The tagline implies Attruby improves daily living and quality of life, but the PI reports only cardiovascular death and cardiovascular-related hospitalization outcomes, and the passages provided contain no quality of life or patient-reported data.\", \"suggestion\": \"Attruby is indicated in adults with ATTR-CM to reduce cardiovascular death and cardiovascular-related hospitalization.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5507,
+  "output_tokens": 3128,
+  "cost_usd": 0.00266526,
+  "duration_ms": 15023
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "dabf1a9af505b1f583d825817d280756f6d4bf7e4030dfe963f0299a1366fb19",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:27:52+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4700,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"a risk of thyroid C-cell tumors (semaglutide causes them in rodents, and it is unknown whether Wegovy causes them, including medullary thyroid carcinoma, in humans)\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"a risk of thyroid C-cell tumors (semaglutide causes them in rodents, and it is unknown whether Wegovy causes them, including medullary thyroid carcinoma, in humans)\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"inflammation of the pancreas (pancreatitis)\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"gallbladder problems including gallstones\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"low blood sugar in people with type 2 diabetes\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"dehydration that can cause kidney problems\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"severe stomach problems\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"serious allergic reactions\"}, {\"risk\": \"R9\", \"present\": true, \"piece_quote\": \"changes in vision in people with type 2 diabetes\"}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"increased heart rate\"}, {\"risk\": \"R11\", \"present\": true, \"piece_quote\": \"depression or thoughts of suicide\"}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"food or liquid getting into the lungs during surgery or other procedures that use anesthesia or deep sedation\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risks appear only as one dense run-on sentence with no heading or visible emphasis, and the text shows no benefit claims to compare against, so comparable prominence cannot be confirmed.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Entire indication is absent: the piece never states what Wegovy is for\", \"Chronic weight management with reduced calorie diet and increased physical activity, for adults and pediatric patients aged 12 years and older with obesity\", \"Adults with overweight only in the presence of at least one weight-related comorbid condition\", \"Reduction of major adverse CV events (CV death, non-fatal MI, non-fatal stroke) in adults with established CV disease and obesity or overweight\", \"Treatment of noncirrhotic MASH with moderate to advanced liver fibrosis (F2 to F3) in adults, under accelerated approval\", \"Limitation of use: not recommended in combination with other semaglutide-containing products or any other GLP-1 receptor agonist\"], \"message\": \"The piece contains no indication statement, so readers cannot tell what Wegovy is approved for or for whom. It needs the full indications, including the population limits, the accelerated-approval status of the MASH indication, and the coadministration limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3234,
+  "output_tokens": 2973,
+  "cost_usd": 0.0024663,
+  "duration_ms": 12614
+ }
+}

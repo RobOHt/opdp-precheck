@@ -1,0 +1,17 @@
+{
+ "key": "37e15849d9e13a50165bfa6e563a63083c22f114a6d33070d7e1b5c5d59ea7b2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:00:28+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3238,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"Unscheduled Bleeding/Spotting Days per Treatment Cycle\"}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows no benefit claim to compare against and no boxed warning or risk statement, so its only risk-related content is a single bleeding statistic presented as data rather than as a risk message.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece gives no statement of what NEXTSTELLIS is for, so the indication to prevent pregnancy is absent.\", \"The population (females of reproductive potential) is not stated.\", \"The limitation of use that NEXTSTELLIS may be less effective in females with a BMI of 30 kg/m² or greater is omitted.\"], \"message\": \"The piece contains no indication statement, so readers cannot tell that the product is a contraceptive for females of reproductive potential. It also omits the BMI ≥30 kg/m² limitation of reduced effectiveness.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2833,
+  "output_tokens": 1604,
+  "cost_usd": 0.0016649,
+  "duration_ms": 8243
+ }
+}

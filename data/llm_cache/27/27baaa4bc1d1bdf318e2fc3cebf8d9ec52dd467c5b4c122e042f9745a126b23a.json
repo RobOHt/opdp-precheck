@@ -1,0 +1,17 @@
+{
+ "key": "27baaa4bc1d1bdf318e2fc3cebf8d9ec52dd467c5b4c122e042f9745a126b23a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:07:49+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 4073,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Contrave can cause serious side effects, including suicidal thoughts or actions.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Bupropion, one of the ingredients in Contrave, has caused some people to have suicidal thoughts or actions or unusual changes in behavior.\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains no benefit claims to compare against, and its suicidality risk text sits in the main body rather than a footer or link, so prominence cannot be faulted on this text, though most PI risks are absent (see risks).\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement appears in the piece, so it does not say Contrave is for chronic weight management\", \"Omits that it is an adjunct to a reduced-calorie diet and increased physical activity\", \"Omits that it is for adults only\", \"Omits the BMI thresholds: 30 kg/m2 or greater (obese), or 27 kg/m2 or greater (overweight) with at least one weight-related comorbid condition\", \"Omits the limitation that its effect on cardiovascular morbidity and mortality has not been established\", \"Omits the limitation that safety and effectiveness with other weight-loss products, including prescription drugs, over-the-counter drugs, and herbal preparations, have not been established\"], \"message\": \"The piece never states what Contrave is indicated for, so readers cannot tell who it is for or how it should be used. It should add the chronic weight management indication with its adult BMI and comorbidity criteria, the diet and physical activity requirement, and both limitations of use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2988,
+  "output_tokens": 3011,
+  "cost_usd": 0.0024297,
+  "duration_ms": 14673
+ }
+}

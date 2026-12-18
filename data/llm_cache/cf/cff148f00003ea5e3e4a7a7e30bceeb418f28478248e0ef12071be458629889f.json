@@ -1,0 +1,17 @@
+{
+ "key": "cff148f00003ea5e3e4a7a7e30bceeb418f28478248e0ef12071be458629889f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:28+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3978,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Patients with large, centrally located tumors, cavitating tumors, or extensive tumors extrinsic to the bronchus are at high risk for fatal massive hemoptysis.\"}, {\"passage\": \"P4\", \"quote\": \"PDT is contraindicated in patients with tumors eroding into a major blood vessel.\"}, {\"passage\": \"P3\", \"quote\": \"PHOTOFRIN followed by PDT can cause treatment-induced inflammation and obstruct the main airway.\"}, {\"passage\": \"P2\", \"quote\": \"Monitor patients closely between the laser light therapy and the mandatory debridement bronchoscopy for any evidence of respiratory distress.\"}], \"message\": \"Each risk statement matches the PI: high risk of fatal massive hemoptysis in the listed tumor types (P1), PDT contraindicated with tumors eroding into a major blood vessel (P4), treatment-induced inflammation that can obstruct the main airway (P3), and close respiratory monitoring before the mandatory debridement bronchoscopy (P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4789,
+  "output_tokens": 1278,
+  "cost_usd": 0.0015576599999999998,
+  "duration_ms": 9763
+ }
+}

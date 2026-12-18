@@ -1,0 +1,17 @@
+{
+ "key": "8f58a870e2e227ef2e979d62c99956525d30896d63e25373a62f8e07139f3fdb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6609,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A double-blind, randomized, placebo-controlled, parallel-group study was conducted in pediatric patients 6 to 12 years of age (N=584)\"}, {\"passage\": \"P2\", \"quote\": \"Significant improvements on the ADHD-RS-IV, based upon teacher ratings of attention and hyperactivity, were observed for all doses compared to patients who received placebo, for all three weeks\"}, {\"passage\": \"P3\", \"quote\": \"The safety and efficacy of ADZENYS XR-ODT has been established based on adequate and well-controlled studies of mixed salts of a single-entity amphetamine product extended-release capsules in the treatment of ADHD.\"}], \"message\": \"The PI supports this claim as stated: the 584-patient, placebo-controlled study in children 6 to 12 years, with significant teacher-rated ADHD-RS-IV improvements at all doses over three weeks, is reported in P1 and P2, and P3 confirms that effectiveness rests on MAS ER studies. The claim discloses the studied product, and its population falls within the indication of 6 years and older.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6026,
+  "output_tokens": 2239,
+  "cost_usd": 0.0023824099999999997,
+  "duration_ms": 11679
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "73f9149525efe96226fdbd9bfaccd2f591025447c64703879bc149dbee5dd7c0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:33:26+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5496,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\", \"SUP\", \"QOL\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"If you have vomiting or diarrhea for more than 1 day, your birth control pills may not work as well.\"}, {\"passage\": \"P2\", \"quote\": \"SLYND progestin-only oral contraceptive lowers the risk of becoming pregnant primarily by suppressing ovulation.\"}], \"message\": \"The claim compares SLYND's 24-hour missed pill window to combined oral contraceptives and promises 'freedom,' but the supplied PI passages do not contain a missed-pill window or any comparison with combined pills, and they warn that vomiting or diarrhea for more than 1 day can make the pill work less well. The 'freedom' wording is a quality-of-life implication with no supporting PRO evidence in the passages.\", \"suggestion\": \"SLYND is a progestin-only pill for preventing pregnancy. Missed-dose timing and what to do after vomiting or diarrhea are described in the prescribing information; see the full dosing instructions before use.\"}, {\"claim_id\": \"c2\", \"verdict\": \"overstated\", \"categories\": [\"IND\", \"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"SLYND is a birth control pill (oral contraceptive) also called a POP (progestin only pill) that is used by females who can become pregnant to prevent pregnancy.\"}, {\"passage\": \"P4\", \"quote\": \"Carefully observe females for a history of depression and discontinue SLYND if depression recurs to a serious degree.\"}], \"message\": \"The claim suggests SLYND is a general birth control option for any patient, but the indication is prevention of pregnancy in females of reproductive potential, and the PI calls for careful observation of patients with a history of depression and discontinuation if serious depression recurs. The phrase 'periods on a schedule' is not addressed in the passages and implies a predictable bleeding pattern the PI does not describe.\", \"suggestion\": \"Offer SLYND as a progestin-only oral contraceptive to prevent pregnancy for females of reproductive potential. Patients with a history of depression should be carefully observed, and bleeding patterns can vary.\"}, {\"claim_id\": \"c3\", \"verdict\": \"not_assessed\", \"categories\": [], \"evidence\": [], \"message\": \"This is a call to action directing readers to find the right birth control for their patients, which is promotional wording about the product rather than a specific efficacy, safety or indication claim; the claim's implied benefit is covered by c1 and c2.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4934,
+  "output_tokens": 878,
+  "cost_usd": 0.0013755199999999999,
+  "duration_ms": 6173
+ }
+}

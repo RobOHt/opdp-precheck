@@ -1,0 +1,17 @@
+{
+ "key": "11c0b3a01ff1b2b9f88b58254b6649495aff9d52785bc182b16303ef8571221d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:51:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6775,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"BEYFORTUS | N: 994 | Incidence % (n): 1.2% (12) | Efficacy (95% CI): 74.9% (50.6, 87.3)\"}, {\"passage\": \"P2\", \"quote\": \"Placebo | N: 496 | Incidence % (n): 5.0% (25) | Efficacy (95% CI): 74.9% (50.6, 87.3)\"}, {\"passage\": \"P5\", \"quote\": \"BEYFORTUS was evaluated in one Phase 3 randomized, double-blind, placebo-controlled multicenter trial, Trial 04, for the prevention of MA RSV LRTI in term and late preterm infants GA greater than or equal to 35 weeks entering their first RSV season.\"}], \"message\": \"The PI's Trial 04 results match the claim: 1.2% with BEYFORTUS vs 5.0% with placebo, efficacy 74.9% (95% CI 50.6, 87.3), through 150 days post dose. The 1,490-infant primary cohort, the design and the population also match. The comparison is against placebo, as the PI reports, not a head-to-head comparison with another drug.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6375,
+  "output_tokens": 936,
+  "cost_usd": 0.025884500000000005,
+  "duration_ms": 7526
+ }
+}

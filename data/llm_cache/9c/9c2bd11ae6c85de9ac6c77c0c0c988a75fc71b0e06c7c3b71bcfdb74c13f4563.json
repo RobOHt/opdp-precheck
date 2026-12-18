@@ -1,0 +1,17 @@
+{
+ "key": "9c2bd11ae6c85de9ac6c77c0c0c988a75fc71b0e06c7c3b71bcfdb74c13f4563",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:09:39+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 5179,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Nilotinib prolongs the QT interval\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Nilotinib prolongs the QT interval\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"sudden deaths have been reported in patients receiving nilotinib\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R16\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R17\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The excerpt contains only boxed-warning risk text and no benefit claims to compare against, so no prominence imbalance is shown in the text provided, though this is a limited view of the full piece.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece contains no indication statement at all, so the disease, population, and use context are not stated\", \"Adult-only population restriction is not communicated\", \"Limitation to Ph+ CML in chronic phase and accelerated phase is not communicated\", \"Limitation to newly diagnosed patients or patients resistant or intolerant to prior imatinib-containing therapy is not communicated\"], \"message\": \"The piece does not state what DANZITEN is indicated for, so none of the PI's population, disease phase, or line-of-therapy limits are conveyed. The piece should add an indication statement that includes these limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3513,
+  "output_tokens": 2067,
+  "cost_usd": 0.0021384999999999998,
+  "duration_ms": 13748
+ }
+}

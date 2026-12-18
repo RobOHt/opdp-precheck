@@ -1,0 +1,17 @@
+{
+ "key": "3885cf59f16ed1f7163740487a20ee649eed178ff769ae14611da16d4431fb23",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:21:53+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3887,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Based on subject diaries from four clinical trials of SLYND, 64.4% of females experienced unscheduled bleeding at Cycle 1.\"}], \"message\": \"The figures match the adult Safety Set in Table 5 (P5, P6), but the PI does not attribute that table to Study CF111/303 alone; P4 says the bleeding data come from four clinical trials. Confirm the source trial before naming a single study for these figures.\", \"suggestion\": \"In adult females in clinical trials of SLYND, the percentage with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13, and unscheduled bleeding or spotting decreased from 61% to 40%.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5074,
+  "output_tokens": 2232,
+  "cost_usd": 0.00208696,
+  "duration_ms": 11211
+ }
+}

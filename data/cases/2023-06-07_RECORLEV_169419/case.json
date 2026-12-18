@@ -1,0 +1,208 @@
+{
+ "letter": {
+  "letter_id": "2023-06-07_RECORLEV_169419",
+  "date": "2023-06-07",
+  "letter_type": "untitled",
+  "company": "Xeris Pharmaceuticals, Inc.",
+  "brand": "RECORLEV",
+  "generic": "levoketoconazole",
+  "letter_url": "https://www.fda.gov/media/169419/download",
+  "material_type": "consumer webpages",
+  "material_description": "The \"What is Recorlev?\" and \"Taking Recorlev\" webpages of the Recorlev consumer website (US-REC-21-00033 [v1.0]).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/169418/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2023-06-07_RECORLEV_169419/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc",
+   "version": 6,
+   "published_date": "2023-06-02",
+   "effective_date": "20230531",
+   "path": "data/raw/labels/d4c5fead-bc4a-fb02-e053-2a95a90ae4fc/v6.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 15 page PDF with no text layer (OCR only).",
+  "categories": [
+   "EFF",
+   "RISK",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r1",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "claim",
+   "claim_text": "67% of patients who moved on to the second part of the study had normal cortisol levels by the end of the study",
+   "location": "\"What is Recorlev?\" webpage, SONICS study presentation",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The PI's Clinical Studies section shows that of the 77 SONICS patients who entered the maintenance phase only 38% had normal cortisol at the end of maintenance and 21% at the end of extended evaluation; the 67% is from the end of the titration phase, not the end of the study.",
+   "fda_quote": "Therefore, suggesting that 67% of patients who “moved on to the second part of the study” had normal cortisol levels by the end of the study significantly overstates the efficacy of the product.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r2",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "\"What is Recorlev?\" webpage, SONICS study presentation",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The SONICS results are presented without the PI's statement that 51% of patients discontinued treatment prematurely, so the results should be interpreted with caution; omitting it keeps readers from evaluating the results.",
+   "fda_quote": "Furthermore, the presentation omits material information necessary to interpret any study results from the SONICS study (Study 2).",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668"
+   ],
+   "omitted_risks": [
+    "14 CLINICAL STUDIES"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r3",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "claim",
+   "claim_text": "Recorlev - More patients (52%) who were on a stable and steady dose of Recorlev had normal cortisol levels",
+   "location": "\"What is Recorlev?\" webpage, LOGICS study presentation",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The 52% comes from the 21 patients randomized to Recorlev in the LOGICS withdrawal phase, an enriched subset of the 79 who started titration and had already tolerated and responded to the drug, so it does not represent the general experience of patients.",
+   "fda_quote": "This claim creates a misleading impression regarding the efficacy of Recorlev because it implies that the results represent the general experience of patients with the drug.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r4",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "claim",
+   "claim_text": "Side effects can occur with Recorlev, including some that are serious",
+   "location": "\"Taking Recorlev\" webpage, \"Monitoring and side effects\" section",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The statement acknowledges serious side effects without any information about the boxed warnings for hepatotoxicity and QT prolongation or the specific, potentially fatal side effects, which minimizes the risks.",
+   "fda_quote": "This presentation minimizes the serious and significant risks associated with the use of Recorlev by acknowledging that “[s]ide effects can occur with Recorlev, including some that are serious,” without discussing information regarding Recorlev’s boxed warnings or specific side effects associated with the drug, including those that are potentially fatal.",
+   "label_sections_cited": [
+    "BOXED WARNING",
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339",
+    "Ldc338cd0-5076-412b-b401-8ca714e425af",
+    "Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r5",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "claim",
+   "claim_text": "Heart and liver tests before and during treatment with Recorlev will help your doctor avoid side effects",
+   "location": "\"Taking Recorlev\" webpage, \"Monitoring and side effects\" section",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The claim suggests heart and liver tests alone let patients avoid side effects, while the PI carries boxed warnings for hepatotoxicity (fatal outcomes, liver transplantation) and QT prolongation and reports drug induced liver injury in 13% and QTcF increases over 60 msec in 14.7% of patients.",
+   "fda_quote": "Additionally, this presentation suggests that heart and liver tests alone will enable patients to “avoid” side effects altogether.",
+   "label_sections_cited": [
+    "BOXED WARNING",
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339",
+    "Ldc338cd0-5076-412b-b401-8ca714e425af",
+    "Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2023-06-07_RECORLEV_169419#r6",
+   "letter_id": "2023-06-07_RECORLEV_169419",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "\"Taking Recorlev\" webpage, \"INDICATION AND IMPORTANT SAFETY INFORMATION\" section",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The boxed warnings for hepatotoxicity and QT prolongation are relegated to the middle of the consolidated safety section, after the contraindications and indication, with no signal, so the page minimizes these potentially fatal risks.",
+   "fda_quote": "The overall effect of this webpage’s presentation of risk information undermines the communication of the significant and potentially fatal risks associated with Recorlev and thereby misleadingly minimizes the risks associated with the use of Recorlev.",
+   "label_sections_cited": [
+    "BOXED WARNING"
+   ],
+   "label_section_ids": [
+    "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339"
+   ],
+   "omitted_risks": [
+    "WARNING: HEPATOTOXICITY AND QT PROLONGATION",
+    "5.1 Hepatotoxicity",
+    "5.2 QT Prolongation"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/d4c5fead-bc4a-fb02-e053-2a95a90ae4fc/v6.xml"
+}

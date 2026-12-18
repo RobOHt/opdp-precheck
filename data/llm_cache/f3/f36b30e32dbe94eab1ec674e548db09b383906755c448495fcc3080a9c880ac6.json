@@ -1,0 +1,17 @@
+{
+ "key": "f36b30e32dbe94eab1ec674e548db09b383906755c448495fcc3080a9c880ac6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:57:31+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2142,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"HEMADY is indicated in combination with other anti-myeloma products for the treatment of adults with multiple myeloma (MM).\"}, {\"passage\": \"P2\", \"quote\": \"The recommended dosage of HEMADY is 20 mg or 40 mg, orally, once daily, on specific days depending on the treatment regimen.\"}], \"message\": \"The indication matches P1, but the claim presents the product as 20 mg tablets only. The PI reports dosing of 20 mg or 40 mg, and the cited passages do not state a tablet strength, so the 20 mg tablet descriptor is not supported. The automated check treated the 20 mg dose as a tablet strength.\", \"suggestion\": \"HEMADY (dexamethasone) is indicated in combination with other anti-myeloma products for the treatment of adults with multiple myeloma.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3721,
+  "output_tokens": 1565,
+  "cost_usd": 0.00135832,
+  "duration_ms": 7786
+ }
+}

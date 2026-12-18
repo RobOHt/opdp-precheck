@@ -1,0 +1,17 @@
+{
+ "key": "bd9e9438bc757a2730b2d99fa05de045782264571d6de36d88141917f5d7bf42",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:11:32+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2885,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no information about pricing, co-pays or patient assistance, so this claim can only be checked against the JubliaRx program terms and eligibility rules. The qualifier 'Eligibility restrictions may apply' does not change the core $0 claim, and the restriction should be stated with equal prominence.\", \"suggestion\": \"Commercially insured patients who meet program eligibility criteria may pay as little as $0 for JUBLIA. Restrictions apply. See JubliaRx.com for full terms.\"}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses fear, emotional wellbeing or patient-reported outcomes; the PI reports only the indication and adverse reactions. The line implies a psychological or quality-of-life benefit that the PI does not establish.\", \"suggestion\": \"Remove this claim. A compliant statement limited to the PI is: JUBLIA is indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4586,
+  "output_tokens": 1518,
+  "cost_usd": 0.00157161,
+  "duration_ms": 8065
+ }
+}

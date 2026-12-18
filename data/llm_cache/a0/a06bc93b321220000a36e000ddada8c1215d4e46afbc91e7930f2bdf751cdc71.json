@@ -1,0 +1,17 @@
+{
+ "key": "a06bc93b321220000a36e000ddada8c1215d4e46afbc91e7930f2bdf751cdc71",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:51+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5059,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"RATIONALE-302 (NCT03430843) was a multicenter, randomized (1:1), open-label trial in 512 adult patients with unresectable advanced or metastatic ESCC who progressed on or after prior systemic chemotherapy.\"}, {\"passage\": \"P4\", \"quote\": \"Overall Survival | Median (months) (95% CI) | TEVIMBRA (N=256): 8.6 (7.5, 10.4) | ICC (N=256): 6.3 (5.3, 7)\"}, {\"passage\": \"P7\", \"quote\": \"Recommended Dosage of TEVIMBRA: 150 mg every 2 weeks OR 200 mg every 3 weeks OR 300 mg every 4 weeks OR 400 mg every 6 weeks\"}], \"message\": \"The PI supports the claim: in RATIONALE-302, a randomized, open-label trial of 512 adults, median OS was 8.6 vs 6.3 months against investigator's choice chemotherapy (HR 0.7, 95% CI 0.57 to 0.85; p=0.0001), and 200 mg every 3 weeks is a listed dosage. The open-label design is disclosed accurately and the comparison is a randomized comparison within the same trial, so no external reference is needed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5686,
+  "output_tokens": 2442,
+  "cost_usd": 0.00239316,
+  "duration_ms": 11318
+ }
+}

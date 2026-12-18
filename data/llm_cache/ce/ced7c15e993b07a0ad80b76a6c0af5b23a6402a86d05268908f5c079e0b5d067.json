@@ -1,0 +1,17 @@
+{
+ "key": "ced7c15e993b07a0ad80b76a6c0af5b23a6402a86d05268908f5c079e0b5d067",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:00+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 2086,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"KESIMPTA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.\"}], \"message\": \"The claim matches the Indications and Usage: relapsing forms of MS in adults, including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease. It names all three subtypes and the adult population without broadening them.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4187,
+  "output_tokens": 235,
+  "cost_usd": 0.009907200000000001,
+  "duration_ms": 3140
+ }
+}

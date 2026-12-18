@@ -1,0 +1,1032 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "913552ef-875d-4cb7-bf05-a7d20a394c38",
+  "version": 5,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 22747,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "428c2f04896f6fc7",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ATTRUBY is indicated for the treatment of the cardiomyopathy of wild-type or variant transthyretin-mediated amyloidosis (ATTR-CM) in adult",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 238
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION ATTRUBY is a prescription medicine used to treat adults with a disease that affects the heart muscle called cardiomyopat",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 19804,
+      "text_end_index__sys": 19995
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The efficacy of ATTRUBY was demonstrated in a multicenter, international, randomized, double-blind, placebo-controlled study in 611 adult",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 14089,
+      "text_end_index__sys": 14308
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 At month 30, the LS mean difference (95% CI) in change from baseline in 6MWD was 40 [21, 58] meters (p < 0.0001) and change from baseline",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16272,
+      "text_end_index__sys": 16480
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CVH was reported in 27% and 43% of participants in the ATTRUBY and placebo groups, respectively.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15772,
+      "text_end_index__sys": 15868
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Cardiovascular-related hospitalizations include cardiovascular hospitalizations and urgent unplanned visits requiring treatment with intr",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 18064,
+      "text_end_index__sys": 18250
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 There was a higher frequency of gastrointestinal (GI) adverse reactions such as diarrhea 11.6% versus 7.6% and upper abdominal pain 5.5%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1295,
+      "text_end_index__sys": 1494
+     }
+    }
+   ],
+   "anchor_keys": [
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s1#p1",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s54#p2",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p1",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p5",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p14",
+    "913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s7#p2"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is a fragment of a lead-in line in a TV script (\"A diagnosis—\") that makes no claim by itself about the drug; it is judged together with c2.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       47.0,
+       179.5,
+       148.5,
+       179.5,
+       47.0,
+       166.5,
+       148.5,
+       166.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): Together with c1, \"A diagnosis doesn't define you\" implies the drug lets patients live unaffected by ATTR-CM, a daily-life benefit. No PI passage was retrieved and the PI does not report such an outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       541.5,
+       176.0,
+       685.0,
+       176.0,
+       541.5,
+       162.0,
+       685.0,
+       162.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "So, why would life with ATTR-CM define you?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       289.0,
+       184.0,
+       45.0,
+       169.5,
+       289.0,
+       169.5,
+       43.5,
+       169.0,
+       77.0,
+       169.0,
+       43.5,
+       153.0,
+       77.0,
+       153.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The rhetorical question implies that taking Attruby keeps ATTR-CM from defining a patient's life, a daily-life benefit. The PI supports only reduction of cardiovascular death and cardiovascular-related hospitalization and reports no such outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       289.0,
+       184.0,
+       45.0,
+       169.5,
+       289.0,
+       169.5,
+       43.5,
+       169.0,
+       77.0,
+       169.0,
+       43.5,
+       153.0,
+       77.0,
+       153.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Attruby is an oral medicine used to treat—",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       305.0,
+       184.0,
+       45.0,
+       170.0,
+       305.0,
+       170.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s54#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "IMPACT ON HEALTH-RELATED QUALITY OF LIFE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       130.5,
+       446.5,
+       232.0,
+       446.5,
+       130.5,
+       437.0,
+       232.0,
+       437.0,
+       108.0,
+       435.5,
+       257.0,
+       435.5,
+       108.0,
+       415.5,
+       257.0,
+       415.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The heading claims an impact on health-related quality of life. The retrieved passages do not report a KCCQ-OS result and describe the demonstrated efficacy only in terms of the primary outcomes; the heading names a benefit the PI does not establish.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       130.5,
+       446.5,
+       232.0,
+       446.5,
+       130.5,
+       437.0,
+       232.0,
+       437.0,
+       108.0,
+       435.5,
+       257.0,
+       435.5,
+       108.0,
+       415.5,
+       257.0,
+       415.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "At the end of the 30-month study of adults with ATTR-CM, on average, people taking and not taking Attruby experienced a decline in their KCCQ-OS, a measure of health-related quality of life.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       99.0,
+       277.5,
+       283.0,
+       277.5,
+       99.0,
+       267.5,
+       283.0,
+       267.5,
+       98.5,
+       269.5,
+       279.0,
+       269.5,
+       98.5,
+       259.0,
+       279.0,
+       259.0,
+       99.0,
+       261.5,
+       238.0,
+       261.5,
+       99.0,
+       251.0,
+       238.0,
+       251.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QOL, SEC): The claim says patients on and off Attruby both declined, but the PI reports a 10-point LS mean difference in KCCQ-OS change favoring Attruby at Month 30, a secondary analysis. Describing it as a decline in both groups with no difference, and labeling KCCQ-OS as a measure of quality of life, misrepresents what the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       99.0,
+       277.5,
+       283.0,
+       277.5,
+       99.0,
+       267.5,
+       283.0,
+       267.5,
+       98.5,
+       269.5,
+       279.0,
+       269.5,
+       98.5,
+       259.0,
+       279.0,
+       259.0,
+       99.0,
+       261.5,
+       238.0,
+       261.5,
+       99.0,
+       251.0,
+       238.0,
+       251.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement that people taking Attruby saw an impact on health-related quality of life is not supported by the passages listed (none address KCCQ-OS or quality of life). The PI does not establish a quality of life claim in this form, and the vague wording does not say what the impact was.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       44.5,
+       184.5,
+       387.0,
+       184.5,
+       44.5,
+       169.5,
+       387.0,
+       169.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Impact on health-related quality of life",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       45.0,
+       160.5,
+       294.0,
+       160.5,
+       45.0,
+       145.0,
+       294.0,
+       145.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The on-screen text claims an impact on health-related quality of life, but the listed passages report no quality of life or patient-reported result. The wording does not convey what was measured or in which direction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       45.0,
+       160.5,
+       294.0,
+       160.5,
+       45.0,
+       145.0,
+       294.0,
+       145.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim refers to quality of life, but the PI passages listed report no quality of life benefit for Attruby. P10 only describes how KCCQ-OS was analyzed and reports no result, and the claim cites no PI-based PRO result. The listed pharmacokinetic passages (P1, P2) do not bear on it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       542.0,
+       184.0,
+       717.0,
+       184.0,
+       542.0,
+       169.5,
+       717.0,
+       169.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "50% LESS LIKELY TO BE HOSPITALIZED FOR HEART ISSUES",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       227.5,
+       454.5,
+       378.0,
+       454.5,
+       227.5,
+       437.0,
+       378.0,
+       437.0,
+       234.0,
+       437.0,
+       371.0,
+       437.0,
+       234.0,
+       427.0,
+       371.0,
+       427.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The headline says patients are \"50% less likely to be hospitalized,\" which reads as a 50% reduction in the risk of being hospitalized. The PI reports CVH in 27% vs 43% of participants (about a 37% relative difference in patients hospitalized); the 0.3 vs 0.6 figure is a mean event rate per year, not a likelihood of hospitalization. The PI reports CVH as part of the primary composite endpoint with all-cause mortality, not as a standalone result.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       227.5,
+       454.5,
+       378.0,
+       454.5,
+       227.5,
+       437.0,
+       378.0,
+       437.0,
+       234.0,
+       437.0,
+       371.0,
+       437.0,
+       234.0,
+       427.0,
+       371.0,
+       427.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "(0.3 VS 0.6 VISITS PER YEAR)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       255.5,
+       427.0,
+       351.5,
+       427.0,
+       255.5,
+       418.5,
+       351.5,
+       418.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The figures match the PI, but the PI describes them as the mean number of cardiovascular-related hospitalization events per year, and the claim says only \"visits\" and gives no comparator. \"Visits\" also broadens the PI's definition, which includes cardiovascular hospitalizations and urgent unplanned visits requiring IV diuretic. The comparator (placebo) and the CVH definition are not stated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       255.5,
+       427.0,
+       351.5,
+       427.0,
+       255.5,
+       418.5,
+       351.5,
+       418.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In a 30-month study of adults with ATTR-CM, people taking Attruby were, on average, 50% less likely to be hospitalized due to heart issues than people who were not taking Attruby (0.3 vs 0.6 visits per year).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       98.5,
+       280.5,
+       298.5,
+       280.5,
+       98.5,
+       268.5,
+       298.5,
+       268.5,
+       99.5,
+       270.0,
+       296.5,
+       270.0,
+       99.5,
+       260.0,
+       296.5,
+       260.0,
+       98.5,
+       262.0,
+       244.5,
+       262.0,
+       98.5,
+       251.5,
+       244.5,
+       251.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): \"50% less likely to be hospitalized\" is a statement about likelihood of hospitalization, but the PI reports 27% vs 43% of participants with CVH, and 0.3 vs 0.6 events per year is an event rate. The claim also says \"hospitalized due to heart issues\" without noting that the PI's definition of CVH includes urgent unplanned visits requiring IV diuretic.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       98.5,
+       280.5,
+       298.5,
+       280.5,
+       98.5,
+       268.5,
+       298.5,
+       268.5,
+       99.5,
+       270.0,
+       296.5,
+       270.0,
+       99.5,
+       260.0,
+       296.5,
+       260.0,
+       98.5,
+       262.0,
+       244.5,
+       262.0,
+       98.5,
+       251.5,
+       244.5,
+       251.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "50% less likely to be hospitalized—",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       45.5,
+       188.0,
+       267.0,
+       188.0,
+       45.5,
+       174.0,
+       267.0,
+       174.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The spoken claim of \"50% less likely to be hospitalized\" implies a 50% reduction in the likelihood of hospitalization, but the PI reports 27% vs 43% of participants with CVH. The 50% figure derives from the event rate (0.3 vs 0.6 per year), not from the proportion of patients hospitalized.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       45.5,
+       188.0,
+       267.0,
+       188.0,
+       45.5,
+       174.0,
+       267.0,
+       174.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "—for heart issues, giving you more chances to do—",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       542.0,
+       184.0,
+       851.0,
+       184.0,
+       542.0,
+       170.0,
+       851.0,
+       170.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s50#p14}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s54#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim implies patients get more chances to do things they enjoy, a quality of life or functional benefit the PI does not report. The PI supports only a reduction in death and cardiovascular-related hospitalization, and the passages listed give no 0.3 vs 0.6 visits-per-year figure or any patient-reported or daily-life outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       542.0,
+       184.0,
+       851.0,
+       184.0,
+       542.0,
+       170.0,
+       851.0,
+       170.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): \"What you love with who you love\" completes the lifestyle claim and implies a benefit to daily life and activities. The PI passages listed report no quality of life or functional benefit for Attruby.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       263.0,
+       184.0,
+       45.0,
+       170.0,
+       263.0,
+       170.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The most common side effects were mild and included diarrhea —",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       45.5,
+       184.0,
+       304.0,
+       184.0,
+       45.5,
+       171.0,
+       304.0,
+       171.0,
+       45.5,
+       168.5,
+       185.5,
+       168.5,
+       45.5,
+       155.5,
+       185.5,
+       155.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s7#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s7#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The claim says the most common side effects \"were mild,\" which generalizes beyond the PI. The PI states that the majority (not all) of the GI adverse reactions were mild, and gives the rates (diarrhea 11.6% vs 7.6%; upper abdominal pain 5.5% vs 1.4%). The claim omits that the rates were higher than placebo and \"abdominal pain\" drops the PI's \"upper abdominal pain.\"",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       45.5,
+       184.0,
+       304.0,
+       184.0,
+       45.5,
+       171.0,
+       304.0,
+       171.0,
+       45.5,
+       168.5,
+       185.5,
+       168.5,
+       45.5,
+       155.5,
+       185.5,
+       155.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The most common side effects were mild and included diarrhea and abdominal pain.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       46.0,
+       119.0,
+       310.0,
+       119.0,
+       46.0,
+       106.0,
+       310.0,
+       106.0,
+       45.5,
+       102.5,
+       286.0,
+       102.5,
+       45.5,
+       90.0,
+       286.0,
+       90.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s7#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s7#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The PI reports that diarrhea and upper abdominal pain were more frequent with ATTRUBY than placebo, and that the majority (not all) of these GI reactions were mild. Saying the most common side effects 'were mild' without the rates or the placebo comparison minimizes the risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       46.0,
+       119.0,
+       310.0,
+       119.0,
+       46.0,
+       106.0,
+       310.0,
+       106.0,
+       45.5,
+       102.5,
+       286.0,
+       102.5,
+       45.5,
+       90.0,
+       286.0,
+       90.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "If you have ATTR-cardiac amyloidosis, ask your cardiologist if Attruby is right for you.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       408.5,
+       184.0,
+       45.0,
+       169.5,
+       408.5,
+       169.5,
+       44.5,
+       169.5,
+       172.0,
+       169.5,
+       44.5,
+       153.5,
+       172.0,
+       153.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The call to action refers to 'ATTR-cardiac amyloidosis' without stating the PI indication: treatment of ATTR-CM in adults to reduce cardiovascular death and cardiovascular-related hospitalization. It does not say which patients or what benefit the drug is approved for.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       45.0,
+       184.0,
+       408.5,
+       184.0,
+       45.0,
+       169.5,
+       408.5,
+       169.5,
+       44.5,
+       169.5,
+       172.0,
+       169.5,
+       44.5,
+       153.5,
+       172.0,
+       153.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The copay offer is a financial program claim, and no listed PI passage addresses it (the passages concern animal reproductive data). It would need to be checked against the copay program terms and eligibility criteria.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       45.5,
+       119.0,
+       171.0,
+       119.0,
+       45.5,
+       105.5,
+       171.0,
+       105.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It's time to get busy livin’.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       541.5,
+       183.0,
+       717.5,
+       183.0,
+       541.5,
+       167.5,
+       717.5,
+       167.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:913552ef-875d-4cb7-bf05-a7d20a394c38:v5:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): In a prescription drug ad, 'It's time to get busy livin'' implies the drug improves daily life and function. The PI reports no quality of life or functional benefit; the indication is limited to reducing cardiovascular death and cardiovascular-related hospitalization.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       541.5,
+       183.0,
+       717.5,
+       183.0,
+       541.5,
+       167.5,
+       717.5,
+       167.5
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

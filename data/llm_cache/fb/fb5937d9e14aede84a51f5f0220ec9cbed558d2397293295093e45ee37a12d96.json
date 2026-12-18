@@ -1,0 +1,17 @@
+{
+ "key": "fb5937d9e14aede84a51f5f0220ec9cbed558d2397293295093e45ee37a12d96",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:43:01+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2043,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no benefit claims and none of the PI risks, only a single sentence listing common adverse reactions, so the boxed-level and Warnings and Precautions risks receive no prominence at all.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Adult population restriction\", \"BCG-unresponsive requirement (prior BCG treatment failure)\", \"Non-muscle invasive bladder cancer (NMIBC) as the disease\", \"Carcinoma in situ (CIS) as the tumor type treated\", \"With or without papillary tumors\"], \"message\": \"The piece does not state what INLEXZO is indicated for, so none of the PI's population, prior-therapy requirement, or disease criteria are communicated. The piece should add an indication statement that includes these limits.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2212,
+  "output_tokens": 827,
+  "cost_usd": 0.0010648,
+  "duration_ms": 5285
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "f217516dbe531b33d4d0537913cc3d78d01478c603bf9af28eee8fee7b5be013",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:13+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6337,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\", \"SEC\", \"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)\"}, {\"passage\": \"P1\", \"quote\": \"The efficacy of adagrasib in combination with cetuximab was evaluated in KRYSTAL-1, a multicenter, single-arm, open-label expansion cohort study.\"}, {\"passage\": \"P4\", \"quote\": \"Complete response rate, % | Adagrasib (n = 112): 0.9\"}], \"message\": \"The ORR of 43% (95% CI 34, 53) matches the PI, but the claim omits that the PI's Indications and Usage section limits the single-agent indication to patients with at least one prior systemic therapy, which the claim's 'previously treated' wording does not capture accurately. The PI also reports the ORR is from a single-arm, open-label study and is approved under accelerated approval, and includes only 0.9% complete response, which the claim does not disclose.\", \"suggestion\": \"In KRYSTAL-1, a single-arm, open-label trial in adults with KRAS G12C-mutated locally advanced or metastatic NSCLC who had received at least one prior systemic therapy, the objective response rate (ORR) was 43% (n=112; 95% CI: 34, 53), including 0.9% complete responses and 42% partial responses. This indication is approved under accelerated approval based on ORR and duration of response; continued approval may depend on confirmation of clinical benefit in a confirmatory trial.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6043,
+  "output_tokens": 569,
+  "cost_usd": 0.0016078600000000002,
+  "duration_ms": 4184
+ }
+}

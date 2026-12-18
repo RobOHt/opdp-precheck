@@ -1,0 +1,17 @@
+{
+ "key": "8a3f1ac1c93ff2a5ee81b997ae3112f4d441e577406a9668f4eeb88fc15f229a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:37+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3940,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"FRUZAQLA can cause gastrointestinal perforation that can be serious and may lead to death.\"}], \"message\": \"The risk statement matches the PI: gastrointestinal perforation can be serious and may lead to death. The listed passages support the stomach pain and blood in the stool or black stool symptoms, but none of them mention vomiting, fever or chills, or nausea, so those items need checking against the full patient information text.\", \"suggestion\": \"Tell your healthcare provider right away if you get severe stomach pain or stomach pain that does not go away, or blood in the stool or black stool that looks like tar.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4931,
+  "output_tokens": 1304,
+  "cost_usd": 0.0015839600000000001,
+  "duration_ms": 7476
+ }
+}

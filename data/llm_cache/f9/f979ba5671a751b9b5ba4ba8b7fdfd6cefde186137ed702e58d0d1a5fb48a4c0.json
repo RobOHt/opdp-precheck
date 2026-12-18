@@ -1,0 +1,17 @@
+{
+ "key": "f979ba5671a751b9b5ba4ba8b7fdfd6cefde186137ed702e58d0d1a5fb48a4c0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:48+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5078,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition\"}], \"message\": \"The opening tagline, \\\"You bring your A-game to everything you do,\\\" implies a performance or quality-of-life benefit, but the PI reports no such outcome. The PI supports only a reduced risk of sexually acquired HIV-1 infection and states that APRETUDE is not always effective.\", \"suggestion\": \"Ask your doctor about APRETUDE, a PrEP injection for adults and adolescents who weigh at least 35 kg and are at risk for HIV-1. It is used with safer sex practices, including condoms, to reduce the risk of getting HIV-1 through sex. APRETUDE is not always effective in preventing HIV-1 infection. You must test negative for HIV-1 before starting.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5470,
+  "output_tokens": 1704,
+  "cost_usd": 0.0019443100000000003,
+  "duration_ms": 9971
+ }
+}

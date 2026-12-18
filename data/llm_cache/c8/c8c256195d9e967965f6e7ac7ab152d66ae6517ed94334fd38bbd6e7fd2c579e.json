@@ -1,0 +1,17 @@
+{
+ "key": "c8c256195d9e967965f6e7ac7ab152d66ae6517ed94334fd38bbd6e7fd2c579e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:47:15+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7124,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"To slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression (1.1, 12.1, 14.1).\"}, {\"passage\": \"P1\", \"quote\": \"The mean eGFR slope from baseline to Week 110 was -3.0 mL/min/1.73 m2 per year for FILSPARI and -4.2 mL/min/1.73 m2 per year for irbesartan\"}], \"message\": \"The slope figures, the 110-week time point and the irbesartan comparator match P1, but the claim drops the indication limit that the drug is for adults with IgAN who are at risk for disease progression, so it broadens the population. P1 also reports that the treatment benefit was not evident in patients with eGFR ≥90 mL/min/1.73 m2.\", \"suggestion\": \"In adults with IgAN who are at risk for disease progression, FILSPARI slowed kidney function decline compared with irbesartan over 110 weeks in the PROTECT study (mean eGFR slope -3.0 vs -4.2 mL/min/1.73 m² per year).\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6249,
+  "output_tokens": 2022,
+  "cost_usd": 0.0023889099999999997,
+  "duration_ms": 12883
+ }
+}

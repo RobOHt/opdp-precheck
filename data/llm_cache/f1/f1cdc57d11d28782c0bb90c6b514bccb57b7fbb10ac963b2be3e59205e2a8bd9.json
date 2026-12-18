@@ -1,0 +1,17 @@
+{
+ "key": "f1cdc57d11d28782c0bb90c6b514bccb57b7fbb10ac963b2be3e59205e2a8bd9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:54:50+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3317,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Inject it into the outer thigh; do not inject it into veins, buttocks, fingers, toes, hands, or feet\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Rarely, infections can develop at the injection site within a few days of an injection, and some can be serious.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": true, \"note\": \"The risk statement appears in the body text as a plain sentence rather than in a footer or behind a link, but the piece shows no benefit claims, so comparability can only be judged on presentation and not against benefit messaging.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece never states what Auvi-Q is indicated for, namely emergency treatment of allergic reactions (Type I) including anaphylaxis.\", \"No limitation that Auvi-Q is emergency supportive therapy only and is not a substitute for immediate medical care.\", \"No population limit that it is intended for patients determined to be at increased risk for anaphylaxis, including those with a history of anaphylactic reactions.\"], \"message\": \"The piece contains no indication statement, so readers are not told what the product treats or who it is for. It also omits the emergency-only and increased-risk limits that the PI includes.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2631,
+  "output_tokens": 1921,
+  "cost_usd": 0.0016382,
+  "duration_ms": 9454
+ }
+}

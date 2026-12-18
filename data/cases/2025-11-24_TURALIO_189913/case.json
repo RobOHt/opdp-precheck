@@ -1,0 +1,103 @@
+{
+ "letter": {
+  "letter_id": "2025-11-24_TURALIO_189913",
+  "date": "2025-11-24",
+  "letter_type": "untitled",
+  "company": "Daiichi Sankyo, Inc.",
+  "brand": "TURALIO",
+  "generic": "pexidartinib",
+  "letter_url": "https://www.fda.gov/media/189913/download",
+  "material_type": "online video (patient testimonial)",
+  "material_description": "DTC \"Patient Ambassador Video_2025 BW Label Update\" (PP-US-TU-1308), an animated patient testimonial.",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16",
+   "version": 8,
+   "published_date": "2025-01-20",
+   "effective_date": "20250116",
+   "path": "data/raw/labels/7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16/v8.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Online video with no exhibit attached; the findings depend on animated before and after visuals, mood and music.",
+  "categories": [
+   "EFF",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-11-24_TURALIO_189913#r1",
+   "letter_id": "2025-11-24_TURALIO_189913",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "video, animated testimonial (vines, dragonfly, garden scenes)",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The before and after animation suggests all TGCT patients will have complete resolution and return to their prior activities, while the PI reports a 38% response rate at Week 25 with 15% complete responses.",
+   "fda_quote": "The totality of these claims and contrasting before and after presentations misleadingly suggests that treatment with Turalio will allow all patients to live as they did prior to their TGCT diagnosis, when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-11-24_TURALIO_189913#r2",
+   "letter_id": "2025-11-24_TURALIO_189913",
+   "record_kind": "claim",
+   "claim_text": "It really made me feel beyond hopeful.",
+   "location": "video, patient testimonial",
+   "categories": [
+    "QOL"
+   ],
+   "fda_reasoning": "Moving from everything was difficult to feeling beyond hopeful suggests improved emotional functioning, but the ENLIVEN PRO endpoints were uninterpretable because of about 43% missing data.",
+   "fda_quote": "Furthermore, the totality of these claims and presentations also misleadingly suggests that treatment with Turalio will positively impact a patient’s health-related quality of life by improving their emotional functioning (i.e., from feeling that “everything was difficult” to “it really made me feel beyond hopeful”) and physical functioning (i.e., from vines grabbing her leg and arm to pull her down to vines not being able to grab her), and may allow a patient to return to their original self (i.e., the vines disappear and she picks up the basket to return to gardening after the dragonfly breaks her free of the TGCT vines), when this has not been demonstrated.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-11-24_TURALIO_189913#r3",
+   "letter_id": "2025-11-24_TURALIO_189913",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "video, changes in mood, lighting and music; vines imagery",
+   "categories": [
+    "QOL"
+   ],
+   "fda_reasoning": "Dark, cold scenes with suspenseful music before treatment and bright scenes with airy music after, with vines that can no longer hold her, imply better physical functioning and quality of life that the uninterpretable PRO data do not support.",
+   "fda_quote": "This impression is furthered by the change in the video’s mood, lighting, and music.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16/v8.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "3aee87a347ba6a228e5433749533dc8c4b81cb739241aebbdc3e98ad4e109218",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:24+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4200,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Cigarette smoking increases the risk of serious cardiovascular events from combined hormonal contraceptive (CHC) use. This risk increases with age, particularly in females over 35 years of age, and with the number of cigarettes smoked.\"}, {\"passage\": \"P1\", \"quote\": \"For this reason, CHCs, including NEXTSTELLIS, are contraindicated in females who are over 35 years of age and smoke.\"}], \"message\": \"The claim restates the boxed warning faithfully: smoking increases the risk of serious cardiovascular events with CHC use, the risk rises with age and cigarettes smoked, and NEXTSTELLIS is contraindicated in females over 35 who smoke. The timing flag is a false positive, since 'over 35 years' refers to age, not duration.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5015,
+  "output_tokens": 331,
+  "cost_usd": 0.0142313,
+  "duration_ms": 8114
+ }
+}

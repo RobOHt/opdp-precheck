@@ -1,0 +1,3076 @@
+[
+ {
+  "letter_id": "2026-01-07_ANKTIVA_190567",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    4,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    5,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    6,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    7,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-01-07_ANKTIVA_190567#r1",
+    "kind": "claim",
+    "claim_check": "bullet",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.567,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1: heading “% of Responders Who Were Cystectomy Free At 36 Months” above “84%”",
+    "claim": "% Of Responders Who Were Cystectomy Free At 36 Months 84%"
+   },
+   {
+    "record_id": "2026-01-07_ANKTIVA_190567#r2",
+    "kind": "claim",
+    "claim_check": "bullet",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.683,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.875,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1: heading “Disease-Specific Overall Survival at 36 Months” above “99%”",
+    "claim": "Disease-Specific Overall Survival at 36 Months 99%"
+   },
+   {
+    "record_id": "2026-01-07_ANKTIVA_190567#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.5,
+     "file": "exhibit-1.pdf",
+     "page": 4,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.944,
+      "file": "exhibit-1.pdf",
+      "page": 4
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 5: “84%” above “of patients who responded to ANKTIVA were able to keep their bladders at 36 months” and “(n=100)”",
+    "claim": "84% of patients who responded to ANKTIVA were able to keep their bladders at 36 months (n="
+   },
+   {
+    "record_id": "2026-01-07_ANKTIVA_190567#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.683,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.875,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 5: “99%” above “Disease-Specific Overall Survival at 36 Months”",
+    "claim": "99% Disease-Specific Overall Survival at 36 Months"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-01-07_BRUKINSA_190549",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-01-07_BRUKINSA_190549#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "With a CLL diagnosis, there may be moments that seem unclear. But when it’s time for treat"
+   },
+   {
+    "record_id": "2026-01-07_BRUKINSA_190549#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "See your future clearly again with Brukinsa. Ask your doctor about Brukinsa, the CLL treat"
+   },
+   {
+    "record_id": "2026-01-07_BRUKINSA_190549#r3",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-01-07_BRUKINSA_190549#r4",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-01-23_NEFFY_190753",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-01-23_NEFFY_190753#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "No needles! Goodbye!"
+   },
+   {
+    "record_id": "2026-01-23_NEFFY_190753#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Goodbye, needle fear."
+   },
+   {
+    "record_id": "2026-01-23_NEFFY_190753#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Hello, getaways. Goodbye, stressful days."
+   },
+   {
+    "record_id": "2026-01-23_NEFFY_190753#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Hello, celebration. Goodbye, hesitation."
+   },
+   {
+    "record_id": "2026-01-23_NEFFY_190753#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-01-30_VYVGART-HYTRULO_191009",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "It’s my treatment, my way"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "VYVGART Hytrulo self-injection for treatment MY way"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Vyvgart Hytrulo, for weekend-away Steve."
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "It’s travel ready, and can go where I go"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "VYVGART Hytrulo self-injection can go where I go."
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Self-injection fits my plans"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "VYVGART Hytrulo A self-injection that can fit MY plans"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r8",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191009#r9",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-01-30_VYVGART-HYTRULO_191010",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "and while I still have CIDP, I have a chance to live vividly."
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Vyvgart Hytrulo has been proven to significantly reduce the risk of symptoms getting worse"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "I’m hitting fairways with the fellas. I’m hitting the road with my number one. That’s how "
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "For patients identified as responders entering the main part of the study, the risk of arm"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "And I can treat my CIDP with a once weekly injection in about 30 seconds"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "VYVGART Hytrulo (efgartigimod alfa and hyaluronidase-qvfc) a once-weekly self-injection th"
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r7",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-01-30_VYVGART-HYTRULO_191010#r8",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-02-05_WEGOVY_191020",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r1",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "The first and only FDA approved GLP-1 weight loss pill."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r2",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Only GLP-1 weight-loss pill"
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r3",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Weight loss has never looked like this."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r4",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Now you can live lighter by losing weight."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r5",
+    "kind": "claim",
+    "claim_check": "ocr_nospace",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "LIVE LIGHTER™ by losing weight"
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r6",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "The power of Wegovy, now in the palm of your hand."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r7",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Weight loss with Wegovy isn’t a shortcut. It’s a way forward."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r8",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Live lighter by losing weight and keeping it off."
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r9",
+    "kind": "claim",
+    "claim_check": "ocr_nospace",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "LIVE LIGHTER™ by losing weight and keeping it off"
+   },
+   {
+    "record_id": "2026-02-05_WEGOVY_191020#r10",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-02-06_TREMFYA_191066",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Many people experienced remission at 1 and even 2 years"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "~1 out of 2 patients were in clinical remission at 1 year and at 2 years"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "MANY PEOPLE EXPERIENCED REMISSION at 1 and even 2 years"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Some saw one hundred percent visible healing of their intestinal lining"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Some saw 100% VISIBLE HEALING of their intestinal lining"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Healing is possible with Tremfya"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "HEALING IS POSSIBLE with Tremfya® (guselkumab)"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "1 out of 3 patients achieved endoscopic remission at one year"
+   },
+   {
+    "record_id": "2026-02-06_TREMFYA_191066#r9",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-02-06_VONJO_191036",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-02-06_VONJO_191036#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "turn the page with VONJO"
+   },
+   {
+    "record_id": "2026-02-06_VONJO_191036#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "ask your doctor if it’s time to turn the page with VONJO"
+   },
+   {
+    "record_id": "2026-02-06_VONJO_191036#r3",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-02-06_VONJO_191036#r4",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-02-06_VONJO_191036#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-02-26_OZEMPIC_191387",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-02-26_OZEMPIC_191387#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "hyphen",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "for adults with type 2 diabetes, Ozempic is the GLP-1 with the most FDA-approved uses"
+   },
+   {
+    "record_id": "2026-02-26_OZEMPIC_191387#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "There’s Only One Ozempic"
+   },
+   {
+    "record_id": "2026-02-26_OZEMPIC_191387#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Well, I see you don’t have as many FDA-approved uses as Ozempic."
+   },
+   {
+    "record_id": "2026-02-26_OZEMPIC_191387#r4",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-02-26_OZEMPIC_191387#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-03-13_ANKTIVA_WL725468",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "There's an ability to actually create a cancer vaccine so that we can treat the tumor, and"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "[Interleukin-15 (IL-15) is a molecule that] stimulates the natural killer (NK) cell and th"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "ANKTIVA BioShield"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "We have now discovered and developed this drug…approved for bladder cancer, but it actuall"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Cancer Therapeutic Vaccine (BioShield)."
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "We have the therapy to prevent cancer if you were exposed to radiation, and that’s Anktiva"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "This thing called checkpoint inhibitors…It fails. The only thing that can rescue it is Ank"
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Think 53+ months duration of response."
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r9",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "If you have CIS and papillary, I can treat you. It’s approved."
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r10",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r11",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r12",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-13_ANKTIVA_WL725468#r13",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-03-27_LUCEMYRA_191875",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    4,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    5,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-03-27_LUCEMYRA_191875#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "LUCEMYRA® IS THE ONLY FDA-APPROVED, NON-OPIOID MEDICINE PROVEN TO HELP WITH SYMPTOMS OF OP"
+   },
+   {
+    "record_id": "2026-03-27_LUCEMYRA_191875#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Demonstrated safety profile in studies"
+   },
+   {
+    "record_id": "2026-03-27_LUCEMYRA_191875#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Lofexidine should therefore be the preferred choice for withdrawal management in an outpat"
+   },
+   {
+    "record_id": "2026-03-27_LUCEMYRA_191875#r4",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-03-31_ALYMSYS_191883",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    2263,
+    0.95
+   ],
+   [
+    "exhibit-1.pdf",
+    4,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r1",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r2",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r3",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r4",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.927,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "It’s likely that you will experience side effects from your ALYMSYS® treatment. This is no"
+   },
+   {
+    "record_id": "2026-03-31_ALYMSYS_191883#r6",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-04-08_ADCETRIS_191932",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    4,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    5,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    6,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Recently diagnosed with T-cell lymphoma?"
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r2",
+    "kind": "claim",
+    "claim_check": "hyphen",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.809,
+     "file": "exhibit-1.pdf",
+     "page": 4,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 1
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 2, Video Ad 1 frame 3 (ratio 0.809): full sentence on screen",
+    "claim": "ADCETRIS plus CHP is an FDA-approved option for adults with certain CD30-expressing T-cell"
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "ADCETRIS plus CHP (cyclophosphamide, doxorubicin, and prednisone) is approved for adults w"
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Making a treatment decision for T-cell lymphoma?"
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 5,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "A new T-cell lymphoma diagnosis brings many questions."
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r6",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-04-08_ADCETRIS_191932#r7",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-04-22_NIKTIMVO_192125",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    2527,
+    0.97
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    3376,
+    0.98
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Most people achieved a response with Niktimvo"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "75% of people (59 out of 79) experienced a response"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.673,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1 landing page card under “See how Niktimvo may help”",
+    "claim": "Niktimvo may offer fast and lasting responses"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.934,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "In a study of people experiencing chronic GVHD symptoms after taking at least 2 therapies,"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Niktimvo provided lasting responses"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.782,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 1
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 2 under “Niktimvo provided lasting responses”, beside a calendar icon",
+    "claim": "More than half (60%) of the people who showed a response to Niktimvo continued to respond "
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Niktimvo may provide fast and lasting responses across a range of affected organs"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "People achieved responses in multiple affected organs"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r9",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Niktimvo offered symptom improvement"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r10",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.928,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "44 out of 79 people who received Niktimvo (56%) reported improvement in the specific chron"
+   },
+   {
+    "record_id": "2026-04-22_NIKTIMVO_192125#r11",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.906,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Symptom improvement was defined as a reduction in chronic GVHD symptoms compared to the st"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-04-23_AMVUTTRA_192265",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    34,
+    0.83
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    45,
+    0.75
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Proven to help people with ATTR-CM live longer"
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.537,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.833,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1 tile “People lived longer with continued treatment”",
+    "claim": "People lived longer with continued treatment"
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.809,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.833,
+      "file": "exhibit-1.pdf",
+      "page": 1
+     }
+    },
+    "exhibit_override": true,
+    "note": "pages 1 and 2 (ratio 0.809), with footnote asterisk",
+    "claim": "The risk of death was lower over 3½ years with AMVUTTRA."
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "36% Lower Risk compared to placebo"
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.864,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "80% Survival Rate for people taking AMVUTTRA at 3½ years compared to 72% for people taking"
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "35% Lower Risk compared to placebo"
+   },
+   {
+    "record_id": "2026-04-23_AMVUTTRA_192265#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.873,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "76% Survival Rate for people taking AMVUTTRA at 3½ years compared to 67% for people taking"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-04-28_NUBEQA_192241",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-04-28_NUBEQA_192241#r1",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-04-28_NUBEQA_192241#r2",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-04-28_NUBEQA_192241#r3",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-05-12_BRUKINSA_192467",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "There’s a lot to consider when finding the best CLL [chronic lymphocytic leukemia] treatme"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "See your future clearly again"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "CLEARLY BRUKINSA."
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "the only BTKi [Bruton’s tyrosine kinase inhibitor] proven superior to both another BTKi an"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "And Brukinsa had low rates of cardiovascular events including afib"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Cardiovascular side effects ~2 years: 10% BRUKINSA vs 6% BR [bendamustine + rituximab] (gr"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "might do better with Brukinsa"
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r8",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-05-12_BRUKINSA_192467#r9",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-05-26_SUCRAID_192843",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-05-26_SUCRAID_192843#r1",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "ocr",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Do you have patients suffering with unresolved IBS-like symptoms, including gas, bloating,"
+   },
+   {
+    "record_id": "2026-05-26_SUCRAID_192843#r2",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "ocr",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Could it be CSID?"
+   },
+   {
+    "record_id": "2026-05-26_SUCRAID_192843#r3",
+    "kind": "claim",
+    "claim_check": "ocr",
+    "quote_check": "ocr",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Learn more about the only FDA-approved enzyme replacement therapy for the treatment of CSI"
+   },
+   {
+    "record_id": "2026-05-26_SUCRAID_192843#r4",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-05-26_SUCRAID_192843#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-06-22_PHOTOFRIN_193307",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    1448,
+    0.87
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    1761,
+    0.9
+   ],
+   [
+    "exhibit-2.pdf",
+    0,
+    1385,
+    0.87
+   ],
+   [
+    "exhibit-2.pdf",
+    1,
+    1595,
+    0.89
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r1",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r2",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.61,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 1
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 script at 2:32; FDA's ellipsis stands for “up to a 6mm depth of ablation in a single direction or”",
+    "claim": "selectively destroys the cancer cells with … a diameter of up to 1.2cm"
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r4",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Following photodynamic therapy. Debridement may be performed if residual tumor remains"
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Photodynamic therapy is proven to boost anti-tumor immunity and improves tumor cell immuno"
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.352,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.111,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": false,
+    "note": "on-screen SUPER; the exhibits are voiceover scripts and do not contain it",
+    "claim": "Systemic Neutrophilia, Acute Phase Reactants, Inflammatory Cytokines, T- Cells"
+   },
+   {
+    "record_id": "2026-06-22_PHOTOFRIN_193307#r9",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.769,
+     "file": "exhibit-2.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 1
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-2 script at 2:31 with the same elided words",
+    "claim": "The energy transfer generates reactive singlet oxygen which selectively destroys the cance"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-06-24_VYEPTI_193472",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-2.pdf",
+    0,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r1",
+    "kind": "claim",
+    "claim_check": "pagebreak",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.752,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 hero graphic: sentence split around a large 100% image",
+    "claim": "During a 6-month chronic migraine pivotal study, 40% of patients treated with VYEPTI 300 m"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.729,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 hero headline",
+    "claim": "Give your patients the chance for 100% migraine freedom for a month or more"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.922,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "During the same period, 35% of patients treated with VYPETI 100 mg were 100% migraine free"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Reduce the impact of migraine for your patients"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Meaningful improvement in migraine severity"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.667,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.938,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1, 2 YEAR DATA section beside the MIDAS chart",
+    "claim": "Patients on VYEPTI 300 mg experienced SUSTAINED REDUCTION in average headache pain severit"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.895,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": ">70% of patients on VYEPTI 300 mg reported their migraine symptoms were MUCH IMPROVED or V"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Increase potential for patient productivity and engagement in everyday life"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r9",
+    "kind": "claim",
+    "claim_check": "hyphen",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.868,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": ">60% of patients on VYEPTI 300 mg reported IMPROVEMENT IN MIGRAINE-ASSOCIATED DISABILITY t"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r10",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Patients saw improvement in disability from first dose through 2 years, which resulted in "
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r11",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.659,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.789,
+      "file": "exhibit-2.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-2, REVIEW study section, large ~70% graphic",
+    "claim": "~70% of patients reported increased satisfaction with their ability TO PLAN, BE PRODUCTIVE"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r12",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.581,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-2.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-2, large >2x graphic under “After starting VYEPTI, patients reported”",
+    "claim": "After starting VYEPTI, patients reported >2x THE AMOUNT OF MONTHLY GOOD DAYS"
+   },
+   {
+    "record_id": "2026-06-24_VYEPTI_193472#r13",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.567,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.875,
+      "file": "exhibit-2.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-2, large 86% graphic",
+    "claim": "Of the 74 patients who stated they experience brain fog, 86% REPORTED IMPROVEMENT IN BRAIN"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-07-13_TOBI-PODHALER_193722",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-07-13_TOBI-PODHALER_193722#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "The one thing I love about the TOBI Podhaler is when I am running late, I can do it on the"
+   },
+   {
+    "record_id": "2026-07-13_TOBI-PODHALER_193722#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "My favorite things about the TOBI Podhaler are how portable it is, how quick it is to use,"
+   },
+   {
+    "record_id": "2026-07-13_TOBI-PODHALER_193722#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "We have used it on vacation, in the car, and while running out of the door on the way to s"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-07-15_BEYFORTUS_193721",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-2.pdf",
+    0,
+    1430,
+    0.96
+   ],
+   [
+    "exhibit-2.pdf",
+    1,
+    2145,
+    0.94
+   ],
+   [
+    "exhibit-2.pdf",
+    2,
+    3143,
+    0.86
+   ],
+   [
+    "exhibit-2.pdf",
+    3,
+    372,
+    0.89
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-07-15_BEYFORTUS_193721#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "HELP PREVENT RSV DISEASE IN INFANTS WITH BEYFORTUS® AND SEE HOW YOU CAN AFFECT POPULATION "
+   },
+   {
+    "record_id": "2026-07-15_BEYFORTUS_193721#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "As you may know, immunizing infants to help protect against the risk of RSV disease remain"
+   },
+   {
+    "record_id": "2026-07-15_BEYFORTUS_193721#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Beyfortus is a monoclonal antibody that helps prevent RSV disease starting from Day 1 afte"
+   },
+   {
+    "record_id": "2026-07-15_BEYFORTUS_193721#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "text_layer"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Your efforts in immunizing infants against RSV disease can impact the population health bu"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-07-28_FILSPARI_194718",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    4,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    5,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    6,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    7,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    8,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    9,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    10,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    11,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    12,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    13,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    14,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    15,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    16,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 12,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "A STRONGER FOUNDATION FOR KIDNEY PRESERVATION"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Consistent nephroprotection"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r3",
+    "kind": "claim",
+    "claim_check": "hyphen",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.907,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Achieving complete remission of proteinuria (defined as <0.3 g/d) drives long-term nephrop"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 7,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Kidney Function Preservation"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Nephroprotection"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.868,
+     "file": "exhibit-1.pdf",
+     "page": 7,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Proven to achieve better kidney function preservation over 2 years"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r7",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 12,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "FILSPARI®: a stronger foundation for kidney preservation"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r8",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 7,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Proven to achieve better kidney function preservation"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r9",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.891,
+     "file": "exhibit-1.pdf",
+     "page": 6,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Proven to drive 3x more patients to complete remission of proteinuria (<0.3 g/day)"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r10",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.873,
+     "file": "exhibit-1.pdf",
+     "page": 6,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Proven to drive 3x more patients to complete remission of proteinuria"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r11",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 9,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "FILSPARI was well tolerated over 2 years"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r12",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.847,
+     "file": "exhibit-1.pdf",
+     "page": 9,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.889,
+      "file": "exhibit-1.pdf",
+      "page": 9
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 10 callout beside the tolerability table (ratio 0.847)",
+    "claim": "No drug-induced liver injury following treatment with Filspari"
+   },
+   {
+    "record_id": "2026-07-28_FILSPARI_194718#r13",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.898,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Blood pressure remained consistent over a 2-year period and was comparable to irbesartan"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-08-12_VECTIBIX_WL739641",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-08-12_VECTIBIX_WL739641#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "60 minutes or less of infusion time"
+   },
+   {
+    "record_id": "2026-08-12_VECTIBIX_WL739641#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "No premedication"
+   },
+   {
+    "record_id": "2026-08-12_VECTIBIX_WL739641#r3",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-08-12_VECTIBIX_WL739641#r4",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-08-21_ALA-3000_194514",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "exhibit-2.pdf",
+    0,
+    0,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.485,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 brochure page 1 headline",
+    "claim": "ALA-3000 Breaks Key Barriers in Ketamine Therapy for TRD"
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.634,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 brochure page 1 bullet",
+    "claim": "Sustained-release profile for weeks without pronounced initial burst or dose dumping effec"
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-2.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "No overall sedative, dissociative, psychosis-like side effects"
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.848,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 brochure page 1 bullet (ratio 0.848)",
+    "claim": "No sedation, dissociation, psychosis-like effects, or commonly ketamine-reported AEs (e.g."
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "No abuse signals"
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.709,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 1.0,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "exhibit-1 brochure page 1 bullet",
+    "claim": "Potentially eliminates the mandatory ≥2-hour post-dose on-site monitoring required with ke"
+   },
+   {
+    "record_id": "2026-08-21_ALA-3000_194514#r7",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-09-28_JEUVEAU_195157",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "I’m excited about getting rid of my lines…I’m ready to, like, not have them so much."
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "I feel really good. I’m really surprised at how quickly it’s kicking in! And I’m feeling l"
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Lines today. Blurred in as little as 2 days."
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "With our iconic fast-acting results"
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r5",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "About 50% of patients begin showing improvement after two days. Most patients (~69%) achie"
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r6",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "it’s no wonder Jeuveau is making moves to Studio @IPSY for our Blur The Lines Masterclass."
+   },
+   {
+    "record_id": "2026-09-28_JEUVEAU_195157#r7",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-10-26_NEREUS_196750",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-10-26_NEREUS_196750#r1",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-10-26_NEREUS_196750#r2",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-10-26_NEREUS_196750#r3",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-10-26_NEREUS_196750#r4",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   },
+   {
+    "record_id": "2026-10-26_NEREUS_196750#r5",
+    "kind": "presentation",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-11-17_INLEXZO_196913",
+  "text_chars_per_page": [
+   [
+    "exhibit-1.pdf",
+    0,
+    2789,
+    0.07
+   ],
+   [
+    "exhibit-1.pdf",
+    1,
+    1561,
+    0.02
+   ],
+   [
+    "exhibit-1.pdf",
+    2,
+    80,
+    0.0
+   ],
+   [
+    "exhibit-1.pdf",
+    3,
+    55,
+    0.0
+   ]
+  ],
+  "records": [
+   {
+    "record_id": "2026-11-17_INLEXZO_196913#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr"
+    },
+    "exhibit_override": null,
+    "note": null,
+    "claim": "INLEXZO is designed for patients seeking bladder preservation"
+   },
+   {
+    "record_id": "2026-11-17_INLEXZO_196913#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.343,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.143,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1 “bladder preservation” block; the webpage image is too small for OCR but legible when zoomed",
+    "claim": "84% (57/68) of patients who achieved a CR did not have an RC"
+   },
+   {
+    "record_id": "2026-11-17_INLEXZO_196913#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": {
+     "ratio": 0.392,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "coverage": {
+      "share": 0.083,
+      "file": "exhibit-1.pdf",
+      "page": 0
+     }
+    },
+    "exhibit_override": true,
+    "note": "page 1 “bladder preservation” block; the webpage image is too small for OCR but legible when zoomed",
+    "claim": "92% (76/83) of evaluable patients did not progress to MIBC (≥T2)"
+   }
+  ]
+ },
+ {
+  "letter_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087",
+  "text_chars_per_page": [],
+  "records": [
+   {
+    "record_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087#r1",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "For seborrheic dermatitis, it is a foam that we can use in our hair and our scalp, and it’"
+   },
+   {
+    "record_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087#r2",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "And so, I can use it daily, go about my day. I travel a lot, so I just throw it in my bag."
+   },
+   {
+    "record_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087#r3",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "These medications are available in different strengths. For Simone, the 0.3% foam treats p"
+   },
+   {
+    "record_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087#r4",
+    "kind": "claim",
+    "claim_check": "exact",
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": "Everyone’s is different but for me, I had immediate relief with the itching, the redness, "
+   },
+   {
+    "record_id": "2026-11-25_ZORYVE-topical-foam-and-ZORYVE-cream-for_197087#r5",
+    "kind": "omission",
+    "claim_check": null,
+    "quote_check": "exact",
+    "exhibit": null,
+    "exhibit_override": null,
+    "note": null,
+    "claim": ""
+   }
+  ]
+ }
+]

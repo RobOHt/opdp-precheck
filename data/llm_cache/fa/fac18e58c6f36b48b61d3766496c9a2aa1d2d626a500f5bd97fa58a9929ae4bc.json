@@ -1,0 +1,17 @@
+{
+ "key": "fac18e58c6f36b48b61d3766496c9a2aa1d2d626a500f5bd97fa58a9929ae4bc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:36:52+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1175,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, so the risks are not presented with any prominence relative to the indication statement.\"}, \"indication\": {\"statement\": \"Niktimvo is a prescription medicine used to treat chronic graft-versus-host disease (chronic GVHD) in adults and children who weigh at least 40 kg, after at least two prior lines of systemic therapy have failed.\", \"missing\": [], \"message\": \"The piece's indication statement matches the PI, including the cGVHD indication, the adult and pediatric population, the at least 40 kg weight limit, and the requirement of at least two prior lines of systemic therapy. The piece does not broaden the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1886,
+  "output_tokens": 853,
+  "cost_usd": 0.001039,
+  "duration_ms": 5224
+ }
+}

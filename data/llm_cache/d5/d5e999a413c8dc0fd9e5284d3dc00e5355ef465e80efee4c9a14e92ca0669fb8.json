@@ -1,0 +1,17 @@
+{
+ "key": "d5e999a413c8dc0fd9e5284d3dc00e5355ef465e80efee4c9a14e92ca0669fb8",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:40:40+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1382,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains only benefit claims and no risk information at all, so risk prominence cannot be comparable to the benefit claims.\"}, \"indication\": {\"statement\": \"Help prevent RSV lower respiratory tract disease in neonates and infants born during or entering their first RSV season with BEYFORTUS®.\", \"missing\": [\"Children up to 24 months of age who remain vulnerable to severe RSV disease through their second RSV season\"], \"message\": \"The piece covers only the first-season population and omits the second-season indication for children up to 24 months who remain vulnerable to severe RSV disease. It does not broaden the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1926,
+  "output_tokens": 575,
+  "cost_usd": 0.0008818000000000001,
+  "duration_ms": 3787
+ }
+}

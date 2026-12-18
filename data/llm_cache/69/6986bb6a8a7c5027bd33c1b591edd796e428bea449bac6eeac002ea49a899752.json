@@ -1,0 +1,17 @@
+{
+ "key": "6986bb6a8a7c5027bd33c1b591edd796e428bea449bac6eeac002ea49a899752",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:09+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5148,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The recommended dosage of HEMADY is 20 mg or 40 mg, orally, once daily, on specific days depending on the treatment regimen.\"}, {\"passage\": \"P1\", \"quote\": \"HEMADY can be administered with or without food.\"}, {\"passage\": \"P2\", \"quote\": \"Dose-reduction for HEMADY is recommended for elderly patients, due to increased toxicity in these patients.\"}], \"message\": \"The PI states the 20 mg or 40 mg once daily dosage, administration with or without food, referral to the combination products' PI for specific dosing, and dose reduction for elderly patients due to increased toxicity. The claim matches these and does not broaden the population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5364,
+  "output_tokens": 294,
+  "cost_usd": 0.0152817,
+  "duration_ms": 7237
+ }
+}

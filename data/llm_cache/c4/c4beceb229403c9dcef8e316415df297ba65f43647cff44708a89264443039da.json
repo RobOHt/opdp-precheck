@@ -1,0 +1,17 @@
+{
+ "key": "c4beceb229403c9dcef8e316415df297ba65f43647cff44708a89264443039da",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:47:33+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6507,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ADZENYS XR-ODT has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction.\"}, {\"passage\": \"P4\", \"quote\": \"The risk of overdose and death is increased with higher doses of ADZENYS XR-ODT or when it is used in ways that are not approved, such as snorting or injection.\"}, {\"passage\": \"P10\", \"quote\": \"Throughout ADZENYS XR-ODT treatment, reassess each patient’s risk of abuse, misuse, and addiction and frequently monitor for signs and symptoms of abuse, misuse, and addiction.\"}], \"message\": \"The claim accurately restates the Boxed Warning: high potential for abuse and misuse, risk of substance use disorder and addiction, overdose and death, increased risk with higher doses or unapproved methods such as snorting or injection, and risk assessment before and during treatment. Nothing in it minimizes the risk.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5894,
+  "output_tokens": 385,
+  "cost_usd": 0.0183757,
+  "duration_ms": 8197
+ }
+}

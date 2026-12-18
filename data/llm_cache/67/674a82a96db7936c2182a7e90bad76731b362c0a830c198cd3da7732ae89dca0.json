@@ -1,0 +1,17 @@
+{
+ "key": "674a82a96db7936c2182a7e90bad76731b362c0a830c198cd3da7732ae89dca0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:19+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3318,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery and radiotherapy are not indicated.\"}, {\"passage\": \"P3\", \"quote\": \"PHOTOFRIN is indicated for the reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC.\"}], \"message\": \"The claim matches the PI's Indications for endobronchial NSCLC, including both the microinvasive population where surgery and radiotherapy are not indicated and the completely or partially obstructing population. It states the indications without broadening them and does not make an efficacy or quality-of-life claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4589,
+  "output_tokens": 894,
+  "cost_usd": 0.00130786,
+  "duration_ms": 5952
+ }
+}

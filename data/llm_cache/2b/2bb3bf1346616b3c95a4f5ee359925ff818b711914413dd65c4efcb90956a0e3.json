@@ -1,0 +1,17 @@
+{
+ "key": "2bb3bf1346616b3c95a4f5ee359925ff818b711914413dd65c4efcb90956a0e3",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:06+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2635,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The text contains only efficacy claims (disease control rate, complete responses, 'goes the distance', >4 years) and no risk information at all, so risk prominence cannot be comparable to the benefit claims.\"}, \"indication\": {\"statement\": null, \"missing\": [\"No indication statement is present in the piece\", \"Population: adult patients\", \"Disease: malignant perivascular epithelioid cell tumor (PEComa)\", \"Disease setting: locally advanced unresectable or metastatic\"], \"message\": \"The piece mentions PEComa only in a benefit headline ('FYARRO goes the distance for patients with PEComa') and never states the approved indication. This omits the adult population and the locally advanced unresectable or metastatic malignant disease setting, implying broader use.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 2575,
+  "output_tokens": 561,
+  "cost_usd": 0.0141992,
+  "duration_ms": 5148
+ }
+}

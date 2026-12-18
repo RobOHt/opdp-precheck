@@ -1,0 +1,17 @@
+{
+ "key": "284fee0d5492660e5a64920e4f1eff7ae71ef490983f9c9d56a288ccaba963c2",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:48+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 8223,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 69% (53%, 82%)\"}, {\"passage\": \"P2\", \"quote\": \"Complete Response | TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 12%\"}, {\"passage\": \"P9\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 10.9 (7.2, NE)\"}, {\"passage\": \"P5\", \"quote\": \"two open-label, single-arm cohorts (Cohorts 4 and 5)\"}], \"message\": \"The PI reports an overall response rate of 69% (95% CI 53%, 82%), a complete response rate of 12%, and a median duration of response of 10.9 months (95% CI 7.2, NE) for EZH2-mutant patients (N=42) in the open-label, single-arm cohort, and the claim states the same design. The numbers-not-found flag is a false alarm: 10.9 appears in the Table 9 duration of response row (P9).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6945,
+  "output_tokens": 2141,
+  "cost_usd": 0.0026285600000000003,
+  "duration_ms": 10189
+ }
+}

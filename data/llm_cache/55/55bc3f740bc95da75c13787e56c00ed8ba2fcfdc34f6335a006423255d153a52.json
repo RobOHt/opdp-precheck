@@ -1,0 +1,17 @@
+{
+ "key": "55bc3f740bc95da75c13787e56c00ed8ba2fcfdc34f6335a006423255d153a52",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:59:20+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3453,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R15\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents efficacy results (Pearl Index 2.65) with no risk information at all, so the risks are not presented with any prominence relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece states no indication; the PI indication (use by females of reproductive potential to prevent pregnancy) is absent.\", \"The PI limitation that NEXTSTELLIS may be less effective in females with BMI ≥ 30 kg/m is not stated as a limitation of use; the piece mentions only a study-observed trend of decreasing effectiveness with increasing BMI.\"], \"message\": \"The piece does not state what the drug is indicated for. It describes an efficacy study and a BMI trend but does not present the BMI ≥ 30 kg/m limitation of use as a prescribing limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2903,
+  "output_tokens": 1387,
+  "cost_usd": 0.0015352999999999999,
+  "duration_ms": 8261
+ }
+}

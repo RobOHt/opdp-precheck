@@ -1,0 +1,1675 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "0b8bf078-34c2-4f45-9012-38a8ac082b01",
+  "version": 8,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 82600,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "a1e7a36c3cd35c91",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53) || Complete response rate, % | Adagrasib (n = 112): 0.9 || Partial ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 66609,
+      "text_end_index__sys": 66786
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 404,
+      "text_end_index__sys": 528
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 67037,
+      "text_end_index__sys": 67104
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 67293,
+      "text_end_index__sys": 67422
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 64759,
+      "text_end_index__sys": 64954
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 a multicenter, single-arm, open-label expansion cohort study",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 67817,
+      "text_end_index__sys": 67877
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 69056,
+      "text_end_index__sys": 69164
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Sites of extra-thoracic disease included bone 42%, brain 30%, adrenals 21%, and liver 21%.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 66431,
+      "text_end_index__sys": 66521
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 If vomiting occurs after taking KRAZATI, do not take an additional dose. Resume dosing at the next scheduled time.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2525,
+      "text_end_index__sys": 2639
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION If you miss a dose of KRAZATI, take the dose as soon as you remember.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 76929,
+      "text_end_index__sys": 76998
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Table 10: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 71029,
+      "text_end_index__sys": 71157
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-s",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 105,
+      "text_end_index__sys": 345
+     }
+    }
+   ],
+   "anchor_keys": [
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.1#p2",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p1",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p4",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p4",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p26",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11",
+    "0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE³0",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       132.0,
+       663.0,
+       389.0,
+       663.0,
+       132.0,
+       649.5,
+       389.0,
+       649.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The 43% ORR matches the PI, but calling it a \"robust response\" implies a strong, complete or durable benefit. The PI shows nearly all responses were partial (0.9% complete, 42% partial), from a single-arm trial under accelerated approval with clinical benefit not yet verified.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       132.0,
+       663.0,
+       389.0,
+       663.0,
+       132.0,
+       649.5,
+       389.0,
+       649.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "43% ORR* (n=112; 95% CI: 34-53)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       147.5,
+       622.0,
+       239.0,
+       622.0,
+       147.5,
+       593.0,
+       239.0,
+       593.0,
+       154.5,
+       590.5,
+       232.0,
+       590.5,
+       154.5,
+       579.0,
+       232.0,
+       579.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "58% HAD A RESPONSE DURATION OF ≥6 MONTHS³0",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       263.0,
+       634.5,
+       424.5,
+       634.5,
+       263.0,
+       624.5,
+       424.5,
+       624.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The 58% figure matches the PI but is among responders (the 43% who responded), not all treated patients. Stated as \"58% had a response duration of ≥6 months\" with no denominator, it can read as 58% of all patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       263.0,
+       634.5,
+       424.5,
+       634.5,
+       263.0,
+       624.5,
+       424.5,
+       624.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Median time to response was 1.4 months (range: 0.9-7.2)51",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.0,
+       619.0,
+       394.0,
+       619.0,
+       280.0,
+       610.0,
+       394.0,
+       610.0,
+       281.0,
+       612.5,
+       329.5,
+       612.5,
+       281.0,
+       601.5,
+       329.5,
+       601.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a median time to response (1.4 months, range 0.9-7.2) for NSCLC in the passages listed. The claim cannot be verified from the PI and may imply rapid onset.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.0,
+       619.0,
+       394.0,
+       619.0,
+       280.0,
+       610.0,
+       394.0,
+       610.0,
+       281.0,
+       612.5,
+       329.5,
+       612.5,
+       281.0,
+       601.5,
+       329.5,
+       601.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "At data cutoff, treatment was ongoing in 50% (24/48) of patients who experienced aresponse",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       281.0,
+       601.0,
+       406.5,
+       601.0,
+       281.0,
+       593.0,
+       406.5,
+       593.0,
+       280.5,
+       595.5,
+       420.0,
+       595.5,
+       280.5,
+       584.5,
+       420.0,
+       584.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI does not report that treatment was ongoing in 50% (24/48) of responders at data cutoff. The PI reports median DOR of 8.5 months and 58% of responders with duration of at least 6 months; the cited passages contain no ongoing-treatment figure. A result among responders only is presented as a durability measure in place of the PI's reported measures.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       281.0,
+       601.0,
+       406.5,
+       601.0,
+       281.0,
+       593.0,
+       406.5,
+       593.0,
+       280.5,
+       595.5,
+       420.0,
+       595.5,
+       280.5,
+       584.5,
+       420.0,
+       584.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Median DOR: 8.5 months(95% CI: 6.2-13.8)30",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.5,
+       584.5,
+       402.5,
+       584.5,
+       280.5,
+       575.5,
+       402.5,
+       575.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Median OS: 12.6 months (95% CI: 9.2-19.2)³",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.5,
+       573.5,
+       400.0,
+       573.5,
+       280.5,
+       566.0,
+       400.0,
+       566.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI does not report median OS (12.6 months) for KRAZATI. The major efficacy outcomes were ORR and DOR from a single-arm trial, which cannot characterize time-to-event endpoints such as OS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.5,
+       573.5,
+       400.0,
+       573.5,
+       280.5,
+       566.0,
+       400.0,
+       566.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI's efficacy results report ORR and DOR only; it does not report median PFS of 6.5 months. PFS from a single-arm, open-label study is not an established efficacy result, and the disclaimer on the page does not cure presenting it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       280.0,
+       565.0,
+       399.5,
+       565.0,
+       280.0,
+       555.5,
+       399.5,
+       555.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Single-arm trials do not adequately characterize time-to-event endpoints such as OS and PFS. Thus, these data from KRYSTAL-1 cannot be interpreted as having OS and PFS benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       133.0,
+       544.5,
+       377.0,
+       544.5,
+       133.0,
+       536.5,
+       377.0,
+       536.5,
+       132.0,
+       538.0,
+       382.0,
+       538.0,
+       132.0,
+       529.0,
+       382.0,
+       529.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): None of the listed PI passages mention NCCN guideline status, so the PI neither supports nor contradicts this claim. The NCCN guideline itself would be needed to verify the category and the recommended setting, and a guideline recommendation does not add to the PI's accelerated-approval basis (ORR and DOR).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       443.5,
+       631.5,
+       481.0,
+       631.5,
+       443.5,
+       621.0,
+       481.0,
+       621.0,
+       441.5,
+       623.5,
+       482.5,
+       623.5,
+       441.5,
+       604.0,
+       482.5,
+       604.0,
+       443.0,
+       606.5,
+       481.0,
+       606.5,
+       443.0,
+       598.0,
+       481.0,
+       598.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a disease control rate. The only response result it gives is an ORR of 43%, so the 80% figure, which includes stable disease and implies greater benefit, has no basis in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       161.0,
+       649.0,
+       366.0,
+       649.0,
+       161.0,
+       641.0,
+       366.0,
+       641.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI reports no depth-of-response or tumor-shrinkage-of-any-magnitude analysis. The only response rate it gives is an ORR of 43%, so saying 80% of patients had tumor shrinkage implies broader benefit than the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       161.0,
+       649.0,
+       366.0,
+       649.0,
+       161.0,
+       641.0,
+       366.0,
+       641.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Median follow-uptime was 12.9 months*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       172.0,
+       640.0,
+       272.0,
+       640.0,
+       172.0,
+       633.5,
+       272.0,
+       633.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER): The listed PI passages do not report a median follow-up time of 12.9 months. The PI reports median DOR of 8.5 months. Without the follow-up figure's source, the maturity of the response data cannot be checked against the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       172.0,
+       640.0,
+       272.0,
+       640.0,
+       172.0,
+       633.5,
+       272.0,
+       633.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI does not report the share of responders with a response greater than 50%. The 75% and 50% matches flagged by the measurement come from unrelated PK passages. The claim reports a result among responders only, and the PI's overall result is a 43% ORR with a 0.9% complete response rate.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       161.0,
+       561.5,
+       292.5,
+       561.5,
+       161.0,
+       552.5,
+       292.5,
+       552.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Secondline provides the first opportunity to target KRAS G12C with KRAZATI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, IND): The PI does not address whether KRAZATI is the first or earliest KRAS G12C-targeted opportunity, so approval history or treatment guidelines would be needed. The PI limits use to KRAS G12C-mutated NSCLC after at least one prior systemic therapy, and the claim does not state this, so a reviewer should confirm the wording.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a disease control rate, and the n=12 shown does not match the 112 patients in the PI's efficacy population. The only response result the PI gives is an ORR of 43%, so the 80% DCR has no PI basis.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       161.0,
+       649.0,
+       366.0,
+       649.0,
+       161.0,
+       641.0,
+       366.0,
+       641.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI does not report depth of response or the share of patients with any tumor shrinkage; the major efficacy outcomes are confirmed ORR and DOR. The 80% figure is not in the PI, and the nearby text shows it comes from a small subset (n=12), so it cannot be presented as established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       161.0,
+       649.0,
+       366.0,
+       649.0,
+       161.0,
+       641.0,
+       366.0,
+       641.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       161.5,
+       561.0,
+       292.5,
+       561.0,
+       161.5,
+       552.5,
+       292.5,
+       552.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT, SEC): The PI reports no analysis of the proportion of responders with a >50% tumor reduction; none of the passages cited bear on it. The claim presents a result among a subset of responders, which is not in the PI. The PI reports ORR and DOR as the major efficacy outcomes.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       161.5,
+       561.0,
+       292.5,
+       561.0,
+       161.5,
+       552.5,
+       292.5,
+       552.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Secondline provides the first opportunity to target KRAS G12C with KRAZATI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The 'first opportunity to target KRAS G12C' claim is a 'first' claim that depends on approval history and treatment sequencing outside the PI. The PI describes use after prior systemic therapy but does not say whether this is the first opportunity to target KRAS G12C. Approval history of KRAS G12C inhibitors would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a disease control rate; it reports confirmed ORR of 43% (34, 53) and median DOR as the major efficacy outcomes. The 80% DCR (n=12) is not in the PI and is not a primary endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       161.5,
+       561.0,
+       292.5,
+       561.0,
+       161.5,
+       552.5,
+       292.5,
+       552.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT, SEC): The PI reports no analysis of the share of responders with a >50% tumor reduction; none of the passages cited bear on it. The figure applies only to responders, not to everyone treated, and the PI reports ORR and DOR as the major efficacy outcomes.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       161.5,
+       561.0,
+       292.5,
+       561.0,
+       161.5,
+       552.5,
+       292.5,
+       552.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Secondline provides the first opportunity to target KRAS G12C with KRAZATI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The 'first opportunity to target KRAS G12C' claim is a 'first' claim that depends on approval history and treatment sequencing outside the PI. The PI describes use after prior systemic therapy but does not say whether this is the first opportunity to target KRAS G12C. Approval history of KRAS G12C inhibitors would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       146.5,
+       518.5,
+       358.0,
+       518.5,
+       146.5,
+       509.0,
+       358.0,
+       509.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a disease control rate; it reports confirmed ORR of 43% (34, 53) and median DOR of 8.5 months. The 80% DCR (n=12) is not in the PI and rests on a very small subset.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       160.0,
+       664.5,
+       392.5,
+       664.5,
+       160.0,
+       650.5,
+       392.5,
+       650.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES³1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       131.5,
+       661.0,
+       480.0,
+       661.0,
+       131.5,
+       646.5,
+       480.0,
+       646.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI does not report an intracranial ORR or any result in patients with brain metastases. The 33% figure comes from a post hoc subgroup analysis, which is not part of the PI's efficacy results and cannot be presented as established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       131.5,
+       661.0,
+       480.0,
+       661.0,
+       131.5,
+       646.5,
+       480.0,
+       646.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "33% ORR*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       138.5,
+       618.0,
+       226.5,
+       618.0,
+       138.5,
+       588.5,
+       226.5,
+       588.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The 33% ORR comes from a post hoc subgroup of NSCLC patients with brain metastases, and the PI reports no ORR for that subgroup. The PI's passages here address colorectal cancer and the overall confirmed ORR, so a post hoc subgroup result is presented as an established finding without PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       138.5,
+       618.0,
+       226.5,
+       618.0,
+       138.5,
+       588.5,
+       226.5,
+       588.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33: 95% CF 68–95)23",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       257.0,
+       589.5,
+       351.0,
+       589.5,
+       257.0,
+       581.5,
+       351.0,
+       581.5,
+       257.0,
+       581.5,
+       362.0,
+       581.5,
+       257.0,
+       573.0,
+       362.0,
+       573.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI does not report intracranial disease control rate or any 85% DCR figure in patients with brain metastases. The PI's efficacy endpoints are ORR and DOR in the overall population, so this post hoc subgroup endpoint has no PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       257.0,
+       589.5,
+       351.0,
+       589.5,
+       257.0,
+       581.5,
+       351.0,
+       581.5,
+       257.0,
+       581.5,
+       362.0,
+       581.5,
+       257.0,
+       573.0,
+       362.0,
+       573.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "INTRACRANIAL ORR AND DCR CANNOT BE ATTRIBUTED TO KRAZATI ALONE, GIVEN BRAIN METASTASES WERE PREVIOUSLY TREATED, SOME WITH RECENT PRIOR RADIATION. THESE RESULTS SHOULD BE INTERPRETED WITH CAUTION.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       132.0,
+       539.5,
+       399.0,
+       539.5,
+       132.0,
+       531.5,
+       399.0,
+       531.5,
+       132.0,
+       531.5,
+       369.0,
+       531.5,
+       132.0,
+       523.5,
+       369.0,
+       523.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): This is a limitation statement, but it accompanies intracranial results the PI does not report; the PI only notes that 30% of patients had brain disease at baseline. The caveat does not cure the unsupported intracranial claims it follows, and it does not by itself state what the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       132.0,
+       539.5,
+       399.0,
+       539.5,
+       132.0,
+       531.5,
+       399.0,
+       531.5,
+       132.0,
+       531.5,
+       369.0,
+       531.5,
+       132.0,
+       523.5,
+       369.0,
+       523.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, OTHER): The PI says nothing about NCCN guideline recommendations. Verifying the Category 2A designation and its wording for KRAS G12C NSCLC with brain metastases requires the current NCCN guidelines. Brain metastases are not a stated part of the indication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       435.5,
+       626.0,
+       473.0,
+       626.0,
+       435.5,
+       616.5,
+       473.0,
+       616.5,
+       434.0,
+       619.0,
+       474.0,
+       619.0,
+       434.0,
+       599.5,
+       474.0,
+       599.5,
+       435.5,
+       603.5,
+       473.0,
+       603.5,
+       435.5,
+       595.0,
+       473.0,
+       595.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS32",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       207.5,
+       658.5,
+       404.5,
+       658.5,
+       207.5,
+       648.5,
+       404.5,
+       648.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI reports ORR and DOR as the efficacy outcomes in the single-arm KRYSTAL-1 study and does not report median overall survival. The 14.1 month figure has no PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       207.5,
+       658.5,
+       404.5,
+       658.5,
+       207.5,
+       648.5,
+       404.5,
+       648.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Single-arm trials do not adequately characterize time-to-eventendpoints such as OS. Thus, these data from KRY STAL-1 cannot be interpreted as having OS benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       88.0,
+       498.5,
+       390.5,
+       498.5,
+       88.0,
+       492.0,
+       390.5,
+       492.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS32",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       206.5,
+       660.5,
+       408.0,
+       660.5,
+       206.5,
+       648.0,
+       408.0,
+       648.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI contains no median PFS result for KRAZATI; its efficacy outcomes are ORR and DOR. The 6.9 month figure comes from a single-arm study and has no PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       206.5,
+       660.5,
+       408.0,
+       660.5,
+       206.5,
+       648.0,
+       408.0,
+       648.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Single-armtrials do nct adequstely characterize time-to-event endpoints such as PFS. Thus, these data fromKRYSTAL-1 cannot be interpreted as having PFS benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       86.5,
+       500.5,
+       395.0,
+       500.5,
+       86.5,
+       492.0,
+       395.0,
+       492.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p26}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS32",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       203.0,
+       660.5,
+       408.5,
+       660.5,
+       203.0,
+       648.0,
+       408.5,
+       648.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim gives a median DOR of 12.5 months, but none of the listed passages report this figure. The PI's Clinical Studies tables report a median DOR of 8.5 months in NSCLC and 5.8 months in CRC, so the claim is not supported by the PI as written.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       203.0,
+       660.5,
+       408.5,
+       660.5,
+       203.0,
+       648.0,
+       408.5,
+       648.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "12.5MONTHS (n=55; 95% CI: 7.0-15.6)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       394.0,
+       610.0,
+       466.0,
+       610.0,
+       394.0,
+       580.5,
+       466.0,
+       580.5,
+       403.5,
+       584.0,
+       454.5,
+       584.0,
+       403.5,
+       575.5,
+       454.5,
+       575.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The claim reports a median DOR of 12.5 months (n=55; 95% CI: 7.0-15.6), but the PI reports 8.5 months (95% CI: 6.2, 13.8) in NSCLC (n=112) and 5.8 months (95% CI: 4.2, 7.6) in CRC (n=94). The figure and the n=55 subset do not appear in the PI, and the chart is labeled as a descriptive analysis, so it appears to come from a subgroup or a different data cut.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       394.0,
+       610.0,
+       466.0,
+       610.0,
+       394.0,
+       580.5,
+       466.0,
+       580.5,
+       403.5,
+       584.0,
+       454.5,
+       584.0,
+       403.5,
+       575.5,
+       454.5,
+       575.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The NSCLC indication is otherwise accurately stated, including KRAS G12C mutation, FDA-approved test, adult population, locally advanced or metastatic disease, at least one prior systemic therapy, and accelerated approval. The only gaps are the 'single-agent' qualifier and the separate CRC-with-cetuximab indication, which the piece does not address.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

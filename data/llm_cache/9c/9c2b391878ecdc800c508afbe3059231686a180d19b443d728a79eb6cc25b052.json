@@ -1,0 +1,17 @@
+{
+ "key": "9c2b391878ecdc800c508afbe3059231686a180d19b443d728a79eb6cc25b052",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:41+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8455,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"SEC\", \"EFF\"], \"evidence\": [{\"passage\": \"P13\", \"quote\": \"ORR (CR + PR), n (%) (95% CI) | PLUVICTO: 35 (49) (37, 61) | ARPI: 10 (14) (7, 24)\"}, {\"passage\": \"P11\", \"quote\": \"Hazard ratio (95% CI) | PLUVICTO: 0.91 (0.72, 1.14)\"}], \"message\": \"The response figures match PSMAfore Table 9 for patients with measurable disease, and the population matches the Indications. The claim presents response rate alone, while the PI's main results are rPFS, where Pluvicto showed a benefit, and overall survival, which was not statistically significant (HR 0.91, 95% CI 0.72 to 1.14). The control arm is also described as changing to a different ARPI, which the passages provided do not state.\", \"suggestion\": \"In the PSMAfore study of adults with PSMA-positive mCRPC previously treated with an ARPI, 49% of patients with measurable disease had a partial or complete response (complete response in 21%), compared with 14% (complete response in 2.8%) in the ARPI arm. Overall survival did not differ significantly between the arms.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7062,
+  "output_tokens": 3186,
+  "cost_usd": 0.00314941,
+  "duration_ms": 16236
+ }
+}

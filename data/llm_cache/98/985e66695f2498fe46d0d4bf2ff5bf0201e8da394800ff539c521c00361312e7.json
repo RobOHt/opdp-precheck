@@ -1,0 +1,17 @@
+{
+ "key": "985e66695f2498fe46d0d4bf2ff5bf0201e8da394800ff539c521c00361312e7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:35:21+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6502,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Administer G-CSF prophylaxis in subsequent cycles for patients not receiving primary G-CSF prophylaxis.\"}], \"message\": \"The claim says G-CSF is given beginning with Cycle 1, but the PI describes G-CSF prophylaxis only in subsequent cycles, for patients not receiving primary prophylaxis, after Grade 3 or 4 neutropenia. The PI does not support G-CSF from Cycle 1 as a routine step.\", \"suggestion\": \"For adults with previously untreated systemic ALCL or other CD30-expressing PTCL, ADCETRIS 1.8 mg/kg (up to 180 mg) is given every 3 weeks with each cycle of chemotherapy for 6 to 8 doses. If Grade 3 or 4 neutropenia occurs, G-CSF prophylaxis is given in subsequent cycles for patients not receiving primary G-CSF prophylaxis.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5633,
+  "output_tokens": 1792,
+  "cost_usd": 0.00204452,
+  "duration_ms": 8889
+ }
+}

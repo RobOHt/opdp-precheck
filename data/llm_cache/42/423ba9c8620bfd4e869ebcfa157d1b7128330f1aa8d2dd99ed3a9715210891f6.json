@@ -1,0 +1,17 @@
+{
+ "key": "423ba9c8620bfd4e869ebcfa157d1b7128330f1aa8d2dd99ed3a9715210891f6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:03+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5232,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Annualized relapse rate (primary endpoint) | Study 1: 0.11 | Study 1: 0.22 | Study 2: 0.10 | Study 2: 0.25\"}, {\"passage\": \"P5\", \"quote\": \"Relative reduction | Study 1: 51% (p < 0.001) | Study 2: 58% (p < 0.001)\"}], \"message\": \"The relapse rates, the 51% and 58% reductions, the teriflunomide comparator and the adult population all match the PI, which reports these as the primary endpoint from two double-blind, active-comparator trials. The descriptor \\\"once-daily pill\\\" does not appear in the listed passages, so the reviewer should confirm teriflunomide's dosing frequency against the PI's Dosage and Administration section before submission.\", \"suggestion\": \"In two randomized, double-blind studies of adults with relapsing MS, Kesimpta reduced the annualized relapse rate by 51% (Study 1) and 58% (Study 2) compared with teriflunomide (annualized relapse rates 0.11 vs 0.22 and 0.10 vs 0.25, respectively). Remove \\\"a once-daily pill\\\" unless the PI's dosing section confirms it.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5586,
+  "output_tokens": 2249,
+  "cost_usd": 0.00226556,
+  "duration_ms": 12573
+ }
+}

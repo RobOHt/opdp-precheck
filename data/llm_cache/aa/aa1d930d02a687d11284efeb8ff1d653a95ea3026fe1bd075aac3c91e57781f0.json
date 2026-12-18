@@ -1,0 +1,17 @@
+{
+ "key": "aa1d930d02a687d11284efeb8ff1d653a95ea3026fe1bd075aac3c91e57781f0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6168,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In rats, tirzepatide causes thyroid C-cell tumors.\"}, {\"passage\": \"P2\", \"quote\": \"It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans\"}, {\"passage\": \"P3\", \"quote\": \"Do not use ZEPBOUND if you or any of your family have ever had a type of thyroid cancer called MTC\"}, {\"passage\": \"P1\", \"quote\": \"Tell your healthcare provider if you get a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath.\"}], \"message\": \"The claim matches the boxed warning: the rat thyroid C-cell tumor finding, the unknown human relevance, and the contraindication for personal or family history of MTC or MEN 2. The symptom list matches the Medication Guide wording.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5918,
+  "output_tokens": 1874,
+  "cost_usd": 0.0020431100000000003,
+  "duration_ms": 10048
+ }
+}

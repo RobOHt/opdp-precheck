@@ -1,0 +1,17 @@
+{
+ "key": "60a3d98481b4da0ae91f728b83c7890fb3fab1f06c9150560d514ca9748c0be7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:04+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3537,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The initial dosing is 20 mg of KESIMPTA given by subcutaneous injection at Weeks 0, 1, and 2.\"}, {\"passage\": \"P2\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional\"}, {\"passage\": \"P7\", \"quote\": \"KESIMPTA is given as an injection under your skin (subcutaneous injection), in your thigh or stomach-area (abdomen) by you or a caregiver.\"}], \"message\": \"The PI supports the dosing sequence (Weeks 0, 1, and 2, then monthly from Week 4), the first injection under healthcare professional guidance, and patient or caregiver administration at home. The PI does not describe a 'when ready' criterion, but that phrasing does not change the meaning of the instructions.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4666,
+  "output_tokens": 1544,
+  "cost_usd": 0.00162926,
+  "duration_ms": 9527
+ }
+}

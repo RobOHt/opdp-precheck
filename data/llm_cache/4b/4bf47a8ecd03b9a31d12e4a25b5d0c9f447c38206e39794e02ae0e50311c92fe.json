@@ -1,0 +1,17 @@
+{
+ "key": "4bf47a8ecd03b9a31d12e4a25b5d0c9f447c38206e39794e02ae0e50311c92fe",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:23:15+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3733,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Monthly Migraine Days (MMD) across 12 weeks | Difference from placebo | QULIPTA 10 mg N= 214: -1.2 | QULIPTA 30 mg N= 223: -1.4 | QULIPTA 60 mg N= 222: -1.7\"}, {\"passage\": \"P2\", \"quote\": \"QULIPTA 60 mg N=177: -0.7\"}, {\"passage\": \"P1\", \"quote\": \"Monthly Migraine Days (MMD) across 12 weeks | Difference from placebo | QULIPTA 60 mg QD N= 256: -1.8\"}], \"message\": \"The 0.7 to 1.7 day reduction in episodic migraine matches the 12-week MMD differences from placebo in Studies 1 and 2 (P2, P3). The 1.8 day reduction in chronic migraine matches the 12-week MMD difference from placebo in Study 3 (P1).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4518,
+  "output_tokens": 2131,
+  "cost_usd": 0.00198662,
+  "duration_ms": 11749
+ }
+}

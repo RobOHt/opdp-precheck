@@ -1,0 +1,17 @@
+{
+ "key": "0aeb07f1928f504059d9e923f38d831a0d21281b648798ae0d9baae396c032d3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:44+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6088,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Immune-mediated adverse reactions, which may be severe or fatal, can occur in any organ system or tissue.\"}, {\"passage\": \"P3\", \"quote\": \"Immune-mediated adverse reactions can occur at any time after starting treatment with a PD-1/PD-L1 blocking antibody.\"}, {\"passage\": \"P3\", \"quote\": \"immune-mediated adverse reactions can also manifest after discontinuation of PD-1/PD-L1 blocking antibodies.\"}], \"message\": \"The safety content is accurate to the PI, which states that immune-mediated reactions may be severe or fatal, can occur in any organ system, and can occur after discontinuation. However, the claim's wording 'in any organ system or tissue and at any time' is broader than the PI's 'can occur in any organ system or tissue' and the withhold instruction is abbreviated, so the risk is somewhat understated on the page. Reviewers should confirm the risk language is presented with the same prominence as the PI's warnings, and that the monitoring and withhold instructions are consistent with P2 and P4.\", \"suggestion\": \"TEVIMBRA can cause immune-mediated adverse reactions, which may be severe or fatal and can occur in any organ system or tissue. They can occur at any time during treatment and can also appear after treatment is stopped. Evaluate liver enzymes, creatinine and thyroid function at baseline and periodically during treatment. Withhold or permanently discontinue TEVIMBRA depending on severity.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5691,
+  "output_tokens": 563,
+  "cost_usd": 0.00146211,
+  "duration_ms": 4891
+ }
+}

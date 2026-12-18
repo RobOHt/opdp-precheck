@@ -1,0 +1,17 @@
+{
+ "key": "05270190ad8c721ed19787d7cb545c3210f75e259912b5371907da3c7daa6804",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:04:40+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2281,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, only dosing instructions, so it cannot present risks with prominence comparable to any benefit claims.\"}, \"indication\": {\"statement\": \"For adults with active psoriatic arthritis\", \"missing\": [], \"message\": \"The piece states a dosing instruction for adults with active psoriatic arthritis, which matches the PI population and adds no broadened limits. It does not state the full indication, and it does not mention the other PI indications, but it does not claim them either.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2277,
+  "output_tokens": 934,
+  "cost_usd": 0.0011455,
+  "duration_ms": 6590
+ }
+}

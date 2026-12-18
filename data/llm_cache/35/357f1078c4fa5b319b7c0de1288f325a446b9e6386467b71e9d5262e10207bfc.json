@@ -1,0 +1,17 @@
+{
+ "key": "357f1078c4fa5b319b7c0de1288f325a446b9e6386467b71e9d5262e10207bfc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:30:44+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3741,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information at all, only indication and limitation-of-use text, so risk prominence cannot be comparable to any benefit claim.\"}, \"indication\": {\"statement\": \"Zepbound is a prescription medicine used with a reduced-calorie diet and increased physical activity to reduce excess body weight and keep it off long term in adults with obesity, or adults with overweight who have at least one weight-related medical problem, and to treat moderate to severe obstructive sleep apnea (OSA) in adults with obesity.\", \"missing\": [], \"message\": \"The piece accurately states both indications, chronic weight reduction in adults with obesity or with overweight plus a weight-related condition, and moderate to severe OSA in adults with obesity, and includes the coadministration limitation. It does not broaden the population, severity, or line of therapy, and no limits are omitted.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2903,
+  "output_tokens": 1476,
+  "cost_usd": 0.0017085,
+  "duration_ms": 7577
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "af44f0e5041290d4af17ef56482bb67ee9376c29acd509888220826cad8780fc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:07+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 9656,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P11\", \"quote\": \"Body Weight | % change from Week 36 at Week 88 | Study 4 N=670: 14.0 | Study 4 N=670: -5.5\"}], \"message\": \"The claim matches Table 6 for Study 4: at Week 88 the placebo arm changed by +14.0% and the ZEPBOUND MTD arm by -5.5%, measured from Week 36 after the 36-week open-label lead-in. The population (adults with obesity or overweight with a comorbidity, excluding type 2 diabetes per P2) and the standard lifestyle intervention also match the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7141,
+  "output_tokens": 1815,
+  "cost_usd": 0.00249566,
+  "duration_ms": 10206
+ }
+}

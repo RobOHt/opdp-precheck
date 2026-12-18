@@ -1,0 +1,17 @@
+{
+ "key": "cdbe00f436c8d0e72c24e513ac2b2f2df454fd7d8d91f0a24c75c293ef3cae8d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:56+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3949,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"APRETUDE is not always effective in preventing HIV-1 acquisition [see Clinical Studies (14.1)].\"}], \"message\": \"The opening line, \\\"You bring your A-game to everything you do,\\\" implies that APRETUDE improves performance or daily functioning, but the PI contains no such evidence. The PI instead states that APRETUDE is not always effective in preventing HIV-1 acquisition. The rest of the claim matches the PI's indication, population, testing requirement and prevention strategy (P2, P3).\", \"suggestion\": \"Ask your doctor about APRETUDE, a PrEP injection for adults and adolescents who weigh at least 35 kg and are at risk for HIV-1. It is used with safer sex practices, including condoms, to reduce the risk of getting HIV-1 through sex. You must test negative for HIV-1 before starting. APRETUDE is not always effective in preventing HIV-1 infection.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4905,
+  "output_tokens": 1475,
+  "cost_usd": 0.0015493599999999998,
+  "duration_ms": 8215
+ }
+}

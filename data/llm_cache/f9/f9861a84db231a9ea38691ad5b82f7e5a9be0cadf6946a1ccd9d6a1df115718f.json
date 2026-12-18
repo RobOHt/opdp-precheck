@@ -1,0 +1,17 @@
+{
+ "key": "f9861a84db231a9ea38691ad5b82f7e5a9be0cadf6946a1ccd9d6a1df115718f",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:55:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5509,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common adverse reactions (≥ 20%) were diarrhea, nausea, fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema, decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc interval prolongation.\"}, {\"passage\": \"P5\", \"quote\": \"The pooled safety population described in the WARNINGS AND PRECAUTIONS reflect exposure to adagrasib as a single agent at 600 mg orally twice daily in 366 patients with NSCLC and other solid tumors enrolled in KRYSTAL-1 and KRYSTAL-12 (NCT04685135), respectively.\"}], \"message\": \"The serious adverse reaction rate (57%), fatal adverse reaction rate (11%) and the n=116 KRYSTAL-1 NSCLC population do not appear in the linked passages, so they cannot be verified from them; the full Section 6.1 must be checked for these figures. The 16-item list matches P1, but P1 is unattributed and P5 describes a pooled population of 366 patients with NSCLC and other solid tumors, so the list is not shown to come from the n=116 KRYSTAL-1 NSCLC population.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5130,
+  "output_tokens": 4006,
+  "cost_usd": 0.0030009200000000002,
+  "duration_ms": 17743
+ }
+}

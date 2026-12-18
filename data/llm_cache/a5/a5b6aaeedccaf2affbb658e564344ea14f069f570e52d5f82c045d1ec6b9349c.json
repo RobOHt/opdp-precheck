@@ -1,0 +1,17 @@
+{
+ "key": "a5b6aaeedccaf2affbb658e564344ea14f069f570e52d5f82c045d1ec6b9349c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:12:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3385,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses drug cost or patient assistance, so the $0 offer cannot be checked against the PI. The copay program's eligibility terms and the asterisked footnote must be confirmed, because \\\"as little as $0\\\" alone reads as available to all patients.\", \"suggestion\": \"Eligible commercially insured patients may pay as little as $0 for KISQALI. Restrictions apply. Visit KISQALI.com for program details.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4781,
+  "output_tokens": 903,
+  "cost_usd": 0.00132971,
+  "duration_ms": 5881
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "b8661e2eea0a74fcffee9e809b12b245ed269e12c711bdb7b70959fa594f9510",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:11+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3630,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Mavacamten is an allosteric and reversible inhibitor selective for cardiac myosin.\"}, {\"passage\": \"P1\", \"quote\": \"In HCM patients, myosin inhibition with mavacamten reduces dynamic LVOT obstruction and improves cardiac filling pressures.\"}], \"message\": \"The PI states that mavacamten is a reversible inhibitor selective for cardiac myosin and that it reduces dynamic LVOT obstruction in HCM patients, so the claim matches P1. Its mechanism wording is the PI's own.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4777,
+  "output_tokens": 642,
+  "cost_usd": 0.0012171600000000001,
+  "duration_ms": 4779
+ }
+}

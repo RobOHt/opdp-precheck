@@ -1,0 +1,17 @@
+{
+ "key": "24da9d962e934d4a770f4411752732c53f94f5a941c3f73e49c8f2e601fd1289",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:21+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5073,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"ZEPBOUND is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).\"}, {\"passage\": \"P1\", \"quote\": \"In rats, tirzepatide causes thyroid C-cell tumors.\"}], \"message\": \"The PI supports the contraindication in patients with a personal or family history of MTC or MEN 2, the rat thyroid C-cell tumor finding, and the uncertain human relevance. The PI does not use the words 'always screen' and instead says to counsel patients, so the reviewer should confirm that the directive matches labeled practice.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5451,
+  "output_tokens": 1575,
+  "cost_usd": 0.0019034100000000001,
+  "duration_ms": 9773
+ }
+}

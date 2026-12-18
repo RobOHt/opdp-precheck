@@ -1,0 +1,17 @@
+{
+ "key": "663ddeed6ee1bd6a0e4e132b2d4dce1102181ad627786f89cf7c2ee9b7c2e102",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:21+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5852,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"The recommended starting dosage of ZEPBOUND for all indications is 2.5 mg injected subcutaneously once weekly for 4 weeks.\"}, {\"passage\": \"P5\", \"quote\": \"The recommended maintenance dosage is 10 mg or 15 mg injected subcutaneously once weekly.\"}, {\"passage\": \"P7\", \"quote\": \"Maximum Recommended Dosage: 15 mg injected subcutaneously once weekly. (2.2)\"}], \"message\": \"The PI supports the dosing as stated: a 2.5 mg starting dose for 4 weeks (P3), 5 mg, 10 mg or 15 mg maintenance for weight reduction and 10 mg or 15 mg for obstructive sleep apnea (P4, P5, P8), a 2.5 mg escalation increment after at least 4 weeks (P1), and a 15 mg maximum (P7).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5758,
+  "output_tokens": 1154,
+  "cost_usd": 0.0016442600000000003,
+  "duration_ms": 7072
+ }
+}

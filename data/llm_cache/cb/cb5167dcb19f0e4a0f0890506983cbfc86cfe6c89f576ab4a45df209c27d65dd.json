@@ -1,0 +1,17 @@
+{
+ "key": "cb5167dcb19f0e4a0f0890506983cbfc86cfe6c89f576ab4a45df209c27d65dd",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:08:59+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6047,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Major (95% CI) | Chronic Phase (n = 321): 51% (46%–57%)\"}, {\"passage\": \"P1\", \"quote\": \"Complete (95% CI) | Chronic Phase (n = 321): 37% (32%–42%)\"}, {\"passage\": \"P5\", \"quote\": \"The efficacy endpoint in CML-CP was unconfirmed major cytogenetic response (MCyR) which included complete and partial cytogenetic responses.\"}], \"message\": \"The PI reports an unconfirmed MCyR of 51% (46%–57%) and a complete response of 37% (32%–42%) for 321 patients with CML-CP in the single-arm study A2101, and the claim accurately discloses the single-arm design and the Tasigna dosing equivalence described in P2 and P4.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5390,
+  "output_tokens": 1915,
+  "cost_usd": 0.0021757200000000003,
+  "duration_ms": 9902
+ }
+}

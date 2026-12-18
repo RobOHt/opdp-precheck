@@ -1,0 +1,17 @@
+{
+ "key": "4c76004cf3b31d34d4821e6caf8c0461a1f1773591d45294d2140a6d0a23ae9b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:23:25+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4131,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"COTEMPLA XR-ODT has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction.\"}, {\"passage\": \"P4\", \"quote\": \"Misuse and abuse of CNS stimulants, including COTEMPLA XR-ODT, can result in overdose and death [see Overdosage (10)]\"}, {\"passage\": \"P1\", \"quote\": \"Your healthcare provider should check your child's risk for abuse, misuse, and addiction before treatment with COTEMPLA XR-ODT and will monitor your child during treatment.\"}], \"message\": \"Each statement matches the PI: the high potential for abuse, misuse and addiction, the risk of overdose and death from misuse, and the pre-treatment risk check and monitoring. The claim does not state that the overdose risk rises with higher doses or unapproved routes, but leaving that out does not change its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4917,
+  "output_tokens": 975,
+  "cost_usd": 0.00142456,
+  "duration_ms": 5802
+ }
+}

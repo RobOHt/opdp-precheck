@@ -1,0 +1,17 @@
+{
+ "key": "d2426eb1e6fc713f00b9bb49f95074aa7f601f8178611a51fc9f1376abf16121",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:18:24+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3481,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"IND\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery and radiotherapy are not indicated.\"}, {\"passage\": \"P2\", \"quote\": \"PHOTOFRIN is indicated for the reduction of obstruction and palliation of symptoms in patients with completely or partially obstructing endobronchial NSCLC.\"}, {\"passage\": \"P3\", \"quote\": \"the complete tumor response rate, biopsy-proven at least 3 months after treatment, was 50%\"}], \"message\": \"The indications for microinvasive disease and for obstruction and symptom palliation are accurately stated, but the claim omits that the microinvasive indication covers only patients for whom surgery and radiotherapy are not indicated, and it implies symptom palliation benefit the PI does not quantify. The PI reports only a 50% complete tumor response rate in a small noncomparative set of 62 patients and no symptom outcome data for the palliation indication.\", \"suggestion\": \"In endobronchial NSCLC, Photofrin PDT is indicated for treatment of microinvasive disease in patients for whom surgery and radiotherapy are not indicated, and for reduction of obstruction in patients with completely or partially obstructing tumors.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4232,
+  "output_tokens": 499,
+  "cost_usd": 0.0010846200000000001,
+  "duration_ms": 3483
+ }
+}

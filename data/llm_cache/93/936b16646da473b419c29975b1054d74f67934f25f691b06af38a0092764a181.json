@@ -1,0 +1,17 @@
+{
+ "key": "936b16646da473b419c29975b1054d74f67934f25f691b06af38a0092764a181",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:25:42+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4409,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"| AHI (events/hr) | Change from baseline | -5.3 | -25.3 | -5.5 | -29.3\"}], \"message\": \"The population, the 52-week timepoint and the diet and activity statement match the PI, and the Study 5 values in Table 9 (baseline 52.9 with a change of -25.3, and baseline 50.1 with a change of -5.3) match the figures in the claim. The excerpted table has no column labels, so the excerpt does not show that the -5.3 column is placebo; the full Table 9 in the PI would need to be checked to confirm the comparator.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5103,
+  "output_tokens": 1646,
+  "cost_usd": 0.0017878599999999998,
+  "duration_ms": 9014
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "1ce528b50d94c57264a828ada7d43e0fd9ed160bf1e5eba8022e90aee398d3b6",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:18+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6511,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"A greater proportion of patients met the primary endpoint at Week 30 in the CAMZYOS group compared to the placebo group (37% vs. 17%, respectively, p=0.0005; see Table 2).\"}, {\"passage\": \"P6\", \"quote\": \"CAMZYOS may improve your symptoms and your ability to be active.\"}, {\"passage\": \"P3\", \"quote\": \"Table 2: Primary Endpoint at 30 Weeks | Total responders | CAMZYOS n (%) N = 123: 45 (37%) | Placebo n (%) N = 128: 22 (17%) | Difference (95% CI): 19% (9, 30) | p-value: 0.0005\"}], \"message\": \"The second sentence accurately reports the primary endpoint (37% vs. 17% at Week 30). But the lead testimonial, \\\"my symptoms have improved and I can be more active now,\\\" presents improvement as the expected experience of patients, when the PI shows 63% of patients did not meet the primary endpoint with CAMZYOS and the Medication Guide says only that it \\\"may improve\\\" symptoms and ability to be active. The first sentence implies a typical personal benefit that the response rates do not show.\", \"suggestion\": \"In the EXPLORER-HCM study, 37% of patients taking CAMZYOS vs. 17% taking placebo met the primary endpoint at Week 30, a composite of improved exercise capacity (pVO2) and NYHA class. Individual results vary.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6315,
+  "output_tokens": 565,
+  "cost_usd": 0.0219268,
+  "duration_ms": 6813
+ }
+}

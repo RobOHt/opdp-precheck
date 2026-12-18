@@ -1,0 +1,17 @@
+{
+ "key": "12a71217915d1c808fe56348487b040026bc05a115d1cc12452c5195cb8d0f61",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:50:56+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 7277,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 34% (22%, 48%)\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Wild-Type Follicular Lymphoma N=53: 13.0 (5.6, NE)\"}, {\"passage\": \"P2\", \"quote\": \"The efficacy of TAZVERIK was evaluated in two open-label, single-arm cohorts (Cohorts 4 and 5) of a multi-center study\"}], \"message\": \"The PI reports an EZH2 wild-type overall response rate of 34% (CR 4%, PR 30%) and a median duration of response of 13.0 months from the open-label, single-arm Cohorts 4 and 5 in patients with at least 2 prior systemic therapies, so the claim matches the PI. The 13.0-month figure is in the Table 9 duration row, so the measurement flag is dismissed.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6371,
+  "output_tokens": 2828,
+  "cost_usd": 0.0027742599999999997,
+  "duration_ms": 13621
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "fa6e94f18da0158ea761c4e377ae0b9e453cd0661190a5cb5f714415005b3887",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:23:03+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1768,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Qulipta can cause serious allergic reactions, including anaphylaxis\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"New or worsening high blood pressure\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Raynaud's phenomenon have also been reported\"}], \"prominence\": {\"comparable\": true, \"note\": \"The piece shows no benefit claims or headlines to compare against, and its risk statements appear in the running body text rather than in a footer or behind a link, though the hypertension and Raynaud's mentions are brief and secondary to the side-effect list.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state that the drug is indicated for migraine\", \"Omits that the drug is for preventive treatment rather than acute treatment\", \"Omits that the indication is limited to adults\"], \"message\": \"The piece contains no statement of what Qulipta is for, so readers are not told the drug treats migraine, that it is preventive, or that it is for adults only. A statement of the indication should be added.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2080,
+  "output_tokens": 1456,
+  "cost_usd": 0.0012377,
+  "duration_ms": 9725
+ }
+}

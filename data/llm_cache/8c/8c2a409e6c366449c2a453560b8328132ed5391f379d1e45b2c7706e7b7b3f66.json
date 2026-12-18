@@ -1,0 +1,17 @@
+{
+ "key": "8c2a409e6c366449c2a453560b8328132ed5391f379d1e45b2c7706e7b7b3f66",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:59:42+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4182,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Cigarette smoking increases the risk of serious cardiovascular events from combined hormonal contraceptive (CHC) use.\"}, {\"passage\": \"P1\", \"quote\": \"For this reason, CHCs, including NEXTSTELLIS, are contraindicated in females who are over 35 years of age and smoke.\"}], \"message\": \"P1 states this boxed warning and contraindication as written, for the same population of females over 35 who smoke. The timing flag is a false positive because '35 years' is an age, not a time to response or duration. P3 words the contraindication as '35 years of age and older', which differs slightly from 'over 35' in P1.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4452,
+  "output_tokens": 1820,
+  "cost_usd": 0.00181372,
+  "duration_ms": 9391
+ }
+}

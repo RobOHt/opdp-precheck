@@ -1,0 +1,17 @@
+{
+ "key": "4b47a762abd6fbe5d34ddc2ab57a4f5480ef0cbab1a7efab01fcfe643d4218db",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:47+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4988,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"ADZENYS XR-ODT has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction.\"}, {\"passage\": \"P2\", \"quote\": \"Misuse and abuse of CNS stimulants, including ADZENYS XR-ODT, can result in overdose and death [see Overdosage (10)], and this risk is increased with higher doses or unapproved methods of administration, such as snorting or injection.\"}, {\"passage\": \"P2\", \"quote\": \"Before prescribing ADZENYS XR-ODT, assess each patient’s risk for abuse, misuse, and addiction.\"}], \"message\": \"The claim restates the boxed warning accurately: high potential for abuse, misuse and addiction, overdose and death, higher risk with higher doses or unapproved administration, and risk assessment before and throughout treatment (P2). The claim does not mention diversion for nonmedical use (P1), but this omission does not change the risk impression.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5220,
+  "output_tokens": 2070,
+  "cost_usd": 0.0020612599999999997,
+  "duration_ms": 10494
+ }
+}

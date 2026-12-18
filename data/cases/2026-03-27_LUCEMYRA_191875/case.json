@@ -1,0 +1,125 @@
+{
+ "letter": {
+  "letter_id": "2026-03-27_LUCEMYRA_191875",
+  "date": "2026-03-27",
+  "letter_type": "untitled",
+  "company": "BioCorRx Pharmaceuticals Inc.",
+  "brand": "LUCEMYRA",
+  "generic": "lofexidine",
+  "letter_url": "https://www.fda.gov/media/191875/download",
+  "material_type": "consumer homepage",
+  "material_description": "Homepage of the LUCEMYRA consumer website (lucemyra.com), not submitted under Form FDA 2253",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/191876/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-03-27_LUCEMYRA_191875/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "b748f308-ba71-4fd9-84ec-ec7e0f210885",
+   "version": 9,
+   "published_date": "2026-01-23",
+   "effective_date": "20260121",
+   "path": "data/raw/labels/b748f308-ba71-4fd9-84ec-ec7e0f210885/v9.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Not checkable from the PI: the “only” claim needs Drugs@FDA (other approved lofexidine products), and the risk finding concerns page layout (the ISI sits behind a click-to-expand header; the exhibit shows it collapsed on pages 1 to 5 and expanded on page 6). The two quoted benefit claims are examples for the prominence finding. FDA also notes the page was not submitted under Form FDA 2253. Label pinned to the USWM setid in force on the letter date (the BioCorRx setid starts in August 2026).",
+  "categories": [
+   "RISK",
+   "SUP"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-03-27_LUCEMYRA_191875#r1",
+   "letter_id": "2026-03-27_LUCEMYRA_191875",
+   "record_kind": "claim",
+   "claim_text": "LUCEMYRA® IS THE ONLY FDA-APPROVED, NON-OPIOID MEDICINE PROVEN TO HELP WITH SYMPTOMS OF OPIOID WITHDRAWAL.",
+   "location": "homepage hero",
+   "categories": [
+    "SUP"
+   ],
+   "fda_reasoning": "The “only” claim is false because other FDA-approved lofexidine products are indicated for mitigation of opioid withdrawal symptoms.",
+   "fda_quote": "This claim misleadingly suggests that Lucemyra is \"the only FDA-approved, non-opioid medicine proven to help with symptoms of opioid withdrawal,\" when this is not the case.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-03-27_LUCEMYRA_191875#r2",
+   "letter_id": "2026-03-27_LUCEMYRA_191875",
+   "record_kind": "claim",
+   "claim_text": "Demonstrated safety profile in studies",
+   "location": "homepage benefit tiles",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Cited as one of the prominent benefit representations on a homepage whose risk information sits behind a click-to-expand header with lesser prominence.",
+   "fda_quote": "Specifically, the webpage prominently presents several representations about the uses and benefits of Lucemyra.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-03-27_LUCEMYRA_191875#r3",
+   "letter_id": "2026-03-27_LUCEMYRA_191875",
+   "record_kind": "claim",
+   "claim_text": "Lofexidine should therefore be the preferred choice for withdrawal management in an outpatient setting, where monitoring of blood pressure and management of hypotension is more difficult",
+   "location": "homepage, ASAM guideline quotation",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Cited as one of the prominent benefit representations on a homepage whose risk information sits behind a click-to-expand header with lesser prominence.",
+   "fda_quote": "Specifically, the webpage prominently presents several representations about the uses and benefits of Lucemyra.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-03-27_LUCEMYRA_191875#r4",
+   "letter_id": "2026-03-27_LUCEMYRA_191875",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "homepage ISI header “Click to see full Important Safety Information & Prescribing Information”",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Risk information is only in a collapsed section the viewer must click to expand, with much less prominence than the benefit claims, which minimizes the risks.",
+   "fda_quote": "The webpage is misleading because it fails to present information relating to side effects associated with the drug with a prominence and readability reasonably comparable with the presentation of information relating to the benefits of the drug.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/b748f308-ba71-4fd9-84ec-ec7e0f210885/v9.xml"
+}

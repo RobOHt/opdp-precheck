@@ -1,0 +1,17 @@
+{
+ "key": "5018e63d5bb8f93cb03b570ea9b2e22abef17cfe580d6af05f8d1e1fecda66f2",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:50:40+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3529,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"NIKTIMVO is indicated for the treatment of chronic graft-versus-host disease (cGVHD) after failure of at least two prior lines of systemic therapy in adult and pediatric patients weighing at least 40 kg.\"}], \"message\": \"The claim matches the Indications and Usage: cGVHD after failure of at least two prior lines of systemic therapy, in adult and pediatric patients weighing at least 40 kg. It keeps the line of therapy and weight limits.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4775,
+  "output_tokens": 231,
+  "cost_usd": 0.0122435,
+  "duration_ms": 3150
+ }
+}

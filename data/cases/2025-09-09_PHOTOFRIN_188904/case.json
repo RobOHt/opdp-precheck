@@ -1,0 +1,72 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_PHOTOFRIN_188904",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Pinnacle Biologics, Inc.",
+  "brand": "PHOTOFRIN",
+  "generic": "porfimer sodium",
+  "letter_url": "https://www.fda.gov/media/188904/download",
+  "material_type": "exhibit panel",
+  "material_description": "Exhibit booth panel \"Tradeshow Booth Backdrop - NSCLC\" (US/PHO/PM/0072).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188895/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_PHOTOFRIN_188904/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf",
+   "version": 14,
+   "published_date": "2025-02-21",
+   "effective_date": "20250101",
+   "path": "data/raw/labels/5c4841b4-fbc0-4163-8ee1-cb28629cbfbf/v14.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 2 page image PDF (OCR only). The efficacy claims, treatment images and indication statement FDA quotes are examples of the benefit presentation, not objections in themselves, so the only record is the omission of all risk information.",
+  "categories": [
+   "RISK"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_PHOTOFRIN_188904#r1",
+   "letter_id": "2025-09-09_PHOTOFRIN_188904",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "exhibit panel",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The panel presents efficacy claims, before and after treatment images and the indication for Photofrin but omits all risk information; the pointer to the full Prescribing Information at photofrin.com does not mitigate the omission.",
+   "fda_quote": "The exhibit panel, however, entirely omits all risk information.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS",
+    "5.1 Gastroesophageal Fistula and Perforation",
+    "5.2 Pulmonary and Gastroesophageal Hemorrhage",
+    "5.3 High-Grade Dysplasia (HGD) in Barrett’s Esophagus (BE)",
+    "5.4 Photosensitivity",
+    "5.5 Ocular Sensitivity",
+    "5.6 Use Before or After Radiotherapy",
+    "5.7 Chest Pain",
+    "5.8 Airway Obstruction and Respiratory Distress",
+    "5.9 Esophageal Strictures",
+    "5.10 Risk of Prolonged Duration of Photosensitivity in Patients with Hepatic and Renal Impairment",
+    "5.11 Thromboembolism",
+    "5.12 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/5c4841b4-fbc0-4163-8ee1-cb28629cbfbf/v14.xml"
+}

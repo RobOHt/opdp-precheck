@@ -1,0 +1,17 @@
+{
+ "key": "7c080aceacc045bfe3a9007d5054b4d41fe8ff253a5b42c55cae99559edf0cb3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:11:05+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2458,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"stomatitis\"}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"infection\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only safety content is one run-on list of common adverse reactions, with no boxed warning or major risks such as embryo-fetal toxicity, ILD, hemorrhage, or hypersensitivity, so risk information cannot be judged comparable in prominence.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The piece contains no indication statement at all\", \"Adult population restriction (adult patients only)\", \"Disease: malignant perivascular epithelioid cell tumor (PEComa)\", \"Disease status: locally advanced unresectable or metastatic\"], \"message\": \"The piece does not state what FYARRO is indicated for. It should state that FYARRO is for adult patients with locally advanced unresectable or metastatic PEComa.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2454,
+  "output_tokens": 1699,
+  "cost_usd": 0.001578,
+  "duration_ms": 9248
+ }
+}

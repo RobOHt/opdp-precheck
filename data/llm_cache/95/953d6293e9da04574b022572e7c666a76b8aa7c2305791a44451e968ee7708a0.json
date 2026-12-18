@@ -1,0 +1,17 @@
+{
+ "key": "953d6293e9da04574b022572e7c666a76b8aa7c2305791a44451e968ee7708a0",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:36+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4950,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"AUVI-Q is a prescription medicine used to treat life-threatening allergic reactions including anaphylaxis in people who are at risk for or have a history of serious allergic reactions.\"}, {\"passage\": \"P3\", \"quote\": \"AUVI-Q is for immediate self (or caregiver) administration and does not take the place of emergency medical care. You should get emergency medical help right away after using AUVI-Q.\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if AUVI-Q is safe and effective in children who weigh less than 16.5 pounds (7.5 kg).\"}], \"message\": \"The claim closely restates the PI's patient information: the use in people at risk for or with a history of serious allergic reactions, immediate self or caregiver administration that does not replace emergency care, and the unknown safety and efficacy below 16.5 pounds. 'Immediate' describes how the device is used, not a speed of response, so no efficacy implication is created.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5265,
+  "output_tokens": 385,
+  "cost_usd": 0.0157811,
+  "duration_ms": 7852
+ }
+}

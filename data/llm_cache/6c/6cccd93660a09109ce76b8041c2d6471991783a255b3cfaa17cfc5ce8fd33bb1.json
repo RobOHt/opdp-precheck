@@ -1,0 +1,17 @@
+{
+ "key": "6cccd93660a09109ce76b8041c2d6471991783a255b3cfaa17cfc5ce8fd33bb1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6662,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\"}, {\"passage\": \"P8\", \"quote\": \"Adults with overweight in the presence of at least one weight-related comorbid condition.\"}, {\"passage\": \"P9\", \"quote\": \"for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults. (1)\"}, {\"passage\": \"P4\", \"quote\": \"Continued approval for this indication may be contingent upon the verification and description of clinical benefit in a confirmatory trial.\"}, {\"passage\": \"P3\", \"quote\": \"Coadministration with other semaglutide-containing products or with any other GLP-1 receptor agonist is not recommended.\"}], \"message\": \"The claim restates the three approved indications with the PI's populations, the diet and activity requirement, the accelerated approval basis for MASH and the limitation of use on other GLP-1 products. The phrase \\\"long term\\\" tracks the PI's wording on maintaining weight reduction and does not state a time to response or duration of effect.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5846,
+  "output_tokens": 808,
+  "cost_usd": 0.022372799999999998,
+  "duration_ms": 6365
+ }
+}

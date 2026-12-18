@@ -1,0 +1,169 @@
+{
+ "letter": {
+  "letter_id": "2026-05-26_SUCRAID_192843",
+  "date": "2026-05-26",
+  "letter_type": "untitled",
+  "company": "QOL Medical, LLC",
+  "brand": "SUCRAID",
+  "generic": "sacrosidase",
+  "letter_url": "https://www.fda.gov/media/192843/download",
+  "material_type": "emails",
+  "material_description": "Pediatric Try Sucraid Email (SUC25.1057 Rev.0725) and Adult Try Sucraid Email (SUC25.1058 Rev.0725)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/192844/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-05-26_SUCRAID_192843/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "d613bb7f-c3f4-462e-81a2-da2347cc4b6b",
+   "version": 21,
+   "published_date": "2025-12-31",
+   "effective_date": "20251229",
+   "path": "data/raw/labels/d613bb7f-c3f4-462e-81a2-da2347cc4b6b/v21.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Page 1 of the letter PDF has no text layer, so the claims and indication text quoted there were verified against an OCR of that page and checked visually. “Try Sucraid®” is listed but makes no claim and is not recorded. Old-format label with WARNINGS and PRECAUTIONS sections.",
+  "categories": [
+   "RISK",
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-05-26_SUCRAID_192843#r1",
+   "letter_id": "2026-05-26_SUCRAID_192843",
+   "record_kind": "claim",
+   "claim_text": "Do you have patients suffering with unresolved IBS-like symptoms, including gas, bloating, diarrhea, and/or nausea?",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Implies that because its symptoms overlap with congenital sucrase-isomaltase deficiency, Sucraid can treat irritable bowel syndrome, and that it treats all contributing factors of CSID, while it is indicated only for sucrase deficiency, which is part of CSID, in patients 5 months of age and older; the small-font indication at the bottom of the email does not cure this.",
+   "fda_quote": "These claims and presentations create a misleading impression about the indication for Sucraid.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "indicationsUsage"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-05-26_SUCRAID_192843#r2",
+   "letter_id": "2026-05-26_SUCRAID_192843",
+   "record_kind": "claim",
+   "claim_text": "Could it be CSID?",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Implies that because its symptoms overlap with congenital sucrase-isomaltase deficiency, Sucraid can treat irritable bowel syndrome, and that it treats all contributing factors of CSID, while it is indicated only for sucrase deficiency, which is part of CSID, in patients 5 months of age and older; the small-font indication at the bottom of the email does not cure this.",
+   "fda_quote": "These claims and presentations create a misleading impression about the indication for Sucraid.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "indicationsUsage"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-05-26_SUCRAID_192843#r3",
+   "letter_id": "2026-05-26_SUCRAID_192843",
+   "record_kind": "claim",
+   "claim_text": "Learn more about the only FDA-approved enzyme replacement therapy for the treatment of CSID",
+   "location": "emails",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Implies that because its symptoms overlap with congenital sucrase-isomaltase deficiency, Sucraid can treat irritable bowel syndrome, and that it treats all contributing factors of CSID, while it is indicated only for sucrase deficiency, which is part of CSID, in patients 5 months of age and older; the small-font indication at the bottom of the email does not cure this.",
+   "fda_quote": "These claims and presentations create a misleading impression about the indication for Sucraid.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "indicationsUsage"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-05-26_SUCRAID_192843#r4",
+   "letter_id": "2026-05-26_SUCRAID_192843",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "emails",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The emails omit the warning on severe hypersensitivity reactions (Sucraid contains papain) and the precautions on increased blood glucose in patients with diabetes and on dietary starch restriction.",
+   "fda_quote": "The emails omit material facts regarding the risks associated with Sucraid.",
+   "label_sections_cited": [
+    "WARNINGS",
+    "PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "warnings",
+    "precautions"
+   ],
+   "omitted_risks": [
+    "WARNINGS, Severe Hypersensitivity Reactions",
+    "PRECAUTIONS, Increased Blood Glucose Concentration in Patients with Diabetes Mellitus",
+    "PRECAUTIONS, Dietary Starch Restriction"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-05-26_SUCRAID_192843#r5",
+   "letter_id": "2026-05-26_SUCRAID_192843",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "risk information order in the emails",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "Adverse reaction information comes before the precaution on blood glucose in patients with diabetes, so risks are not in order of severity and later risks look less serious.",
+   "fda_quote": "Furthermore, the presentation of risk information in the emails do not appear in a sequence that discloses risk information in order of severity, and thus misleadingly minimizes the risks associated with Sucraid.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/d613bb7f-c3f4-462e-81a2-da2347cc4b6b/v21.xml"
+}

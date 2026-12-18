@@ -1,0 +1,17 @@
+{
+ "key": "23ea1f0895405188e93112189c3a49608b848ff8c102a7c87cd242cd5376008e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:12:12+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 7441,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no Zepbound risk information at all, while it repeatedly promotes access, safety-by-authenticity, and low prices (\\\"$349\\\" to \\\"$499 per month\\\", \\\"safe and effective authentic medicine\\\").\"}, \"indication\": {\"statement\": \"One of the options for treatment is Zepbound\", \"missing\": [\"Population: adults with obesity, or adults with overweight who have at least one weight-related comorbid condition\", \"Second indication: moderate to severe obstructive sleep apnea in adults with obesity\", \"Use in combination with a reduced-calorie diet and increased physical activity, stated as part of Zepbound's use\", \"Purpose of long-term maintenance of weight reduction\", \"Limitation of use: coadministration with other tirzepatide-containing products or any GLP-1 receptor agonist is not recommended\", \"Broadening: 'obesity medicines' and 'treatment for obesity' are presented generally, not as Zepbound's specific indication\"], \"message\": \"The piece never states Zepbound's indications in a dedicated statement; it refers only generically to treatment for obesity. It omits the OSA indication, the population and comorbidity requirement, and the coadministration limitation.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4281,
+  "output_tokens": 2116,
+  "cost_usd": 0.0016448699999999999,
+  "duration_ms": 11622
+ }
+}

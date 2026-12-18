@@ -1,0 +1,17 @@
+{
+ "key": "ccc521d3ea0fa2fa2ad317bdbe9c0b9982d28a12a6f044d98f333c22c421fd97",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:31:53+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 10743,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Antidepressants may increase suicidal thoughts and actions and worsen depression...\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Elderly dementia patients have increased risk of death or stroke.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Report fever, stiff muscles, and confusion, which can be life-threatening,...\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"...or uncontrolled muscle movements,...\"}, {\"risk\": \"R7\", \"present\": true, \"piece_quote\": \"Very high blood sugar can lead to coma or death. Monitor if you have or are at risk for diabetes. Other blood tests may be needed.\"}, {\"risk\": \"R8\", \"present\": true, \"piece_quote\": \"...unusual urges; dizziness on standing; falls; seizures;...\"}, {\"risk\": \"R9\", \"present\": true, \"piece_quote\": \"...high blood sugar; low white blood cells;...\"}, {\"risk\": \"R10\", \"present\": true, \"piece_quote\": \"dizziness on standing\"}, {\"risk\": \"R11\", \"present\": true, \"piece_quote\": \"falls\"}, {\"risk\": \"R12\", \"present\": true, \"piece_quote\": \"seizures\"}, {\"risk\": \"R13\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R14\", \"present\": true, \"piece_quote\": \"...trouble swallowing, or sleepiness may occur.\"}, {\"risk\": \"R15\", \"present\": true, \"piece_quote\": \"sleepiness\"}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims (62% greater reduction, 'build on your progress') get dedicated headline frames, while most risks are delivered in a rapid AVO list (e.g., 'Increased cholesterol; weight gain;... high blood sugar; low white blood cells;...') with supers that do not match the spoken risk or that defer to REXULTI.com ('These are not all of the side effects'), so several risks get little prominence.\"}, \"indication\": {\"statement\": \"Ask your doctor about adding REXULTI to your antidepressant.\", \"missing\": [\"Does not state that REXULTI is indicated for adjunctive treatment of major depressive disorder (MDD) in adults; the MDD indication is never named explicitly and is only implied via 'partial response to depression treatment' and 'adding REXULTI to your antidepressant'\", \"Limitation to adults is conveyed only indirectly (study in adults; 'not approved for depression in those under 18'), not as part of the indication statement\", \"Does not mention the other approved indications (schizophrenia, agitation associated with dementia due to Alzheimer's disease), though omission is consistent with an MDD-focused piece\"], \"message\": \"The piece never gives a formal indication statement; it implies adjunctive use with an antidepressant for partial responders but does not explicitly name major depressive disorder in adults as the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6665,
+  "output_tokens": 1088,
+  "cost_usd": 0.0361267,
+  "duration_ms": 10099
+ }
+}

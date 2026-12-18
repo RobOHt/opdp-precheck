@@ -1,0 +1,17 @@
+{
+ "key": "476e2284b5ce8d1d336ada01098c7048e1ed6c6f144fa505f14674ecea0a72f9",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:59:12+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3876,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The overall Pearl Index was 2.65 (95% CI: 1.73-3.88) per 100 woman-years of use.\"}, {\"passage\": \"P1\", \"quote\": \"A trend of decreasing effectiveness with increasing BMI was observed in the study.\"}], \"message\": \"The PI reports the same 26 pregnancies, 1,524 females, 12,763 at-risk cycles and overall Pearl Index of 2.65 (95% CI 1.73 to 3.88), for the same 16 to 35 year population, and the claim states the open-label, single-arm design. The PI also reports the BMI trend the claim describes.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4665,
+  "output_tokens": 1210,
+  "cost_usd": 0.0015770200000000002,
+  "duration_ms": 7034
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "letter": {
+  "letter_id": "2023-08-11_SLYND_171460",
+  "date": "2023-08-11",
+  "letter_type": "untitled",
+  "company": "Exeltis USA Inc.",
+  "brand": "SLYND",
+  "generic": "drospirenone",
+  "letter_url": "https://www.fda.gov/media/171460/download",
+  "material_type": "social media sponsored post",
+  "material_description": "A Facebook sponsored post (EXS-22-64 R00) for SLYND tablets; the letter also cites failure to submit it on Form FDA 2253.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/171459/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2023-08-11_SLYND_171460/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
+   "version": 5,
+   "published_date": "2022-11-23",
+   "effective_date": "20221122",
+   "path": "data/raw/labels/db32bc55-f295-4d87-9dbb-0a2f45573dcf/v5.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a one page image PDF (OCR only). The letter refers to the May 2019 PI; the pinned DailyMed version in force on the letter date contains the same Clinical Studies bleeding data.",
+  "categories": [
+   "EFF",
+   "RISK"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2023-08-11_SLYND_171460#r1",
+   "letter_id": "2023-08-11_SLYND_171460",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "post",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The post presents benefit claims for Slynd but no risk information at all, which omits material facts about the consequences of use and misleads about safety.",
+   "fda_quote": "The post, titled “Slynd® (drospirenone),” is misleading because it presents claims and representations about the benefits of Slynd but fails to communicate any risk information.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "4 CONTRAINDICATIONS",
+    "5.1 Hyperkalemia",
+    "5.2 Thromboembolic Disorders",
+    "5.3 Bone Loss",
+    "5.4 Cervical Cancer",
+    "5.5 Liver Disease",
+    "5.6 Ectopic Pregnancy",
+    "5.7 Risk of Hyperglycemia in Patients with Diabetes",
+    "5.8 Bleeding Irregularities and Amenorrhea",
+    "5.9 Depression"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2023-08-11_SLYND_171460#r2",
+   "letter_id": "2023-08-11_SLYND_171460",
+   "record_kind": "claim",
+   "claim_text": "Offer your patients estrogen-free birth control with periods on a schedule.",
+   "location": "post",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The PI shows scheduled bleeding fell from 81.2% to 26.4% (Study CF111/303) and from 98.0% to 28.4% (Study CF111/304) by Cycle 13 while 40.3% and 52.2% still had unscheduled bleeding, and the Warnings and Precautions describe bleeding irregularities, so periods on a schedule were not demonstrated.",
+   "fda_quote": "This claim is misleading because it overstates the efficacy of Slynd by claiming patients will have a “period,” or bleeding, that is predictable and “on a schedule” when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES",
+    "WARNINGS AND PRECAUTIONS"
+   ],
+   "label_section_ids": [
+    "S14",
+    "S5.8"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/db32bc55-f295-4d87-9dbb-0a2f45573dcf/v5.xml"
+}

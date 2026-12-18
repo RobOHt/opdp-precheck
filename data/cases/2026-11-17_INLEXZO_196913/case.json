@@ -1,0 +1,112 @@
+{
+ "letter": {
+  "letter_id": "2026-11-17_INLEXZO_196913",
+  "date": "2026-11-17",
+  "letter_type": "untitled",
+  "company": "Janssen Biotech, Inc.",
+  "brand": "INLEXZO",
+  "generic": "gemcitabine intravesical system",
+  "letter_url": "https://www.fda.gov/media/196913/download",
+  "material_type": "HCP webpage",
+  "material_description": "“Efficacy” webpage of the INLEXZO HCP branded website (CP-510269)",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/196912/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2026-11-17_INLEXZO_196913/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb",
+   "version": 2,
+   "published_date": "2026-10-29",
+   "effective_date": "20261026",
+   "path": "data/raw/labels/3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb/v2.xml"
+  },
+  "in_scope": true,
+  "scope_note": "The PI's CLINICAL STUDIES describes SunRISe-1 as single-arm with complete response and duration of response as outcomes, so the cystectomy claims are checkable from the label although the letter names no section for them. The 8% and 3.5% progression bullets and the median follow-up line are quoted by FDA as context and are not recorded as separate claims. The exhibit's text layer is OCR noise and its webpage images are small, so the 84% and 92% claims were confirmed on the page visually; OCR cannot read them.",
+  "categories": [
+   "EFF",
+   "SEC"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-11-17_INLEXZO_196913#r1",
+   "letter_id": "2026-11-17_INLEXZO_196913",
+   "record_kind": "claim",
+   "claim_text": "INLEXZO is designed for patients seeking bladder preservation",
+   "location": "“Efficacy” webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Frames Inlexzo around avoiding radical cystectomy, but SunRISe-1 was single-arm and approval rested on complete response and duration of response, so no effect on avoiding cystectomy (a time-to-event endpoint) can be shown; the exploratory-analysis disclaimer does not cure this.",
+   "fda_quote": "These representations on the webpage misleadingly suggest that the SunRISe-1 study provided interpretable results regarding the effects of Inlexzo on the avoidance of RC (i.e., “bladder preservation”), even though the design of the SunRISe-1 study was not capable of establishing improvement on this time-to-event endpoint.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-11-17_INLEXZO_196913#r2",
+   "letter_id": "2026-11-17_INLEXZO_196913",
+   "record_kind": "claim",
+   "claim_text": "84% (57/68) of patients who achieved a CR did not have an RC",
+   "location": "“Efficacy” webpage",
+   "categories": [
+    "SEC",
+    "EFF"
+   ],
+   "fda_reasoning": "The cystectomy-avoidance figure comes from an exploratory analysis of single-arm SunRISe-1 with no comparator, so it cannot be attributed to Inlexzo rather than the natural history of the disease.",
+   "fda_quote": "However, as SunRISe-1 was designed as a single-arm study (i.e., with no comparator arm) and avoidance of RC is a time-to-event endpoint, the reported effect on avoidance of RC is uninterpretable; absent an appropriate comparator, it is not possible to determine if the observed effect is attributable to Inlexzo or to other factor(s), such as the natural history of the disease.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2026-11-17_INLEXZO_196913#r3",
+   "letter_id": "2026-11-17_INLEXZO_196913",
+   "record_kind": "claim",
+   "claim_text": "92% (76/83) of evaluable patients did not progress to MIBC (≥T2)",
+   "location": "“Efficacy” webpage",
+   "categories": [
+    "EFF",
+    "SEC"
+   ],
+   "fda_reasoning": "Presents non-progression to muscle-invasive disease as an efficacy result, but in the PI these data support the warning on metastatic bladder cancer with delayed cystectomy, and progression was not an efficacy endpoint of the single-arm study.",
+   "fda_quote": "However, according to the WARNINGS AND PRECAUTIONS, Risk of Metastatic Bladder Cancer with Delayed Cystectomy section of the Inlexzo PI, these data reflect supportive information regarding a warning about the risk of metastatic bladder cancer with delayed cystectomy, not an efficacy outcome of Inlexzo.",
+   "label_sections_cited": [
+    "WARNINGS AND PRECAUTIONS, Risk of Metastatic Bladder Cancer with Delayed Cystectomy",
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S5.2",
+    "S14"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb/v2.xml"
+}

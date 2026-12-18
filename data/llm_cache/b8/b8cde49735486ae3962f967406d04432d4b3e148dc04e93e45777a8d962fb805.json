@@ -1,0 +1,17 @@
+{
+ "key": "b8cde49735486ae3962f967406d04432d4b3e148dc04e93e45777a8d962fb805",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:08:58+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 51486,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"KRAZATI can cause severe gastrointestinal adverse reactions\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular tachyarrhythmias (eg, torsades de pointes) or sudden death\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and hepatitis\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal\"}], \"prominence\": {\"comparable\": false, \"note\": \"The risk information appears only in the Important Safety Information blocks, reached through a 'SAFETY →' link, while the efficacy claims are presented as large headlines such as '43% ORR' and 'A ROBUST RESPONSE TO A RELENTLESS DISEASE'.\"}, \"indication\": {\"statement\": \"KRAZATI is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test, who have received at least one prior systemic therapy. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this indication may be contingent upon verification and description of a clinical benefit in a confirmatory trial(s).\", \"missing\": [\"The 'as a single-agent' limitation on the NSCLC indication is not stated.\", \"The colorectal cancer indication (KRAZATI in combination with cetuximab for adults with KRAS G12C-mutated locally advanced or metastatic CRC who have received prior fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy) is not mentioned.\"], \"message\": \"The piece states the NSCLC indication accurately, including the prior-therapy requirement, the FDA-approved test, and the accelerated approval basis. It omits the single-agent limitation and the colorectal cancer indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 24565,
+  "output_tokens": 3461,
+  "cost_usd": 0.0091702,
+  "duration_ms": 17303
+ }
+}

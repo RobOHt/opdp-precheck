@@ -1,0 +1,113 @@
+{
+ "letter": {
+  "letter_id": "2026-07-13_TOBI-PODHALER_193722",
+  "date": "2026-07-13",
+  "letter_type": "untitled",
+  "company": "Viatris Specialty LLC",
+  "brand": "TOBI PODHALER",
+  "generic": "tobramycin inhalation powder",
+  "letter_url": "https://www.fda.gov/media/193722/download",
+  "material_type": "online video (patient)",
+  "material_description": "DTC patient testimonial video “Jax's Experience with the TOBI PODHALER” (TOBI-2022-0131)",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "c4b5bb1f-e158-4ac1-9c35-e98a416c743a",
+   "version": 13,
+   "published_date": "2026-06-18",
+   "effective_date": "20260415",
+   "path": "data/raw/labels/c4b5bb1f-e158-4ac1-9c35-e98a416c743a/v13.xml"
+  },
+  "in_scope": false,
+  "scope_note": "Online video with no exhibit attached.",
+  "categories": [
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-07-13_TOBI-PODHALER_193722#r1",
+   "letter_id": "2026-07-13_TOBI-PODHALER_193722",
+   "record_kind": "claim",
+   "claim_text": "The one thing I love about the TOBI Podhaler is when I am running late, I can do it on the way to school in the car.",
+   "location": "Jax (patient) voiceover",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "Suggests the TOBI Podhaler can be used anywhere without concern, but the Instructions for Use require detailed steps with adequate light and stable conditions (checking each capsule is empty, four capsules per dose, keeping capsules dry), and incomplete emptying or moisture can lead to a suboptimal dose.",
+   "fda_quote": "These claims create the misleading impression that patients can perform the administration process for TOBI Podhaler anywhere, such as “in the car” or “while running out of the door on the way to school,” without concern.",
+   "label_sections_cited": [
+    "Instructions for Use",
+    "Instructions for Use, How should I store TOBI Podhaler?"
+   ],
+   "label_section_ids": [
+    "ID_dd8bcd79-5001-439b-8210-7b8fb1befa27"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-07-13_TOBI-PODHALER_193722#r2",
+   "letter_id": "2026-07-13_TOBI-PODHALER_193722",
+   "record_kind": "claim",
+   "claim_text": "My favorite things about the TOBI Podhaler are how portable it is, how quick it is to use, and how you can use it anywhere.",
+   "location": "Misty (parent) voiceover",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "Suggests the TOBI Podhaler can be used anywhere without concern, but the Instructions for Use require detailed steps with adequate light and stable conditions (checking each capsule is empty, four capsules per dose, keeping capsules dry), and incomplete emptying or moisture can lead to a suboptimal dose.",
+   "fda_quote": "These claims create the misleading impression that patients can perform the administration process for TOBI Podhaler anywhere, such as “in the car” or “while running out of the door on the way to school,” without concern.",
+   "label_sections_cited": [
+    "Instructions for Use",
+    "Instructions for Use, How should I store TOBI Podhaler?"
+   ],
+   "label_section_ids": [
+    "ID_dd8bcd79-5001-439b-8210-7b8fb1befa27"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-07-13_TOBI-PODHALER_193722#r3",
+   "letter_id": "2026-07-13_TOBI-PODHALER_193722",
+   "record_kind": "claim",
+   "claim_text": "We have used it on vacation, in the car, and while running out of the door on the way to school.",
+   "location": "Misty (parent) voiceover",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "Suggests the TOBI Podhaler can be used anywhere without concern, but the Instructions for Use require detailed steps with adequate light and stable conditions (checking each capsule is empty, four capsules per dose, keeping capsules dry), and incomplete emptying or moisture can lead to a suboptimal dose.",
+   "fda_quote": "These claims create the misleading impression that patients can perform the administration process for TOBI Podhaler anywhere, such as “in the car” or “while running out of the door on the way to school,” without concern.",
+   "label_sections_cited": [
+    "Instructions for Use",
+    "Instructions for Use, How should I store TOBI Podhaler?"
+   ],
+   "label_section_ids": [
+    "ID_dd8bcd79-5001-439b-8210-7b8fb1befa27"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/c4b5bb1f-e158-4ac1-9c35-e98a416c743a/v13.xml"
+}

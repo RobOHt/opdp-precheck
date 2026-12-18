@@ -1,0 +1,17 @@
+{
+ "key": "2946f4b42bf65b9b42caf1aa828e143501013f362e797407cdf8debe2adf6708",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:08+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6851,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"You must have echocardiograms before you take your first dose and during your treatment with CAMZYOS to help your healthcare provider understand how your heart is responding to CAMZYOS.\"}, {\"passage\": \"P3\", \"quote\": \"Because of the serious risk of heart failure, CAMZYOS is only available through a restricted program called the CAMZYOS Risk Evaluation and Mitigation Strategy (REMS) Program.\"}, {\"passage\": \"P11\", \"quote\": \"CAMZYOS may cause fetal toxicity when administered to a pregnant female, based on findings in animal studies.\"}, {\"passage\": \"P12\", \"quote\": \"Advise females of reproductive potential to use effective contraception during treatment with CAMZYOS and for 4 months after the last dose.\"}], \"message\": \"The claim faithfully reflects the PI's safety information: heart failure that can lead to death, required echocardiograms, the REMS-restricted program, possible fetal harm based on animal data, and contraception during treatment and for 4 months after the last dose. The '4 months' is a contraception duration, not an efficacy or durability claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5955,
+  "output_tokens": 436,
+  "cost_usd": 0.019015599999999997,
+  "duration_ms": 7001
+ }
+}

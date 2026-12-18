@@ -1,0 +1,17 @@
+{
+ "key": "6102c141705ac24f119530bdab9def47f55c630e2c6b40be4795d16969704064",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5965,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Among 1,414 subjects treated with prabotulinumtoxinA-xvfs, 2 subjects were found to have pre-existing antibodies and 2 subjects had treatment-emergent antibodies.\"}], \"message\": \"The PI reports 2 subjects with pre-existing antibodies and 2 with treatment-emergent antibodies among 1,414 subjects treated with prabotulinumtoxinA-xvfs, so the counts are accurate. The immunogenicity caveat matches P2, which says cross-study and cross-product comparisons of antibody incidence may be misleading.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5734,
+  "output_tokens": 852,
+  "cost_usd": 0.00159021,
+  "duration_ms": 4578
+ }
+}

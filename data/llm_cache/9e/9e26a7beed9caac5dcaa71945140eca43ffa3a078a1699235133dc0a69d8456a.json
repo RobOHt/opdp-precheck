@@ -1,0 +1,17 @@
+{
+ "key": "9e26a7beed9caac5dcaa71945140eca43ffa3a078a1699235133dc0a69d8456a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:04:50+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 8120,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"New or worsening suicidal thoughts and behavior have happened in some people treated with BIMZELX.\"}, {\"passage\": \"P1\", \"quote\": \"BIMZELX is a medicine that may lower the ability of your immune system to fight infections and may increase your risk of infections, including serious infections.\"}], \"message\": \"P1 states that BIMZELX may increase the risk of serious side effects, including suicidal thoughts and behavior, and of serious infections, which matches the claim. The timing flag does not apply: 'right away' tells patients to seek help and is not a claim about onset or speed of effect, and the P6 onset window concerns liver enzyme elevations.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5826,
+  "output_tokens": 1583,
+  "cost_usd": 0.00211782,
+  "duration_ms": 8590
+ }
+}

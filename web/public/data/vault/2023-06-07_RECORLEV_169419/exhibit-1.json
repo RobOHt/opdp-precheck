@@ -1,0 +1,1512 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc",
+  "version": 6,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 87283,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "3e52899dbbd0ce91",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE RECORLEV® RECORLEV is a prescription medicine used to treat high cortisol (endogenous hypercortisolemia) levels in adult pa",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 81734,
+      "text_end_index__sys": 81974
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.4 Decrease the dosage or temporarily discontinue RECORLEV if urine free cortisol or morning serum or plasma cortisol levels fall below the",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9022,
+      "text_end_index__sys": 9292
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 In vitro, levoketoconazole inhibits key steps in the synthesis of cortisol and testosterone, principally those mediated by CYP11B1 (11β",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 58214,
+      "text_end_index__sys": 58513
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 RECORLEV lowers cortisol levels and may lead to hypocortisolism with a potential for life-threatening adrenal insufficiency.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16077,
+      "text_end_index__sys": 16201
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 During the two studies, 166 patients were exposed to RECORLEV, of which 104 patients were exposed for more than 6 months and 51 patients",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20006,
+      "text_end_index__sys": 20176
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The number and percent of patients who had normal mUFC at the end of the randomized withdrawal phase was 11/21 (52.4%) in RECORLEV group ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 70826,
+      "text_end_index__sys": 71056
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Out of the 79 patients who entered the dose titration and maintenance phase, 37 (47%) patients who met the requirement to be on a stable ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 70172,
+      "text_end_index__sys": 70546
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The effectiveness of RECORLEV in patients with Cushing's syndrome was evaluated in two studies, Study 1 and Study 2.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 66607,
+      "text_end_index__sys": 66723
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 At the end of the maintenance phase, 29 of 94 patients (30.9%, 95% exact confidence interval 21.7%, 41.2%) met the primary endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 74726,
+      "text_end_index__sys": 74858
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 63 (67%) patients had normal mUFC at the end of the titration phase, 29 (30.9%) patients had normal mUFC at the end of the maintenance ph",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 74907,
+      "text_end_index__sys": 75102
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The dose of RECORLEV was allowed to be decreased for safety or tolerability reasons or increased for loss of efficacy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 74025,
+      "text_end_index__sys": 74143
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE RECORLEV® RECORLEV is taken by mouth 2 times a day, with or without food.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 84025,
+      "text_end_index__sys": 84088
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 The maximum recommended dosage is 1200 mg per day, administered as 600 mg twice daily.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3387,
+      "text_end_index__sys": 3473
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 Initiate dosage at 150 mg orally twice daily, with or without food.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 67
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.4 The dosage may be titrated to the previous dose associated with hypocortisolism if the reduced dosage has been well tolerated and the re",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9699,
+      "text_end_index__sys": 9895
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 Perform the following monitoring during RECORLEV treatment.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 4071,
+      "text_end_index__sys": 4130
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 Monitor 24-hour urine free cortisol, morning serum or plasma cortisol, and patient’s signs and symptoms for hypocortisolism periodically",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5074,
+      "text_end_index__sys": 5236
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Prompt recognition of liver injury is essential.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 12479,
+      "text_end_index__sys": 12527
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Temporarily discontinue RECORLEV if the QTcF interval exceeds 500 msec.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15695,
+      "text_end_index__sys": 15766
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE RECORLEV® RECORLEV may cause serious side effects, including:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 84605,
+      "text_end_index__sys": 84656
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE RECORLEV® Your healthcare provider will tell you how much RECORLEV to take and when to take it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 83939,
+      "text_end_index__sys": 84024
+     }
+    }
+   ],
+   "anchor_keys": [
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p34",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lddb9a980-958a-4ca5-acbc-4b1e9d54450a#p13",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:L4f694ef6-b62f-4c04-a1ac-c06b80ea604d#p1",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Le534e1da-5881-4fc9-934f-3ebdca9b2f87#p1",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb7080f41-61b9-4f6e-8d51-3e8ac07d6ef7#p2",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p12",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p11",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p1",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p26",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p27",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p22",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p51",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:L71978308-1372-46b3-b942-9f208b461161#p3",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c619f9-cefb-5ecf-e053-2995a90a3c35#p2",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lddb9a980-958a-4ca5-acbc-4b1e9d54450a#p15",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb2f01b5e-68d1-4d6b-a860-5bdeb0a3b4fa#p1",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb2f01b5e-68d1-4d6b-a860-5bdeb0a3b4fa#p10",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Ldc338cd0-5076-412b-b401-8ca714e425af#p4",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b#p5",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p58",
+    "d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p50"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (OTHER): The tagline implies a benefit of partnership and support in care with the drug. No PI passage addresses a support program or partnership, so the PI neither supports nor contradicts it. The implied support claim would need to be checked against the program's description.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       757.0,
+       489.8,
+       1035.0,
+       489.8,
+       757.0,
+       474.8,
+       1035.0,
+       474.8,
+       872.5,
+       469.8,
+       920.0,
+       469.8,
+       872.5,
+       450.3,
+       920.0,
+       450.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Recorlev® (levoketoconazole) is a medicine taken by mouth that can help normalize your cortisol levels.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       8.5,
+       443.3,
+       628.5,
+       443.3,
+       8.5,
+       424.8,
+       628.5,
+       424.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p34}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lddb9a980-958a-4ca5-acbc-4b1e9d54450a#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim says Recorlev can help normalize cortisol levels in a general way. The PI reports normal mUFC only in a subset who reached a stable dose and entered randomized withdrawal, and it also warns of cortisol falling below target (hypocortisolism). The claim does not make clear that normalization was not seen in all patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       8.5,
+       443.3,
+       628.5,
+       443.3,
+       8.5,
+       424.8,
+       628.5,
+       424.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Recorlev blocks the key steps in the making of cortisol and testosterone in the body.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.5,
+       340.3,
+       1081.5,
+       340.3,
+       7.5,
+       321.3,
+       1081.5,
+       321.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:L4f694ef6-b62f-4c04-a1ac-c06b80ea604d#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "This is important because the goal of managing Cushing's is to get your cortisol levels back to normal.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.5,
+       340.3,
+       1081.5,
+       340.3,
+       7.5,
+       321.3,
+       1081.5,
+       321.3,
+       6.5,
+       322.8,
+       58.5,
+       322.8,
+       6.5,
+       304.3,
+       58.5,
+       304.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Le534e1da-5881-4fc9-934f-3ebdca9b2f87#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The statement of the goal of therapy is a general treatment aim the PI does not state, and it implies that Recorlev gets cortisol back to normal. The PI shows normal mUFC in a subset and warns that cortisol can fall too low, with adrenal insufficiency in 7% of patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.5,
+       340.3,
+       1081.5,
+       340.3,
+       7.5,
+       321.3,
+       1081.5,
+       321.3,
+       6.5,
+       322.8,
+       58.5,
+       322.8,
+       6.5,
+       304.3,
+       58.5,
+       304.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Recorlev has been studied in clinical trials for more than 3 years",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.0,
+       278.8,
+       841.0,
+       278.8,
+       7.0,
+       245.3,
+       841.0,
+       245.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb7080f41-61b9-4f6e-8d51-3e8ac07d6ef7#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The PI does not state that Recorlev has been studied for more than 3 years. It reports that 51 of 166 patients were exposed for at least 1 year and no longer duration.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.0,
+       278.8,
+       841.0,
+       278.8,
+       7.0,
+       245.3,
+       841.0,
+       245.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In the LOGICS clinical study, Recorlev was proven to lower cortisol levels*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.0,
+       219.3,
+       791.0,
+       219.3,
+       7.0,
+       190.8,
+       791.0,
+       190.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Proven\" overstates the evidence. The PI shows a randomized withdrawal study in which 52.4% of 21 patients who had already reached a stable dose and normal mUFC remained normal. This is a small, enriched population, not proof in all treated patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       7.0,
+       219.3,
+       791.0,
+       219.3,
+       7.0,
+       190.8,
+       791.0,
+       190.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "More patients (52%) who were on a stable and steady dose of Recorlev had normal cortisol levels*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       449.0,
+       469.8,
+       751.0,
+       469.8,
+       449.0,
+       450.8,
+       751.0,
+       450.8,
+       449.5,
+       451.3,
+       746.0,
+       451.3,
+       449.5,
+       432.8,
+       746.0,
+       432.8,
+       450.0,
+       432.3,
+       554.5,
+       432.3,
+       450.0,
+       415.3,
+       554.5,
+       415.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p12}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT, EFF): The 52% figure matches the PI (11/21) but applies only to the patients who had already reached normal mUFC on a stable dose, 21 of the 79 who started treatment. The claim does not make clear that it is a small responder-enriched subset, so it may read as the rate for all patients treated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       449.0,
+       469.8,
+       751.0,
+       469.8,
+       449.0,
+       450.8,
+       751.0,
+       450.8,
+       449.5,
+       451.3,
+       746.0,
+       451.3,
+       449.5,
+       432.8,
+       746.0,
+       432.8,
+       450.0,
+       432.3,
+       554.5,
+       432.3,
+       450.0,
+       415.3,
+       554.5,
+       415.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Patients who stopped taking Recorlev and started taking a placebo lost control of their cortisol levels* (6% had normal cortisol levels*)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       448.5,
+       336.3,
+       785.5,
+       336.3,
+       448.5,
+       316.3,
+       785.5,
+       316.3,
+       449.5,
+       316.3,
+       784.5,
+       316.3,
+       449.5,
+       298.3,
+       784.5,
+       298.3,
+       450.0,
+       298.3,
+       653.5,
+       298.3,
+       450.0,
+       280.8,
+       653.5,
+       280.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p12}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT, SEC): The 6% (1/18) figure matches the PI, but \"lost control\" is a lay conclusion for the whole placebo group, and the PI says most placebo patients were rescued early and were not included in the analysis. The claim does not note the small randomized withdrawal population of 39 patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       448.5,
+       336.3,
+       785.5,
+       336.3,
+       448.5,
+       316.3,
+       785.5,
+       316.3,
+       449.5,
+       316.3,
+       784.5,
+       316.3,
+       449.5,
+       298.3,
+       784.5,
+       298.3,
+       450.0,
+       298.3,
+       653.5,
+       298.3,
+       450.0,
+       280.8,
+       653.5,
+       280.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The SONICS clinical study supported the efficacy and safety results from LOGICS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       6.0,
+       206.8,
+       876.0,
+       206.8,
+       6.0,
+       175.8,
+       876.0,
+       175.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF, OTHER): The PI refers to Study 1 and Study 2 and does not use the names SONICS or LOGICS, so the claim that one study supported the efficacy and safety results of the other cannot be checked against the PI alone. The PI describes Study 2 as single-arm and open-label, which does not by itself confirm or replicate a randomized-withdrawal study. A reference that maps the trial names to Study 1 and Study 2 is needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       6.0,
+       206.8,
+       876.0,
+       206.8,
+       6.0,
+       175.8,
+       876.0,
+       175.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "31% of patients had normal cortisol levels* after taking Recorlev for 6 months without changing their dose",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       338.0,
+       509.6,
+       478.5,
+       509.6,
+       338.0,
+       432.6,
+       478.5,
+       432.6,
+       293.0,
+       405.1,
+       522.5,
+       405.1,
+       293.0,
+       388.6,
+       522.5,
+       388.6,
+       306.0,
+       386.1,
+       512.5,
+       386.1,
+       306.0,
+       371.6,
+       512.5,
+       371.6,
+       322.5,
+       370.6,
+       495.0,
+       370.6,
+       322.5,
+       355.6,
+       495.0,
+       355.6
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p26}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "67% of patients who moved on to the second part of the study had normal cortisol levels* by the end of the study",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       605.5,
+       515.1,
+       763.5,
+       515.1,
+       605.5,
+       426.6,
+       763.5,
+       426.6,
+       561.0,
+       403.1,
+       808.0,
+       403.1,
+       561.0,
+       388.1,
+       808.0,
+       388.1,
+       571.0,
+       387.6,
+       797.5,
+       387.6,
+       571.0,
+       370.6,
+       797.5,
+       370.6,
+       590.5,
+       371.6,
+       776.5,
+       371.6,
+       590.5,
+       354.1,
+       776.5,
+       354.1
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p27}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p27}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT, SEC): The 67% figure is from the end of the titration phase, not the end of the study, and the PI says these results should be interpreted with caution because 51% of patients discontinued early. The claim also describes the group as patients who moved on to the second part, but 67% is the share of all 94 enrolled patients with normal mUFC after titration, which includes dose increases. The PI reports 16 patients (17%) with normal mUFC at the end of the extended evaluation phase.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       605.5,
+       515.1,
+       763.5,
+       515.1,
+       605.5,
+       426.6,
+       763.5,
+       426.6,
+       561.0,
+       403.1,
+       808.0,
+       403.1,
+       561.0,
+       388.1,
+       808.0,
+       388.1,
+       571.0,
+       387.6,
+       797.5,
+       387.6,
+       571.0,
+       370.6,
+       797.5,
+       370.6,
+       590.5,
+       371.6,
+       776.5,
+       371.6,
+       590.5,
+       354.1,
+       776.5,
+       354.1
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The clinical study had a strict rule not to change patients' doses during those 6 months. This may not be your experience. Your doctor may change your dose of Recorlev during treatment, which is completely normal.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       218.0,
+       328.6,
+       875.0,
+       328.6,
+       218.0,
+       311.6,
+       875.0,
+       311.6,
+       228.5,
+       311.1,
+       865.0,
+       311.1,
+       228.5,
+       295.1,
+       865.0,
+       295.1
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p22}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668#p27}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, OTHER): The PI shows doses could be decreased for safety or tolerability or increased for loss of efficacy during maintenance, and the normal-mUFC endpoint excluded dose increases. Calling dose changes 'completely normal' is a reassurance the PI does not make, and it downplays that dose changes can be driven by adverse reactions or lost efficacy. The statement that dose changes are expected is also not stated in this form in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       218.0,
+       328.6,
+       875.0,
+       328.6,
+       218.0,
+       311.6,
+       875.0,
+       311.6,
+       228.5,
+       311.1,
+       865.0,
+       311.1,
+       228.5,
+       295.1,
+       865.0,
+       295.1
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): The PI says nothing about distribution, specialty pharmacy arrangements, home delivery or patient support services, so the statement that PANTHERx is the only pharmacy and that a support team will ensure receipt of treatment cannot be checked against it. Distribution and program documentation would be needed. The 'only' pharmacy claim and the implied assurance of receiving treatment need substantiation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       7.0,
+       165.1,
+       1056.5,
+       165.1,
+       7.0,
+       148.1,
+       1056.5,
+       148.1,
+       7.5,
+       147.6,
+       327.0,
+       147.6,
+       7.5,
+       132.6,
+       327.0,
+       132.6
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Talk to your doctor about starting Recorlev if you have symptoms of Cushing's or want to try a different medicine for Cushing's.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       10.5,
+       532.7,
+       785.0,
+       532.7,
+       10.5,
+       516.2,
+       785.0,
+       516.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p34}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, RISK): The claim invites anyone with symptoms of Cushing's, or anyone wanting a different medicine, to consider Recorlev, but the PI limits use to adults with endogenous hypercortisolemia from Cushing's syndrome for whom surgery is not an option or has not been curative. It also implies no risk and omits the boxed warnings for hepatotoxicity and QT prolongation and the contraindications.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       10.5,
+       532.7,
+       785.0,
+       532.7,
+       10.5,
+       516.2,
+       785.0,
+       516.2
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Recorlev is a prescription medicine taken by mouth twice a day with or without food",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       18.0,
+       177.8,
+       508.0,
+       177.8,
+       18.0,
+       149.8,
+       508.0,
+       149.8,
+       17.0,
+       148.3,
+       523.5,
+       148.3,
+       17.0,
+       116.3,
+       523.5,
+       116.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p51}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Twice a day",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       218.5,
+       527.3,
+       422.0,
+       527.3,
+       218.5,
+       483.3,
+       422.0,
+       483.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:L71978308-1372-46b3-b942-9f208b461161#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Taken with or without food",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       216.5,
+       464.3,
+       420.5,
+       464.3,
+       216.5,
+       446.8,
+       420.5,
+       446.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c619f9-cefb-5ecf-e053-2995a90a3c35#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Your doctor will personalize your dose to ensure you're taking the right amount for you",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       18.5,
+       389.8,
+       502.5,
+       389.8,
+       18.5,
+       373.3,
+       502.5,
+       373.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c619f9-cefb-5ecf-e053-2995a90a3c35#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lddb9a980-958a-4ca5-acbc-4b1e9d54450a#p15}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Personalizing means your dose may change more than once while you're taking Recorlev® (levoketoconazole). This is normal. Your doctor is trying to find the right dose of Recorlev for you to manage your cortisol levels and side effects",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       18.5,
+       363.3,
+       527.0,
+       363.3,
+       18.5,
+       346.8,
+       527.0,
+       346.8,
+       31.0,
+       347.3,
+       529.0,
+       347.3,
+       31.0,
+       332.3,
+       529.0,
+       332.3,
+       30.0,
+       333.8,
+       312.0,
+       333.8,
+       30.0,
+       318.3,
+       312.0,
+       318.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lddb9a980-958a-4ca5-acbc-4b1e9d54450a#p15}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (OTHER): The PI supports dose titration and modification, but the statement that dose changes are 'normal' and aimed at managing side effects is reassuring. The PI ties dose reductions to hypocortisolism and requires interruptions for safety signals such as hepatotoxicity and QT prolongation, which the claim does not convey.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       18.5,
+       363.3,
+       527.0,
+       363.3,
+       18.5,
+       346.8,
+       527.0,
+       346.8,
+       31.0,
+       347.3,
+       529.0,
+       347.3,
+       31.0,
+       332.3,
+       529.0,
+       332.3,
+       30.0,
+       333.8,
+       312.0,
+       333.8,
+       30.0,
+       318.3,
+       312.0,
+       318.3
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim describes a pharmacy support service (regular check-ins by a PANTHERx clinical pharmacist). The PI does not describe this program, so it cannot be verified against the PI. The PI's monitoring passages (ECG, electrolytes, liver enzymes) are provider-directed and do not mention pharmacist check-ins. The sponsor's program documentation would be needed to substantiate it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       464.0,
+       218.3,
+       635.0,
+       218.3,
+       464.0,
+       197.3,
+       635.0,
+       197.3,
+       409.5,
+       197.3,
+       689.5,
+       197.3,
+       409.5,
+       177.3,
+       689.5,
+       177.3,
+       398.0,
+       176.3,
+       701.5,
+       176.3,
+       398.0,
+       156.8,
+       701.5,
+       156.8,
+       430.0,
+       155.3,
+       669.5,
+       155.3,
+       430.0,
+       135.8,
+       669.5,
+       135.8,
+       452.5,
+       134.8,
+       646.5,
+       134.8,
+       452.5,
+       115.8,
+       646.5,
+       115.8
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "As with other medicines for Cushing's, monitoring by your doctor is important so they know how you're doing",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       15.5,
+       362.8,
+       535.5,
+       362.8,
+       15.5,
+       338.8,
+       535.5,
+       338.8,
+       15.0,
+       338.3,
+       475.5,
+       338.3,
+       15.0,
+       314.3,
+       475.5,
+       314.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb2f01b5e-68d1-4d6b-a860-5bdeb0a3b4fa#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Measuring your cortisol during treatment with Recorlev helps your doctor tell if it is under control",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       104.0,
+       285.3,
+       534.5,
+       285.3,
+       104.0,
+       270.8,
+       534.5,
+       270.8,
+       104.0,
+       270.3,
+       201.5,
+       270.3,
+       104.0,
+       256.8,
+       201.5,
+       256.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lb2f01b5e-68d1-4d6b-a860-5bdeb0a3b4fa#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Heart and liver tests before and during treatment with Recorlev will help your doctor avoid side effects",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       104.0,
+       209.3,
+       527.5,
+       209.3,
+       104.0,
+       193.3,
+       527.5,
+       193.3,
+       104.5,
+       194.3,
+       244.0,
+       194.3,
+       104.5,
+       180.3,
+       244.0,
+       180.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Ldc338cd0-5076-412b-b401-8ca714e425af#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): The claim suggests heart and liver tests will help avoid side effects, but the PI presents monitoring as a means of recognizing liver injury and QT prolongation, not preventing them. Serious hepatotoxicity, including fatal cases and cases requiring transplant, has been reported despite the monitoring recommendations.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       104.0,
+       209.3,
+       527.5,
+       209.3,
+       104.0,
+       193.3,
+       527.5,
+       193.3,
+       104.5,
+       194.3,
+       244.0,
+       194.3,
+       104.5,
+       180.3,
+       244.0,
+       180.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Side effects can occur with Recorlev, including some that are serious",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       17.0,
+       481.7,
+       536.0,
+       481.7,
+       17.0,
+       457.2,
+       536.0,
+       457.2,
+       18.0,
+       455.2,
+       122.0,
+       455.2,
+       18.0,
+       434.7,
+       122.0,
+       434.7
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p58}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "While you're on Recorlev, your doctor will test you regularly.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       17.5,
+       416.7,
+       342.0,
+       416.7,
+       17.5,
+       399.2,
+       342.0,
+       399.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Ldc338cd0-5076-412b-b401-8ca714e425af#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Remember to tell your doctor or pharmacist how you're feeling while taking Recorlev so they can find the right dose for you.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       17.5,
+       389.2,
+       524.0,
+       389.2,
+       17.5,
+       372.7,
+       524.0,
+       372.7,
+       18.5,
+       372.7,
+       189.5,
+       372.7,
+       18.5,
+       358.2,
+       189.5,
+       358.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d4c5fead-bc4a-fb02-e053-2a95a90ae4fc:v6:id_link_d4c766d9-dc49-f165-e053-2995a90a74b2#p50}}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

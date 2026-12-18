@@ -1,0 +1,17 @@
+{
+ "key": "e7b7d0fd10ff5fbc4074bc345dfe2ad71b5d273b0e27ebcb1457082b112af110",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:08+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6328,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}, {\"passage\": \"P7\", \"quote\": \"Pain freedom was defined as a reduction of moderate or severe headache pain to no pain, and MBS freedom was defined as the absence of the self-identified MBS (i.e., photophobia, phonophobia, or nausea).\"}], \"message\": \"The PI reports pain freedom at 2 hours for UBRELVY 50 mg of 19.2% (Study 1) and 21.8% (Study 2) versus 11.8% and 14.3% for placebo, in patients treating moderate to severe pain, so the figures and placebo comparison match. The 'free of' wording is a plain-language version of the PI's pain freedom endpoint, which is a primary efficacy measure and not a quality of life or PRO claim.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6557,
+  "output_tokens": 1777,
+  "cost_usd": 0.00230201,
+  "duration_ms": 8635
+ }
+}

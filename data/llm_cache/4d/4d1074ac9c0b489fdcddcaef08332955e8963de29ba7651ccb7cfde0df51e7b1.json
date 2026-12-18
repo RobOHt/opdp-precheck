@@ -1,0 +1,17 @@
+{
+ "key": "4d1074ac9c0b489fdcddcaef08332955e8963de29ba7651ccb7cfde0df51e7b1",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:06:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5478,
+ "text": "{\"judgments\": [{\"claim_id\": \"c20\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"OTHER\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Agitation associated with dementia due to Alzheimer's disease: Nasopharyngitis, dizziness (≥4% and at least twice the rate for placebo)\"}, {\"passage\": \"P3\", \"quote\": \"Like other antipsychotic drugs, REXULTI may cause seizures.\"}], \"message\": \"The claim lists falls as a side effect, but no PI passage reports falls. The PI reports dizziness generally, not dizziness on standing, so that qualifier also needs a source; the urges and seizures items are supported.\", \"suggestion\": \"Remove \\\"falls\\\" unless the full PI supports it. Change \\\"dizziness on standing\\\" to \\\"dizziness\\\", and keep \\\"seizures\\\" and \\\"compulsive urges to gamble, shop, eat or binge eat, or have sexual urges\\\" as listed in the PI.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5391,
+  "output_tokens": 2269,
+  "cost_usd": 0.00219181,
+  "duration_ms": 13968
+ }
+}

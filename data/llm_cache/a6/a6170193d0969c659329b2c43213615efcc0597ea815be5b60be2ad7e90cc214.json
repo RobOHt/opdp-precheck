@@ -1,0 +1,17 @@
+{
+ "key": "a6170193d0969c659329b2c43213615efcc0597ea815be5b60be2ad7e90cc214",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:11+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 9804,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P12\", \"quote\": \"The COR-I, COR-II, and COR-BMOD trials enrolled patients with obesity (BMI 30 kg/m2 or greater) or overweight (BMI 27 kg/m2 or greater) and at least one comorbidity (hypertension or dyslipidemia).\"}], \"message\": \"The claim describes adults with obesity without requiring a comorbid condition, but the PI limits use to adults with a BMI of 30 or greater in the presence of at least one weight-related comorbid condition, and COR-I enrolled only patients with at least one comorbidity. The numbers (5.4% vs 1.3%; 42% vs 17%) match the PI's Table 6 (ITT/LOCF), and the placebo comparator and lifestyle program are accurately described.\", \"suggestion\": \"In a 56-week study (COR-I) of adults with a BMI of 30 or greater (obesity) or 27 or greater (overweight) plus at least one weight-related condition such as high blood pressure or high cholesterol, people who took Contrave with a reduced-calorie diet, counseling and increased physical activity lost an average of 5.4% of body weight (least-squares mean), compared with 1.3% on placebo; 42% lost at least 5%, compared with 17% on placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 7643,
+  "output_tokens": 2685,
+  "cost_usd": 0.0030626099999999995,
+  "duration_ms": 13345
+ }
+}

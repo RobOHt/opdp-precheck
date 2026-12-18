@@ -1,0 +1,17 @@
+{
+ "key": "c17d045b5bee97ba7414dcc93d620f57dfd6e98f6a568d501180b1385f4a6b15",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:20:35+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1910,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece contains no risk information, so its benefit-focused indication text has no risk content presented alongside it.\"}, \"indication\": {\"statement\": \"Pluvicto is a prescription medicine for adults with PSMA-positive metastatic castration-resistant prostate cancer (mCRPC) who have already been treated with androgen receptor pathway inhibitor (ARPI) therapy and who either are considered appropriate to delay taxane-based chemotherapy or have already received taxane-based chemotherapy.\", \"missing\": [], \"message\": \"The indication matches the PI on population, PSMA-positive mCRPC, prior ARPI therapy, and the taxane condition. The PSMA PET sentence is a testing instruction, not a broadening of the indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2166,
+  "output_tokens": 934,
+  "cost_usd": 0.0011422000000000001,
+  "duration_ms": 5399
+ }
+}

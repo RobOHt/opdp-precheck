@@ -1,0 +1,17 @@
+{
+ "key": "0e5b2cc7c71c886f8b014ac3e4e2a84a55d4c2ac51cdabc1de7888b01d2d7cd6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:10:56+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2432,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The most common adverse reactions (≥30%) were stomatitis in 27 (79%) patients, fatigue and rash in 23 (68%) patients each, infection in 20 (59%) patients\"}], \"message\": \"The PI lists each of these 13 adverse reactions at 30% or higher in the clinical trials experience, with the same 30% threshold. The claim names the reactions but omits their frequencies, which does not change the impression it creates.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3946,
+  "output_tokens": 1090,
+  "cost_usd": 0.0011872200000000001,
+  "duration_ms": 6476
+ }
+}

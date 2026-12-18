@@ -1,0 +1,17 @@
+{
+ "key": "cacfc767f4edbc1eeb2fccd000069d0ea89a08a8c81dc5dd4776bef98c72b8be",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:08:41+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3464,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only risk-related reference is a pointer to \\\"For Important Safety Information, visit @auviq_ISI\\\" at the end, while the benefit messaging (preventing and responding to severe allergic reactions in children) is the main content, so the risk information is not presented with comparable prominence.\"}, \"indication\": {\"statement\": \"AUVI-q 0.1 mg is for infants and toddlers 16.5-33 Ibs.\", \"missing\": [\"Does not state the indication: emergency treatment of allergic reactions (Type I) including anaphylaxis\", \"Broadens the indication to \\\"severe food allergies in young children\\\" when the PI covers anaphylaxis from many triggers (insect stings, allergen immunotherapy, foods, drugs, diagnostic agents, idiopathic or exercise-induced anaphylaxis)\", \"Omits the population limit: intended for immediate administration in patients determined to be at increased risk for anaphylaxis, including those with a history of anaphylactic reactions\", \"Omits that the product is emergency supportive therapy only and is not a substitute for immediate medical care\"], \"message\": \"The piece gives only a weight range for the 0.1 mg strength and frames the product around young children with food allergies, which is narrower in one respect and broader in another than the PI indication. It leaves out that the product is for emergency treatment of anaphylaxis, is supportive only, and is intended for patients at increased risk of anaphylaxis.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2725,
+  "output_tokens": 1543,
+  "cost_usd": 0.0016202,
+  "duration_ms": 9393
+ }
+}

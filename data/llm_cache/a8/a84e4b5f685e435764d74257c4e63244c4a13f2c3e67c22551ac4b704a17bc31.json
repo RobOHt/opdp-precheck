@@ -1,0 +1,17 @@
+{
+ "key": "a84e4b5f685e435764d74257c4e63244c4a13f2c3e67c22551ac4b704a17bc31",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:04+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 4428,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"RECORLEV is indicated for the treatment of endogenous hypercortisolemia in adult patients with Cushing’s syndrome for whom surgery is not an option or has not been curative.\"}, {\"passage\": \"P3\", \"quote\": \"RECORLEV is not approved for the treatment of fungal infections.\"}], \"message\": \"The claim matches the Indications and Usage: adults with Cushing's syndrome for whom surgery is not an option or has not been curative, and the drug is not approved for fungal infections. The \\\"cure\\\" wording reflects the PI's \\\"has not been curative\\\" and is not an efficacy superlative.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4588,
+  "output_tokens": 925,
+  "cost_usd": 0.0014224200000000002,
+  "duration_ms": 5142
+ }
+}

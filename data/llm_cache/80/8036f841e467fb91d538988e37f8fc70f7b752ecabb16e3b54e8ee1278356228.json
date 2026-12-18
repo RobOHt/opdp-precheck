@@ -1,0 +1,17 @@
+{
+ "key": "8036f841e467fb91d538988e37f8fc70f7b752ecabb16e3b54e8ee1278356228",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:33+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8664,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"Treatment Group: REXULTI (2 mg/day) + ADT | N: 175 | Mean Baseline Score (SD): 26.9 (5.7) | LS Mean Change from Baseline (SE): -8.4 (0.6) | Placebo-subtracted Difference (95% CI): -3.2 (-4.9, -1.5)\"}, {\"passage\": \"P8\", \"quote\": \"Treatment Group: Placebo + ADT | N: 178 | Mean Baseline Score (SD): 27.3 (5.6) | LS Mean Change from Baseline (SE): -5.2 (0.6) | Placebo-subtracted Difference (95% CI): --\"}, {\"passage\": \"P2\", \"quote\": \"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS)\"}], \"message\": \"The PI reports the primary endpoint (MADRS change at Week 6) in Study 1 as -8.4 for REXULTI 2 mg plus ADT versus -5.2 for placebo plus ADT, a placebo-subtracted difference of -3.2 (95% CI -4.9, -1.5). The baseline of about 27 and the 60-point scale also match the PI, and the comparator (placebo plus antidepressant) is stated accurately.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6932,
+  "output_tokens": 1110,
+  "cost_usd": 0.029858700000000002,
+  "duration_ms": 10168
+ }
+}

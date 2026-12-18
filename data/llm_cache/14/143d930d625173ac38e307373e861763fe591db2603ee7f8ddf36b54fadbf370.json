@@ -1,0 +1,17 @@
+{
+ "key": "143d930d625173ac38e307373e861763fe591db2603ee7f8ddf36b54fadbf370",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:49:43+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6038,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"QNT\", \"SEC\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The number and percent of patients who had normal mUFC at the end of the randomized withdrawal phase was 11/21 (52.4%) in RECORLEV group and 1/18 (5.6%) in placebo group\"}, {\"passage\": \"P1\", \"quote\": \"Out of 11 patients with normal mUFC at the end of the randomized-withdrawal phase, 7 patients in the RECORLEV group had normal mUFC throughout the randomized-withdrawal phase.\"}, {\"passage\": \"P1\", \"quote\": \"Among the 39 patients who had normal mUFC at the randomized withdrawal phase baseline, 21 were randomized to the RECORLEV group and 18 to the placebo group.\"}], \"message\": \"The PI reports these rates among the 39 patients who were already normal at randomized withdrawal baseline, drawn from a small subset of a 79-patient titration phase (P4, P5), so the claim does not describe all patients on a stable dose. It also omits that only 7 of 21 RECORLEV patients stayed normal throughout the phase, and the placebo group was mostly rescued early, so the placebo rate is not a clean comparison.\", \"suggestion\": \"Among 39 patients whose urinary free cortisol was already normal at the start of the randomized withdrawal phase (21 continued Recorlev, 18 switched to placebo), 52.4% (11/21) of Recorlev-treated patients had normal levels at the end of the phase, compared with 5.6% (1/18) of placebo-treated patients; the placebo group was largely rescued early, and only 7 of the 21 Recorlev patients remained normal throughout the phase.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5208,
+  "output_tokens": 613,
+  "cost_usd": 0.00146552,
+  "duration_ms": 4159
+ }
+}

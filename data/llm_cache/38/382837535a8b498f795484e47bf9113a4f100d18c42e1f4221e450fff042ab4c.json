@@ -1,0 +1,17 @@
+{
+ "key": "382837535a8b498f795484e47bf9113a4f100d18c42e1f4221e450fff042ab4c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:48:41+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4988,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Table 6. Efficacy Results in AMPECT | Overall Response Rate (95% CI) | FYARRO (N=31): 39% (22%, 58%)\"}, {\"passage\": \"P7\", \"quote\": \"Table 6. Efficacy Results in AMPECT | % with duration ≥6 months | FYARRO (N=31): 92%\"}, {\"passage\": \"P6\", \"quote\": \"Table 6. Efficacy Results in AMPECT | % with duration ≥12 months | FYARRO (N=31): 67%\"}, {\"passage\": \"P11\", \"quote\": \"a multi-center, single-arm clinical trial in 31 patients with locally advanced unresectable or metastatic malignant PEComa\"}], \"message\": \"The PI reports an ORR of 39% (95% CI 22%, 58%) in the 31 patients in AMPECT, and 92% and 67% of the 12 responders had a response lasting at least 6 and 12 months. The claim names the single-arm design, the BICR assessment and the responder denominator. Because the median duration of response was not reached, the share of responders with durable responses is the appropriate measure.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5529,
+  "output_tokens": 972,
+  "cost_usd": 0.0227416,
+  "duration_ms": 8080
+ }
+}

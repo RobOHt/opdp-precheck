@@ -1,0 +1,249 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_BIMZELX_188691",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "UCB, Inc.",
+  "brand": "BIMZELX",
+  "generic": "bimekizumab-bkzx",
+  "letter_url": "https://www.fda.gov/media/188691/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer broadcast advertisement “Chaquira” (US-BK-2400762) (TV ad), hidradenitis suppurativa",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188692/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_BIMZELX_188691/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "26b88358-871f-4c80-9d80-b2fb16477f81",
+   "version": 14,
+   "published_date": "2025-06-18",
+   "effective_date": "20250616",
+   "path": "data/raw/labels/26b88358-871f-4c80-9d80-b2fb16477f81/v14.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad storyboard with a text layer. The HRQoL objection rests on the DLQI's lack of content validity in HS and on FDA knowing of no supporting data, neither of which is in the PI, so no record is checkable from the label; out of scope. The PI is cited only for the suicidal ideation and behavior warning that makes the impression more concerning.",
+  "categories": [
+   "EFF",
+   "MS",
+   "QOL"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r1",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "Life with hidradenitis suppurativa. It’s a lot about bandages. …But they can’t hide everything.",
+   "location": "VO, frames 1-6",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "The totality of these claims and representations misleadingly suggests that Bimzelx has a positive impact on one’s health-related quality of life (HRQoL).",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r2",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "Then I started Bimzelx. I’m starting to feel like… I’m back.",
+   "location": "VO, frames 11-12",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "The totality of these claims and representations misleadingly suggests that Bimzelx has a positive impact on one’s health-related quality of life (HRQoL).",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r3",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "Bimzelx can deliver transformative relief of HS symptoms.",
+   "location": "VO, frame 15",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "Therefore, the TV ad is misleading because it suggests that Bimzelx has been shown to demonstrate “transformative” improvements in a patient’s emotional and social functioning when this has not been demonstrated.",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r4",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "Bimzelx (logo) CAN DELIVER TRANSFORMATIVE RELIEF OF HS SYMPTOMS",
+   "location": "on-screen text, frame 15",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "Therefore, the TV ad is misleading because it suggests that Bimzelx has been shown to demonstrate “transformative” improvements in a patient’s emotional and social functioning when this has not been demonstrated.",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r5",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "I’m back to making a difference.",
+   "location": "VO, frame 19",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "The totality of these claims and representations misleadingly suggests that Bimzelx has a positive impact on one’s health-related quality of life (HRQoL).",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r6",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "Give yourself a chance to say … I’m back.",
+   "location": "VO, frames 28-29",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "The totality of these claims and representations misleadingly suggests that Bimzelx has a positive impact on one’s health-related quality of life (HRQoL).",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": false
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r7",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "claim",
+   "claim_text": "I’m Back",
+   "location": "on-screen text, frames 12, 19, and 29",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "With the patient moving from hiding her skin alone to an active social life, the claims suggest Bimzelx delivers transformative improvement in emotional and social functioning (health-related quality of life). The trials measured the DLQI, which lacks adequate content validity in moderate to severe HS, and FDA knows of no data supporting these claims, a concern heightened by the warning for suicidal ideation and behavior.",
+   "fda_quote": "The totality of these claims and representations misleadingly suggests that Bimzelx has a positive impact on one’s health-related quality of life (HRQoL).",
+   "label_sections_cited": [
+    "Warning and Precaution regarding suicidal ideation and behavior"
+   ],
+   "label_section_ids": [
+    "S5.1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_BIMZELX_188691#r8",
+   "letter_id": "2025-09-09_BIMZELX_188691",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals during the major statement interfere with comprehension of the major statement. Examples are the patient amid an industrious office scene and a busy restaurant, some with frequent scene changes.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., patient amidst an industrious office scene and a busy restaurant engagement), some with frequent scene changes, during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/26b88358-871f-4c80-9d80-b2fb16477f81/v14.xml"
+}

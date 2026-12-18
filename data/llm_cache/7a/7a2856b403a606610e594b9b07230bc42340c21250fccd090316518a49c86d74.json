@@ -1,0 +1,17 @@
+{
+ "key": "7a2856b403a606610e594b9b07230bc42340c21250fccd090316518a49c86d74",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:12:37+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3474,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"JEUVEAU Units are not interchangeable with those of other botulinum toxin products.\"}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The excerpt is dosing instruction text with no benefit claims to compare against, and its only risk-related statement is a units non-interchangeability line inside the dosing text rather than a presented risk section.\"}, \"indication\": {\"statement\": null, \"missing\": [\"The indication itself: temporary improvement in the appearance of glabellar lines\", \"Severity limit: moderate to severe glabellar lines only\", \"Target: lines associated with corrugator and/or procerus muscle activity\", \"Population limit: adult patients only\"], \"message\": \"The piece gives no statement of what JEUVEAU is for, so readers cannot tell the indication, severity, or adult-only population from this text. The dosing sites hint at the glabellar target, but that does not substitute for the indication statement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2725,
+  "output_tokens": 1559,
+  "cost_usd": 0.0015795000000000002,
+  "duration_ms": 8570
+ }
+}

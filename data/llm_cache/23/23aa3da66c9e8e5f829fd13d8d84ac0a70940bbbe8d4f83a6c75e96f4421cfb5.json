@@ -1,0 +1,17 @@
+{
+ "key": "23aa3da66c9e8e5f829fd13d8d84ac0a70940bbbe8d4f83a6c75e96f4421cfb5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:11:27+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3834,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [], \"message\": \"The claim implies a survival or quality-of-life benefit (\\\"more of my life\\\"), but none of the supplied PI passages reports overall survival, a quality-of-life result, or the 7.4 versus 4.8 month figures in the surrounding text. The listed passages cover only pharmacokinetics, hemorrhage, missed doses, proteinuria and general information.\", \"suggestion\": \"Remove the claim. If the full PI Clinical Studies section reports the overall survival result, state it as a specific, sourced median with its comparator, for example: \\\"In a clinical trial, median overall survival was 7.4 months with FRUZAQLA plus best supportive care vs 4.8 months with placebo plus best supportive care.\\\"\"}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\", \"RISK\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"FRUZAQLA can cause blood clots or blockage in your blood vessels that may lead to heart attack, stroke, or death.\"}], \"message\": \"The call to action implies FRUZAQLA extends life or improves quality of life, but none of the supplied PI passages reports an efficacy or quality-of-life result. The PI does report serious arterial blood clot risk, which the claim does not mention.\", \"suggestion\": \"Ask your doctor whether FRUZAQLA is right for you. FRUZAQLA is approved for metastatic colorectal cancer previously treated with certain chemotherapies and other therapies, and it can cause serious side effects, including blood clots that may lead to heart attack, stroke, or death.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4876,
+  "output_tokens": 2632,
+  "cost_usd": 0.00211946,
+  "duration_ms": 13949
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "b3390a874ec27ffa16b153dedc959f9fc58531bc4ddf7ef48dbde400b0a4cd2d",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:37:01+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4943,
+ "text": "{\"judgments\": [{\"claim_id\": \"c73\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim is a copay savings offer for eligible covered patients. The PI passages say nothing about cost, copay or program eligibility, so it can only be checked against the savings program's terms and conditions. The claim also has a typo ('eligile') and relies on an asterisk for qualifiers, which do not cure a misleading impression.\", \"suggestion\": \"Verify against the current Savings Card terms, and state the eligibility limits in the claim itself, for example: 'Eligible commercially insured patients may pay as little as $0 per prescription. Terms and conditions apply.'\"}, {\"claim_id\": \"c74\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim is a price offer for eligible patients without insurance coverage for the drug. The PI passages cover storage, hyperkalemia and adverse reactions, and none bears on cost or program eligibility, so it must be checked against the savings program's terms.\", \"suggestion\": \"Verify against the current Savings Card terms and state the qualifiers in the claim itself, for example: 'Eligible patients without coverage may pay as little as $25 per prescription. Terms and conditions apply.'\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 5354,
+  "output_tokens": 465,
+  "cost_usd": 0.0169191,
+  "duration_ms": 5350
+ }
+}

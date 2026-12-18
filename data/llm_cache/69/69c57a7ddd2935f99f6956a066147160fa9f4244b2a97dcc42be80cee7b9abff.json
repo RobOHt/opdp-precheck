@@ -1,0 +1,17 @@
+{
+ "key": "69c57a7ddd2935f99f6956a066147160fa9f4244b2a97dcc42be80cee7b9abff",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:37:00+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 7489,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"categories\": [\"SUP\"], \"evidence\": [], \"message\": \"The claim presents an adherence comparison between Cohort 1 and Cohort 2, but the PI contains no adherence data or comparison of Hemady with generic dexamethasone. No PI passage bears on this comparison.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [], \"message\": \"The P = 0.0002 value comes from a retrospective real-world adherence analysis that the PI does not report. No PI passage supports this statistical result.\", \"suggestion\": null}, {\"claim_id\": \"c11\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\"], \"evidence\": [], \"message\": \"The PI does not report medication possession ratio or the percentage of adherent patients (MPR ≥ 80%), so the 78.4% and 95.3% figures have no support in the label. No PI passage bears on adherence.\", \"suggestion\": null}, {\"claim_id\": \"c12\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"SEC\"], \"evidence\": [], \"message\": \"The P = 0.007 value comes from a retrospective real-world analysis that the PI does not describe or report. No PI passage supports this statistical result.\", \"suggestion\": null}, {\"claim_id\": \"c13\", \"verdict\": \"needs_other_reference\", \"categories\": [\"SEC\"], \"evidence\": [], \"message\": \"The PI does not describe this retrospective, real-world adherence study, so it neither supports nor contradicts the design claim. The underlying study report would be needed, and any adherence results drawn from it are not label information and carry weaker evidentiary weight than controlled trial data.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6157,
+  "output_tokens": 1977,
+  "cost_usd": 0.00241862,
+  "duration_ms": 10088
+ }
+}

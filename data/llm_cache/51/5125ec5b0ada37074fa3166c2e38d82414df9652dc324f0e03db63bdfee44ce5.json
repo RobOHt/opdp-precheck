@@ -1,0 +1,17 @@
+{
+ "key": "5125ec5b0ada37074fa3166c2e38d82414df9652dc324f0e03db63bdfee44ce5",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:03:13+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 3460,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Apretude is used as part of a prevention plan that includes sticking to your injection schedule and safer sex practices, including condoms\"}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The only risk language is a subordinate clause and one ineffectiveness statement under a benefit-led headline ('Bring your A-game'), and it omits the boxed warning on drug resistance and the other PI risks.\"}, \"indication\": {\"statement\": \"Bring your A-game to reducing your risk of getting HIV-1 through sex: Apretude is used as part of a prevention plan\", \"missing\": [\"Limited to individuals at risk for HIV-1 acquisition (the piece broadens use to anyone seeking to reduce sexual HIV-1 risk)\", \"Population limited to adults and adolescents weighing at least 35 kg\", \"Requirement for a negative HIV-1 test before initiating Apretude (with or without oral cabotegravir lead-in)\", \"Explicit identification of the use as pre-exposure prophylaxis (PrEP)\"], \"message\": \"The piece never states the indication formally and frames use as general sexual HIV-1 risk reduction, which broadens the indication. It omits the at-risk requirement, the age and weight limit, and the negative HIV-1 test requirement.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2824,
+  "output_tokens": 2189,
+  "cost_usd": 0.0019433999999999999,
+  "duration_ms": 12064
+ }
+}

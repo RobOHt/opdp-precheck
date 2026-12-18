@@ -1,0 +1,17 @@
+{
+ "key": "7e0743d2ca9c12fd292249923febad806473161030043b9564e3340fb82400be",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:22:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6511,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Eligible patients were required to have locally advanced or metastatic KRAS G12C-mutated NSCLC who previously received treatment with a platinum-based regimen and an immune checkpoint inhibitor\"}], \"message\": \"The 43% ORR is accurate, but the claim presents it as applying to all previously treated NSCLC patients. The PI reports it only in KRYSTAL-1 patients who had prior platinum-based therapy and an immune checkpoint inhibitor, and it comes from a single-arm trial supporting accelerated approval.\", \"suggestion\": \"In a single-arm trial (KRYSTAL-1; n=112) of patients with KRAS G12C-mutated NSCLC who had prior platinum-based chemotherapy and an immune checkpoint inhibitor, the objective response rate was 43% (95% CI: 34, 53), confirmed by blinded independent central review. This indication is approved under accelerated approval based on ORR and duration of response; clinical benefit has not been verified.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6078,
+  "output_tokens": 1779,
+  "cost_usd": 0.00205406,
+  "duration_ms": 9828
+ }
+}

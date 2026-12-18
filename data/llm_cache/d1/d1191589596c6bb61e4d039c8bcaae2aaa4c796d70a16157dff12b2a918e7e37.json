@@ -1,0 +1,17 @@
+{
+ "key": "d1191589596c6bb61e4d039c8bcaae2aaa4c796d70a16157dff12b2a918e7e37",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:42+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5346,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Trial EV-001 | N=246 68% | N=84 1%\"}, {\"passage\": \"P9\", \"quote\": \"Subjects were injected intramuscularly at five sites, one in the procerus muscle and two in each corrugator supercilii muscle, for a total dose in the active treatment groups of 20 Units.\"}], \"message\": \"The PI reports Day 30 responder rates of 68% (EV-001) and 70% (EV-002) for at least a 2-grade improvement, versus 1% for placebo in each trial, for the same composite assessment and population. The single 20-Unit dose is also consistent with the trial design.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5635,
+  "output_tokens": 1073,
+  "cost_usd": 0.00170151,
+  "duration_ms": 6492
+ }
+}

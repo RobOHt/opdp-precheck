@@ -1,0 +1,17 @@
+{
+ "key": "15b1fc43368d6a2ee3fb025138f9df6833926275672bca052aa6e4e627238d29",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:36:10+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3482,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not mention a savings program, eligibility, or prescription cost, so the free first prescription claim cannot be checked against it. It needs the program's terms and eligibility criteria, and the piece should state the conditions that apply, including the consultation fee mentioned nearby.\", \"suggestion\": null}, {\"claim_id\": \"c34\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI contains no pricing or refill cost information, so the claim that refills may be as little as $25 cannot be checked against it. It needs the program's current pricing terms and the conditions under which that price applies.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4282,
+  "output_tokens": 939,
+  "cost_usd": 0.0012894199999999999,
+  "duration_ms": 8170
+ }
+}

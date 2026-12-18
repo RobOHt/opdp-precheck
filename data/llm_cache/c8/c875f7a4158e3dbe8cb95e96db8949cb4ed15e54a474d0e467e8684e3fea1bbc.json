@@ -1,0 +1,17 @@
+{
+ "key": "c875f7a4158e3dbe8cb95e96db8949cb4ed15e54a474d0e467e8684e3fea1bbc",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:37:39+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3986,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"The two higher doses of sacrosidase were associated with significantly fewer total stools and higher proportions of patients having lower total symptom scores, the primary efficacy end-points.\"}, {\"passage\": \"P2\", \"quote\": \"There were inconsistent results with regards to the primary efficacy parameters.\"}], \"message\": \"The PI supports the claim as stated: P1 reports a dose-response relationship in the pediatric crossover trial, with significantly fewer total stools and higher proportions with lower total symptom scores for the two higher doses, and P2 reports inconsistent primary-endpoint results in the second study.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4408,
+  "output_tokens": 1202,
+  "cost_usd": 0.00147582,
+  "duration_ms": 6664
+ }
+}

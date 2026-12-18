@@ -1,0 +1,17 @@
+{
+ "key": "6fbca448c1aa04a58e81f516c3af23a1153d0a665af8dd0e8767dee3dbe0f352",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:01:02+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6478,
+ "text": "{\"judgments\": [{\"claim_id\": \"c25\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Before providing a second laser light treatment, the residual tumor may be debrided. The debridement is optional since the residua will be removed naturally by peristaltic action of the esophagus.\"}], \"message\": \"The PI states that for esophageal cancer, debridement of residual tumor before a second laser treatment is optional and may be performed. The claim's \\\"may be performed if residual tumor remains\\\" matches this, though the claim is generic and does not name the esophageal setting, which is the context of P5 and P2.\", \"suggestion\": null}, {\"claim_id\": \"c26\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"IND\", \"SUP\"], \"evidence\": [{\"passage\": \"P7\", \"quote\": \"A second laser light application may be given 96-120 hours after injection\"}, {\"passage\": \"P1\", \"quote\": \"Additional courses of PDT with PHOTOFRIN were allowed after 1 month, up to a maximum of 3 courses.\"}], \"message\": \"The PI supports a second laser application at 96 to 120 hours, but it describes this as retreatment of residual tumor, not a general treatment for diffuse circumferential disease. The PI does not report any study or outcome showing that the 360-degree diffuser makes diffuse disease easy to treat, so the claim's \\\"easily treated\\\" is unsupported and overstates efficacy.\", \"suggestion\": \"Additional laser applications may be given up to 120 hours after the initial injection of PHOTOFRIN to treat residual tumor, as described in the Dosage and Administration section.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5323,
+  "output_tokens": 557,
+  "cost_usd": 0.00147152,
+  "duration_ms": 4803
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "e31641b32e60c1db3209ddf98da29e77f7237f21805bdfa779a9fce172982c5d",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:14+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6349,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Pain Free at 2 hours | % Responders | Study 1 UBRELVY 50 mg: 19.2\"}, {\"passage\": \"P7\", \"quote\": \"Pain freedom was defined as a reduction of moderate or severe headache pain to no pain\"}], \"message\": \"The percentages and placebo comparison match Table 3, but \\\"ELIMINATED MIGRAINE PAIN\\\" is broader than the PI's endpoint, which is pain freedom from headache pain at 2 hours. Only 19.2% and 21.8% of patients reached that endpoint, so the headline reads as more complete relief than the PI shows.\", \"suggestion\": \"In two studies, 19.2% and 21.8% of adults taking UBRELVY 50 mg were pain free at 2 hours, compared with 11.8% and 14.3% of adults taking placebo.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6620,
+  "output_tokens": 2604,
+  "cost_usd": 0.00274831,
+  "duration_ms": 13442
+ }
+}

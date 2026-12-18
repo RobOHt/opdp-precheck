@@ -1,0 +1,17 @@
+{
+ "key": "70cfbad1f14ceee5ce48b1ae5d3c48a2890acc63c9c8d8e75f05361a3f08f72c",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:39:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3264,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"The tagline implies that taking QULIPTA lets patients forget about their migraine, a benefit to daily life. The PI states only that QULIPTA is used for the preventive treatment of migraine in adults and reports nothing in these passages about patients no longer thinking about or being burdened by migraine.\", \"suggestion\": \"QULIPTA is a prescription medicine for the preventive treatment of migraine in adults.\"}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"The closing line implies patients can forget about migraine while on QULIPTA, which suggests a complete or life-altering benefit. The PI supports only preventive treatment of migraine in adults and provides no evidence in these passages of this outcome.\", \"suggestion\": \"QULIPTA is a prescription medicine for the preventive treatment of migraine in adults.\"}, {\"claim_id\": \"c11\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"QULIPTA is a prescription medicine used for the preventive treatment of migraine in adults.\"}], \"message\": \"The tagline in the end-card implies that patients can forget about migraine when taking QULIPTA. The PI supports only preventive treatment of migraine in adults and shows no result in these passages that supports this net impression of daily-life benefit.\", \"suggestion\": \"QULIPTA is a prescription medicine for the preventive treatment of migraine in adults.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4834,
+  "output_tokens": 688,
+  "cost_usd": 0.0170549,
+  "duration_ms": 5919
+ }
+}

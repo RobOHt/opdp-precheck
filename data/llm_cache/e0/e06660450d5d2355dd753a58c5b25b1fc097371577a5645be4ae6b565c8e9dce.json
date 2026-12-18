@@ -1,0 +1,17 @@
+{
+ "key": "e06660450d5d2355dd753a58c5b25b1fc097371577a5645be4ae6b565c8e9dce",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:43+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5217,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Alymsys, in combination with intravenous fluorouracil-based chemotherapy, is indicated for the first-or second-line treatment of patients with metastatic colorectal cancer (mCRC).\"}, {\"passage\": \"P2\", \"quote\": \"Alymsys, in combination with fluoropyrimidine-irinotecan- or fluoropyrimidine-oxaliplatin-based chemotherapy, is indicated for the second-line treatment of patients with mCRC who have progressed on a first-line bevacizumab product-containing regimen.\"}, {\"passage\": \"P6\", \"quote\": \"Limitations of Use: Alymsys is not indicated for adjuvant treatment of colon cancer.\"}], \"message\": \"The claim matches the PI's colorectal indications: first- or second-line use with intravenous fluorouracil-based chemotherapy, second-line use after progression on a first-line bevacizumab product-containing regimen, and the adjuvant colon cancer limitation. The claim covers only the colorectal indications and does not say they are the only ones.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5475,
+  "output_tokens": 1528,
+  "cost_usd": 0.0019020100000000002,
+  "duration_ms": 7629
+ }
+}

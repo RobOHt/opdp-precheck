@@ -1,0 +1,17 @@
+{
+ "key": "f624d02d334bf9cd071123cb797574eecfa409922478e12c9f3a68a9eee812e0",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:49+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5531,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"QULIPTA 60 mg N= 222: -1.7\"}, {\"passage\": \"P2\", \"quote\": \"QULIPTA 60 mg N=177: -0.7\"}, {\"passage\": \"P1\", \"quote\": \"QULIPTA 60 mg QD N= 256: -1.8\"}], \"message\": \"The PI supports the figures: in episodic migraine, change in monthly migraine days from placebo ranged from -0.7 (Study 2, 60 mg) to -1.7 (Study 1, 60 mg) over 12 weeks, and in chronic migraine it was -1.8 (Study 3, 60 mg QD). The lower and upper bounds of the episodic range both come from the 60 mg dose, so the range is accurate as stated.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5639,
+  "output_tokens": 2435,
+  "cost_usd": 0.00233571,
+  "duration_ms": 12834
+ }
+}

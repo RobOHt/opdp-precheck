@@ -1,0 +1,17 @@
+{
+ "key": "3f36286cc9c53a658c621c48a8eb59d707ac56a71c55988425e9372c1a37a43c",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:24:55+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 6120,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 69% (53%, 82%)\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 12%\"}, {\"passage\": \"P1\", \"quote\": \"TAZVERIK N=95 EZH2 Mutant Follicular Lymphoma N=42: 10.9 (7.2, NE)\"}], \"message\": \"The overall response rate of 69% (95% CI 53%, 82%), the 12% complete response rate, and the median duration of response of 10.9 months all match the EZH2 mutant cohort (N=42) in Table 9, and the claim discloses the single-arm, open-label design. The measurement flag on 10.9 months is a false positive, since the value appears in P1 and P5.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5563,
+  "output_tokens": 1985,
+  "cost_usd": 0.00225022,
+  "duration_ms": 11264
+ }
+}

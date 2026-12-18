@@ -1,0 +1,17 @@
+{
+ "key": "75ce538e02a7db7135da7ef64c4d4e48f42fcbb320d4d4eae6d969167ae061a7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:06+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6662,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\"}, {\"passage\": \"P8\", \"quote\": \"Adults with overweight in the presence of at least one weight-related comorbid condition.\"}, {\"passage\": \"P7\", \"quote\": \"for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults.\"}, {\"passage\": \"P4\", \"quote\": \"The indication for MASH is approved under accelerated approval based on improvement of MASH and fibrosis. Continued approval for this indication may be contingent upon the verification and description of clinical benefit in a confirmatory trial.\"}], \"message\": \"Each part of the claim matches the Indications and Usage: the CV risk-reduction indication, the weight-management populations (adults and patients 12 years and older with obesity, and adults with overweight plus a weight-related comorbidity), the noncirrhotic MASH indication with F2 to F3 fibrosis under accelerated approval, and the no-coadministration limit. The PI itself uses 'long term' for weight maintenance, so that wording is supported.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5864,
+  "output_tokens": 2405,
+  "cost_usd": 0.0023911099999999997,
+  "duration_ms": 11617
+ }
+}

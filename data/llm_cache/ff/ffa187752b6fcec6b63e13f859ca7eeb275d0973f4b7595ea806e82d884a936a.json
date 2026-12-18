@@ -1,0 +1,17 @@
+{
+ "key": "ffa187752b6fcec6b63e13f859ca7eeb275d0973f4b7595ea806e82d884a936a",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:26:44+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2182,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents only an efficacy result and contains no risk information, so risks have no prominence relative to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Epithelioid sarcoma indication (metastatic or locally advanced, not eligible for complete resection) is omitted entirely\", \"Age limit of 16 years and older for the epithelioid sarcoma indication is omitted\", \"The follicular lymphoma indication is not stated; the piece gives only a single-arm study population\", \"The requirement that tumors be EZH2 mutation-positive as detected by an FDA-approved test is not stated as a condition of use\", \"The FL indication for adults with no satisfactory alternative treatment options is omitted\", \"Accelerated approval based on overall response rate and duration of response, with confirmatory trial requirement, is omitted\"], \"message\": \"The piece makes no statement of what TAZVERIK is indicated for; it reports response rates from a single-arm FL cohort. Readers would not learn the sarcoma indication, the accelerated approval basis, or the conditions of the FL indication.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2171,
+  "output_tokens": 1326,
+  "cost_usd": 0.0013409999999999997,
+  "duration_ms": 9438
+ }
+}

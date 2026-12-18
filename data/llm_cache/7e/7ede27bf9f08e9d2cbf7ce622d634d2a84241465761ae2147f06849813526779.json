@@ -1,0 +1,17 @@
+{
+ "key": "7ede27bf9f08e9d2cbf7ce622d634d2a84241465761ae2147f06849813526779",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:48:58+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2113,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R5\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece presents an efficacy result with no safety or risk information at all, so risk information is not presented in any comparable prominence to the benefit claim.\"}, \"indication\": {\"statement\": null, \"missing\": [\"Does not state the indication of endogenous hypercortisolemia in Cushing's syndrome\", \"Does not limit use to adult patients\", \"Omits the requirement that surgery is not an option or has not been curative\", \"Omits the limitation that the drug is not approved for fungal infections\"], \"message\": \"The piece has no explicit indication statement, so its only reference to the use is the study description of adults with Cushing's syndrome. Readers could take this as an approved use without the adult-population, surgery, and fungal-infection limits that appear in the PI.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2225,
+  "output_tokens": 1119,
+  "cost_usd": 0.0011144000000000002,
+  "duration_ms": 7026
+ }
+}

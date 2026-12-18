@@ -1,0 +1,17 @@
+{
+ "key": "8c30e9f27fcbe73aefc8ff9ad642bbcb22d4e4a86e065ed35e342c2abf75ef98",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:50:51+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 3572,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim promotes a savings program, and no PI passage covers pricing, eligibility or savings terms, so the PI neither supports nor contradicts it. The program's terms and eligibility criteria (including the \\\"$0 a month\\\" figure in the nearby text) would need to be checked against the program documentation.\", \"suggestion\": null}, {\"claim_id\": \"c10\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"RISK\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"1 : Change from Baseline in Monthly Migraine Days in Study 1\"}, {\"passage\": \"P6\", \"quote\": \"QULIPTA can cause serious side effects, including: Allergic (hypersensitivity) reactions, including anaphylaxis:\"}], \"message\": \"The tagline implies that patients can stop thinking about migraine once they take QULIPTA, but the PI describes a preventive treatment whose efficacy is measured as change from baseline in monthly migraine days, not freedom from migraine. The tagline also omits the boxed-style warning in the PI that QULIPTA can cause serious allergic reactions, including anaphylaxis.\", \"suggestion\": \"QULIPTA is a preventive treatment for migraine in adults that reduces monthly migraine days. It can cause serious allergic reactions, including anaphylaxis. Talk with your doctor to see if it is right for you.\"}, {\"claim_id\": \"c11\", \"verdict\": \"overstated\", \"categories\": [\"EFF\", \"RISK\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"1 : Change from Baseline in Monthly Migraine Days in Study 1\"}, {\"passage\": \"P6\", \"quote\": \"QULIPTA can cause serious side effects, including: Allergic (hypersensitivity) reactions, including anaphylaxis:\"}], \"message\": \"The closing line \\\"the forget-you-get migraine medicine\\\" implies that migraine stops being a concern once patients take QULIPTA, but the PI reports a preventive effect measured as change in monthly migraine days, not elimination of migraine. The line also leaves out the PI's warning for serious allergic reactions, including anaphylaxis.\", \"suggestion\": \"QULIPTA is a preventive treatment for migraine in adults that reduces monthly migraine days. It can cause serious allergic reactions, including anaphylaxis. Talk with your doctor to see if it is right for you.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4571,
+  "output_tokens": 2768,
+  "cost_usd": 0.00233842,
+  "duration_ms": 16151
+ }
+}

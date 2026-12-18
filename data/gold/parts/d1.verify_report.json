@@ -1,0 +1,1526 @@
+{
+ "2023-06-07_RECORLEV_169419": {
+  "records": [
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.669,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       3
+      ],
+      "note": "Present under the large 67% figure; the two column layout makes OCR interleave the 31% and 67% captions.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r2",
+    "quote_method": "exact",
+    "ids": {
+     "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.819,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool_ratio_0.80+look",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       2
+      ],
+      "note": "Box labeled Recorlev with the sentence beside it; FDA prefixes the box label to the quoted sentence.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "id_link_d4c6d727-e5f4-2f48-e053-2a95a90aa668": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 11,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339": "WARNING: HEPATOTOXICITY AND QT PROLONGATION",
+     "Ldc338cd0-5076-412b-b401-8ca714e425af": "5.1 Hepatotoxicity",
+     "Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b": "5.2 QT Prolongation"
+    }
+   },
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339": "WARNING: HEPATOTOXICITY AND QT PROLONGATION",
+     "Ldc338cd0-5076-412b-b401-8ca714e425af": "5.1 Hepatotoxicity",
+     "Lbef450fb-e7d1-4228-9afe-4e0b4dbe189b": "5.2 QT Prolongation"
+    }
+   },
+   {
+    "record_id": "2023-06-07_RECORLEV_169419#r6",
+    "quote_method": "exact",
+    "ids": {
+     "id_link_d4c7a0b1-806e-c7c7-e053-2995a90ae339": "WARNING: HEPATOTOXICITY AND QT PROLONGATION"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2023-08-04_BREZTRI-AEROSPHERE_WL664789": {
+  "records": [
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-04_BREZTRI-AEROSPHERE_WL664789#r6",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2023-08-11_SLYND_171460": {
+  "records": [
+   {
+    "record_id": "2023-08-11_SLYND_171460#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2023-08-11_SLYND_171460#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S14": "14 CLINICAL STUDIES",
+     "S5.8": "5.8 Bleeding Irregularities and Amenorrhea"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2023-10-31_REXULTI_173730": {
+  "records": [
+   {
+    "record_id": "2023-10-31_REXULTI_173730#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.809,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool_ratio_0.80+look",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1,
+       2
+      ],
+      "note": "Doctor dialogue split across storyboard frames 8 and 9 (When added to an antidepressant, REXULTI... / ...was proven to reduce depression symptoms 62% more than the antidepressant alone).",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S14.1": "14.1 Adjunctive Treatment of Major Depressive Disorder"
+    }
+   },
+   {
+    "record_id": "2023-10-31_REXULTI_173730#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.706,
+     "file": "exhibit-2.pdf",
+     "page": 6,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-2.pdf",
+      "pages": [
+       6
+      ],
+      "note": "Banner frame 3 (160x600); OCR interleaves the narrow side by side frames.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S14.1": "14.1 Adjunctive Treatment of Major Depressive Disorder"
+    }
+   },
+   {
+    "record_id": "2023-10-31_REXULTI_173730#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.678,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-2.pdf",
+      "pages": [
+       6
+      ],
+      "note": "Banner frame 4 (160x600) with VS. THE ANTIDEPRESSANT ALONE; OCR interleaves the narrow frames.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S14.1": "14.1 Adjunctive Treatment of Major Depressive Disorder"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2023-10-31_PHEXXI_173696": {
+  "records": [
+   {
+    "record_id": "2023-10-31_PHEXXI_173696#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.727,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       2
+      ],
+      "note": "Brochure reads And, in a separate analysis, 99% ... with a large 99 set apart from the %; FDA's quote drops the commas.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2023-10-31_PHEXXI_173696#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2024-01-18_KISQALI_175584": {
+  "records": [
+   {
+    "record_id": "2024-01-18_KISQALI_175584#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.657,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1
+      ],
+      "note": "Voiceover split across frames 8 and 9 (And KISQALI helps preserve quality of life... / ...so you're not just living, you're living well).",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-01-18_KISQALI_175584#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-01-18_KISQALI_175584#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-01-18_KISQALI_175584#r4",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2024-07-17_AUVI-Q_180350": {
+  "records": [
+   {
+    "record_id": "2024-07-17_AUVI-Q_180350#r1",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2024-08-01_KRAZATI_180633": {
+  "records": [
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.778,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "look (part of the claim is too small for OCR)",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       2
+      ],
+      "note": "DCR tab headline; the statistics in parentheses are small type with footnote markers.",
+      "ocr_illegible": "The headline OCRs cleanly but the small type (n=112; 95% CI: 70.8-86.5) comes out garbled even at 300 DPI; read by eye at 400 DPI.",
+      "token_coverage": 0.571
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.878,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 9,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r6",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 11,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S14.1": "14.1 Non-Small Cell Lung Cancer"
+    }
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r7",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2024-08-01_KRAZATI_180633#r8",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.724,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       8
+      ],
+      "note": "Intracranial ORR tab, box text over two lines with small type statistics and footnote markers.",
+      "token_coverage": 0.929
+     }
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2024-08-29_UBRELVY_181754": {
+  "records": [
+   {
+    "record_id": "2024-08-29_UBRELVY_181754#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "_14_CLINICAL_STUDIES": "14 CLINICAL STUDIES",
+     "_2_1_Recommended_Dosage": "2.1 Recommended Dosage"
+    }
+   },
+   {
+    "record_id": "2024-08-29_UBRELVY_181754#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "_14_CLINICAL_STUDIES": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2024-08-29_UBRELVY_181754#r3",
+    "quote_method": "exact",
+    "ids": {
+     "_14_CLINICAL_STUDIES": "14 CLINICAL STUDIES"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2024-10-31_XEOMIN_183512": {
+  "records": [
+   {
+    "record_id": "2024-10-31_XEOMIN_183512#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2024-10-31_XEOMIN_183512#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2024-10-31_XEOMIN_183512#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2024-10-31_XEOMIN_183512#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S11": "11 DESCRIPTION"
+    }
+   },
+   {
+    "record_id": "2024-10-31_XEOMIN_183512#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S11": "11 DESCRIPTION"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2025-02-03_HEMADY_185653": {
+  "records": [
+   {
+    "record_id": "2025-02-03_HEMADY_185653#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-02-03_HEMADY_185653#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-03-21_LYTGOBI_185959": {
+  "records": [
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.52,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1
+      ],
+      "note": "PFS graph label reads Median, 9.0 mo (95% CI: 6.9, 13.1); [PFS] is FDA's insertion.",
+      "token_coverage": 0.909
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.741,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1
+      ],
+      "note": "OS graph label reads Median, 21.7 mo (95% CI: 14.5, Not Reached); [OS] is FDA's insertion.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.559,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       2
+      ],
+      "note": "DCR pie chart shows 83% / DCR / (95% CI: 74, 89) on three lines inside the chart.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-03-21_LYTGOBI_185959#r6",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.919,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-04-25_SOAANZ_WL708901": {
+  "records": [
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S5.1": "5.1 Hypotension and Worsening Renal Function"
+    }
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r6",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r7",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S5.1": "5.1 Hypotension and Worsening Renal Function"
+    }
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r8",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r9",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S5.2": "5.2 Electrolyte and Metabolic Abnormalities"
+    }
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r10",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r11",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r12",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r13",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r14",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r15",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S5.1": "5.1 Hypotension and Worsening Renal Function"
+    }
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r16",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r17",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r18",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r19",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r20",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r21",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r22",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r23",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r24",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S1": "1 INDICATIONS AND USAGE"
+    }
+   },
+   {
+    "record_id": "2025-04-25_SOAANZ_WL708901#r25",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-04-28_NEXTSTELLIS_186470": {
+  "records": [
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.912,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S4": "4 CONTRAINDICATIONS",
+     "S5.6": "5.6 Liver Disease"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r6",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 40,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r7",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 40,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r8",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 41,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r9",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r10",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 8,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r11",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 17,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r12",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 18,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r13",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 18,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r14",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 10,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S4": "4 CONTRAINDICATIONS",
+     "S5.5": "5.5 Malignant Neoplasms"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r15",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.727,
+     "file": "exhibit-1.pdf",
+     "page": 40,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       40
+      ],
+      "note": "Slide 40 reads Does not stimulate breast tissue (footnote a); [d] is FDA's alteration.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S4": "4 CONTRAINDICATIONS",
+     "S5.5": "5.5 Malignant Neoplasms"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r16",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.56,
+     "file": "exhibit-1.pdf",
+     "page": 11,
+     "mode": "text_layer",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       11
+      ],
+      "note": "Slide 11 table, Liver row: Minimal to no impact on: Cholesterol, Triglycerides, Glucose, Clotting factors; FDA's bracket stands for the row label.",
+      "token_coverage": 0.867
+     }
+    },
+    "ids": {
+     "S4": "4 CONTRAINDICATIONS",
+     "S5.6": "5.6 Liver Disease",
+     "S5.8": "5.8 Glucose Tolerance and Hypertriglyceridemia",
+     "S5.1": "5.1 Thromboembolic Disorders and Other Vascular Problems"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r17",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 41,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S5.8": "5.8 Glucose Tolerance and Hypertriglyceridemia"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r18",
+    "claim_method": "parts",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.676,
+     "file": "exhibit-1.pdf",
+     "page": 27,
+     "mode": "text_layer",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       27
+      ],
+      "note": "Slide 27 reads Adverse Reactions (ARs) include all Adverse Events (AEs) reported in >=2% of participants. All AEs were included whether drug related or not; FDA elides the middle.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S6.1": "6.1 Clinical Trials Experience"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r19",
+    "quote_method": "exact",
+    "ids": {
+     "S4": "4 CONTRAINDICATIONS",
+     "S5.2": "5.2 Hyperkalemia",
+     "S5.4": "5.4 Migraine",
+     "S5.11": "5.11 Bleeding Irregularities and Amenorrhea"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r20",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 24,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S5.11": "5.11 Bleeding Irregularities and Amenorrhea"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r21",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 25,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {
+     "S5.11": "5.11 Bleeding Irregularities and Amenorrhea"
+    }
+   },
+   {
+    "record_id": "2025-04-28_NEXTSTELLIS_186470#r22",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 23,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-05-29_ADDYI_WL709942": {
+  "records": [
+   {
+    "record_id": "2025-05-29_ADDYI_WL709942#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-05-29_ADDYI_WL709942#r2",
+    "quote_method": "exact",
+    "ids": {
+     "ID_C2536A4D-0DB1-C35D-7222-617CF7F1F2CD": "1 INDICATIONS AND USAGE"
+    }
+   },
+   {
+    "record_id": "2025-05-29_ADDYI_WL709942#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "ID_C2536A4D-0DB1-C35D-7222-617CF7F1F2CD": "1 INDICATIONS AND USAGE"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2025-09-23_FARXIGA_189634": {
+  "records": [
+   {
+    "record_id": "2025-09-23_FARXIGA_189634#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "ID_232d9b41-bf82-43c9-bb68-b5083e5abd65": "1 INDICATIONS AND USAGE"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2025-09-23_FABHALTA_188954": {
+  "records": [
+   {
+    "record_id": "2025-09-23_FABHALTA_188954#r1",
+    "quote_method": "dehyphenated",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-09-23_FABHALTA_188954#r2",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-09-30_Xcopri_189733": {
+  "records": [
+   {
+    "record_id": "2025-09-30_Xcopri_189733#r1",
+    "quote_method": "exact",
+    "ids": {
+     "s_0504": "5.4 Liver Injury"
+    }
+   },
+   {
+    "record_id": "2025-09-30_Xcopri_189733#r2",
+    "quote_method": "exact",
+    "ids": {
+     "s_medguide": ""
+    }
+   },
+   {
+    "record_id": "2025-09-30_Xcopri_189733#r3",
+    "quote_method": "exact",
+    "ids": {
+     "s_medguide": ""
+    }
+   },
+   {
+    "record_id": "2025-09-30_Xcopri_189733#r4",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-09-30_KETAMINE-HYDROCHLORIDE-injection-for-int_189734": {
+  "records": [
+   {
+    "record_id": "2025-09-30_KETAMINE-HYDROCHLORIDE-injection-for-int_189734#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-09-30_KETAMINE-HYDROCHLORIDE-injection-for-int_189734#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-09-30_KETAMINE-HYDROCHLORIDE-injection-for-int_189734#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.73,
+     "file": "exhibit-1.pdf",
+     "page": 1,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1
+      ],
+      "note": "Row label in the KETARx Ketamine Portfolio chart, over two lines, next to an FDA APPROVED badge.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-11-24_TURALIO_189913": {
+  "records": [
+   {
+    "record_id": "2025-11-24_TURALIO_189913#r1",
+    "quote_method": "exact",
+    "ids": {
+     "S14.1": "14.1 Tenosynovial Giant Cell Tumor"
+    }
+   },
+   {
+    "record_id": "2025-11-24_TURALIO_189913#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-11-24_TURALIO_189913#r3",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-12-15_TEVIMBRA_190494": {
+  "records": [
+   {
+    "record_id": "2025-12-15_TEVIMBRA_190494#r1",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-15_TEVIMBRA_190494#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.786,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       0
+      ],
+      "note": "Option 1 headline in stylized type; OCR joins MORE TO and THE TABLE.",
+      "token_coverage": 1.0
+     }
+    },
+    "ids": {
+     "S1": "1 INDICATIONS AND USAGE"
+    }
+   },
+   {
+    "record_id": "2025-12-15_TEVIMBRA_190494#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 0.565,
+     "file": "exhibit-1.pdf",
+     "page": 0,
+     "mode": "ocr",
+     "basis": "look+token_coverage",
+     "look": {
+      "file": "exhibit-1.pdf",
+      "pages": [
+       1
+      ],
+      "note": "Option 2 headline over three lines; OCR interleaves it with the product name lines.",
+      "token_coverage": 0.833
+     }
+    },
+    "ids": {
+     "S1": "1 INDICATIONS AND USAGE"
+    }
+   }
+  ],
+  "problems": []
+ },
+ "2025-12-15_COBENFY_190245": {
+  "records": [
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S14": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {
+     "S14": "14 CLINICAL STUDIES"
+    }
+   },
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r4",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r5",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-15_COBENFY_190245#r6",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ },
+ "2025-12-19_NEXLIZET_190458": {
+  "records": [
+   {
+    "record_id": "2025-12-19_NEXLIZET_190458#r1",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 2,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-19_NEXLIZET_190458#r2",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 3,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-19_NEXLIZET_190458#r3",
+    "claim_method": "exact",
+    "quote_method": "exact",
+    "exhibit": {
+     "ratio": 1.0,
+     "file": "exhibit-1.pdf",
+     "page": 7,
+     "mode": "text_layer",
+     "basis": "tool",
+     "look": null
+    },
+    "ids": {}
+   },
+   {
+    "record_id": "2025-12-19_NEXLIZET_190458#r4",
+    "quote_method": "exact",
+    "ids": {}
+   }
+  ],
+  "problems": []
+ }
+}

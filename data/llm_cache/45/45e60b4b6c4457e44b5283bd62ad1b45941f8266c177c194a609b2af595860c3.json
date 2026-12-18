@@ -1,0 +1,17 @@
+{
+ "key": "45e60b4b6c4457e44b5283bd62ad1b45941f8266c177c194a609b2af595860c3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:06:45+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5735,
+ "text": "{\"judgments\": [{\"claim_id\": \"c28\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The claim describes a pharmacist check-in service, which is an operational detail of a support program rather than a labeled drug property, and no listed PI passage mentions a pharmacist, a support program, or regular patient check-ins. The claim can only be verified against PANTHERx Rare Pharmacy's program documentation, which should confirm the check-in frequency and scope before the claim is used.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5598,
+  "output_tokens": 927,
+  "cost_usd": 0.00160391,
+  "duration_ms": 8264
+ }
+}

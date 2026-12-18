@@ -1,0 +1,17 @@
+{
+ "key": "88b07c05fc93a85abcd8f252021f7cd28072a39c3610ef54063d80562390d916",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:31:27+00:00",
+ "system_sha256": "0864e3094482b6f232b594e278605c0bd8742619c4b631f562cf7e578463d38f",
+ "prompt_chars": 4201,
+ "text": "{\"claims\": [{\"text\": \"MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS32\", \"kind\": \"efficacy\"}, {\"text\": \"12.5MONTHS (n=55; 95% CI: 7.0-15.6)\", \"kind\": \"efficacy\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 3749,
+  "output_tokens": 112,
+  "cost_usd": 0.012219800000000001,
+  "duration_ms": 3776
+ }
+}

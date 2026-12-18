@@ -1,0 +1,17 @@
+{
+ "key": "a91aea3911699cfb14f7190bbe56f44ab0123655e86ada2f2e91de0be0a7b205",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:49:23+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 8221,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"PDT with PHOTOFRIN was utilized in a multicenter, single-arm study in 17 patients with completely obstructing esophageal carcinoma.\"}, {\"passage\": \"P8\", \"quote\": \"OBJECTIVE TUMOR RESPONSE(% of patients) | Any assessment | 94%\"}, {\"passage\": \"P7\", \"quote\": \"IMPROVEMENTIN DYSPHAGIA (% of patients) | Any assessment | 76%\"}, {\"passage\": \"P3\", \"quote\": \"Patients with at least a one-grade improvement in dysphagia grade.\"}], \"message\": \"The PI reports 94% objective tumor response and 76% dysphagia improvement (at least one grade) at any assessment (Week 1 and/or Month 1) after one course in the 17-patient single-arm study. The claim names the single-arm design, the population and the Week 1 or Month 1 timing, so it matches the PI.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 6760,
+  "output_tokens": 892,
+  "cost_usd": 0.0269635,
+  "duration_ms": 7069
+ }
+}

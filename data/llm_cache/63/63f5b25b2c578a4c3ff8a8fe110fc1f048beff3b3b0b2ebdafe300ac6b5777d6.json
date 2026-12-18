@@ -1,0 +1,17 @@
+{
+ "key": "63f5b25b2c578a4c3ff8a8fe110fc1f048beff3b3b0b2ebdafe300ac6b5777d6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:31:01+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5171,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"In rats, tirzepatide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures.\"}, {\"passage\": \"P1\", \"quote\": \"ZEPBOUND is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)\"}, {\"passage\": \"P3\", \"quote\": \"Counsel patients to report symptoms of thyroid tumors (e.g., a lump in the neck, persistent hoarseness, dysphagia, or dyspnea) to their healthcare provider\"}], \"message\": \"The claim accurately restates the boxed warning: the PI reports thyroid C-cell tumors in rats, states that human relevance is undetermined, lists the MTC and MEN 2 contraindication, and gives the same symptoms to report. Nothing in the claim makes the risk look smaller than the PI describes.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5005,
+  "output_tokens": 1371,
+  "cost_usd": 0.0017256200000000002,
+  "duration_ms": 7687
+ }
+}

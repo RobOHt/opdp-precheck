@@ -1,0 +1,135 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_ULTOMIRIS_188731",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Alexion Pharmaceuticals, Inc.",
+  "brand": "ULTOMIRIS",
+  "generic": "ravulizumab-cwvz",
+  "letter_url": "https://www.fda.gov/media/188731/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television advertisement \"ULTOMIRIS gMG DTC TV Spot - 2025 2_(v1.0)\" (TV ad), US/ULT-g/0744.",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "a9a590d9-0217-43c7-908d-e62a71279791",
+   "version": 18,
+   "published_date": "2024-09-27",
+   "effective_date": "20240924",
+   "path": "data/raw/labels/a9a590d9-0217-43c7-908d-e62a71279791/v18.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached, so there is no readable piece.",
+  "categories": [
+   "EFF",
+   "QNT",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_ULTOMIRIS_188731#r1",
+   "letter_id": "2025-09-09_ULTOMIRIS_188731",
+   "record_kind": "claim",
+   "claim_text": "Ultomiris IS continuous symptom control",
+   "location": "TV ad, VO/SUPER",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The claims suggest benefits beyond what was shown: in the PI's gMG study most patients stayed on acetylcholinesterase inhibitors, corticosteroids or immunosuppressants, the endpoint was MG-ADL change at Week 26 rather than a daily assessment, and MG-ADL covers only some daily activities, so the result does not support continuous symptom control; the MG-ADL SUPER does not mitigate this.",
+   "fda_quote": "The improvement in MG-ADL scores in the clinical study does not correlate with continuous symptom control as claimed in the TV ad.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ULTOMIRIS_188731#r2",
+   "letter_id": "2025-09-09_ULTOMIRIS_188731",
+   "record_kind": "claim",
+   "claim_text": "With improvement in activities of daily living",
+   "location": "TV ad, VO",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The claims suggest benefits beyond what was shown: in the PI's gMG study most patients stayed on acetylcholinesterase inhibitors, corticosteroids or immunosuppressants, the endpoint was MG-ADL change at Week 26 rather than a daily assessment, and MG-ADL covers only some daily activities, so the result does not support continuous symptom control; the MG-ADL SUPER does not mitigate this.",
+   "fda_quote": "MG-ADL also assesses only a certain aspect of daily activities and not the entire spectrum of a typical patient.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ULTOMIRIS_188731#r3",
+   "letter_id": "2025-09-09_ULTOMIRIS_188731",
+   "record_kind": "claim",
+   "claim_text": "IS more than 2x improvement in activities of daily living (MG-ADL)",
+   "location": "TV ad, SUPER",
+   "categories": [
+    "EFF",
+    "QNT"
+   ],
+   "fda_reasoning": "The claims suggest benefits beyond what was shown: in the PI's gMG study most patients stayed on acetylcholinesterase inhibitors, corticosteroids or immunosuppressants, the endpoint was MG-ADL change at Week 26 rather than a daily assessment, and MG-ADL covers only some daily activities, so the result does not support continuous symptom control; the MG-ADL SUPER does not mitigate this.",
+   "fda_quote": "These claims and presentations misleadingly suggest that Ultomiris provides treatment benefits beyond what has been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "S14.3"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-09-09_ULTOMIRIS_188731#r4",
+   "letter_id": "2025-09-09_ULTOMIRIS_188731",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals that follow the man through bright scenes (eating a waffle, a party with his grandson, driving off with his wife) and frequent scene changes during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., the camera following the male character as he walks through multiple different scenes with bright backgrounds while performing various activities such as taking a waffle from a plate his wife is holding and eating it, interacting with his wife and grandson at a party, getting into a car with his wife and preparing to drive off) and frequent scene changes during the presentation of the major statement interfere with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/a9a590d9-0217-43c7-908d-e62a71279791/v18.xml"
+}

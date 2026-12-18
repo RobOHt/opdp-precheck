@@ -1,0 +1,17 @@
+{
+ "key": "4f1bdd002118a06530727120dcf5c32d2830614ebb728c243840d23261f2e753",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:33:35+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 1177,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows only its indication statement and no risk information, so the delayed-cystectomy risk is not presented at all, let alone with prominence comparable to any benefit claim.\"}, \"indication\": {\"statement\": \"ANKTIVA is used together with BCG to treat adults with BCG-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS), with or without papillary tumors.\", \"missing\": [], \"message\": \"The piece matches the PI on population (adults), BCG combination, BCG-unresponsive status, and disease scope (NMIBC with CIS, with or without papillary tumors). 'Used together with BCG' is consumer wording for 'in combination with BCG', so nothing is omitted or broadened.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 1893,
+  "output_tokens": 885,
+  "cost_usd": 0.0010755,
+  "duration_ms": 6237
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "cec5450d8356eadfd98eef2bc44e7da3408366c8f3f7c75d645a55892c6e5f0b",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:11:12+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4004,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [], \"message\": \"The claim implies a quality of life or survival benefit, but none of the PI passages supplied report quality of life, patient-reported outcomes, or survival results. The 7.4 versus 4.8 month figure in the nearby text does not appear in the passages supplied, so any survival reading cannot be checked here.\", \"suggestion\": \"Fruzaqla is indicated for adults with metastatic colorectal cancer who have been previously treated with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, an anti-VEGF therapy, and, if RAS wild-type and medically appropriate, an anti-EGFR therapy. Ask your doctor whether Fruzaqla is right for you.\"}, {\"claim_id\": \"c18\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"QOL\", \"EFF\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"FRUZAQLA can cause blood clots or blockage in your blood vessels that may lead to heart attack, stroke, or death.\"}], \"message\": \"The claim suggests Fruzaqla helps patients claim more of their lives, but the PI supplied contains no quality of life or survival evidence to support that. The PI also warns that Fruzaqla can cause blood clots that may lead to heart attack, stroke, or death, which the claim does not mention.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5017,
+  "output_tokens": 2163,
+  "cost_usd": 0.0020088099999999998,
+  "duration_ms": 10736
+ }
+}

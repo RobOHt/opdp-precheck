@@ -1,0 +1,17 @@
+{
+ "key": "65d2c7e2287c0b4a28085db7520b2110d05e3a8bac85141524fa3ddbab292509",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:27:20+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 5417,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight.\"}, {\"passage\": \"P6\", \"quote\": \"Adults and pediatric patients aged 12 years and older with obesity\"}, {\"passage\": \"P3\", \"quote\": \"The indication for MASH is approved under accelerated approval based on improvement of MASH and fibrosis\"}, {\"passage\": \"P4\", \"quote\": \"for the treatment of noncirrhotic metabolic dysfunction-associated steatohepatitis (MASH), formerly known as nonalcoholic steatohepatitis (NASH), with moderate to advanced liver fibrosis (consistent with stages F2 to F3 fibrosis) in adults.\"}, {\"passage\": \"P1\", \"quote\": \"Coadministration with other semaglutide-containing products or with any other GLP-1 receptor agonist is not recommended.\"}], \"message\": \"Each indication element matches the PI: CV risk reduction in adults with established CV disease and obesity or overweight (P2), obesity in adults and patients 12 years and older (P6), noncirrhotic MASH with F2 to F3 fibrosis under accelerated approval (P3, P4), and the limit on coadministration with other semaglutide products or GLP-1 receptor agonists (P1). The phrase 'keep it off long term' mirrors the PI's indication wording, but the cited passages contain no duration data, so the claim should not be read as promising a specific durability.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4972,
+  "output_tokens": 2210,
+  "cost_usd": 0.00219982,
+  "duration_ms": 10932
+ }
+}

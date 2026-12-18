@@ -1,0 +1,17 @@
+{
+ "key": "c400595701359cf2bf8ef9072901b8a15c18e5b054c8c7ddb498e087d89822d7",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:24:02+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3681,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"ADM\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"The first injection of KESIMPTA should be performed under the guidance of a healthcare professional\"}, {\"passage\": \"P7\", \"quote\": \"KESIMPTA is given as an injection under your skin (subcutaneous injection), in your thigh or stomach-area (abdomen) by you or a caregiver.\"}], \"message\": \"The monthly dosing after Weeks 0, 1, and 2 and the healthcare professional-guided first injection match the PI. However, the PI does not say the drug is taken at home or describe a readiness criterion for \\\"when ready\\\"; it says only that the patient or a caregiver gives the subcutaneous injection.\", \"suggestion\": \"After the first injection is given under the guidance of a healthcare professional, KESIMPTA is given once a month as an injection under the skin in the thigh, stomach area (abdomen) or upper arm, by you or a caregiver.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4795,
+  "output_tokens": 1550,
+  "cost_usd": 0.0016350100000000001,
+  "duration_ms": 8258
+ }
+}

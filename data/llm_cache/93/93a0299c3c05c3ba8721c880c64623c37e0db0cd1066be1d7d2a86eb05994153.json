@@ -1,0 +1,17 @@
+{
+ "key": "93a0299c3c05c3ba8721c880c64623c37e0db0cd1066be1d7d2a86eb05994153",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:45:46+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 5691,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"QNT\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Of the 77 evaluable patients with BCG-unresponsive CIS treated with ANKTIVA with BCG in QUILT-3.032, 10% (n = 8) progressed to muscle invasive (T2 or greater) bladder cancer, including 7 during the treatment period.\"}], \"message\": \"The 10% (8 of 77) figure matches the PI, and the risk of delayed cystectomy is accurately stated in P1. However, the claim places the trial figure next to the cystectomy-delay warning without saying that 7 of the 8 progressions occurred during treatment with ANKTIVA plus BCG, so the figure reads as a result of delay.\", \"suggestion\": \"In the QUILT-3.032 trial, 8 of 77 evaluable patients with BCG-unresponsive CIS treated with ANKTIVA plus BCG progressed to muscle-invasive bladder cancer, 7 of them during treatment. Delaying cystectomy in patients with BCG-unresponsive CIS could lead to muscle-invasive or metastatic bladder cancer, which can be lethal.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5664,
+  "output_tokens": 2494,
+  "cost_usd": 0.00239841,
+  "duration_ms": 14495
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "d71b2b0c092224eb0a3d7c7050a0f79ab245a467b4194f3cd72c03eef5a20589",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:05+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 3310,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"SUP\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"MONALEESA-2 (NCT01958021) was a randomized (1:1), double-blind, placebo-controlled, multicenter clinical study of KISQALI plus letrozole vs. placebo plus letrozole conducted in postmenopausal women (N = 668) with HR-positive, HER2-negative, advanced breast cancer who received no prior therapy for advanced disease.\"}], \"message\": \"The PI passages provided describe the MONALEESA-2 design and population, which match the claim, but they report no median overall survival, so the 63.9 and 51.4 month figures and the survival comparison are not supported by the label. Remove the survival figures and comparison unless the PI's Clinical Studies section reports them.\", \"suggestion\": \"In MONALEESA-2, a randomized, double-blind, placebo-controlled study of 668 postmenopausal women with HR-positive, HER2-negative advanced breast cancer who had received no prior therapy for advanced disease, Kisqali plus letrozole was compared with placebo plus letrozole.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4639,
+  "output_tokens": 1791,
+  "cost_usd": 0.00175516,
+  "duration_ms": 9110
+ }
+}

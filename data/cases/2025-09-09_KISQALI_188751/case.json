@@ -1,0 +1,88 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_KISQALI_188751",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "Novartis Pharmaceuticals Corporation",
+  "brand": "KISQALI",
+  "generic": "ribociclib",
+  "letter_url": "https://www.fda.gov/media/188751/download",
+  "material_type": "TV ad",
+  "material_description": "DTC broadcast advertisement (TV ad) “KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25”",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188745/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_KISQALI_188751/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": true,
+  "label": {
+   "setid": "aaeaef94-f3f5-4367-8ea2-b181d7be2da8",
+   "version": 25,
+   "published_date": "2025-08-08",
+   "effective_date": "20250728",
+   "path": "data/raw/labels/aaeaef94-f3f5-4367-8ea2-b181d7be2da8/v25.xml"
+  },
+  "in_scope": true,
+  "scope_note": "TV ad storyboard with a text layer. The VO claims FDA lists as context (“…a pill that stops cancer from growing…and can help me live longer.” and the indication statement) and the postmenopausal OS claim, which matches the PI, are not recorded as findings.",
+  "categories": [
+   "EFF",
+   "SEC",
+   "QNT"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_KISQALI_188751#r1",
+   "letter_id": "2025-09-09_KISQALI_188751",
+   "record_kind": "claim",
+   "claim_text": "Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAI and goserelin alone",
+   "location": "SUPER, frame 13",
+   "categories": [
+    "EFF",
+    "SEC",
+    "QNT"
+   ],
+   "fda_reasoning": "The SUPER gives median overall survival from a 54-month extended exploratory analysis that was not prespecified, had no control of type 1 error and may be skewed by censoring, and that needs the full Kaplan-Meier curve to interpret. The PI's Clinical Studies give the final protocol analysis: median OS not reached on Kisqali versus 40.7 months on the comparator (HR 0.699).",
+   "fda_quote": "However, the OS results for premenopausal women presented on frame 13 are from a 54-month extended exploratory analysis, which was not pre-specified and is observational in nature.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "sec-45"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_KISQALI_188751#r2",
+   "letter_id": "2025-09-09_KISQALI_188751",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "SUPER, frame 13 (material information for the claim “KISQALI . . . can help me live longer”)",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "The SUPER shows 40 words in about 6 seconds (about 400 words per minute, well above typical reading speed) while the audio states the indication and music with lyrics plays, so most viewers cannot read the material information about efficacy.",
+   "fda_quote": "Overall, by presenting competing modalities during the presentation of the SUPER, which itself is presented in a manner that would not allow most viewers to read, process, and comprehend the material information it presents, the TV ad misleadingly undermines the communication of material information about the drug’s efficacy.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/aaeaef94-f3f5-4367-8ea2-b181d7be2da8/v25.xml"
+}

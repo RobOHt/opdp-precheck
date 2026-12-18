@@ -1,0 +1,17 @@
+{
+ "key": "d27d51e3f64c445759d3baf78e2a07cfaa1f4f96725203dbe99482965a837f50",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:25:35+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 7206,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"review\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Study 1: -20.9\"}, {\"passage\": \"P9\", \"quote\": \"Study 2: -14.7\"}, {\"passage\": \"P1\", \"quote\": \"In both trials, weight reduction was assessed after 72 weeks of treatment\"}], \"message\": \"The claim presents the Study 1 result (20.9% vs 3.1% placebo at week 72) as if it were the typical 72-week result, but the PI reports two trials, and Study 2 shows a smaller reduction (-14.7% in the row listed in Table 2). The 20.9% figure also appears in P11 as a Week 0 to 36 open-label result, so the study and time point need to be stated clearly.\", \"suggestion\": \"In two 72-week, placebo-controlled trials in adults with obesity or overweight (with a reduced-calorie diet and increased physical activity), people taking Zepbound 15 mg lost an average of 14.7% to 20.9% of their body weight (Study 2 and Study 1), compared with 3.2% to 3.1% for placebo. Confirm the column mapping in Table 2 before use, since the PI passage does not include column headers.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6211,
+  "output_tokens": 2994,
+  "cost_usd": 0.0027755099999999997,
+  "duration_ms": 16319
+ }
+}

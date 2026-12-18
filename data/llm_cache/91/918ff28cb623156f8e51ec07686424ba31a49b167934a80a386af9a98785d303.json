@@ -1,0 +1,17 @@
+{
+ "key": "918ff28cb623156f8e51ec07686424ba31a49b167934a80a386af9a98785d303",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:24:36+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 6173,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"Table 10: Efficacy Results in VISION | Median, months (95% CI) | PLUVICTO plus BSoC: 15.3 (14.2, 16.9) | BSoC: 11.3 (9.8, 13.5)\"}], \"message\": \"The PI reports medians of 15.3 months (PLUVICTO plus BSoC) and 11.3 months (BSoC alone) in VISION (P2), a randomized trial in patients previously treated with an ARPI and taxane-based chemotherapy, which is within the indicated population (P1). The numbers, comparator and population match the label; the open-label design is accurately disclosed in P4.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5832,
+  "output_tokens": 1592,
+  "cost_usd": 0.00205296,
+  "duration_ms": 9330
+ }
+}

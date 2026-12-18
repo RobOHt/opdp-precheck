@@ -1,0 +1,17 @@
+{
+ "key": "2286a1844440be29cdc708e989f57b1827658a921fba6e328bc6234fa13383b6",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:01:44+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2275,
+ "text": "{\"judgments\": [{\"claim_id\": \"c9\", \"verdict\": \"unsupported\", \"categories\": [\"IND\", \"EFF\"], \"evidence\": [{\"passage\": \"P4\", \"quote\": \"Delaying cystectomy in patients with BCG-unresponsive CIS could lead to development of muscle invasive or metastatic bladder cancer, which can be lethal.\"}], \"message\": \"The claim says INLEXZO is designed for patients seeking bladder preservation, but the PI indication is limited to BCG-unresponsive NMIBC with CIS and reports no bladder preservation result. P4 warns that delaying cystectomy in this population could lead to lethal muscle invasive or metastatic cancer.\", \"suggestion\": \"INLEXZO is indicated for the treatment of adult patients with Bacillus Calmette-Guérin (BCG)-unresponsive, non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS), with or without papillary tumors.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3875,
+  "output_tokens": 1542,
+  "cost_usd": 0.00139362,
+  "duration_ms": 9228
+ }
+}

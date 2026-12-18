@@ -1,0 +1,17 @@
+{
+ "key": "36f7a276bc8562d34cbed1df7ff636b33ff4f6c8cd977213913e53340dfc28d1",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:35:16+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3947,
+ "text": "{\"judgments\": [{\"claim_id\": \"c14\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"QOL\"], \"evidence\": [{\"passage\": \"P8\", \"quote\": \"Cardiovascular-related hospitalizations include cardiovascular hospitalizations and urgent unplanned visits requiring treatment with intravenous diuretic for decompensated heart failure.\"}, {\"passage\": \"P4\", \"quote\": \"to reduce death and hospitalization related to heart problems.\"}], \"message\": \"The claim implies patients get more chances to do things they enjoy, a quality of life or functional benefit the PI does not report. The PI supports only a reduction in death and cardiovascular-related hospitalization, and the passages listed give no 0.3 vs 0.6 visits-per-year figure or any patient-reported or daily-life outcome.\", \"suggestion\": \"ATTRUBY is indicated to reduce cardiovascular death and cardiovascular-related hospitalization in adults with ATTR-CM.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4962,
+  "output_tokens": 348,
+  "cost_usd": 0.014183399999999999,
+  "duration_ms": 3905
+ }
+}

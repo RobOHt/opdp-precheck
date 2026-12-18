@@ -1,0 +1,17 @@
+{
+ "key": "3fdae4ba4423afb8fd59db280c8400dafbc6564825f9c1e83dc325d80c4aa032",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:12:50+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 2643,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece shows benefit-oriented claims such as 'BRINGING MORE TO THE TABLE' and 'APPROVED IN CERTAIN UPPER GI CANCERS' but contains no risk information at all, so risk prominence cannot be comparable.\"}, \"indication\": {\"statement\": \"APPROVED IN CERTAIN UPPER GI CANCERS\", \"missing\": [\"Adult population\", \"Specific diseases: unresectable or metastatic esophageal squamous cell carcinoma and unresectable or metastatic HER2-negative gastric or gastroesophageal junction adenocarcinoma\", \"Line of therapy: first-line for both diseases, and previously treated ESCC after prior systemic chemotherapy without a PD-(L)1 inhibitor\", \"PD-L1 expression requirement (tumors expressing PD-L1 CPS or as specified, ≥1) for first-line use\", \"Required combination with platinum-containing chemotherapy (fluoropyrimidine-based for gastric/GEJ) in first-line use\", \"Single-agent use limited to previously treated ESCC\"], \"message\": \"The piece's only indication statement is a generic claim of approval in 'certain upper GI cancers,' which omits the specific diseases, line of therapy, PD-L1 requirement, and combination requirements. This broadens the indication to upper GI cancers in general.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 2645,
+  "output_tokens": 1391,
+  "cost_usd": 0.0011045,
+  "duration_ms": 12563
+ }
+}

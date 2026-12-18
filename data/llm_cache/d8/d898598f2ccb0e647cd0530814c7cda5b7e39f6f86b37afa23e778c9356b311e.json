@@ -1,0 +1,17 @@
+{
+ "key": "d898598f2ccb0e647cd0530814c7cda5b7e39f6f86b37afa23e778c9356b311e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:46:25+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 3819,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"severity\": \"must_fix\", \"categories\": [\"IND\"], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"Adjunctive treatment of major depressive disorder (MDD) in adults\"}, {\"passage\": \"P2\", \"quote\": \"It is not known if REXULTI is safe and effective in children with MDD.\"}], \"message\": \"The claim names only the adjunctive MDD use in adults and omits the other approved indications (schizophrenia in adults and pediatric patients 13 years and older, and agitation associated with dementia due to Alzheimer's disease). The PI also states that REXULTI is not approved in pediatric patients with MDD, so 'not known if safe and effective' understates the limit.\", \"suggestion\": \"Rexulti is a prescription medicine used along with antidepressant medicines to treat major depressive disorder (MDD) in adults. Rexulti is not approved in pediatric patients with MDD. Rexulti is also indicated for schizophrenia in adults and pediatric patients ages 13 years and older, and for agitation associated with dementia due to Alzheimer's disease.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 4786,
+  "output_tokens": 393,
+  "cost_usd": 0.0139235,
+  "duration_ms": 6582
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "letter": {
+  "letter_id": "2024-07-17_AUVI-Q_180350",
+  "date": "2024-07-17",
+  "letter_type": "untitled",
+  "company": "Kaleo, Inc.",
+  "brand": "AUVI-Q",
+  "generic": "epinephrine injection, USP",
+  "letter_url": "https://www.fda.gov/media/180350/download",
+  "material_type": "influencer Instagram post",
+  "material_description": "A paid partnership Instagram post by Brittany Mahomes (video CM-US-AQ-3329 hosted in text post CM-US-AQ-3336) for AUVI-Q.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/180349/download",
+   "https://www.fda.gov/media/180362/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2024-07-17_AUVI-Q_180350/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "6180fb40-7fca-4602-b3da-ce62b8cd2470",
+   "version": 17,
+   "published_date": "2024-03-15",
+   "effective_date": "20240313",
+   "path": "data/raw/labels/6180fb40-7fca-4602-b3da-ce62b8cd2470/v17.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Two exhibits: the post as a one page image PDF (downloaded, OCR only) and the video portion as MP4 (not downloaded).",
+  "categories": [
+   "RISK"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2024-07-17_AUVI-Q_180350#r1",
+   "letter_id": "2024-07-17_AUVI-Q_180350",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "post (video and text portions)",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The post makes efficacy claims for Auvi-Q but omits all risk information; a link to the safety information does not cure the omission.",
+   "fda_quote": "The post is misleading because it presents efficacy claims for Auvi-Q but fails to communicate any risk information.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "5.1 Emergency Treatment",
+    "5.2 Injection-Related Complications",
+    "5.3 Serious Infections at the Injection Site",
+    "5.4 Allergic Reactions Associated with Sulfite",
+    "5.5 Disease Interactions"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/6180fb40-7fca-4602-b3da-ce62b8cd2470/v17.xml"
+}

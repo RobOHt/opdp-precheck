@@ -1,0 +1,17 @@
+{
+ "key": "5494266398f307b2d274d8acc2c3c1307c6032aec49488fbe18354556c827d29",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:48:24+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 5385,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"% Responders | Study 1 UBRELVY 50 mg: 19.2 | Study 1 UBRELVY 100 mg: 21.2 | Study 1 Placebo: 11.8 | Study 2 UBRELVY 50 mg: 21.8 | Study 2 Placebo: 14.3\"}, {\"passage\": \"P7\", \"quote\": \"The efficacy of UBRELVY was established by an effect on pain freedom at 2 hours post-dose\"}], \"message\": \"The PI reports pain freedom at 2 hours for UBRELVY 50 mg versus placebo as 19.2% vs 11.8% in Study 1 and 21.8% vs 14.3% in Study 2, which matches the claim. The comparative and PRO flags do not apply: the placebo comparison is reported in the PI, and pain freedom is the PI's stated efficacy endpoint, not a quality of life measure.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6141,
+  "output_tokens": 1740,
+  "cost_usd": 0.00221586,
+  "duration_ms": 9315
+ }
+}

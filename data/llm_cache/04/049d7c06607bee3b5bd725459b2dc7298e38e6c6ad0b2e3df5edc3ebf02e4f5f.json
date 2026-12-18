@@ -1,0 +1,17 @@
+{
+ "key": "049d7c06607bee3b5bd725459b2dc7298e38e6c6ad0b2e3df5edc3ebf02e4f5f",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:32:29+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 21362,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": true, \"piece_quote\": \"Liver damage (hepatotoxicity). Hepatotoxicity can happen in people who take Recorlev.\"}, {\"risk\": \"R2\", \"present\": true, \"piece_quote\": \"Some people who are treated with ketoconazole, a medicine like the active ingredient in Recorlev, had serious liver problems that required a liver transplant or led to death.\"}, {\"risk\": \"R3\", \"present\": true, \"piece_quote\": \"Recorlev can cause a heart problem called QT interval prolongation, or QT prolongation. QT prolongation can cause irregular heartbeats that can be life threatening.\"}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Recorlev may cause adrenal function insufficiency by excessively lowering production of cortisol.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Serious allergic reactions can happen in people who take Recorlev.\"}, {\"risk\": \"R6\", \"present\": true, \"piece_quote\": \"Recorlev may lower testosterone levels in males (breast enlargement, erectile dysfunction) and females (low desire for sex and mood changes).\"}], \"prominence\": {\"comparable\": false, \"note\": \"Benefit claims (cortisol normalization, 52%/31%/67% figures, 'proven to lower cortisol levels') appear in the main page body, while all the substantive risk information sits in a collapsed 'Important Safety Information' section at the bottom of the page, and the main body offers only generic 'side effects can occur... including some that are serious' wording.\"}, \"indication\": {\"statement\": \"Recorlev is a prescription medicine used to treat high cortisol (endogenous hypercortisolemia) levels in adult patients with Cushing's syndrome who cannot have surgery or who have had surgery that did not cure their Cushing's syndrome.\", \"missing\": [], \"message\": \"The piece's indication states the adult population, Cushing's syndrome, and the surgery-not-an-option or not-curative requirement, matching the PI. The limitation of use is also conveyed ('It is not known if Recorlev is safe and effective for the treatment of fungal infections. Recorlev is not to be used for treatment of fungal infections.'), though in some repeated instances the text is garbled by OCR.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 9333,
+  "output_tokens": 773,
+  "cost_usd": 0.0439161,
+  "duration_ms": 9720
+ }
+}

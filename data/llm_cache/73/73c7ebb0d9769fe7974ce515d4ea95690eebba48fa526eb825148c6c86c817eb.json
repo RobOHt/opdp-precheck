@@ -1,0 +1,17 @@
+{
+ "key": "73c7ebb0d9769fe7974ce515d4ea95690eebba48fa526eb825148c6c86c817eb",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:19+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 13208,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Nilotinib prolongs the QT interval.\"}, {\"passage\": \"P1\", \"quote\": \"Do not administer DANZITEN to patients with hypokalemia, hypomagnesemia, or long QT syndrome.\"}], \"message\": \"The claim accurately summarizes the boxed warning: QT prolongation, reported sudden deaths, electrolyte monitoring and correction, ECG monitoring at baseline and 7 days, and the contraindicated patient groups and drug combinations all match the PI text.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8562,
+  "output_tokens": 1344,
+  "cost_usd": 0.00269071,
+  "duration_ms": 8373
+ }
+}

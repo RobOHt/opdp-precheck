@@ -1,0 +1,17 @@
+{
+ "key": "cc6a35c5086a42e134ec1730e3397d055d2a54e80e088a9dafb423d54cab60e3",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:22:20+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 6679,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"Serious adverse reactions occurred in 39% of patients receiving LYTGOBI.\"}, {\"passage\": \"P5\", \"quote\": \"Table 3: Adverse Reactions (≥15%) in Patients Receiving LYTGOBI in Study TAS-120-101\"}], \"message\": \"The PI reports serious adverse reactions in 39% of patients receiving LYTGOBI (P6), and the Table 3 headings identify these as TAS-120-101 patients with N = 103. The list of adverse reactions at ≥20% matches the PI's most common adverse reactions (P1, P2).\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6175,
+  "output_tokens": 1480,
+  "cost_usd": 0.00204321,
+  "duration_ms": 10467
+ }
+}

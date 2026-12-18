@@ -1,0 +1,137 @@
+{
+ "letter": {
+  "letter_id": "2025-09-09_QULIPTA_188729",
+  "date": "2025-09-09",
+  "letter_type": "untitled",
+  "company": "AbbVie, Inc.",
+  "brand": "QULIPTA",
+  "generic": "atogepant",
+  "letter_url": "https://www.fda.gov/media/188729/download",
+  "material_type": "TV ad",
+  "material_description": "Direct-to-consumer television advertisement (TV ad), US-QLP-250169.",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/188730/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-09-09_QULIPTA_188729/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "8c8ab8f4-32bd-497a-befa-70c8a51d8d52",
+   "version": 16,
+   "published_date": "2025-06-18",
+   "effective_date": "20250610",
+   "path": "data/raw/labels/8c8ab8f4-32bd-497a-befa-70c8a51d8d52/v16.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 2 page storyboard image PDF (OCR only). The letter prints \"forget-you-get\" across a line break, which the extracted text joins into \"forgetyou-get\"; that claim was checked against the letter PDF's own text.",
+  "categories": [
+   "EFF",
+   "MS"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-09-09_QULIPTA_188729#r1",
+   "letter_id": "2025-09-09_QULIPTA_188729",
+   "record_kind": "claim",
+   "claim_text": "Before preventing migraine with QULIPTA, it was hard keeping plans.",
+   "location": "TV ad, voiceover, frame two",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With a before and after presentation of a woman in pain who is then active and smiling, the claims suggest total migraine prevention; in the PI's studies Qulipta reduced monthly migraine days by only 0.7 to 1.7 days (episodic) and 1.8 days (chronic) more than placebo while patients could use acute headache medicines, and 'You'll never truly forget migraine' and 'reduces attacks' do not mitigate this.",
+   "fda_quote": "These claims and compelling before-and-after presentation misleadingly create an impression of total migraine prevention when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_QULIPTA_188729#r2",
+   "letter_id": "2025-09-09_QULIPTA_188729",
+   "record_kind": "claim",
+   "claim_text": "QULIPTA MORE ZERO-MIGRAINE DAYS POSSIBLE.",
+   "location": "TV ad, on-screen text, frames one and three through seven",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With a before and after presentation of a woman in pain who is then active and smiling, the claims suggest total migraine prevention; in the PI's studies Qulipta reduced monthly migraine days by only 0.7 to 1.7 days (episodic) and 1.8 days (chronic) more than placebo while patients could use acute headache medicines, and 'You'll never truly forget migraine' and 'reduces attacks' do not mitigate this.",
+   "fda_quote": "These results do not support the implication that Qulipta will result in the complete prevention of migraine headache for all patients.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_QULIPTA_188729#r3",
+   "letter_id": "2025-09-09_QULIPTA_188729",
+   "record_kind": "claim",
+   "claim_text": "QULIPTA-the forget-you-get migraine medicine.",
+   "location": "TV ad, voiceover and SUPER, frame nine",
+   "categories": [
+    "EFF"
+   ],
+   "fda_reasoning": "With a before and after presentation of a woman in pain who is then active and smiling, the claims suggest total migraine prevention; in the PI's studies Qulipta reduced monthly migraine days by only 0.7 to 1.7 days (episodic) and 1.8 days (chronic) more than placebo while patients could use acute headache medicines, and 'You'll never truly forget migraine' and 'reduces attacks' do not mitigate this.",
+   "fda_quote": "These claims and compelling before-and-after presentation misleadingly create an impression of total migraine prevention when this has not been demonstrated.",
+   "label_sections_cited": [
+    "CLINICAL STUDIES"
+   ],
+   "label_section_ids": [
+    "_14_CLINICAL_STUDIES"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-09-09_QULIPTA_188729#r4",
+   "letter_id": "2025-09-09_QULIPTA_188729",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "TV ad, major statement",
+   "categories": [
+    "MS"
+   ],
+   "fda_reasoning": "Attention-grabbing visuals (a child climbing down a rope, children boarding a bus, a group photo that becomes a calendar picture) during the major statement interfere with its comprehension.",
+   "fda_quote": "The TV ad is misleading because the attention-grabbing visuals (e.g., a child climbing down a rope on a playground, a group of children boarding a bus, the chaperone taking a photograph with all the children on the bus which transitions to a woman circling a date on a calendar featuring the picture of the children on the bus) during the presentation of the major statement interferes with comprehension of the major statement.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/8c8ab8f4-32bd-497a-befa-70c8a51d8d52/v16.xml"
+}

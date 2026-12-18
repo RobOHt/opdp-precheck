@@ -1,0 +1,17 @@
+{
+ "key": "cfa9e97b5c6961491d0e9df76cf842e11f5f57e68c1ef5ce16f266c42be15b87",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:51:18+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4081,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P5\", \"quote\": \"obesity, or some adults with overweight who also have weight-related medical problems, to lose excess body weight and keep the weight off.\"}, {\"passage\": \"P3\", \"quote\": \"Coadministration with other tirzepatide-containing products or with any glucagon-like peptide-1 (GLP-1) receptor agonist is not recommended.\"}], \"message\": \"The claim restates the approved indications: weight reduction and long-term maintenance with diet and activity in adults with obesity or overweight with a weight-related comorbidity, the OSA indication in adults with obesity, and the coadministration limit. The 'long term' wording matches the PI's own indication language and is not a claim about response speed or duration.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4907,
+  "output_tokens": 1558,
+  "cost_usd": 0.00168776,
+  "duration_ms": 9008
+ }
+}

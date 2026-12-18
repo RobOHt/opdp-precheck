@@ -1,0 +1,17 @@
+{
+ "key": "bf4a3832655d669ddbbefc5c570a5e924491ca1a9f9fc819e856a732f285383e",
+ "family": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "recorded_at": "2026-12-17T23:45:20+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 12311,
+ "text": "{\"judgments\": [{\"claim_id\": \"c3\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"CR+PR where CR = complete response (absence of bronchoscopically visible tumor) and PR = partial response (increase of 50% in the smallest luminal diameter; or any appearance of a lumen for completely obstructing tumors).\"}], \"message\": \"The claim says PDT treats visible and non-visible tumor margins and buried lesions, but the PI reports only endoscopic or bronchoscopic response (absence of visible tumor, luminal diameter) and says nothing about treating non-visible margins or buried lesions.\", \"suggestion\": \"Photofrin PDT is indicated for palliation of obstructing esophageal cancer, for reduction of obstruction and palliation of symptoms in obstructing endobronchial NSCLC, for microinvasive endobronchial NSCLC when surgery and radiotherapy are not indicated, and for ablation of HGD in Barrett's esophagus.\"}, {\"claim_id\": \"c13\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"ADM\"], \"evidence\": [{\"passage\": \"P9\", \"quote\": \"Tumor death also occurs through ischemic necrosis secondary to vascular occlusion that appears to be partly mediated by thromboxane A2 release.\"}, {\"passage\": \"P14\", \"quote\": \"Tumor selectivity in treatment occurs through a combination of selective retention of PHOTOFRIN and selective delivery of light.\"}], \"message\": \"The PI describes radical reactions, singlet oxygen, ischemic necrosis and selective retention plus light delivery, but reports no 6 mm depth of ablation or 1.2 cm diameter. It also does not say that singlet oxygen alone selectively destroys cancer cells or that apoptosis is the mechanism.\", \"suggestion\": \"Cellular damage with PHOTOFRIN PDT is a consequence of radical reactions, and tumor death also occurs through ischemic necrosis secondary to vascular occlusion.\"}, {\"claim_id\": \"c16\", \"verdict\": \"unsupported\", \"severity\": \"must_fix\", \"categories\": [\"EFF\", \"OTHER\"], \"evidence\": [{\"passage\": \"P20\", \"quote\": \"Clinical studies of photodynamic therapy (PDT) with PHOTOFRIN were conducted in patients with obstructing esophageal and endobronchial non-small-cell lung cancers (NSCLC), in patients with early-stage radiologically occult endobronchial cancer, and in patients with high-grade dysplasia (HGD) in Barrett’s esophagus (BE).\"}], \"message\": \"The claim says PDT is \\\"proven\\\" to boost anti-tumor immunity and train the body to attack cancer, but nothing in the PI reports an immune effect or immunogenicity. The PI describes direct cytotoxic and vascular mechanisms and clinical studies of tumor response only.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 8189,
+  "output_tokens": 1037,
+  "cost_usd": 0.0343131,
+  "duration_ms": 9040
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "570d6d6408f6179c1d6d0d4b223f55902f3cc0ebbd05b369b4f0536a5d88ec4e",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:15:37+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 2851,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"ADM\", \"RISK\"], \"evidence\": [{\"passage\": \"P2\", \"quote\": \"KESIMPTA, 20 mg subcutaneously on Days 1, 7, and 14, followed by 20 mg every 4 weeks thereafter starting at Week 4\"}, {\"passage\": \"P4\", \"quote\": \"Patients who experience symptoms of systemic injection-related reactions or hypersensitivity reactions with KESIMPTA should be instructed to seek immediate medical attention.\"}], \"message\": \"The once-monthly schedule starting at Week 4 matches the PI, but the PI does not address at-home administration, and the 'take it at home' framing omits that systemic injection-related reactions require immediate medical attention. The PI also gives the loading doses as Days 1, 7 and 14, not Weeks 0, 1 and 2.\", \"suggestion\": \"KESIMPTA 20 mg is given on Days 1, 7 and 14, then once every 4 weeks starting at Week 4. The first injection should be given under the guidance of a healthcare professional, and patients who develop symptoms of a systemic injection-related or hypersensitivity reaction should seek immediate medical attention.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3994,
+  "output_tokens": 2224,
+  "cost_usd": 0.00190142,
+  "duration_ms": 12387
+ }
+}

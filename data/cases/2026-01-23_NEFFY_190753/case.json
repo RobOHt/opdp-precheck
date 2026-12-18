@@ -1,0 +1,158 @@
+{
+ "letter": {
+  "letter_id": "2026-01-23_NEFFY_190753",
+  "date": "2026-01-23",
+  "letter_type": "untitled",
+  "company": "ARS Pharmaceutical Operations, Inc.",
+  "brand": "NEFFY",
+  "generic": "epinephrine nasal spray",
+  "letter_url": "https://www.fda.gov/media/190753/download",
+  "material_type": "TV ad",
+  "material_description": "DTC broadcast advertisement (NEF-US-0882-1)",
+  "exhibit_urls": [],
+  "exhibit_files": [],
+  "exhibit_text_layer": null,
+  "label": {
+   "setid": "a1758142-a905-401d-8961-05829f51023a",
+   "version": 5,
+   "published_date": "2025-11-17",
+   "effective_date": "20251027",
+   "path": "data/raw/labels/a1758142-a905-401d-8961-05829f51023a/v5.xml"
+  },
+  "in_scope": false,
+  "scope_note": "TV ad with no exhibit attached. The Patient Information section of the pinned SPL has no ID attribute and is cited by its synthesized id sec-63. An untitled letter of September 9, 2025 addressed similar claims.",
+  "categories": [
+   "EFF",
+   "QOL",
+   "ADM"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2026-01-23_NEFFY_190753#r1",
+   "letter_id": "2026-01-23_NEFFY_190753",
+   "record_kind": "claim",
+   "claim_text": "No needles! Goodbye!",
+   "location": "Jingle, 0:04 and 0:53",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Suggests patients can say goodbye to all injectable treatment for allergic emergencies, but the Patient Information tells patients to get emergency medical help after using Neffy, which may involve injectable treatment; the SUPER about other injectable products does not cure this.",
+   "fda_quote": "These claims are misleading because they suggest that patients will be able to completely avoid using any injectable treatments for emergency treatment of allergic reactions (i.e., say “goodbye” to needles) when this has not been demonstrated.",
+   "label_sections_cited": [
+    "Patient Information (PPI)"
+   ],
+   "label_section_ids": [
+    "sec-63"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-23_NEFFY_190753#r2",
+   "letter_id": "2026-01-23_NEFFY_190753",
+   "record_kind": "claim",
+   "claim_text": "Goodbye, needle fear.",
+   "location": "Audio voiceover (VO), 0:26",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Suggests Neffy eliminates needle fear or otherwise improves patients' mental or emotional state about needles, and FDA knows of no evidence for any such effect.",
+   "fda_quote": "FDA is unaware of any evidence to support suggestions that treatment with Neffy has an effect on needle fear or otherwise has a positive impact on a patient’s mental or emotional state regarding needles.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-23_NEFFY_190753#r3",
+   "letter_id": "2026-01-23_NEFFY_190753",
+   "record_kind": "claim",
+   "claim_text": "Hello, getaways. Goodbye, stressful days.",
+   "location": "VO, 0:19",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Suggests that having Neffy frees patients with life-threatening allergies from stress or hesitation and from the need to take precautions against allergen exposure, which is not the case.",
+   "fda_quote": "These claims are misleading because they suggest that Neffy alone can provide assurance that a patient with a history of life-threatening allergic reactions does not need to worry or take precautionary measures to avoid exposure to allergens.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-23_NEFFY_190753#r4",
+   "letter_id": "2026-01-23_NEFFY_190753",
+   "record_kind": "claim",
+   "claim_text": "Hello, celebration. Goodbye, hesitation.",
+   "location": "VO, 0:22",
+   "categories": [
+    "EFF",
+    "QOL"
+   ],
+   "fda_reasoning": "Suggests that having Neffy frees patients with life-threatening allergies from stress or hesitation and from the need to take precautions against allergen exposure, which is not the case.",
+   "fda_quote": "These claims are misleading because they suggest that Neffy alone can provide assurance that a patient with a history of life-threatening allergic reactions does not need to worry or take precautionary measures to avoid exposure to allergens.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [],
+   "checkable_from_label": false,
+   "needs_other_reference": true,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2026-01-23_NEFFY_190753#r5",
+   "letter_id": "2026-01-23_NEFFY_190753",
+   "record_kind": "presentation",
+   "claim_text": null,
+   "location": "0:03, 0:06, 0:14 and 0:17",
+   "categories": [
+    "ADM"
+   ],
+   "fda_reasoning": "Repeated shots of the device out of its blister pack in a carry case, bags and a pocket contradict the instruction to keep Neffy in the blister pack until use; each device sprays once, so improper storage can leave patients unable to dose in an emergency.",
+   "fda_quote": "In addition, the TV ad is misleading regarding the storage and handling of Neffy.",
+   "label_sections_cited": [
+    "PATIENT COUNSELING INFORMATION",
+    "Patient Information (PPI), How should I store neffy?"
+   ],
+   "label_section_ids": [
+    "S17",
+    "sec-63"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/a1758142-a905-401d-8961-05829f51023a/v5.xml"
+}

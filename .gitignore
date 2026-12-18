@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+scratch/
+data/raw/
+data/cases/*/exhibit-*
+data/cases/*/pages/
+.env
+*.log
+web/node_modules/
+web/.next/
+web/out/
+service/.data/

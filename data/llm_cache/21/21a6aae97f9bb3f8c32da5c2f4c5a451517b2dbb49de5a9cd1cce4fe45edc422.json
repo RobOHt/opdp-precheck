@@ -1,0 +1,17 @@
+{
+ "key": "21a6aae97f9bb3f8c32da5c2f4c5a451517b2dbb49de5a9cd1cce4fe45edc422",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T19:43:32+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 12812,
+ "text": "{\"judgments\": [{\"claim_id\": \"c33\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\"], \"evidence\": [{\"passage\": \"P3\", \"quote\": \"Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W (N=431): -6.6\"}], \"message\": \"The claim says some patients reach zero swollen joints, but the PI reports only the mean change in swollen joint count at Week 16 (-6.6 with BIMZELX versus -3.0 with placebo in PsA-1) and no number of subjects with zero swollen joints.\", \"suggestion\": \"In adults with psoriatic arthritis who had not received a bDMARD, the mean change in swollen joint count at Week 16 was -6.6 with BIMZELX 160 mg every 4 weeks versus -3.0 with placebo.\"}, {\"claim_id\": \"c34\", \"verdict\": \"unsupported\", \"categories\": [\"EFF\", \"QNT\"], \"evidence\": [{\"passage\": \"P6\", \"quote\": \"The proportion of subjects who achieved an IGA score of 0 (\\\"clear\\\") or 1 (\\\"almost clear\\\") with at least a 2-grade improvement from baseline\"}], \"message\": \"The PI passages provided report no proportion of patients with clear skin, so the 100% figure and the claim that most patients have clear skin are not supported. The endpoint the PI names also combines IGA 0 (clear) and IGA 1 (almost clear), so it cannot support a clear-skin claim on its own.\", \"suggestion\": null}, {\"claim_id\": \"c35\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The PI reports no quality of life or patient reported outcome results, and the injection instruction passages do not bear on whether patients return to the activities they enjoy.\", \"suggestion\": null}, {\"claim_id\": \"c36\", \"verdict\": \"unsupported\", \"categories\": [\"QOL\"], \"evidence\": [], \"message\": \"The line implies that treatment restores patients to their normal lives, but the PI contains no quality of life or functional outcome data, and the passages cited (needle guard and injection instructions) do not bear on this.\", \"suggestion\": null}, {\"claim_id\": \"c37\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not address price or out-of-pocket cost, so this claim can only be checked against the current copay program terms and eligibility rules. The headline \\\"as little as\\\" wording also omits that the offer is limited to eligible commercial patients, and the disclaimer elsewhere on the page does not cure that.\", \"suggestion\": null}, {\"claim_id\": \"c38\", \"verdict\": \"needs_other_reference\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"The PI does not address price or out-of-pocket cost, so this claim can only be checked against the current copay program terms and eligibility rules. The headline \\\"as little as\\\" wording also omits that the offer is limited to eligible commercial patients, and the disclaimer elsewhere on the page does not cure that.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 8796,
+  "output_tokens": 4233,
+  "cost_usd": 0.00428642,
+  "duration_ms": 21133
+ }
+}

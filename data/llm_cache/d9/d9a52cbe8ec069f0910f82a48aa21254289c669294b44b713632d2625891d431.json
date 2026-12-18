@@ -1,0 +1,17 @@
+{
+ "key": "d9a52cbe8ec069f0910f82a48aa21254289c669294b44b713632d2625891d431",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T20:13:32+00:00",
+ "system_sha256": "6c0911ba86cbbf9834760a82fe6458024982fb1bf6cfe75cfee668a6bc13da27",
+ "prompt_chars": 6701,
+ "text": "{\"risks\": [{\"risk\": \"R1\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R2\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R3\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R4\", \"present\": true, \"piece_quote\": \"Photosensitivity is experienced by patients in the eyes and skin, not for patients with an existing tracheoesophageal fistula.\"}, {\"risk\": \"R5\", \"present\": true, \"piece_quote\": \"Photosensitivity is experienced by patients in the eyes and skin, not for patients with an existing tracheoesophageal fistula.\"}, {\"risk\": \"R6\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R7\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R8\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R9\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R10\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R11\", \"present\": false, \"piece_quote\": null}, {\"risk\": \"R12\", \"present\": false, \"piece_quote\": null}], \"prominence\": {\"comparable\": false, \"note\": \"The piece's benefit claims (such as 'proven to boost anti-tumor immunity' and 'selectively destroys the cancer cells') are emphasized, while the only risk-related text is a single brief line on photosensitivity and inflammation, with no other safety information shown.\"}, \"indication\": {\"statement\": \"Photodynamic therapy with Photofrin is an FDA approved treatment indicated for obstructing esophageal cancer and high-grade dysplasia in Barrett's esophagus.\", \"missing\": [\"Palliation purpose and the limit to obstructing esophageal cancer: completely obstructing, or partially obstructing when the healthcare provider judges Nd:YAG laser therapy unsuitable\", \"Microinvasive endobronchial non-small-cell lung cancer in patients for whom surgery and radiotherapy are not indicated\", \"Reduction of obstruction and palliation of symptoms in completely or partially obstructing endobronchial non-small-cell lung cancer\", \"Barrett's indication is ablation only, and only in patients who do not undergo esophagectomy; the piece's wording broadens it to high-grade dysplasia generally\"], \"message\": \"The piece presents the indication as general obstructing esophageal cancer and high-grade dysplasia in Barrett's esophagus, which omits the lung cancer indications and the palliation and Nd:YAG limits. It also broadens the Barrett's indication by omitting the ablation scope and the esophagectomy restriction.\"}}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4032,
+  "output_tokens": 2777,
+  "cost_usd": 0.00205757,
+  "duration_ms": 15663
+ }
+}

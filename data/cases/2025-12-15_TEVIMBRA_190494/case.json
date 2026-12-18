@@ -1,0 +1,116 @@
+{
+ "letter": {
+  "letter_id": "2025-12-15_TEVIMBRA_190494",
+  "date": "2025-12-15",
+  "letter_type": "untitled",
+  "company": "BeOne Medicines USA, Inc.",
+  "brand": "TEVIMBRA",
+  "generic": "tislelizumab-jsgr",
+  "letter_url": "https://www.fda.gov/media/190494/download",
+  "material_type": "virtual meeting backgrounds",
+  "material_description": "Two Microsoft Teams backgrounds, \"TEVIMBRA Pan Tumor Teams Backgrounds\" (1124-TEV-PRC-039).",
+  "exhibit_urls": [
+   "https://www.fda.gov/media/190495/download"
+  ],
+  "exhibit_files": [
+   "data/cases/2025-12-15_TEVIMBRA_190494/exhibit-1.pdf"
+  ],
+  "exhibit_text_layer": false,
+  "label": {
+   "setid": "08ef1e3e-496f-4b0b-94ee-fbba3cc1985a",
+   "version": 10,
+   "published_date": "2025-12-15",
+   "effective_date": "20251212",
+   "path": "data/raw/labels/08ef1e3e-496f-4b0b-94ee-fbba3cc1985a/v10.xml"
+  },
+  "in_scope": true,
+  "scope_note": "Exhibit is a 2 page PDF whose text layer is font-encoded junk, so the claims were found by OCR. The pinned label version was published on the letter date; its indications match the letter's quotation.",
+  "categories": [
+   "RISK",
+   "IND"
+  ]
+ },
+ "records": [
+  {
+   "record_id": "2025-12-15_TEVIMBRA_190494#r1",
+   "letter_id": "2025-12-15_TEVIMBRA_190494",
+   "record_kind": "omission",
+   "claim_text": null,
+   "location": "branded backgrounds, Option 1 and Option 2",
+   "categories": [
+    "RISK"
+   ],
+   "fda_reasoning": "The backgrounds make indication and benefit representations but carry no risk information, omitting the major side effects.",
+   "fda_quote": "However, the branded backgrounds fail to communicate any risk information about the product.",
+   "label_sections_cited": [],
+   "label_section_ids": [],
+   "omitted_risks": [
+    "5.1 Severe and Fatal Immune-Mediated Adverse Reactions",
+    "5.2 Infusion-Related Reactions",
+    "5.3 Complications of Allogeneic HSCT",
+    "5.4 Embryo-Fetal Toxicity"
+   ],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": null,
+    "quote_in_letter": true,
+    "claim_in_exhibit": null
+   }
+  },
+  {
+   "record_id": "2025-12-15_TEVIMBRA_190494#r2",
+   "letter_id": "2025-12-15_TEVIMBRA_190494",
+   "record_kind": "claim",
+   "claim_text": "BRINGING MORE TO THE TABLE IN UPPER GI CANCERS",
+   "location": "branded background, Option 1",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Suggesting use in upper GI cancers broadly omits that Tevimbra is indicated only for specific ESCC and HER2 negative gastric or GEJ adenocarcinoma settings, lines of therapy, PD-L1 expression and chemotherapy combinations.",
+   "fda_quote": "The branded backgrounds suggest the use of Tevimbra for the treatment of “upper GI cancers,” but they do not specify that Tevimbra is indicated as noted above.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  },
+  {
+   "record_id": "2025-12-15_TEVIMBRA_190494#r3",
+   "letter_id": "2025-12-15_TEVIMBRA_190494",
+   "record_kind": "claim",
+   "claim_text": "APPROVED IN CERTAIN UPPER GI CANCERS",
+   "location": "branded background, Option 2",
+   "categories": [
+    "IND"
+   ],
+   "fda_reasoning": "Saying approved in certain upper GI cancers does not convey the specific tumor types, PD-L1 expression, lines of therapy and combinations in the indication.",
+   "fda_quote": "The branded backgrounds suggest the use of Tevimbra for the treatment of “upper GI cancers,” but they do not specify that Tevimbra is indicated as noted above.",
+   "label_sections_cited": [
+    "INDICATIONS AND USAGE"
+   ],
+   "label_section_ids": [
+    "S1"
+   ],
+   "omitted_risks": [],
+   "checkable_from_label": true,
+   "needs_other_reference": false,
+   "verified": {
+    "claim_in_letter": true,
+    "quote_in_letter": true,
+    "claim_in_exhibit": true
+   }
+  }
+ ],
+ "piece": null,
+ "label_path": "data/raw/labels/08ef1e3e-496f-4b0b-94ee-fbba3cc1985a/v10.xml"
+}

@@ -1,0 +1,17 @@
+{
+ "key": "cb797541c012a64250beea1dd2b4223f61a4392d2407606482ca2f95017a1c86",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T22:13:26+00:00",
+ "system_sha256": "6bdc04e86d7c03826f70d1be8d95509c935ae0e05c0b8102c6038807a667b04c",
+ "prompt_chars": 4173,
+ "text": "{\"judgments\": [{\"claim_id\": \"c17\", \"verdict\": \"needs_other_reference\", \"severity\": \"review\", \"categories\": [\"OTHER\"], \"evidence\": [], \"message\": \"No PI passage addresses drug cost, copay assistance, or pricing, so the PI neither supports nor contradicts \\\"as little as $0.\\\" The claim depends on the terms and eligibility rules of the KESIMPTA savings program, which should be checked against those program terms, and the eligibility limits (commercially insured patients only, \\\"Limitations apply\\\") should appear near the headline.\", \"suggestion\": null}, {\"claim_id\": \"c18\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"INDICATIONS AND USAGE\", \"quote\": \"KESIMPTA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.\"}], \"message\": \"The Indications and Usage section indicates KESIMPTA for relapsing forms of MS, which covers RMS, and the claim does not extend the indication to other forms or to pediatric patients. The claim does not restate \\\"in adults,\\\" but leaving it out does not change its meaning.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 4978,
+  "output_tokens": 2174,
+  "cost_usd": 0.0020221600000000003,
+  "duration_ms": 12014
+ }
+}

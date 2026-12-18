@@ -1,0 +1,17 @@
+{
+ "key": "08e2e1b84bfa3f54bcf9b65acc05258f314960a2375ce580c1500f97cdec3038",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T21:25:47+00:00",
+ "system_sha256": "661f478216bfb486ddf489ea1dd2c56a08bc124b9fd6c2e8f639c5c2eec76211",
+ "prompt_chars": 7552,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"overstated\", \"categories\": [\"RISK\"], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"One pediatric patient developed T-cell lymphoblastic lymphoma (T-LBL).\"}, {\"passage\": \"P1\", \"quote\": \"Across clinical trials of 758 adults who received TAZVERIK 800 mg twice daily as monotherapy, myelodysplastic syndrome (MDS), acute myeloid leukemia (AML), or B-cell acute lymphoblastic leukemia (B-ALL) occurred in 1.7% of patients.\"}, {\"passage\": \"P5\", \"quote\": \"Gastrointestinal | Nausea | TAZVERIK N=99 All Grades (%): 24 | TAZVERIK N=99 Grade 3 or 4 (%): 1\"}], \"message\": \"The adverse reaction list matches the PI's follicular lymphoma table (P5), where these are the reactions at 20% or higher. The secondary malignancy statement, however, cites only MDS, AML and B-ALL at 1.7% and omits the pediatric T-cell lymphoblastic lymphoma case the PI reports, which understates the risk.\", \"suggestion\": \"The most common adverse reactions in patients with follicular lymphoma (≥20%) were fatigue, upper respiratory tract infection, musculoskeletal pain, nausea, and abdominal pain. TAZVERIK increases the risk of secondary malignancies: in clinical trials of 758 adults treated with TAZVERIK 800 mg twice daily as monotherapy, MDS, AML, or B-ALL occurred in 1.7% of patients, and one pediatric patient developed T-cell lymphoblastic lymphoma. Monitor patients long-term.\"}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 6072,
+  "output_tokens": 3642,
+  "cost_usd": 0.0032165199999999996,
+  "duration_ms": 17222
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "509e12a41b1b4ff4a8673fe5a356afc278e757451ae815c2e38e85e09ec0ab66",
+ "family": "anthropic",
+ "model": "claude-haiku-5-5",
+ "recorded_at": "2026-12-17T23:23:59+00:00",
+ "system_sha256": "ed7cf36301579b8c0e94986f3b8e779805b4ab1e55bd5fc38a0cd5176d867bc4",
+ "prompt_chars": 4546,
+ "text": "{\"judgments\": [{\"claim_id\": \"c1\", \"verdict\": \"supported\", \"severity\": \"pass\", \"categories\": [], \"evidence\": [{\"passage\": \"P1\", \"quote\": \"Serious, including life-threatening or fatal, bacterial, fungal, and new or reactivated viral infections have been observed during and following completion of treatment with anti-CD20 B-cell depleting therapies.\"}, {\"passage\": \"P2\", \"quote\": \"Delay KESIMPTA administration in patients with an active infection until the infection is resolved.\"}, {\"passage\": \"P6\", \"quote\": \"Before starting treatment with KESIMPTA, your healthcare provider will do blood tests to check for HBV.\"}], \"message\": \"The PI (P1) reports serious bacterial, fungal, and new or reactivated viral infections during and after anti-CD20 B-cell depleting therapy, and P2 supports delaying dosing until an active infection resolves. P6 supports pre-treatment hepatitis B blood testing.\", \"suggestion\": null}]}",
+ "usage": {
+  "provider": "claude_cli",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 5006,
+  "output_tokens": 1077,
+  "cost_usd": 0.00152111,
+  "duration_ms": 5822
+ }
+}
