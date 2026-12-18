@@ -1,0 +1,1018 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "186d786e-dc8a-45f2-b5e1-01ac0201879f",
+  "version": 5,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 85351,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "facb9722a7e5196f",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The efficacy of FRUZAQLA was evaluated in FRESCO-2 (NCT04322539), an international, multicenter, randomized, double-blind, placebo-cont",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 60003,
+      "text_end_index__sys": 60211
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 FRUZAQLA is a kinase inhibitor indicated for the treatment of adult patients with metastatic colorectal cancer (mCRC)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 117
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION unusual, severe, or bleeding that will not stop",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 78534,
+      "text_end_index__sys": 78581
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION Protein in your urine is common with FRUZAQLA and can also be severe.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 80465,
+      "text_end_index__sys": 80534
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The addition of FRUZAQLA to BSC resulted in a statistically significant improvement in OS compared to placebo plus BSC (see Table 7, Fi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 63891,
+      "text_end_index__sys": 64034
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 The recommended dose of FRUZAQLA is 5 mg orally once daily, with or without food for the first 21 days of each 28-day cycle. (2.1)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 130
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 OS | Median in months (95% CI) | FRESCO-2 FRUZAQLA + BSC N=461: 7.4 (6.7, 8.2) | FRESCO-2 Placebo + BSC N=230: 4.8 (4.0, 5.8)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 64305,
+      "text_end_index__sys": 64430
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 OS | Median in months (95% CI) | FRESCO-2 FRUZAQLA + BSC N=461: 7.4 (6.7, 8.2) | FRESCO-2 Placebo + BSC N=230: 4.8 (4.0, 5.8) | FRESCO ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 65839,
+      "text_end_index__sys": 66011
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 The most common adverse reactions (incidence ≥20%) that occurred in pooled monotherapy studies were hypertension, PPE, proteinuria, dysp",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 18105,
+      "text_end_index__sys": 18287
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 FRUZAQLA can cause gastrointestinal perforation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11762,
+      "text_end_index__sys": 11810
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 FRUZAQLA can cause PRES, a syndrome of subcortical vasogenic edema diagnosed by characteristic finding on MRI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13738,
+      "text_end_index__sys": 13848
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Impaired wound healing can occur in patients who receive drugs that inhibit the vascular endothelial growth factor (VEGF) signaling path",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 14139,
+      "text_end_index__sys": 14279
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 FRUZAQLA 1 mg capsules contain FD&C Yellow No.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15348,
+      "text_end_index__sys": 15394
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 FRUZAQLA is indicated for the treatment of adult patients with metastatic colorectal cancer (mCRC) who have been previously treated with f",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25,
+      "text_end_index__sys": 265
+     }
+    }
+   ],
+   "anchor_keys": [
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p2",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p2",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S_PI#p39",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S_PI#p69",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p12",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S2#p1",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p13",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p15",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S6.1#p2",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S5.4#p1",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S5.8#p1",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S5.9#p1",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S5.11#p1",
+    "186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The line implies that small everyday moments matter more or can be enjoyed because of treatment, but the PI reports no quality of life or patient reported outcome data. The listed passages (P1 to P3) do not bear on this claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       200.5,
+       659.5,
+       359.0,
+       659.5,
+       200.5,
+       649.5,
+       359.0,
+       649.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "..can mean so much when you're living with metastatic colorectal cancer.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       579.0,
+       649.5,
+       934.5,
+       649.5,
+       579.0,
+       639.5,
+       934.5,
+       639.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The claim implies the drug gives meaningful everyday benefit to people with mCRC, but the PI describes efficacy studies (FRESCO, FRESCO-2) and reports no quality of life or functional benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       579.0,
+       649.5,
+       934.5,
+       649.5,
+       579.0,
+       639.5,
+       934.5,
+       639.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): \"Could help you grab ahold\" implies a benefit to daily life and ability to engage in activities, which the PI does not report. The passages listed (P10, P2, P3) include only a warning about blood clots and the product name, and do not support it. \"Could\" does not cure the implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       965.5,
+       614.5,
+       1216.5,
+       614.5,
+       965.5,
+       604.5,
+       1216.5,
+       604.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FRUZAQLA is an innovative targeted therapy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       596.0,
+       537.5,
+       922.5,
+       537.5,
+       596.0,
+       516.0,
+       922.5,
+       516.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI identifies the drug as a kinase inhibitor, which fits \"targeted therapy\", but it does not support \"innovative\", which is a superiority-type descriptor needing a source outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       596.0,
+       537.5,
+       922.5,
+       537.5,
+       596.0,
+       516.0,
+       922.5,
+       516.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It is NoT chemotherapy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       983.0,
+       534.5,
+       1157.0,
+       534.5,
+       983.0,
+       516.5,
+       1157.0,
+       516.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S_PI#p39}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, RISK): The PI describes FRUZAQLA as a kinase inhibitor, so \"not chemotherapy\" is a classification claim the PI does not state. Set beside the indication, it may imply a milder or easier treatment, while the PI lists serious risks such as bleeding.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       983.0,
+       534.5,
+       1157.0,
+       534.5,
+       983.0,
+       516.5,
+       1157.0,
+       516.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...of that life you want more of.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       199.5,
+       294.5,
+       398.5,
+       294.5,
+       199.5,
+       283.0,
+       398.5,
+       283.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S_PI#p69}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): \"More of that life you want\" implies better quality of life or more time living as one wishes. The PI reports no quality of life or patient reported benefit, and it lists serious adverse reactions such as severe proteinuria.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       199.5,
+       294.5,
+       398.5,
+       294.5,
+       199.5,
+       283.0,
+       398.5,
+       283.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FRUZAQLA helps block the creation of new blood vessels that tumors need to grow.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       627.5,
+       393.0,
+       739.5,
+       393.0,
+       627.5,
+       384.5,
+       739.5,
+       384.5,
+       626.5,
+       386.0,
+       730.5,
+       386.0,
+       626.5,
+       378.0,
+       730.5,
+       378.0,
+       627.5,
+       378.0,
+       670.0,
+       378.0,
+       627.5,
+       371.0,
+       670.0,
+       371.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI identifies the drug as a kinase inhibitor but the listed passages do not describe the mechanism of blocking new blood vessel formation (VEGFR inhibition and angiogenesis). Confirming it needs the Mechanism of Action section (12.1) of the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       627.5,
+       393.0,
+       739.5,
+       393.0,
+       627.5,
+       384.5,
+       739.5,
+       384.5,
+       626.5,
+       386.0,
+       730.5,
+       386.0,
+       626.5,
+       378.0,
+       730.5,
+       378.0,
+       627.5,
+       378.0,
+       670.0,
+       378.0,
+       627.5,
+       371.0,
+       670.0,
+       371.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Because FRUZAQLA is an innovative targeted therapy. It is not chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       578.0,
+       287.5,
+       897.5,
+       287.5,
+       578.0,
+       276.5,
+       897.5,
+       276.5,
+       578.0,
+       277.5,
+       636.5,
+       277.5,
+       578.0,
+       266.0,
+       636.5,
+       266.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, SUP): The PI calls FRUZAQLA a kinase inhibitor, which fits \"targeted therapy\". \"Innovative\" cannot be supported from the PI, and \"because... it is not chemotherapy\" implies the drug is an advantage over chemotherapy without PI support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       578.0,
+       287.5,
+       897.5,
+       287.5,
+       578.0,
+       276.5,
+       897.5,
+       276.5,
+       578.0,
+       277.5,
+       636.5,
+       277.5,
+       578.0,
+       266.0,
+       636.5,
+       266.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "May help people live longer",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       220.0,
+       858.0,
+       421.0,
+       858.0,
+       220.0,
+       841.5,
+       421.0,
+       841.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): \"May help\" does not cure the claim: it still implies a survival benefit without stating the size. The PI reports a statistically significant OS improvement versus placebo, with a median of 7.4 vs 4.8 months in FRESCO-2, in heavily pretreated patients. The claim also leaves out the BSC comparator.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       220.0,
+       858.0,
+       421.0,
+       858.0,
+       220.0,
+       841.5,
+       421.0,
+       841.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Convenient, once-daily pill",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       602.0,
+       859.0,
+       796.5,
+       859.0,
+       602.0,
+       841.0,
+       796.5,
+       841.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI supports a once-daily oral dose, but it is given for the first 21 days of each 28-day cycle, not continuously. \"Convenient\" is a subjective claim the PI does not address, and the PI describes dose reductions to 4 mg and 3 mg for adverse reactions. Support for convenience would need an outside source, and the 21-days-on, 7-days-off schedule should be stated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       602.0,
+       859.0,
+       796.5,
+       859.0,
+       602.0,
+       841.0,
+       796.5,
+       841.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In a clinical study, people with mCRC lived a median of 7.4 months with FRUZAQLA + BSC vs 4.8 months with placebo (sugar pill) + BSC (a 2.6-month improvement).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       197.5,
+       639.0,
+       531.0,
+       639.0,
+       197.5,
+       627.0,
+       531.0,
+       627.0,
+       197.0,
+       629.5,
+       551.5,
+       629.5,
+       197.0,
+       617.5,
+       551.5,
+       617.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The medians of 7.4 and 4.8 months match FRESCO-2 in the PI, and the 2.6-month difference is simple arithmetic. However, the claim leaves out the hazard ratio of 0.66 and the population of heavily pretreated patients, and presents only one of the two studies. The FRESCO result (9.3 vs 6.6 months) is not shown.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       197.5,
+       639.0,
+       531.0,
+       639.0,
+       197.5,
+       627.0,
+       531.0,
+       627.0,
+       197.0,
+       629.5,
+       551.5,
+       629.5,
+       197.0,
+       617.5,
+       551.5,
+       617.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "That helped people in the clinical study live longer than those given placebo.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       197.0,
+       610.5,
+       533.5,
+       610.5,
+       197.0,
+       598.5,
+       533.5,
+       598.5,
+       198.0,
+       599.5,
+       233.5,
+       599.5,
+       198.0,
+       589.5,
+       233.5,
+       589.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And that is a convenient, once-daily pill.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       578.5,
+       625.5,
+       812.0,
+       625.5,
+       578.5,
+       613.5,
+       812.0,
+       613.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI supports once-daily oral dosing, but only for the first 21 days of each 28-day cycle. \"Convenient\" is subjective and the PI does not address it, so an outside source would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       578.5,
+       625.5,
+       812.0,
+       625.5,
+       578.5,
+       613.5,
+       812.0,
+       613.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CLAIM MORE OF YOUR LIFE WITH FRUZAQLA",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       961.5,
+       638.5,
+       1277.5,
+       638.5,
+       961.5,
+       627.0,
+       1277.5,
+       627.0,
+       962.0,
+       628.0,
+       1033.0,
+       628.0,
+       962.0,
+       618.0,
+       1033.0,
+       618.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p15}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The headline implies a benefit to daily life and more time to do things, but the PI reports only overall survival and progression-free survival. It contains no quality of life or functional outcome data that would support an implied improvement in how patients live.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       961.5,
+       638.5,
+       1277.5,
+       638.5,
+       961.5,
+       627.0,
+       1277.5,
+       627.0,
+       962.0,
+       628.0,
+       1033.0,
+       628.0,
+       962.0,
+       618.0,
+       1033.0,
+       618.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In a clinical study, people with metastatic colorectal cancer lived a median of 7.4 months with FRUZAQLA + BSC vs 4.8 months with placebo (sugar pill) + BSC (a 2.6-month improvement).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       962.0,
+       617.5,
+       1303.0,
+       617.5,
+       962.0,
+       607.5,
+       1303.0,
+       607.5,
+       961.5,
+       608.0,
+       1282.5,
+       608.0,
+       961.5,
+       596.5,
+       1282.5,
+       596.5,
+       962.0,
+       597.0,
+       1172.5,
+       597.0,
+       962.0,
+       587.0,
+       1172.5,
+       587.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S14.1#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The medians match FRESCO-2, and the 2.6-month difference is arithmetic. The claim says \"people with metastatic colorectal cancer\" without the previously treated population in the indication. It sits under a lifestyle headline that implies a broader benefit than survival, and gives no hazard ratio or study name.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       962.0,
+       617.5,
+       1303.0,
+       617.5,
+       962.0,
+       607.5,
+       1303.0,
+       607.5,
+       961.5,
+       608.0,
+       1282.5,
+       608.0,
+       961.5,
+       596.5,
+       1282.5,
+       596.5,
+       962.0,
+       597.0,
+       1172.5,
+       597.0,
+       962.0,
+       587.0,
+       1172.5,
+       587.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "I'm claiming more of my life with FRUZAQLA.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       962.5,
+       586.5,
+       1236.0,
+       586.5,
+       962.5,
+       576.5,
+       1236.0,
+       576.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:186d786e-dc8a-45f2-b5e1-01ac0201879f:v5:S6.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The patient testimonial implies the drug lets people take back or enjoy more of their lives. The PI reports no quality of life or functional outcome data, and it lists common adverse reactions such as hypertension, PPE, proteinuria, diarrhea and asthenia that may affect daily life.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       962.5,
+       586.5,
+       1236.0,
+       586.5,
+       962.5,
+       576.5,
+       1236.0,
+       576.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The line \"claim more of yours\" in a prescription drug ad implies the drug will give patients more time or more of daily life, but the PI passages listed report no survival, quality of life or daily-living benefit of this kind. No passage bears on the claim, so the implied benefit is unsupported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       199.0,
+       241.5,
+       506.5,
+       241.5,
+       199.0,
+       230.0,
+       506.5,
+       230.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.4. Gastrointestinal Perforation, 5.8. Posterior Reversible Encephalopathy Syndrome (PRES), 5.9. Impaired Wound Healing, 5.11. Allergic Reactions to FD&C Yellow No. 5 (Tartrazine) and No. 6 (Sunset Yellow FCF) from the PI, so it omits material risk information.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1044.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece correctly limits use to adults with previously treated metastatic colorectal cancer but replaces the specific required prior regimens with the generic phrase 'certain anti-cancer treatments,' omitting the line-of-therapy detail including the RAS wild-type/anti-EGFR condition.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1044.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,734 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "aaeaef94-f3f5-4367-8ea2-b181d7be2da8",
+  "version": 25,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 165187,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "3962f217a3f305e0",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Median (months, 95% CI) | KISQALI + Letrozole N = 334: NR (19.3 – NR) | Placebo + Letrozole N = 334: 14.7 (13.0 – 16.5)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 134395,
+      "text_end_index__sys": 134514
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 KISQALI has been shown to prolong the QT interval in a concentration-dependent manner",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25648,
+      "text_end_index__sys": 25733
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 141003,
+      "text_end_index__sys": 141130
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growt",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 238
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 for the treatment of adults with HR-positive, HER2-negative advanced or metastatic breast cancer in combination with:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 117
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Severe, life-threatening, or fatal interstitial lung disease (ILD) and/or pneumonitis can occur in patients treated with KISQALI and oth",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 23677,
+      "text_end_index__sys": 23835
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 Avoid use of tamoxifen with KISQALI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 28272,
+      "text_end_index__sys": 28308
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 KISQALI is indicated in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 48,
+      "text_end_index__sys": 288
+     }
+    }
+   ],
+   "anchor_keys": [
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p3#p1",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p28",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p2",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p3",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p1#p1",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p4#p1",
+    "aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1p1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...a pill that stops cancer from growing...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       524.5,
+       356.25,
+       881.5,
+       356.25,
+       524.5,
+       333.25,
+       881.5,
+       333.25,
+       524.5,
+       332.75,
+       610.0,
+       332.75,
+       524.5,
+       310.75,
+       610.0,
+       310.75
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The claim says the pill 'stops cancer from growing,' implying the disease is halted for all patients. The PI reports a delay in progression (hazard ratio 0.556) in a population where 27.8% still had events, not that cancer stops growing.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       524.5,
+       356.25,
+       881.5,
+       356.25,
+       524.5,
+       333.25,
+       881.5,
+       333.25,
+       524.5,
+       332.75,
+       610.0,
+       332.75,
+       524.5,
+       310.75,
+       610.0,
+       310.75
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...and can help me live longer.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       525.5,
+       1192.75,
+       886.0,
+       1192.75,
+       525.5,
+       1171.25,
+       886.0,
+       1171.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): A survival claim is not supported as a general benefit. The PI reports overall survival as a secondary endpoint, with a median of 63.9 vs 51.4 months in MONALEESA-2 and a hazard ratio of 0.765. The claim is first-person and unqualified, implying it applies to every patient.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       525.5,
+       1192.75,
+       886.0,
+       1192.75,
+       525.5,
+       1171.25,
+       886.0,
+       1171.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim implies that treatment lets patients travel and be active. None of the listed passages report a functional, activity or quality of life outcome; they cover QT prolongation and dose modification only.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       523.5,
+       916.25,
+       921.0,
+       916.25,
+       523.5,
+       893.25,
+       921.0,
+       893.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...finished a degree...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       525.5,
+       630.25,
+       809.5,
+       630.25,
+       525.5,
+       608.25,
+       809.5,
+       608.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p3#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim implies that treatment lets patients achieve life goals such as finishing a degree. The PI reports no quality of life or functional outcomes, and the listed passages concern QT prolongation risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       525.5,
+       630.25,
+       809.5,
+       630.25,
+       525.5,
+       608.25,
+       809.5,
+       608.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The claim implies a quality of life benefit (enjoying leisure activities). No PI passage was retrieved for it, and the PI does not report a patient reported outcome supporting it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       525.0,
+       353.25,
+       922.0,
+       353.25,
+       525.0,
+       330.75,
+       922.0,
+       330.75
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAI alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived 58.7 months vs 47.7 months on an NSAl and goserelin alone.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       76.5,
+       961.25,
+       318.5,
+       961.25,
+       76.5,
+       951.75,
+       318.5,
+       951.75,
+       77.0,
+       952.75,
+       316.0,
+       952.75,
+       77.0,
+       943.25,
+       316.0,
+       943.25,
+       77.5,
+       945.25,
+       239.0,
+       945.25,
+       77.5,
+       936.75,
+       239.0,
+       936.75
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT, SUP): The 63.9 vs 51.4 month figures are median overall survival in MONALEESA-2 (KISQALI plus letrozole vs placebo plus letrozole), and the claim drops the letrozole comparator and the median framing, implying people 'lived for' that long. For premenopausal women (MONALEESA-7), the PI reports median overall survival as not reached for KISQALI vs 40.7 months for placebo; the PI does not report 58.7 or 47.7 months, so those figures are unsupported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       76.5,
+       961.25,
+       318.5,
+       961.25,
+       76.5,
+       951.75,
+       318.5,
+       951.75,
+       77.0,
+       952.75,
+       316.0,
+       952.75,
+       77.0,
+       943.25,
+       316.0,
+       943.25,
+       77.5,
+       945.25,
+       239.0,
+       945.25,
+       77.5,
+       936.75,
+       239.0,
+       936.75
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "KISQALI with an aromatase inhibitor is for adults with HR-positive, HER2- negative metastatic breast cancer.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       515.5,
+       1176.75,
+       887.0,
+       1176.75,
+       515.5,
+       1156.25,
+       887.0,
+       1156.25,
+       515.0,
+       1154.75,
+       879.0,
+       1154.75,
+       515.0,
+       1133.75,
+       879.0,
+       1133.75,
+       514.5,
+       1132.75,
+       793.5,
+       1132.75,
+       514.5,
+       1111.25,
+       793.5,
+       1111.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The statement omits the required line of therapy. For advanced or metastatic disease, the PI limits use to an aromatase inhibitor as initial endocrine-based therapy, or fulvestrant as initial therapy or after progression on endocrine therapy. It also says nothing of the separate early breast cancer indication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       515.5,
+       1176.75,
+       887.0,
+       1176.75,
+       515.5,
+       1156.25,
+       887.0,
+       1156.25,
+       515.0,
+       1154.75,
+       879.0,
+       1154.75,
+       515.0,
+       1133.75,
+       879.0,
+       1133.75,
+       514.5,
+       1132.75,
+       793.5,
+       1132.75,
+       514.5,
+       1111.25,
+       793.5,
+       1111.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAl alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAl and goserelin alone.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       515.0,
+       1089.25,
+       918.5,
+       1089.25,
+       515.0,
+       1067.75,
+       918.5,
+       1067.75,
+       514.5,
+       1069.25,
+       924.5,
+       1069.25,
+       514.5,
+       1046.75,
+       924.5,
+       1046.75,
+       514.0,
+       1047.25,
+       913.0,
+       1047.25,
+       514.0,
+       1024.75,
+       913.0,
+       1024.75,
+       515.5,
+       1024.75,
+       920.0,
+       1024.75,
+       515.5,
+       1003.75,
+       920.0,
+       1003.75,
+       514.0,
+       1003.25,
+       916.5,
+       1003.25,
+       514.0,
+       981.25,
+       916.5,
+       981.25,
+       514.5,
+       981.25,
+       569.5,
+       981.25,
+       514.5,
+       960.25,
+       569.5,
+       960.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p28}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT, SUP): The 63.9 vs 51.4 month figures are median overall survival in MONALEESA-2 with letrozole, presented as the time women 'lived' on an NSAI. For premenopausal women, the PI reports median overall survival as not reached for KISQALI vs 40.7 months for placebo; the PI does not report 58.7 or 47.7 months, so those figures are unsupported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       515.0,
+       1089.25,
+       918.5,
+       1089.25,
+       515.0,
+       1067.75,
+       918.5,
+       1067.75,
+       514.5,
+       1069.25,
+       924.5,
+       1069.25,
+       514.5,
+       1046.75,
+       924.5,
+       1046.75,
+       514.0,
+       1047.25,
+       913.0,
+       1047.25,
+       514.0,
+       1024.75,
+       913.0,
+       1024.75,
+       515.5,
+       1024.75,
+       920.0,
+       1024.75,
+       515.5,
+       1003.75,
+       920.0,
+       1003.75,
+       514.0,
+       1003.25,
+       916.5,
+       1003.25,
+       514.0,
+       981.25,
+       916.5,
+       981.25,
+       514.5,
+       981.25,
+       569.5,
+       981.25,
+       514.5,
+       960.25,
+       569.5,
+       960.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies that treatment lets patients live well beyond their cancer and have much more life ahead, a quality of life and survival benefit. None of the listed PI passages reports patient-reported outcomes, quality of life or survival results that support this implication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       523.5,
+       366.75,
+       945.5,
+       366.75,
+       523.5,
+       344.25,
+       945.5,
+       344.25,
+       525.5,
+       345.25,
+       715.0,
+       345.25,
+       525.5,
+       321.25,
+       715.0,
+       321.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "More life for living",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       352.0,
+       285.25,
+       472.0,
+       285.25,
+       352.0,
+       265.25,
+       472.0,
+       265.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): \"More life for living\" implies longer survival and a better daily life, but none of the listed PI passages reports survival or quality of life results. The PI describes serious and sometimes fatal risks such as ILD/pneumonitis that this tagline does not reflect.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       352.0,
+       285.25,
+       472.0,
+       285.25,
+       352.0,
+       265.25,
+       472.0,
+       265.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The co-pay offer is a financial program claim. None of the listed PI passages addresses cost or eligibility, so it cannot be checked against the PI and must be verified against the program's terms and conditions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       385.0,
+       158.75,
+       442.5,
+       158.75,
+       385.0,
+       146.75,
+       442.5,
+       146.75,
+       386.0,
+       148.75,
+       442.5,
+       148.75,
+       386.0,
+       136.75,
+       442.5,
+       136.75
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen from the PI, so it omits material risk information.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1244.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece's indication is accurate for the first-line NSAI combination in metastatic disease and does not broaden the PI. It narrows it by omitting 'advanced', the fulvestrant combination, and the adjuvant indication, and the spoken line at 00:23-00:29 drops the first-line limitation.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1244.25
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

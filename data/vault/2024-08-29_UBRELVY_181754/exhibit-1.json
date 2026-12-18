@@ -1,0 +1,941 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "fd9f9458-fd96-4688-be3f-f77b3d1af6ab",
+  "version": 21,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 39215,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "918128142710061e",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Figure 1 presents the percentage of patients achieving migraine pain freedom within 2 hours following treatment in Studies 1 and 2.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 31324,
+      "text_end_index__sys": 31455
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Most Bothersome Symptom Free at 2 hours | Difference from placebo (%) | Study 1 UBRELVY 50 mg: 10.8 | Study 1 UBRELVY 100 mg: 9.9 | Study",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 29643,
+      "text_end_index__sys": 29802
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 The safety of treating more than 8 migraines in a 30-day period has not been established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 463,
+      "text_end_index__sys": 552
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Pain Free at 2 hours | Difference from placebo (%) | Study 1 UBRELVY 50 mg: 7.4 | Study 1 UBRELVY 100 mg: 9.4 | Study 2 UBRELVY 50 mg: 7.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 28754,
+      "text_end_index__sys": 28892
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 In both studies, the percentage of patients achieving headache pain freedom and MBS freedom 2 hours post-dose was significantly greater a",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25282,
+      "text_end_index__sys": 25501
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 In all studies, patients were instructed to treat a migraine with moderate to severe headache pain intensity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24126,
+      "text_end_index__sys": 24235
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 UBRELVY is indicated for the acute treatment of migraine with or without aura in adults.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 112
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION UBRELVY is a prescription medicine used for the acute treatment of migraine attacks with or without aura in adults.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 34344,
+      "text_end_index__sys": 34459
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6 The most common adverse reactions (at least 2% and greater than placebo) were nausea and somnolence. (6.1)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 106
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION UBRELVY may cause serious side effects, including:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 37275,
+      "text_end_index__sys": 37325
+     }
+    }
+   ],
+   "anchor_keys": [
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p21",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p12",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_2_1_Recommended_Dosage#p2",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p8",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p3",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p1",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_1_INDICATIONS_AND#p1",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-38#p2",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-11#p3",
+    "fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-38#p40"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ESCAPE THEMIGRAINE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       40.5,
+       1047.0,
+       448.0,
+       1047.0,
+       40.5,
+       1015.5,
+       448.0,
+       1015.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p21}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The tagline implies patients will escape their migraine, a complete and certain outcome. The PI shows only that a greater percentage of patients had pain freedom at 2 hours than with placebo (differences of 7.4% to 9.4%), so most patients did not have this outcome beyond placebo.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       40.5,
+       1047.0,
+       448.0,
+       1047.0,
+       40.5,
+       1015.5,
+       448.0,
+       1015.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PUSH THROUGH DEBILITATING MIGRAINE SYMPTOMS?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       330.5,
+       495.0,
+       496.0,
+       495.0,
+       330.5,
+       430.0,
+       496.0,
+       430.0,
+       328.5,
+       465.5,
+       557.0,
+       465.5,
+       328.5,
+       386.0,
+       557.0,
+       386.0,
+       334.5,
+       403.0,
+       487.0,
+       403.0,
+       334.5,
+       345.5,
+       487.0,
+       345.5,
+       331.0,
+       358.5,
+       536.5,
+       358.5,
+       331.0,
+       290.5,
+       536.5,
+       290.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QOL): The question implies that UBRELVY lets patients stop having debilitating symptoms and keep functioning. The PI reports only pain freedom and most bothersome symptom freedom at 2 hours versus placebo (about 10 to 11.5 percentage points above placebo), and reports no functional or quality of life outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       330.5,
+       495.0,
+       496.0,
+       495.0,
+       330.5,
+       430.0,
+       496.0,
+       430.0,
+       328.5,
+       465.5,
+       557.0,
+       465.5,
+       328.5,
+       386.0,
+       557.0,
+       386.0,
+       334.5,
+       403.0,
+       487.0,
+       403.0,
+       334.5,
+       345.5,
+       487.0,
+       345.5,
+       331.0,
+       358.5,
+       536.5,
+       358.5,
+       331.0,
+       290.5,
+       536.5,
+       290.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "RIDE IT OUT WITH THE TRADEOFFS OF TREATING?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1344.0,
+       988.0,
+       1565.5,
+       988.0,
+       1344.0,
+       897.5,
+       1565.5,
+       897.5,
+       1353.5,
+       922.5,
+       1469.0,
+       922.5,
+       1353.5,
+       880.5,
+       1469.0,
+       880.5,
+       1350.0,
+       889.5,
+       1560.5,
+       889.5,
+       1350.0,
+       825.5,
+       1560.5,
+       825.5,
+       1351.0,
+       841.5,
+       1562.0,
+       841.5,
+       1351.0,
+       775.5,
+       1562.0,
+       775.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_2_1_Recommended_Dosage#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, SUP): The question implies that other treatments carry tradeoffs and that UBRELVY does not. This is an unsupported comparison, and the PI contains no comparative data. The PI also describes safety limits, including that treating more than 8 migraines in 30 days has not been established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1344.0,
+       988.0,
+       1565.5,
+       988.0,
+       1344.0,
+       897.5,
+       1565.5,
+       897.5,
+       1353.5,
+       922.5,
+       1469.0,
+       922.5,
+       1353.5,
+       880.5,
+       1469.0,
+       880.5,
+       1350.0,
+       889.5,
+       1560.5,
+       889.5,
+       1350.0,
+       825.5,
+       1560.5,
+       825.5,
+       1351.0,
+       841.5,
+       1562.0,
+       841.5,
+       1351.0,
+       775.5,
+       1562.0,
+       775.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "UBRELVY QUICKLY ELIMINATES MIGRAINE PAIN",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1527.0,
+       501.5,
+       1714.0,
+       501.5,
+       1527.0,
+       456.0,
+       1714.0,
+       456.0,
+       1522.0,
+       469.5,
+       1714.0,
+       469.5,
+       1522.0,
+       393.5,
+       1714.0,
+       393.5,
+       1517.0,
+       417.5,
+       1809.5,
+       417.5,
+       1517.0,
+       319.5,
+       1809.5,
+       319.5,
+       1518.5,
+       360.0,
+       1803.0,
+       360.0,
+       1518.5,
+       268.0,
+       1803.0,
+       268.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): \"Quickly eliminates\" implies fast, complete pain relief for patients. The PI reports pain freedom at 2 hours, with only 7.4 to 9.4 percentage points more patients than placebo, and no time to onset. The 'some people' supers do not cure the headline.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1527.0,
+       501.5,
+       1714.0,
+       501.5,
+       1527.0,
+       456.0,
+       1714.0,
+       456.0,
+       1522.0,
+       469.5,
+       1714.0,
+       469.5,
+       1522.0,
+       393.5,
+       1714.0,
+       393.5,
+       1517.0,
+       417.5,
+       1809.5,
+       417.5,
+       1517.0,
+       319.5,
+       1809.5,
+       319.5,
+       1518.5,
+       360.0,
+       1803.0,
+       360.0,
+       1518.5,
+       268.0,
+       1803.0,
+       268.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Some people had pain freedom within 2 hours.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1473.5,
+       266.5,
+       1653.0,
+       266.5,
+       1473.5,
+       255.5,
+       1653.0,
+       255.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): 'Another option' implies a comparison with existing treatments and a place in therapy. No passage listed addresses this, and the PI contains no comparative data. Support would need approval history or market context beyond the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       678.5,
+       141.0,
+       1024.5,
+       141.0,
+       678.5,
+       128.0,
+       1024.5,
+       128.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ONE DOSE WORKS FAST TO ELIMINATE MIGRAINE PAIN",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1297.5,
+       161.5,
+       1709.5,
+       161.5,
+       1297.5,
+       148.5,
+       1709.5,
+       148.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): \"Works fast to eliminate migraine pain\" implies rapid, complete relief with one dose. The PI shows only pain freedom at 2 hours, with 7.4 to 9.4 percentage points more patients than placebo, reports no time to onset, and allowed a second dose in the studies.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1297.5,
+       161.5,
+       1709.5,
+       161.5,
+       1297.5,
+       148.5,
+       1709.5,
+       148.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "TREAT IT ANYTIME, ANYWHERE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       266.0,
+       941.5,
+       382.0,
+       941.5,
+       266.0,
+       900.5,
+       382.0,
+       900.5,
+       163.5,
+       907.5,
+       391.0,
+       907.5,
+       163.5,
+       834.0,
+       391.0,
+       834.0,
+       117.5,
+       847.5,
+       389.5,
+       847.5,
+       117.5,
+       771.0,
+       389.5,
+       771.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, RISK): \"Anytime, anywhere\" implies treatment with no restrictions or conditions. The studies treated migraines with moderate to severe pain, and the PI states safety of treating more than 8 migraines in 30 days has not been established. The 'within 4 hours' claim does not appear in the passages listed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       266.0,
+       941.5,
+       382.0,
+       941.5,
+       266.0,
+       900.5,
+       382.0,
+       900.5,
+       163.5,
+       907.5,
+       391.0,
+       907.5,
+       163.5,
+       834.0,
+       391.0,
+       834.0,
+       117.5,
+       847.5,
+       389.5,
+       847.5,
+       117.5,
+       771.0,
+       389.5,
+       771.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "People took UBRELVY within 4 hours of a migraine attack.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       229.5,
+       739.0,
+       452.0,
+       739.0,
+       229.5,
+       727.5,
+       452.0,
+       727.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): The claim implies UBRELVY can be taken within 4 hours of an attack, but the PI reports no 4-hour window; patients in the studies were told to treat a migraine with moderate to severe pain, and the PI gives no timing or time-to-onset data of this kind.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       229.5,
+       739.0,
+       452.0,
+       739.0,
+       229.5,
+       727.5,
+       452.0,
+       727.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "WITHOUT WORRYING WHERE YOU ARE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       759.5,
+       946.5,
+       898.0,
+       946.5,
+       759.5,
+       893.0,
+       898.0,
+       893.0,
+       760.0,
+       900.0,
+       917.5,
+       900.0,
+       760.0,
+       849.5,
+       917.5,
+       849.5,
+       758.0,
+       856.0,
+       870.0,
+       856.0,
+       758.0,
+       804.5,
+       870.0,
+       804.5,
+       756.0,
+       818.0,
+       889.5,
+       818.0,
+       756.0,
+       756.0,
+       889.5,
+       756.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_1_INDICATIONS_AND#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The line implies freedom from worry about location and a daily life benefit. The PI reports only pain freedom and most bothersome symptom freedom at 2 hours and contains no patient-reported or quality of life data supporting it. Taking it with or without food does not support a claim about location.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       759.5,
+       946.5,
+       898.0,
+       946.5,
+       759.5,
+       893.0,
+       898.0,
+       893.0,
+       760.0,
+       900.0,
+       917.5,
+       900.0,
+       760.0,
+       849.5,
+       917.5,
+       849.5,
+       758.0,
+       856.0,
+       870.0,
+       856.0,
+       758.0,
+       804.5,
+       870.0,
+       804.5,
+       756.0,
+       818.0,
+       889.5,
+       818.0,
+       756.0,
+       756.0,
+       889.5,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "OR IF IT'S TOO LATE.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1293.0,
+       597.5,
+       1455.0,
+       597.5,
+       1293.0,
+       586.0,
+       1455.0,
+       586.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-38#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): \"Or if it's too late\" implies UBRELVY works even when treatment is delayed. The PI reports no efficacy data for late treatment; studies enrolled patients treating a migraine with moderate to severe pain, and the PI is silent on delayed dosing.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1293.0,
+       597.5,
+       1455.0,
+       597.5,
+       1293.0,
+       586.0,
+       1455.0,
+       586.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Few people had side effects. Most common side effects were nausea (4%) and sleepiness (3%).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1396.5,
+       271.0,
+       1760.0,
+       271.0,
+       1396.5,
+       259.5,
+       1760.0,
+       259.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-11#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:sec-38#p40}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, QNT): \"Few people had side effects\" minimizes risk. The PI defines the most common adverse reactions as at least 2% and greater than placebo, and the PI passages provided do not report the 4% and 3% figures. It also lists serious side effects, and long-term study discontinuations were due to adverse reactions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1396.5,
+       271.0,
+       1760.0,
+       271.0,
+       1396.5,
+       259.5,
+       1760.0,
+       259.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "MIGRAINE PAIN RELIEF STARTS WITH U",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       61.0,
+       611.0,
+       377.0,
+       611.0,
+       61.0,
+       598.0,
+       377.0,
+       598.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fd9f9458-fd96-4688-be3f-f77b3d1af6ab:v21:_14_CLINICAL_STUDIES#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): \"Migraine pain relief starts with U\" suggests relief for patients in general. The PI shows pain freedom at 2 hours exceeding placebo by only 7.4 to 9.4 percentage points, and the claim gives no timing or magnitude. Pain relief at 2 hours is a secondary result in the PI, not a primary endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       61.0,
+       611.0,
+       377.0,
+       611.0,
+       61.0,
+       598.0,
+       377.0,
+       598.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The cost and savings program claim cannot be checked against the PI, which has no information on pricing or copay assistance. It needs the program's terms and eligibility criteria as a reference.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       780.5,
+       571.0,
+       985.5,
+       571.0,
+       780.5,
+       558.0,
+       985.5,
+       558.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

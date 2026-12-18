@@ -1,0 +1,3683 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "c5270073-d083-4109-ae4b-156986175e0a",
+  "version": 7,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 97512,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "48ec336294e7891c",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "INSTRUCTIONS FOR USE The pill pack has 24 \"active\" pink pills (with hormone) to take for 3 weeks and 3 days, followed by 4 \"inactive\" white ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 94420,
+      "text_end_index__sys": 94563
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 The estrogen in NEXTSTELLIS is estetrol, a synthetic analogue of a native estrogen present during pregnancy, that is selective for nucl",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 53266,
+      "text_end_index__sys": 53441
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 Drospirenone is a synthetic progestin and estetrol is a synthetic estrogen.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 51012,
+      "text_end_index__sys": 51087
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Pharmacokinetics Table 8. Pharmacokinetics of E4 and DRSP | Elimination Half-life, hours | E4: 27 | DRSP: 34",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 62868,
+      "text_end_index__sys": 62959
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "3 24 pink active tablets each containing drospirenone 3 mg and estetrol 14.2 mg",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 77
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 To achieve maximum contraceptive effectiveness, take one tablet every day at about the same time each day.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1053,
+      "text_end_index__sys": 1159
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "7.1 Separate time of administration of NEXTSTELLIS and the concomitant drug. Refer to the concomitant drug's Prescribing Information for add",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41048,
+      "text_end_index__sys": 41204
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "7.2 Monitor serum potassium concentration in females at increased risk for hyperkalemia.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 44691,
+      "text_end_index__sys": 44775
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Pharmacokinetics Both metabolites are not pharmacologically active.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 63421,
+      "text_end_index__sys": 63471
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Pharmacokinetics The pharmacokinetic properties of E4 and DRSP following administration of NEXTSTELLIS are provided in TABLE 8.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 60093,
+      "text_end_index__sys": 60203
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 Malignant Neoplasms NEXTSTELLIS is contraindicated in females who currently have or have had breast cancer because breast cancer may be ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 19691,
+      "text_end_index__sys": 19856
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Pharmacodynamics Table 7: Pharmacodynamics Effects of CHCs on Hemostatic, Metabolic, and Endocrine Parameters | Coagulation Factors",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 57361,
+      "text_end_index__sys": 57475
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Pharmacodynamics No ovulations were observed during the study.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 53822,
+      "text_end_index__sys": 53867
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 The estrogen component of NEXTSTELLIS may increase the serum concentrations of thyroxine-binding globulin, sex hormone-binding globulin",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24309,
+      "text_end_index__sys": 24476
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Pharmacodynamics Table 7: Pharmacodynamics Effects of CHCs on Hemostatic, Metabolic, and Endocrine Parameters | Glucose | Direction of ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 58174,
+      "text_end_index__sys": 58397
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 Bleeding Irregularities and Amenorrhea Based on subject diaries from C302 (US/CA), the proportion of subjects reporting unscheduled ble",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25080,
+      "text_end_index__sys": 25274
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 Bleeding Irregularities and Amenorrhea Females using NEXTSTELLIS may experience unscheduled (breakthrough or intracyclic) bleeding and ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24599,
+      "text_end_index__sys": 24749
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES The overall Pearl Index was 2.65 (95% CI: 1.73-3.88) per 100 woman-years of use.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 68964,
+      "text_end_index__sys": 69044
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Study C302 | N: 1524 | On-treatment pregnancies: 26 | At-risk cycles: 12,763 | Pearl Index (95% CI): 2.65 (1.73, 3.88)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 69290,
+      "text_end_index__sys": 69408
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Of 3,632 females in two clinical studies for prevention of pregnancy in females 16-50 years of age, 9.6% disc",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 34437,
+      "text_end_index__sys": 34678
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Adverse Reactions Leading to Study Discontinuation (> 1%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 34379,
+      "text_end_index__sys": 34436
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 NEXTSTELLIS is a combination of drospirenone, a progestin, and estetrol, an estrogen, indicated for use by females of reproductive potenti",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 166
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of one dru",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 27436,
+      "text_end_index__sys": 27701
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.9 The safety and efficacy of NEXTSTELLIS in females with a BMI ≥ 35 kg/m2 have not been adequately evaluated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 50050,
+      "text_end_index__sys": 50157
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Females with a BMI greater than 35 kg/m2 were not enrolled in the study.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 68598,
+      "text_end_index__sys": 68670
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 NEXTSTELLIS may be less effective in females with a BMI ≥ 30 kg/m2. In females with BMI ≥ 30 kg/m2, decreasing effectiveness may be associ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 168
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION It is not known if NEXTSTELLIS is safe and effective in females with a BMI of 35 or higher.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 77089,
+      "text_end_index__sys": 77180
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION NEXTSTELLIS may be less effective if you have a body mass index (BMI) of 30 or higher.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 76902,
+      "text_end_index__sys": 76988
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 Bleeding Irregularities and Amenorrhea The proportion of subjects reporting absence of scheduled bleeding remained constant overall, wi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25706,
+      "text_end_index__sys": 25899
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Thromboembolic Disorders and Other Vascular Problems There was one reported VTE in the Europe/Russia study [see Adverse Reactions (6.1) ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 17130,
+      "text_end_index__sys": 17215
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Thromboembolic Disorders and Other Vascular Problems The rate of VTE in females using COCs has been estimated to be 3 to 9 cases per 10,",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15212,
+      "text_end_index__sys": 15310
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "7.2 Concomitant use of NEXTSTELLIS may reduce the blood glucose lowering effect of anti-diabetic drugs",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 43717,
+      "text_end_index__sys": 43815
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Pharmacodynamics Lipids | Direction of Change Increase: ↑ | Direction of Change Decrease: ↓ Low-density lipoprotein concentration | Dir",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 58493,
+      "text_end_index__sys": 58744
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 Pharmacodynamics At a dose 5 times the maximum recommended dose (i.e., supra-therapeutic dose of 15 mg DRSP /71 mg E4), NEXTSTELLIS doe",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 53916,
+      "text_end_index__sys": 54098
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.13 Avoid NEXTSTELLIS in females with hereditary angioedema. Exogenous estrogens may induce or exacerbate symptoms of hereditary angioedema",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 26649,
+      "text_end_index__sys": 26785
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Includes PTs: anisomastia, breast cyst, breast discoloration, breast discomfort, breast disorder, breast engorgement, breast enlargement",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 33654,
+      "text_end_index__sys": 33966
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION It is not known if hormonal birth control pills cause breast cancer.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 85033,
+      "text_end_index__sys": 85101
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.12 Monitor females with a history of depression and discontinue NEXTSTELLIS if depression recurs to a serious degree.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 26398,
+      "text_end_index__sys": 26512
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.14 Avoid NEXTSTELLIS in females with a history of chloasma gravidarum or increased sensitivity to sun and/or ultraviolet radiation exposur",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 26800,
+      "text_end_index__sys": 26937
+     }
+    }
+   ],
+   "anchor_keys": [
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:IFU#p45",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S11#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S3#p5",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S2.2#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S7.1#p9",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S7.2#p6",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p14",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-22#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p4",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-65#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S5.10#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p6",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p3",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p3",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p4",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S1#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-58#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S1#p4",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p7",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p6",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-35#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-17#p5",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-16#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S7.2#p3",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p7",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:sec-66#p2",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S5.13#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p18",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p88",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S5.12#p1",
+    "c5270073-d083-4109-ae4b-156986175e0a:v7:S5.14#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim says Nextstellis is the only contraceptive containing estetrol. The PI describes the product's composition but does not establish that no other contraceptive contains E4. Approval history or a drug database search would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       313.44,
+       438.87,
+       334.48,
+       438.87,
+       313.44,
+       125.45,
+       334.48,
+       125.45
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "24/4 monophasic dosing regimen",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       293.36,
+       349.25,
+       314.38,
+       349.25,
+       293.36,
+       125.45,
+       314.38,
+       125.45
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:IFU#p45}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The estrogen that makes NEXTSTELLIS unique",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       280.68,
+       408.2,
+       308.68,
+       408.2,
+       280.68,
+       -135.59,
+       308.68,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI identifies estetrol as the estrogen in NEXTSTELLIS but does not say it is unique among contraceptive estrogens or that it makes the product different in any clinical way. 'Unique' implies a benefit the PI does not show and would need outside substantiation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       280.68,
+       408.2,
+       308.68,
+       408.2,
+       280.68,
+       -135.59,
+       308.68,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol in NEXTSTELLIS is a synthetic estrogen manufactured from a plant source2,3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       237.11,
+       561.37,
+       258.13,
+       561.37,
+       237.11,
+       -120.5,
+       258.13,
+       -120.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S11#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI confirms estetrol is a synthetic estrogen but says nothing about its manufacture from a plant source. That part rests on the cited references (2, 3), not the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       237.11,
+       561.37,
+       258.13,
+       561.37,
+       237.11,
+       -120.5,
+       258.13,
+       -120.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol is a native human estrogen produced by the fetus during pregnancy1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       204.4,
+       532.5,
+       225.44,
+       532.5,
+       204.4,
+       -91.68,
+       225.44,
+       -91.68
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (OTHER, ADM): The PI describes estetrol in NEXTSTELLIS as a synthetic analogue of a native estrogen, and as a synthetic estrogen. It does not call it a native human estrogen. Presenting it as native, next to the claim that it is synthetic, creates a mixed message and implies a natural-product or safety advantage the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       204.4,
+       532.5,
+       225.44,
+       532.5,
+       204.4,
+       -91.68,
+       225.44,
+       -91.68
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "is a synthetic estrogen manufactured",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       57.0,
+       375.5,
+       744.5,
+       375.5,
+       57.0,
+       352.5,
+       744.5,
+       352.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S11#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI supports that estetrol is a synthetic estrogen. The statement is a fragment of the plant-source claim, and the manufacturing source is not in the PI, so it needs the cited references.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 7,
+      "coordinates__sys": [
+       57.0,
+       375.5,
+       744.5,
+       375.5,
+       57.0,
+       352.5,
+       744.5,
+       352.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol (E4) Has a Unique Pharmacologic Profile",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       110.58,
+       602.29,
+       146.64,
+       602.29,
+       110.58,
+       -135.25,
+       146.64,
+       -135.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, EFF): The PI gives pharmacokinetic values for E4 but does not describe E4 as having a unique pharmacologic profile, and it contains no comparison with other contraceptive estrogens. The claim rests on nonclinical data cited outside the PI and implies a clinical advantage the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       110.58,
+       602.29,
+       146.64,
+       602.29,
+       110.58,
+       -135.25,
+       146.64,
+       -135.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Lower potency requires mg dosing",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       365.64,
+       548.48,
+       378.62,
+       548.48,
+       365.64,
+       374.14,
+       378.62,
+       374.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S3#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER, ADM): The PI gives no statement about estetrol's potency or why it is dosed in mg, and says nothing about its native characteristics requiring no modification. The PI shows a 14.2 mg estetrol dose in each active tablet but does not support the potency or no-modification statements.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       365.64,
+       548.48,
+       378.62,
+       548.48,
+       365.64,
+       374.14,
+       378.62,
+       374.14
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The native characteristics of estetrol (E4) have not required any modification for its use in a contraceptive",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       193.11,
+       547.47,
+       208.4,
+       547.47,
+       193.11,
+       -116.52,
+       208.4,
+       -116.52
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI describes estetrol as a synthetic analogue of a native estrogen, which does not support the claim that its native characteristics needed no modification. Whether any modification was required can only be checked against drug development or manufacturing records outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       193.11,
+       547.47,
+       208.4,
+       547.47,
+       193.11,
+       -116.52,
+       208.4,
+       -116.52
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Minimal hepatic metabolism",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       307.59,
+       515.5,
+       320.56,
+       515.5,
+       307.59,
+       374.14,
+       320.56,
+       374.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI does not characterize the extent of hepatic metabolism of the product in those terms. E4 undergoes Phase 2 conjugation and DRSP is metabolized by CYP3A4, and DRSP exposure is about three times higher in moderate liver impairment, so \"minimal\" cannot be verified from the PI and may understate hepatic involvement.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       307.59,
+       515.5,
+       320.56,
+       515.5,
+       307.59,
+       374.14,
+       320.56,
+       374.14
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Half-life supports daily dose",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       279.1,
+       515.12,
+       292.1,
+       515.12,
+       279.1,
+       374.14,
+       292.1,
+       374.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S2.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI reports half-lives of 27 hours (E4) and 34 hours (DRSP) and once-daily dosing, but it does not state that the half-life is the basis for the daily dosing. The causal link is an inference outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       279.1,
+       515.12,
+       292.1,
+       515.12,
+       279.1,
+       374.14,
+       292.1,
+       374.14
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Minimal drug interaction",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       336.21,
+       497.28,
+       349.19,
+       497.28,
+       336.21,
+       374.14,
+       349.19,
+       374.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S7.1#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S7.2#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, ADM): The claim implies few interactions, but the PI lists clinically significant interactions, including drugs that reduce absorption (with possible contraceptive failure) and drugs that raise serum potassium, and it refers readers to additional interactions in the full PI. \"Minimal\" downplays them.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       336.21,
+       497.28,
+       349.19,
+       497.28,
+       336.21,
+       374.14,
+       349.19,
+       374.14
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Inactive metabolites",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       395.78,
+       476.81,
+       408.75,
+       476.81,
+       395.78,
+       374.14,
+       408.75,
+       374.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p14}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI says the two main DRSP metabolites are not pharmacologically active and that the E4 conjugates have negligible in-vitro estrogenic activity. It does not describe all metabolites of both components as inactive, so the broad statement goes beyond the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       395.78,
+       476.81,
+       408.75,
+       476.81,
+       395.78,
+       374.14,
+       408.75,
+       374.14
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI does not report a 100-fold potency comparison of E4 with E2, and none of the listed passages compares them. Support would need the cited literature, and the figure is a comparative claim without a head-to-head source in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       363.63,
+       325.82,
+       377.06,
+       325.82,
+       363.63,
+       208.16,
+       377.06,
+       208.16
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "24–28 hours",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       278.98,
+       297.01,
+       292.42,
+       297.01,
+       278.98,
+       236.97,
+       292.42,
+       236.97
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The PI reports elimination half-lives of 27 hours (E4) and 34 hours (DRSP). A range of 24-28 hours does not match either value, and the 34-hour DRSP figure is not reflected.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       278.98,
+       297.01,
+       292.42,
+       297.01,
+       278.98,
+       236.97,
+       292.42,
+       236.97
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI does not report a 500-fold comparison of E4 with E2, and none of the listed passages addresses it. Support would need the cited literature, and the comparison is not made in a head-to-head source in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       219.5,
+       247.5,
+       343.5,
+       247.5,
+       219.5,
+       234.5,
+       343.5,
+       234.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "13–27 hours",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       279.08,
+       131.39,
+       292.52,
+       131.39,
+       279.08,
+       71.3,
+       292.52,
+       71.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The bare range '13-27 hours' is not in the listed PI passages; the PI reports an E4 elimination half-life of 27 hours and a DRSP half-life of 34 hours. The range would need the clinical study report cited (C103) or other source, and it has no label stating what it measures.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 9,
+      "coordinates__sys": [
+       279.08,
+       131.39,
+       292.52,
+       131.39,
+       279.08,
+       71.3,
+       292.52,
+       71.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Activates both the nuclear and membrane estrogen receptor1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       312.07,
+       433.21,
+       329.3,
+       433.21,
+       312.07,
+       20.71,
+       329.3,
+       20.71
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI describes estetrol as selective for nuclear ER-α and ER-β and says nothing about membrane receptor activation. The claim, placed under the ethinyl estradiol column, rests on the cited literature (Arnal 2017), not the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       312.07,
+       433.21,
+       329.3,
+       433.21,
+       312.07,
+       20.71,
+       329.3,
+       20.71
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): None of the listed passages (P16 to P22) addresses receptor agonism at all sites; the PI does not support or contradict this. It rests on the cited literature, and it is also at odds with the estetrol antagonist-at-membrane claim shown elsewhere.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       336.0,
+       344.5,
+       485.0,
+       344.5,
+       336.0,
+       324.5,
+       485.0,
+       324.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Has estrogenic activity on the vagina, endometrium, bone, vascular system, brain, liver, and breast1-3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       199.0,
+       281.0,
+       654.0,
+       281.0,
+       199.0,
+       264.0,
+       654.0,
+       264.0,
+       197.5,
+       267.5,
+       432.0,
+       267.5,
+       197.5,
+       244.0,
+       432.0,
+       244.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The PI does not report estrogenic activity at the vagina, endometrium, bone, vascular system, brain, liver and breast. It describes only estetrol's selectivity for ER-α and ER-β. The listing of tissues rests on literature outside the PI, and the claim can imply benefit at sites the PI does not address.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       199.0,
+       281.0,
+       654.0,
+       281.0,
+       199.0,
+       264.0,
+       654.0,
+       264.0,
+       197.5,
+       267.5,
+       432.0,
+       267.5,
+       197.5,
+       244.0,
+       432.0,
+       244.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Antagonist at the membrane ERα",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       259.76,
+       532.22,
+       278.94,
+       532.22,
+       259.76,
+       278.31,
+       278.94,
+       278.31
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI describes estetrol as selective for nuclear ER-α and ER-β and does not report antagonism at the membrane ERα. The claim depends on the cited nonclinical literature.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       259.76,
+       532.22,
+       278.94,
+       532.22,
+       259.76,
+       278.31,
+       278.94,
+       278.31
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The Unique Dual Role of Estetrol (E4)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       40.0,
+       514.0,
+       606.0,
+       514.0,
+       40.0,
+       474.5,
+       606.0,
+       474.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): 'Unique' is an exclusivity claim and the PI does not establish that estetrol has a dual role or that it is unique among estrogens. This needs substantiation from outside the PI, and the PI does not describe tissue-selective actions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       40.0,
+       514.0,
+       606.0,
+       514.0,
+       40.0,
+       474.5,
+       606.0,
+       474.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "E4 has a low impact on breast tissue4-7",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       348.09,
+       503.0,
+       367.83,
+       503.0,
+       348.09,
+       248.51,
+       367.83,
+       248.51
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-22#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The PI reports no clinical data showing a low impact on breast tissue, and it contraindicates use in current or past breast cancer because breast cancer may be hormonally sensitive. The claim implies breast safety that the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       348.09,
+       503.0,
+       367.83,
+       503.0,
+       348.09,
+       248.51,
+       367.83,
+       248.51
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Results in Tissue Selective Actions",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       42.0,
+       479.0,
+       561.5,
+       479.0,
+       42.0,
+       446.5,
+       561.5,
+       446.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): The PI describes estetrol's selectivity for nuclear ER-α and ER-β but does not report tissue-selective actions. The claim implies a clinical benefit (for example in the liver or breast) that the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       42.0,
+       479.0,
+       561.5,
+       479.0,
+       42.0,
+       446.5,
+       561.5,
+       446.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Activates the nuclear estrogen receptor1-3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       64.0,
+       311.5,
+       319.0,
+       311.5,
+       64.0,
+       291.0,
+       319.0,
+       291.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Has estrogenic activity on the vagina, endometrium, bone, vascular system, and brain1-3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       64.5,
+       283.0,
+       292.5,
+       283.0,
+       64.5,
+       268.0,
+       292.5,
+       268.0,
+       65.0,
+       269.0,
+       377.5,
+       269.0,
+       65.0,
+       250.5,
+       377.5,
+       250.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim says estetrol has estrogenic activity on the vagina, endometrium, bone, vascular system and brain, but none of the listed PI passages report tissue-specific estrogenic activity at these sites. Table 7 covers class-level effects of CHCs on hemostatic, metabolic and endocrine parameters.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       64.5,
+       283.0,
+       292.5,
+       283.0,
+       64.5,
+       268.0,
+       292.5,
+       268.0,
+       65.0,
+       269.0,
+       377.5,
+       269.0,
+       65.0,
+       250.5,
+       377.5,
+       250.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Agonist at the nuclear ERα",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       261.9,
+       134.28,
+       281.08,
+       134.28,
+       261.9,
+       -68.78,
+       281.08,
+       -68.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI says estetrol is selective for nuclear ER-α and ER-β, not ER-α alone. Describing it as an agonist at ER-α only leaves out ER-β and the PI does not use the term agonist.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 11,
+      "coordinates__sys": [
+       261.9,
+       134.28,
+       281.08,
+       134.28,
+       261.9,
+       -68.78,
+       281.08,
+       -68.78
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Inhibits estradiol-induced proliferationd",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       422.63,
+       563.73,
+       436.09,
+       563.73,
+       422.63,
+       359.43,
+       436.09,
+       359.43
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-65#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, PRE): The PI contains no data showing that estetrol inhibits estradiol-induced proliferation. The page itself notes this rests on nonclinical animal data, which the PI passages do not report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       422.63,
+       563.73,
+       436.09,
+       563.73,
+       422.63,
+       359.43,
+       436.09,
+       359.43
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Sex hormone binding globulinc",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       365.43,
+       538.74,
+       378.86,
+       538.74,
+       365.43,
+       382.8,
+       378.86,
+       382.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S5.10#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Minimal to no impact on:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       296.11,
+       528.08,
+       309.55,
+       528.08,
+       296.11,
+       393.69,
+       309.55,
+       393.69
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The heading 'Minimal to no impact on' clotting factors, triglycerides, cholesterol and glucose is not supported. The PI lists decreased glucose tolerance with CHCs, and its other passages do not show minimal or no impact on these parameters for NEXTSTELLIS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       296.11,
+       528.08,
+       309.55,
+       528.08,
+       296.11,
+       393.69,
+       309.55,
+       393.69
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol (E4) Is an Estrogen With Selective",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       97.54,
+       514.73,
+       133.59,
+       514.73,
+       97.54,
+       -135.59,
+       133.59,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The PI describes estetrol as selective for nuclear ER-α and ER-β. It does not describe the 'selective' tissue activity the heading implies, or any advantage over other estrogens.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       97.54,
+       514.73,
+       133.59,
+       514.73,
+       97.54,
+       -135.59,
+       133.59,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Good cycle controlb,c",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       240.83,
+       514.58,
+       254.26,
+       514.58,
+       240.83,
+       408.04,
+       254.26,
+       408.04
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The PI reports that 30.3% of subjects had unscheduled bleeding or spotting at Cycle 1 and 17.4% at Cycle 12, and warns of bleeding especially in the first 4 months. 'Good cycle control' leaves out this bleeding and does not state it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       240.83,
+       514.58,
+       254.26,
+       514.58,
+       240.83,
+       408.04,
+       254.26,
+       408.04
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): The claim lists clotting factors as an area of 'minimal to no impact' for estetrol, but no PI passage retrieved reports clotting factor results. The implication of minimal clotting effect also risks minimizing the thromboembolic risks of combined hormonal contraceptives and the boxed warning on cardiovascular events with smoking.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       351.57,
+       502.6,
+       365.0,
+       502.6,
+       351.57,
+       418.95,
+       365.0,
+       418.95
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): No PI passage retrieved reports triglyceride results, so the implied 'minimal to no impact' on triglycerides is not supported by the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       323.81,
+       498.74,
+       337.27,
+       498.74,
+       323.81,
+       422.81,
+       337.27,
+       422.81
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): No PI passage retrieved reports cholesterol results, so the implied 'minimal to no impact' on cholesterol is not supported by the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       309.97,
+       494.89,
+       323.41,
+       494.89,
+       309.97,
+       426.77,
+       323.41,
+       426.77
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): No PI passage retrieved reports glucose results, so the implied 'minimal to no impact' on glucose is not supported by the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 12,
+      "coordinates__sys": [
+       337.71,
+       485.67,
+       351.14,
+       485.67,
+       337.71,
+       435.88,
+       351.14,
+       435.88
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "On-treatment pregnancy rate (Pearl Index) in at-risk cyclesa",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       324.48,
+       568.59,
+       337.92,
+       568.59,
+       324.48,
+       398.57,
+       337.92,
+       398.57,
+       338.34,
+       561.35,
+       351.78,
+       561.35,
+       338.34,
+       405.8,
+       351.78,
+       405.8
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Subject’s well-beingb",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       408.65,
+       519.22,
+       422.08,
+       519.22,
+       408.65,
+       398.57,
+       422.08,
+       398.57
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): Listing 'Subject's well-being' as an endpoint implies a quality of life or well-being benefit, but the PI reports no well-being or patient-reported outcome results. It reports adverse reactions, including 9.6% discontinuing due to an adverse reaction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       408.65,
+       519.22,
+       422.08,
+       519.22,
+       408.65,
+       398.57,
+       422.08,
+       398.57
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Extensive Clinical Development Program1-6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       129.61,
+       497.13,
+       165.67,
+       497.13,
+       129.61,
+       -135.59,
+       165.67,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): 'Extensive Clinical Development Program' is a characterization of the program's size that the PI does not directly measure. The PI describes the pregnancy prevention data, which come from a single-arm, open-label study, and the clinical program summary would need to be checked against development records.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       129.61,
+       497.13,
+       165.67,
+       497.13,
+       129.61,
+       -135.59,
+       165.67,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The claim describes two head-to-head studies against Yaz and Nordette, but no retrieved PI passage describes such comparisons; the PI efficacy data come from a single-arm, open-label study. Verification requires the clinical study reports or publications, and the piece must not imply superiority or comparative efficacy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 14,
+      "coordinates__sys": [
+       331.0,
+       337.5,
+       499.0,
+       337.5,
+       331.0,
+       323.5,
+       499.0,
+       323.5,
+       332.0,
+       323.0,
+       439.0,
+       323.0,
+       332.0,
+       310.0,
+       439.0,
+       310.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Long half-life of ~30 hours6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       269.64,
+       589.89,
+       290.66,
+       589.89,
+       269.64,
+       392.83,
+       290.66,
+       392.83
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-70#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI reports elimination half-lives of 27 hours for E4 and 34 hours for DRSP, so \"~30 hours\" is a rounding that fits neither component exactly. Calling it \"long\" also implies a clinical advantage (for example, forgiveness of missed pills) that the PI does not describe.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       269.64,
+       589.89,
+       290.66,
+       589.89,
+       269.64,
+       392.83,
+       290.66,
+       392.83
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Anti-mineralocorticoid8",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       326.39,
+       557.03,
+       347.4,
+       557.03,
+       326.39,
+       392.83,
+       347.4,
+       392.83
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Anti-androgenic7",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       297.96,
+       515.05,
+       318.97,
+       515.05,
+       297.96,
+       392.83,
+       318.97,
+       392.83
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A Progestin Purposely Paired With Estetrol (E4)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       131.81,
+       492.84,
+       163.9,
+       492.84,
+       131.81,
+       -135.59,
+       163.9,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): The PI confirms the product pairs drospirenone, a progestin, with estetrol, but it does not say the pairing was purposeful or that this progestin is better suited than others. That rationale, and the progestin comparison, would need support from sources outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 16,
+      "coordinates__sys": [
+       131.81,
+       492.84,
+       163.9,
+       492.84,
+       131.81,
+       -135.59,
+       163.9,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "• Significant differences observed at Cycle 6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 19,
+      "coordinates__sys": [
+       194.41,
+       523.79,
+       207.85,
+       523.79,
+       194.41,
+       388.04,
+       207.85,
+       388.04,
+       208.27,
+       505.52,
+       221.71,
+       505.52,
+       208.27,
+       399.23,
+       221.71,
+       399.23
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SEC, EFF): The PI does not report the Cycle 6 hemostasis biomarker comparison (DRSP/E4 vs DRSP/EE) or any clinical significance of such differences. Presenting these as significant differences implies a clotting-risk advantage that the PI does not establish.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 19,
+      "coordinates__sys": [
+       194.41,
+       523.79,
+       207.85,
+       523.79,
+       194.41,
+       388.04,
+       207.85,
+       388.04,
+       208.27,
+       505.52,
+       221.71,
+       505.52,
+       208.27,
+       399.23,
+       221.71,
+       399.23
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Broad and inclusive population: age, race, and BMI",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 22,
+      "coordinates__sys": [
+       438.8,
+       409.26,
+       456.94,
+       409.26,
+       438.8,
+       47.05,
+       456.94,
+       47.05
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-58#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, EFF): \"Broad and inclusive\" overstates the studied population. The PI says efficacy was not adequately evaluated at BMI of 35 or higher, and the US efficacy study enrolled only ages 16 to 35 years. The PI also says the drug may be less effective at BMI of 30 or higher.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 22,
+      "coordinates__sys": [
+       438.8,
+       409.26,
+       456.94,
+       409.26,
+       438.8,
+       47.05,
+       456.94,
+       47.05
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "NEXTSTELLIS was effective in preventing pregnancy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 23,
+      "coordinates__sys": [
+       288.58,
+       518.92,
+       300.06,
+       518.92,
+       288.58,
+       275.56,
+       300.06,
+       275.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S1#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The unqualified claim that the drug was effective in preventing pregnancy omits the PI's limitation of use. Effectiveness may decrease with increasing BMI from 30, and it is unknown at BMI 35 or higher.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 23,
+      "coordinates__sys": [
+       288.58,
+       518.92,
+       300.06,
+       518.92,
+       288.58,
+       275.56,
+       300.06,
+       275.56
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ACROSS A RANGE OF BODY WEIGHTS1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 23,
+      "coordinates__sys": [
+       495.5,
+       238.5,
+       656.5,
+       238.5,
+       495.5,
+       220.5,
+       656.5,
+       220.5,
+       512.5,
+       219.0,
+       638.5,
+       219.0,
+       512.5,
+       201.5,
+       638.5,
+       201.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-58#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, IND): \"Across a range of body weights\" suggests consistent effectiveness at all weights. The PI reports possible decreasing effectiveness at BMI of 30 or higher and says efficacy at BMI of 35 or higher is not adequately evaluated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 23,
+      "coordinates__sys": [
+       495.5,
+       238.5,
+       656.5,
+       238.5,
+       495.5,
+       220.5,
+       656.5,
+       220.5,
+       512.5,
+       219.0,
+       638.5,
+       219.0,
+       512.5,
+       201.5,
+       638.5,
+       201.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Demonstrates consistency of cycle patterns and the withdrawal bleed",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 24,
+      "coordinates__sys": [
+       136.3,
+       557.77,
+       160.33,
+       557.77,
+       136.3,
+       -135.59,
+       160.33,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-35#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim suggests predictable cycles, but the PI reports unscheduled bleeding or spotting in 30.3% of subjects at Cycle 1 and 17.4% at Cycle 12, and absence of scheduled bleeding in about 15.5% of subjects. Bleeding irregularities are a common adverse reaction, so 'consistency' overstates the pattern.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 24,
+      "coordinates__sys": [
+       136.3,
+       557.77,
+       160.33,
+       557.77,
+       136.3,
+       -135.59,
+       160.33,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "(range: 82% to 87% across cycles)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 25,
+      "coordinates__sys": [
+       417.05,
+       555.89,
+       427.61,
+       555.89,
+       417.05,
+       421.11,
+       427.61,
+       421.11
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-35#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report a range of 82% to 87% of women with withdrawal bleeding across cycles. The only related PI figure is that on average 15.5% reported absence of scheduled bleeding, and the cited passages for this claim (pharmacokinetics, Pearl Index) do not bear on it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 25,
+      "coordinates__sys": [
+       417.05,
+       555.89,
+       427.61,
+       555.89,
+       417.05,
+       421.11,
+       427.61,
+       421.11
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "of women experienced regular withdrawal bleeding",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 25,
+      "coordinates__sys": [
+       620.0,
+       217.0,
+       717.0,
+       217.0,
+       620.0,
+       205.5,
+       717.0,
+       205.5,
+       609.5,
+       206.5,
+       727.5,
+       206.5,
+       609.5,
+       195.0,
+       727.5,
+       195.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-35#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI does not report the percentage of women with 'regular' withdrawal bleeding. It reports that on average 15.5% had absence of scheduled bleeding, so the implied 82% to 87% figure and the word 'regular' are not in the PI (the figure comes from data on file).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 25,
+      "coordinates__sys": [
+       620.0,
+       217.0,
+       717.0,
+       217.0,
+       620.0,
+       205.5,
+       717.0,
+       205.5,
+       609.5,
+       206.5,
+       727.5,
+       206.5,
+       609.5,
+       195.0,
+       727.5,
+       195.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "of any unscheduled spotting or bleeding on average per cycle after cycle 1.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 26,
+      "coordinates__sys": [
+       603.0,
+       255.5,
+       727.5,
+       255.5,
+       603.0,
+       239.0,
+       727.5,
+       239.0,
+       592.0,
+       239.0,
+       737.5,
+       239.0,
+       592.0,
+       224.0,
+       737.5,
+       224.0,
+       609.0,
+       222.5,
+       721.5,
+       222.5,
+       609.0,
+       207.5,
+       721.5,
+       207.5,
+       621.0,
+       208.0,
+       709.0,
+       208.0,
+       621.0,
+       191.0,
+       709.0,
+       191.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim reads as though few or no unscheduled bleeding days occur after Cycle 1, but the PI reports 17.4% of subjects with unscheduled bleeding or spotting at Cycle 12 and a mean of 0.2 days, with irregular bleeding especially in the first 4 months. The figure comes from one study, and the PI's days-of-bleeding values are not 'of any' bleeding.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 26,
+      "coordinates__sys": [
+       603.0,
+       255.5,
+       727.5,
+       255.5,
+       603.0,
+       239.0,
+       727.5,
+       239.0,
+       592.0,
+       239.0,
+       737.5,
+       239.0,
+       592.0,
+       224.0,
+       737.5,
+       224.0,
+       609.0,
+       222.5,
+       721.5,
+       222.5,
+       609.0,
+       207.5,
+       721.5,
+       207.5,
+       621.0,
+       208.0,
+       709.0,
+       208.0,
+       621.0,
+       191.0,
+       709.0,
+       191.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Of 3,632 females (ages 16-50 years) in the two phase 3 studies, only 9.6% discontinued due to an adverse reaction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       210.93,
+       562.36,
+       226.2,
+       562.36,
+       210.93,
+       -120.44,
+       226.2,
+       -120.44
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, QNT): The 9.6% figure and population match the PI, but 'only' minimizes it: nearly 1 in 10 females discontinued due to an adverse reaction, and the PI also reports discontinuations for migraine with aura and severe migraine. Age 16-50 also extends beyond the indication's focus on females of reproductive potential and the efficacy study (16-35 years).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       210.93,
+       562.36,
+       226.2,
+       562.36,
+       210.93,
+       -120.44,
+       226.2,
+       -120.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Very Low Rates of Adverse Reactions Leading",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       97.54,
+       556.58,
+       133.59,
+       556.58,
+       97.54,
+       -135.59,
+       133.59,
+       -135.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, SUP): 'Very low rates' characterizes a 9.6% discontinuation rate due to adverse reactions as low, implying a favorable comparison the PI does not support. The PI reports the rate without any comparison and cautions against cross-trial comparison.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       97.54,
+       556.58,
+       133.59,
+       556.58,
+       97.54,
+       -135.59,
+       133.59,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The most common reason for discontinuation ≥1% was bleeding irregularity at 2.8%.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       226.77,
+       479.51,
+       242.04,
+       479.51,
+       226.77,
+       -41.42,
+       242.04,
+       -41.42
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-41#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "One VTE in the phase 3 study program equates to 3.66 per 10,000 women-years",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       538.5,
+       186.5,
+       726.5,
+       186.5,
+       538.5,
+       172.5,
+       726.5,
+       172.5,
+       540.0,
+       170.5,
+       740.0,
+       170.5,
+       540.0,
+       159.0,
+       740.0,
+       159.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-17#p5}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-16#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, QNT): The PI reports one VTE in the Europe/Russia study but does not report a 3.66 per 10,000 women-years rate for NEXTSTELLIS. The figure is not in the PI, and presented alone it may imply a lower risk than for other COCs (3 to 9 per 10,000 woman-years) without a basis for comparison from a single event.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 29,
+      "coordinates__sys": [
+       538.5,
+       186.5,
+       726.5,
+       186.5,
+       538.5,
+       172.5,
+       726.5,
+       172.5,
+       540.0,
+       170.5,
+       740.0,
+       170.5,
+       540.0,
+       159.0,
+       740.0,
+       159.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "One VTE in the global phase 3 studies",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 30,
+      "coordinates__sys": [
+       398.08,
+       562.2,
+       410.48,
+       562.2,
+       398.08,
+       373.69,
+       410.48,
+       373.69
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-17#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "NEXTSTELLIS had no significant effects on serum fasting glucose or hemoglobin A1C over the 13 cycles of the clinical trial (N=1,864)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 32,
+      "coordinates__sys": [
+       138.5,
+       407.0,
+       669.0,
+       407.0,
+       138.5,
+       388.5,
+       669.0,
+       388.5,
+       223.48,
+       398.76,
+       240.71,
+       398.76,
+       223.48,
+       49.68,
+       240.71,
+       49.68
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S7.2#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI reports no fasting glucose or HbA1c results and no N=1,864 population. It lists decreased glucose tolerance as a class effect of CHCs and warns that NEXTSTELLIS may reduce the effect of anti-diabetic drugs, so the claim of no significant effect is not supported and downplays risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 32,
+      "coordinates__sys": [
+       138.5,
+       407.0,
+       669.0,
+       407.0,
+       138.5,
+       388.5,
+       669.0,
+       388.5,
+       223.48,
+       398.76,
+       240.71,
+       398.76,
+       223.48,
+       49.68,
+       240.71,
+       49.68
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For women in the phase 3 study, NEXTSTELLIS had minimal impact on lipid",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 33,
+      "coordinates__sys": [
+       210.3,
+       463.68,
+       227.52,
+       463.68,
+       210.3,
+       -38.22,
+       227.52,
+       -38.22
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-68#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): The PI reports no lipid data from the phase 3 study (N=1,864). It lists only class-level pharmacodynamic effects of CHCs on lipids, so the claim of minimal impact has no support in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 33,
+      "coordinates__sys": [
+       210.3,
+       463.68,
+       227.52,
+       463.68,
+       210.3,
+       -38.22,
+       227.52,
+       -38.22
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol, a selective action, low-impact, native estrogen1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       195.02,
+       510.88,
+       221.78,
+       510.88,
+       195.02,
+       -82.67,
+       221.78,
+       -82.67
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): The PI describes estetrol as a synthetic analogue of a native estrogen that is selective for ER-α and ER-β. It does not describe estetrol as 'low-impact' or 'native', and the PI supports no clinical advantage from selectivity. Nonclinical or other substantiation would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       195.02,
+       510.88,
+       221.78,
+       510.88,
+       195.02,
+       -82.67,
+       221.78,
+       -82.67
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Free from clinically relevant CYP450 activity",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       433.88,
+       505.12,
+       449.15,
+       505.12,
+       433.88,
+       240.45,
+       449.15,
+       240.45
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-66#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER, SUP): The PI has no CYP450 data on estetrol in the passages listed. The only CYP-related statement is lamotrigine glucuronidation, where the PI states no data are available on E4's impact. In vitro CYP450 data outside the PI would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       433.88,
+       505.12,
+       449.15,
+       505.12,
+       433.88,
+       240.45,
+       449.15,
+       240.45
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol is a low-impact estrogen",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       290.9,
+       487.17,
+       308.13,
+       487.17,
+       290.9,
+       263.12,
+       308.13,
+       263.12
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S5.13#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): The PI does not characterize estetrol as 'low-impact'. It describes an estrogen-containing CHC with a boxed warning and estrogen-related warnings, so the term minimizes risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       290.9,
+       487.17,
+       308.13,
+       487.17,
+       290.9,
+       263.12,
+       308.13,
+       263.12
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Does not stimulate breast tissuea",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       389.33,
+       470.62,
+       404.6,
+       470.62,
+       389.33,
+       275.2,
+       404.6,
+       275.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p18}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p88}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, RISK): The PI has no data showing that NEXTSTELLIS does not stimulate breast tissue. It reports breast symptoms (5.4% in the two phase 3 trials) and states that whether hormonal contraceptives cause breast cancer is not known.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       389.33,
+       470.62,
+       404.6,
+       470.62,
+       389.33,
+       275.2,
+       404.6,
+       275.2
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI does not say whether NEXTSTELLIS is the first or only COC containing estetrol. The passages listed do not address it, so this needs FDA approval history or a market review of approved products.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       134.1,
+       405.73,
+       162.11,
+       405.73,
+       134.1,
+       -135.59,
+       162.11,
+       -135.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estetrol is a native estrogen that:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       125.0,
+       312.5,
+       352.0,
+       312.5,
+       125.0,
+       296.5,
+       352.0,
+       296.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S12.2#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S11#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The claim calls estetrol a native estrogen, but the PI describes the estetrol in NEXTSTELLIS as a synthetic estrogen and a synthetic analogue of a native estrogen. The PI also does not describe estetrol as a 'low-impact' estrogen that supports brain, bone, uterus/vagina or vascular tissue.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       125.0,
+       312.5,
+       352.0,
+       312.5,
+       125.0,
+       296.5,
+       352.0,
+       296.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER, EFF): None of the listed passages states that estetrol circulates at high levels in mother and fetus. The PI says only that the estrogen is a synthetic analogue of a native estrogen present during pregnancy, and the statement is not backed by PI data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       105.5,
+       285.0,
+       373.0,
+       285.0,
+       105.5,
+       270.5,
+       373.0,
+       270.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "NEXTSTELLIS is the first COC to contain",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       120.5,
+       202.5,
+       357.0,
+       202.5,
+       120.5,
+       187.5,
+       357.0,
+       187.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S11#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI describes the drug as a combination of drospirenone and estetrol but says nothing about it being the first COC to contain estetrol or any other component. Approval history (for example FDA approval records of other combined oral contraceptives) would be needed to check a 'first' claim, and the claim text is also incomplete.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 41,
+      "coordinates__sys": [
+       120.5,
+       202.5,
+       357.0,
+       202.5,
+       120.5,
+       187.5,
+       357.0,
+       187.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "NEXTSTELLIS is the ideal pairing of estetrol and drospirenone, delivering an effective and safe combined oral contraceptive with a unique pharmacologic profile",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       77.0,
+       423.5,
+       710.5,
+       423.5,
+       77.0,
+       398.5,
+       710.5,
+       398.5,
+       46.0,
+       401.5,
+       742.0,
+       401.5,
+       46.0,
+       379.0,
+       742.0,
+       379.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:PPI#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK, SUP): The claim calls the product the ideal pairing and unqualifiedly safe and effective, but the PI says it may be less effective at BMI of 30 or higher and that safety and effectiveness are unknown at BMI of 35 or higher. It also carries boxed warning risks, and nothing in the PI supports 'ideal' or 'unique'.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       77.0,
+       423.5,
+       710.5,
+       423.5,
+       77.0,
+       398.5,
+       710.5,
+       398.5,
+       46.0,
+       401.5,
+       742.0,
+       401.5,
+       46.0,
+       379.0,
+       742.0,
+       379.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven Safety",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       435.0,
+       365.5,
+       545.5,
+       365.5,
+       435.0,
+       345.0,
+       545.5,
+       345.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:S6.1#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-58#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (RISK, EFF): 'Proven Safety' is an absolute claim the PI does not make. The PI carries a boxed warning on cigarette smoking and cardiovascular events, reports adverse reactions, and says safety has not been adequately evaluated in females with a BMI of 35 or higher.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       435.0,
+       365.5,
+       545.5,
+       365.5,
+       435.0,
+       345.0,
+       545.5,
+       345.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven Efficacy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       91.5,
+       365.0,
+       215.0,
+       365.0,
+       91.5,
+       345.0,
+       215.0,
+       345.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-86#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-58#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): 'Proven Efficacy' implies established, uniform effectiveness, but the PI reports efficacy from an open-label, single-arm study with no comparator. The Limitations of Use also state it may be less effective in females with a BMI ≥ 30 kg/m2.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       91.5,
+       365.0,
+       215.0,
+       365.0,
+       91.5,
+       345.0,
+       215.0,
+       345.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "85% of women experienced a regular, scheduled withdrawal bleeding",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       108.0,
+       293.0,
+       336.5,
+       293.0,
+       108.0,
+       276.0,
+       336.5,
+       276.0,
+       108.5,
+       278.0,
+       296.0,
+       278.0,
+       108.5,
+       261.5,
+       296.0,
+       261.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-35#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The PI reports that on average 15.5% of subjects had absence of scheduled bleeding across Cycles 1 through 12, which is roughly consistent with 85% having scheduled bleeding. The claim presents this as a benefit and omits that it is an average across cycles and that the PI also reports unscheduled bleeding and spotting, especially in the first 4 months.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       108.0,
+       293.0,
+       336.5,
+       293.0,
+       108.0,
+       276.0,
+       336.5,
+       276.0,
+       108.5,
+       278.0,
+       296.0,
+       278.0,
+       108.5,
+       261.5,
+       296.0,
+       261.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "90% of women experience no breakthrough bleeding/spottinga",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       108.0,
+       251.0,
+       370.0,
+       251.0,
+       108.0,
+       234.0,
+       370.0,
+       234.0,
+       109.0,
+       235.5,
+       223.0,
+       235.5,
+       109.0,
+       220.5,
+       223.0,
+       220.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c5270073-d083-4109-ae4b-156986175e0a:v7:sec-34#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT, RISK): The 90% figure for no breakthrough bleeding or spotting does not appear in the listed PI passages. The PI instead warns that unscheduled bleeding and spotting may occur, especially during the first 4 months of use.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 42,
+      "coordinates__sys": [
+       108.0,
+       251.0,
+       370.0,
+       251.0,
+       108.0,
+       234.0,
+       370.0,
+       234.0,
+       109.0,
+       235.5,
+       223.0,
+       235.5,
+       109.0,
+       220.5,
+       223.0,
+       220.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim is a copay savings offer for eligible covered patients. The PI passages say nothing about cost, copay or program eligibility, so it can only be checked against the savings program's terms and conditions. The claim also has a typo ('eligile') and relies on an asterisk for qualifiers, which do not cure a misleading impression.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 44,
+      "coordinates__sys": [
+       74.5,
+       302.0,
+       312.5,
+       302.0,
+       74.5,
+       273.5,
+       312.5,
+       273.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim is a price offer for eligible patients without insurance coverage for the drug. The PI passages cover storage, hyperkalemia and adverse reactions, and none bears on cost or program eligibility, so it must be checked against the savings program's terms.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 44,
+      "coordinates__sys": [
+       75.0,
+       280.0,
+       264.0,
+       280.0,
+       75.0,
+       257.0,
+       264.0,
+       257.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.10 Effect on Binding Globulins, 5.12 Depression, 5.13 Hereditary Angioedema, 5.14 Chloasma from the PI, so it omits material risk information.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

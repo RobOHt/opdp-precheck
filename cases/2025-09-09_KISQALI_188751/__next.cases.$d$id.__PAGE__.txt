@@ -1,0 +1,326 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js"
+7:"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js"
+8:I[22016,["$2","$6","$7"],""]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$2"],"IconMark"]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"container container-wide case-head","children":[["$","p",null,{"className":"breadcrumb","children":[["$","$L8",null,{"href":"/cases/","children":"Cases"}]," / ","KISQALI"]}],["$","h1",null,{"children":["KISQALI"," ",["$","span",null,{"className":"generic","children":["(","ribociclib",")"]}]]}],["$","ul",null,{"className":"meta-line","children":[["$","li",null,{"children":"Untitled letter"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"September 9, 2025"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"Novartis Pharmaceuticals Corporation"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"TV ad"}]]}],["$","p",null,{"className":"small muted","style":{"margin":"8px 0 0","maxWidth":"60em"},"children":"DTC broadcast advertisement (TV ad) “KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25”"}],["$","div",null,{"className":"source-links","children":[["$","a",null,{"href":"https://www.fda.gov/media/188751/download","target":"_blank","rel":"noreferrer","children":"FDA letter (PDF)"}],[["$","a","https://www.fda.gov/media/188745/download",{"href":"https://www.fda.gov/media/188745/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published",""]}]],["$","a",null,{"href":"#label-heading","children":["Label: ","KISQALI"," version ",25,", effective July 28, 2025"]}]]}],null,null,["$","div",null,{"className":"summary-strip","children":[["$","section",null,{"className":"summary-box","aria-labelledby":"sum-check","children":[["$","h2",null,{"id":"sum-check","children":["Pre-MLR check",""]}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":8}]," ",["$","span",null,{"className":"badge badge-must_fix","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","path",null,{"d":"M5.2 1h5.6L15 5.2v5.6L10.8 15H5.2L1 10.8V5.2z","fill":"currentColor"}],["$","path",null,{"d":"M8 4.2v4.6","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.4","r":"1.05","fill":"#fff"}]]}],"Must fix"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":5}]," ",["$","span",null,{"className":"badge badge-review","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","path",null,{"d":"M8 1.2 15.2 14H.8z","fill":"currentColor"}],["$","path",null,{"d":"M8 5.6v4","stroke":"#fff","strokeWidth":"1.7","strokeLinecap":"round"}],"$L11"]}],"Review"]}]]}],"$L12"]}]]}],"$L13","$L14"]}],"$L15"]}],"$L16"],["$L17","$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"id","t":"d","k":"2025-09-09_KISQALI_188751","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"cases","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L8",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L8",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"KISQALI (September 9, 2025) · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"KISQALI: the TV ad FDA cited, checked claim by claim against the pinned label."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L20","4",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$a"}},"u":"$@22","b":"dpSfixTgIp6TFtWLxYSfM"}
+23:I[96094,["$2","$6","$7"],"CaseWorkspace"]
+27:I[97367,["$2"],"OutletBoundary"]
+11:["$","circle",null,{"cx":"8","cy":"11.9","r":"0.95","fill":"#fff"}]
+12:["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-pass","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Pass"]}]]}]
+13:["$","section",null,{"className":"summary-box","aria-labelledby":"sum-letter","children":[["$","h2",null,{"id":"sum-letter","children":"Against the FDA letter"}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":[1,["$","span",null,{"className":"small muted","style":{"fontWeight":400},"children":[" of ",1]}]]}]," ",["$","span",null,{"className":"badge badge-caught","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Caught"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-missed","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Missed"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":1}]," ",["$","span",null,{"className":"badge badge-not_assessed","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"6.2","fill":"none","stroke":"currentColor","strokeWidth":"1.6"}],["$","path",null,{"d":"M5 8h6","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Not assessed"]}]]}]]}]]}]
+14:["$","section",null,{"className":"summary-box","aria-labelledby":"sum-run","children":[["$","h2",null,{"id":"sum-run","children":"Run"}],["$","p",null,{"className":"small","style":{"margin":0},"children":["claude-sonnet-5-5 judge",", ","5 model calls",", $0.20","."," ",""]}],["$","ol",null,{"className":"run-steps","aria-label":"Pipeline steps in order","children":[["$","li","extract-0",{"children":["extract",""]}],["$","li","retrieve-1",{"children":["retrieve",""]}],["$","li","measure-2",{"children":["measure",""]}],["$","li","judge-3",{"children":["judge",""]}],["$","li","verify-4",{"children":["verify",""]}],["$","li","judge-5",{"children":["judge",""]}],["$","li","verify-6",{"children":["verify",""]}],["$","li","risk-7",{"children":["risk",""]}],["$","li","assemble-8",{"children":["assemble",""]}]]}],["$","p",null,{"className":"tiny muted","style":{"margin":"6px 0 0"},"children":["Evaluation run ","final-sonnet",", pipeline ","0.1.0","."]}]]}]
+15:["$","details",null,{"className":"case-note","children":[["$","summary",null,{"children":"Notes on this case from the gold set"}],["$","p",null,{"children":"TV ad storyboard with a text layer. The VO claims FDA lists as context (“…a pill that stops cancer from growing…and can help me live longer.” and the indication statement) and the postmenopausal OS claim, which matches the PI, are not recorded as findings."}]]}]
+24:T500,Table 19: Efficacy Results – MONALEESA-2 (Investigator Assessment, Intent-to-Treat Population) || Events (n, %) | KISQALI + Letrozole N = 334: 93 (27.8) | Placebo + Letrozole N = 334: 150 (44.9) || Median (months, 95% CI) | KISQALI + Letrozole N = 334: NR (19.3 – NR) | Placebo + Letrozole N = 334: 14.7 (13.0 – 16.5) || Hazard Ratio (95% CI) | KISQALI + Letrozole N = 334: 0.556 (0.429, 0.720) || p-value | KISQALI + Letrozole N = 334: < 0.0001 || Overall Survival | KISQALI + Letrozole N = 334: N = 334 | Placebo + Letrozole N = 334: N = 334 || Events (n, %) | KISQALI + Letrozole N = 334: 181 (54.2) | Placebo + Letrozole N = 334: 219 (65.6) || Median (months, 95% CI) | KISQALI + Letrozole N = 334: 63.9 (52.4, 71.0) | Placebo + Letrozole N = 334: 51.4 (47.2, 59.7) || Hazard Ratio (95% CI) | KISQALI + Letrozole N = 334: 0.765 (0.628, 0.932) || p-value | KISQALI + Letrozole N = 334: 0.004 || Overall Response Rate for patients with measurable disease | KISQALI + Letrozole N = 334: N = 256 | Placebo + Letrozole N = 334: N = 245 || Overall Response Rate (95% CI) | KISQALI + Letrozole N = 334: 52.7 (46.6, 58.9) | Placebo + Letrozole N = 334: 37.1 (31.1, 43.2) || Abbreviations: CI, confidence interval; NR, not reached. p-value estimated from one-sided log-rank test.25:T51b,Table 20: Efficacy Results – MONALEESA-7 (NSAI, Investigator Assessment) || Events (n, %) | KISQALI + NSAI + Goserelin N = 248: 92 (37.1) | Placebo + NSAI + Goserelin N = 247: 132 (53.4) || Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: 27.5 (19.1, NR) | Placebo + NSAI + Goserelin N = 247: 13.8 (12.6, 17.4) || Hazard Ratio (95% CI) | KISQALI + NSAI + Goserelin N = 248: 0.569 (0.436, 0.743) || Overall Survival | KISQALI + NSAI + Goserelin N = 248: N = 248 | Placebo + NSAI + Goserelin N = 247: N = 247 || Events (n, %) | KISQALI + NSAI + Goserelin N = 248: 61 (24.6) | Placebo + NSAI + Goserelin N = 247: 80 (32.4) || Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR) || Hazard Ratio (95% CI) | KISQALI + NSAI + Goserelin N = 248: 0.699 (0.501, 0.976) || Overall Response Rate for patients with measurable disease | KISQALI + NSAI + Goserelin N = 248: N = 192 | Placebo + NSAI + Goserelin N = 247: N = 199 || Overall Response Rate (95% CI) | KISQALI + NSAI + Goserelin N = 248: 50.5 (43.4, 57.6) | Placebo + NSAI + Goserelin N = 247: 36.2 (29.5, 42.9) || Abbreviations: CI, confidence interval; NR, not reached; NSAI, non-steroidal aromatase inhibitors. *Based on confirmed responses. Investigator Assessment.26:T2736,FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 1
+00:00 – 00:02
+JORDAN VO: I’m Jordan and these...
+SUPER: Patient portrayal.
+Patient portrayal.
+Frame 2
+Patient portrayal.
+Frame 3
+00:02 – 00:03
+JORDAN VO: ...are my breasts.
+SUPER: Patient portrayal.
+00:03 – 00:05
+JORDAN VO: We’ve been through some big
+changes.
+Frame 4
+00:05 – 00:07
+JORDAN VO: Divorce...
+2/25 FA-11319415
+FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 5
+00:07-00:08
+JORDAN VO: ....a new grandson...
+Frame 6
+00:08-00:10
+JORDAN VO: ...and as my next chapter began...
+Frame 7
+KISQALI® (ribociclib) is a treatment for adults with HR+, HER2- metastatic breast cancer in
+combination with a nonsteroidal aromatase inhibitor (NSAl) as the first endocrine-based therapy.
+Frame 8
+KISQALI® (ribociclib) is a treatment for adults with HR+, HER2- metastatic breast cancer in
+combination with a nonsteroidal aromatase inhibitor (NSAl) as the first endocrine-based therapy.
+00:10-00:13
+JORDAN VO: ...metastatic breast cancer.
+Then I learned about KISQALI...
+SUPER: KISQALI® (ribociclib) is a treatment
+for adults with HR+, HER2- metastatic
+breast cancer in combination with a
+nonsteroidal aromatase inhibitor (NSAl) as
+the first endocrine-based therapy.
+KISQALI
+ribociclib 20m
+GRAPHIC: KISQALI logo
+00:13-00:15
+JORDAN VO: ...a pill that stops cancer from
+growing...
+SUPER: KISQALI® (ribociclib) is a treatment
+for adults with HR+, HER2- metastatic
+breast cancer in combination with a
+nonsteroidal aromatase inhibitor (NSAl) as
+the first endocrine-based therapy.
+KISQALI
+ribociclib 20m
+GRAPHIC: KISQALI logo
+2/25 FA-11319415
+FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 9
+KISQALI® (ribociclib) is a treatment for adults with HR+, HER2- metastatic breast cancer in
+combination with a nonsteroidal aromatase inhibitor (NSAl) as the first endocrine-based therapy.
+Frame 10
+00:15-00:16
+JORDAN VO: ...and can help me live longer.
+SUPER: KISQALI® (ribociclib) is a treatment for
+adults with HR+, HER2- metastatic breast cancer
+in combination with a nonsteroidal aromatase
+inhibitor (NSAl) as the first endocrine-based
+therapy.
+GRAPHIC: KISQALI logo
+KISQALI
+ribociclib 209
+00:16-00:18
+JORDAN VO: Since then, I drove cross country...
+SUPER: Progression-free survival (PFS) and overall
+survival (OS) were the respective primary and
+secondary end points of the clinical trials. PFS is the
+amount of time cancer doesn't grow or spread while
+on treatment. OS is the length of time patients are
+alive from the start of treatment.
+Progression-free survival (PFS) and overall survival (OS) were the respective primary and secondary
+end points of the clinical trials. PFS is the amount of time cancer doesn't grow or spread while on treatment.
+OS is the length of time patients are alive from the start of treatment.
+Frame 11
+Progression-free survival (PFS) and overall survival (OS) were the respective primary and secondary
+end points of the clinical trials. PFS is the amount of time cancer doesn't grow or spread while on treatment.
+OS is the length of time patients are alive from the start of treatment.
+Frame 12
+Progression-free survival (PFS) and overall survival (OS) were the respective primary and secondary
+end points of the clinical trials. PFS is the amount of time cancer doesn't grow or spread while on treatment.
+OS is the length of time patients are alive from the start of treatment.
+KISQALI
+ribociclib 2m9
+GRAPHIC: KISQALI logo
+00:18-00:20
+JORDAN VO: ...finished a degree...
+SUPER: Progression-free survival (PFS) and overall
+survival (OS) were the respective primary and
+secondary end points of the clinical trials. PFS is the
+amount of time cancer doesn't grow or spread while
+on treatment. OS is the length of time patients are
+alive from the start of treatment.
+KISQALI
+ribociclib 20m
+GRAPHIC: KISQALI logo
+00:20-00:23
+JORDAN VO: ...and finally saw my favorite band.
+KISQALI
+ribociclib 20m
+SUPER: Progression-free survival (PFS) and
+overall survival (OS) were the respective primary
+and secondary end points of the clinical trials. PFS
+is the amount of time cancer doesn't grow or
+spread while on treatment. OS is the length of time
+patients are alive from the start of treatment.
+GRAPHIC: KISQALI logo
+2/25 FA-11319415
+FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 13
+Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months
+on an NSAI alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived
+58.7 months vs 47.7 months on an NSAl and goserelin alone.
+Frame 14
+00:23-00:29
+NARRATOR VO: KISQALI with an aromatase
+inhibitor is for adults with HR-positive, HER2-
+negative metastatic breast cancer.
+KISQALI
+ribociclib 20
+00:29-00:30
+sUPER: Postmenopausal women taking KISQALI
+plus an NSAI lived for 63.9 months vs 51.4 months
+on an NSAl alone. Premenopausal women taking
+KISQALI with an NSAI and goserelin lived for 58.7
+months vs 47.7 months on an NSAl and goserelin
+alone.
+GRAPHIC: KISQALI logo
+NARRATOR VO: KISQALI may cause serious
+skin...
+sUPER: KISQALI may cause serious skin reactions,
+liver problems, and low white blood cell counts that
+may result in serious infections.
+GRAPHIC: KISQALI logo
+KISQALI may cause serious skin reactions, liver problems, and
+low white blood cell counts that may result in serious infections.
+Frame 15
+KISQALI may cause serious skin reactions, liver problems, and
+low white blood cell counts that may result in serious infections.
+Frame 16
+KISQALI may cause serious skin reactions, liver problems, and
+low white blood cell counts that may result in serious infections.
+KISQALI
+ribociclib 2 m
+00:30-00:33
+NARRATOR VO: ...reactions, liver problems, and
+low white blood cell counts...
+sUPER: KISQALI may cause serious skin reactions,
+liver problems, and low white blood cell counts that
+may result in serious infections.
+GRAPHIC: KISQALI logo
+KISQALI
+ribociclib z0m
+00:33-00:35
+NARRATOR VO: ...that may result in serious
+infections.
+sUPER: KISQALI may cause serious skin reactions,
+liver problems, and low white blood cell counts that
+may result in serious infections.
+GRAPHIC: KISQALI logo
+KISQALI
+ribociclib 20m
+2/25 FA-11319415
+FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 17
+Life-threatening lung problems and abnormal heartbeats can occur.
+Your doctor should test your heart and blood before and during treatment.
+Frame 18
+00:35-00:39
+NARRATOR VO: Life-threatening lung problems
+and abnormal heartbeats can occur. Your doctor
+should test your heart and blood...
+sUPER: Life-threatening lung problems and
+abnormal heartbeats can occur. Your doctor should
+test your heart and blood before and during
+treatment.
+KISQALI
+ribociclib 20
+00:39-00:41
+GRAPHIC: KISQALI logo
+NARRATOR VO: ...before and during treatment.
+suPER: Life-threatening lung problems and abnormal
+heartbeats can occur. Your doctor should test your
+heart and blood before and during treatment.
+GRAPHIC: KISQALI logo
+Life-threatening lung problems and abnormal heartbeats can occur.
+Your doctor should test your heart and blood before and during treatment.
+Frame 19
+KISQALI
+ribociclib 2
+00:41-00:44
+NARRATOR VO: Tell your doctor if you have new or
+worsening cough, chest pain,...
+suPER: Tell your doctor if you have new or worsening
+cough, chest pain, or dizziness.
+GRAPHIC: KISQALI logo
+Tell you doctor if you have new or worsening cough, chest pain, or dizziness.
+Frame 20
+KISQALI
+ribociclib 20m
+00:44-00:45
+NARRATOR VO: ...or dizziness.
+suPER: Tell your doctor if you have new or
+worsening cough, chest pain, or dizziness.
+GRAPHIC: KISQALI logo
+Tell you doctor if you have new or worsening cough, chest pain, or dizziness.
+KISQALI
+ribociclib20m
+2/25 FA-11319415
+FA-11319415_KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25
+Frame 21
+Before taking KISQALl, tell your doctor all your medical conditions, medicines you take,
+and if you're breastfeeding, pregnant, or planning to be – as it can harm an unborn baby.
+Frame 22
+00:45 - 00:51
+NARRATOR VO: Before taking KISQALI, tell your
+doctor all your medical conditions, medicines you
+take, and if you're breastfeeding, pregnant, or
+planning to be...
+sUPER: Before taking KISQALI, tell your doctor all
+your medical conditions, medicines you take, and if
+you're breastfeeding, pregnant, or planning to be
+as it can harm an unborn baby.
+KISQALI
+ribociclib 2mg
+GRAPHIC: KISQALI logo
+00:51-00:53
+Before taking KISQALI, tell your doctor all your medical conditions, medicines you take,
+and if you're breastfeeding, pregnant, or planning to be – as it can harm an unborn baby.
+Frame 23
+NARRATOR VO: ... – as it can harm an unborn
+baby.
+sUPER: Before taking KISQALI, tell your doctor all
+your medical conditions, medicines you take, and if
+you're breastfeeding, pregnant, or planning to be
+as it can harm an unborn baby.
+KISQALI
+ribociclib 2mg
+GRAPHIC: KISQALIlogo
+00:53- 00:55
+NARRATOR VO: Common side effects include
+nausea, headache, and tiredness
+sUPER: Common side effects include nausea,
+headache, and tiredness.
+GRAPHIC: KISQALIlogo
+Common side effects include nausea, headache, and tiredness.
+Frame 24
+KISQALI
+ribociclib 2m
+00:55-01:00
+JORDAN VO: I'm more than just breast cancer, and
+I have a lot more to go.
+More life for living
+KISQALI
+200 mg
+ribociclib
+tablets
+Individual results may vary. By prescription only.
+*For eligible commercially insured patients. Limitations apply.
+Visit KISQALI.com to learn about costs and how Novartis can help. 1-888-669-6682
+Get started for
+as little as $0.*
+NOVARTIS
+GLOBAL: Upon scanning the QR Code, users will be driven to:
+https://us.kisqali.com/metastatic-breast-cancer/novartis-patient-support
+SUPER:
+Individual results may vary. By prescription only.
+*For eligible commercially insured patients.
+Limitations apply.
+Visit KISQALI.com to learn about costs and how
+Novartis can help. 1-888-669-6682
+GRAPHICS:
+More life for living
+KISQALI Logo (animated)
+Get started for as little as $0*
+QR Code
+Novartis Logo
+2/25 FA-1131941516:["$","div",null,{"className":"container container-wide","children":["$","$L23",null,{"data":{"letter":{"letter_id":"2025-09-09_KISQALI_188751","date":"2025-09-09","letter_type":"untitled","company":"Novartis Pharmaceuticals Corporation","brand":"KISQALI","generic":"ribociclib","letter_url":"https://www.fda.gov/media/188751/download","material_type":"TV ad","material_description":"DTC broadcast advertisement (TV ad) “KISQALI_mBC_OKE_Jordan 60 Second Major Statement Update_US_2.25”","exhibit_urls":["https://www.fda.gov/media/188745/download"],"exhibit_files":["data/cases/2025-09-09_KISQALI_188751/exhibit-1.pdf"],"exhibit_text_layer":true,"label":{"setid":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8","version":25,"published_date":"2025-08-08","effective_date":"20250728","path":"data/raw/labels/aaeaef94-f3f5-4367-8ea2-b181d7be2da8/v25.xml"},"in_scope":true,"scope_note":"TV ad storyboard with a text layer. The VO claims FDA lists as context (“…a pill that stops cancer from growing…and can help me live longer.” and the indication statement) and the postmenopausal OS claim, which matches the PI, are not recorded as findings.","categories":["EFF","SEC","QNT"]},"records":[{"record_id":"2025-09-09_KISQALI_188751#r1","letter_id":"2025-09-09_KISQALI_188751","record_kind":"claim","claim_text":"Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAI and goserelin alone","location":"SUPER, frame 13","categories":["EFF","SEC","QNT"],"fda_reasoning":"The SUPER gives median overall survival from a 54-month extended exploratory analysis that was not prespecified, had no control of type 1 error and may be skewed by censoring, and that needs the full Kaplan-Meier curve to interpret. The PI's Clinical Studies give the final protocol analysis: median OS not reached on Kisqali versus 40.7 months on the comparator (HR 0.699).","fda_quote":"However, the OS results for premenopausal women presented on frame 13 are from a 54-month extended exploratory analysis, which was not pre-specified and is observational in nature.","label_sections_cited":["CLINICAL STUDIES"],"label_section_ids":["sec-45"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2025-09-09_KISQALI_188751#r2","letter_id":"2025-09-09_KISQALI_188751","record_kind":"presentation","claim_text":null,"location":"SUPER, frame 13 (material information for the claim “KISQALI . . . can help me live longer”)","categories":["EFF"],"fda_reasoning":"The SUPER shows 40 words in about 6 seconds (about 400 words per minute, well above typical reading speed) while the audio states the indication and music with lyrics plays, so most viewers cannot read the material information about efficacy.","fda_quote":"Overall, by presenting competing modalities during the presentation of the SUPER, which itself is presented in a manner that would not allow most viewers to read, process, and comprehend the material information it presents, the TV ad misleadingly undermines the communication of material information about the drug’s efficacy.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":false,"verified":{"claim_in_letter":null,"quote_in_letter":true,"claim_in_exhibit":null}}],"graded":true,"not_graded_reason":null,"error":null,"run":{"run_name":"final-sonnet","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","split":"all","dev_before":"2026-01-01","pipeline_version":"0.1.0","started_at":"2026-12-17T23:30:34+00:00","finished_at":"2026-12-17T23:51:10+00:00","letters_selected":["2023-06-07_RECORLEV_169419","2023-08-11_SLYND_171460","2023-10-31_PHEXXI_173696","2023-10-31_REXULTI_173730","2024-07-17_AUVI-Q_180350","2024-08-01_KRAZATI_180633","2024-08-29_UBRELVY_181754","2025-02-03_HEMADY_185653","2025-03-21_LYTGOBI_185959","2025-04-28_NEXTSTELLIS_186470","2025-09-09_ADZENYS-XR-ODT_WL716599","2025-09-09_ANKTIVA_188898","2025-09-09_APRETUDE_189906","2025-09-09_ATTRUBY_188687","2025-09-09_BIMZELX_188695","2025-09-09_CAMZYOS_188699","2025-09-09_CONTRAVE_188701","2025-09-09_COTEMPLA-XR-ODT_WL716604","2025-09-09_DANZITEN_188703","2025-09-09_FRUZAQLA_188752","2025-09-09_FYARRO_188963","2025-09-09_ICLUSIG_188900","2025-09-09_JEUVEAU_188902","2025-09-09_JUBLIA_188749","2025-09-09_KESIMPTA_188723","2025-09-09_KISQALI_188751","2025-09-09_PEMAZYRE_188903","2025-09-09_PHOTOFRIN_188904","2025-09-09_PHOTOFRIN_188905","2025-09-09_PLUVICTO_188710","2025-09-09_QELBREE_188727","2025-09-09_QULIPTA_188729","2025-09-09_RYSTIGGO_188906","2025-09-09_TAZVERIK_188907","2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495","2025-09-09_ZEPBOUND-MOUNJARO_WL716485","2025-09-09_ZEPBOUND_WL716462","2025-09-09_ZEPBOUND_WL716475","2025-12-15_TEVIMBRA_190494","2026-01-07_ANKTIVA_190567","2026-03-31_ALYMSYS_191883","2026-04-08_ADCETRIS_191932","2026-04-22_NIKTIMVO_192125","2026-05-26_SUCRAID_192843","2026-06-22_PHOTOFRIN_193307","2026-07-15_BEYFORTUS_193721","2026-07-28_FILSPARI_194718","2026-11-17_INLEXZO_196913"]},"label":{"setid":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8","version":25,"effective_date":"20250728","published_date":"2025-08-08","title":"KISQALI ® (ribociclib) tablets, for oral use Initial U.S. Approval: 2017","brand":"KISQALI","generic":"ribociclib","source_url":"https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8&version=25","available":true,"matches_run":true},"label_excerpt":{"sections":[{"id":"s1","code":"34067-9","code_name":"INDICATIONS & USAGE SECTION","title":"1 INDICATIONS AND USAGE","number":"1","parent_id":null,"level":1},{"id":"s1p1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"1.1 Early Breast Cancer","number":"1.1","parent_id":"s1","level":2},{"id":"s1p2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"1.2 Advanced or Metastatic Breast Cancer","number":"1.2","parent_id":"s1","level":2},{"id":"_2_DOSAGE_AND","code":"34068-7","code_name":"DOSAGE & ADMINISTRATION SECTION","title":"2 DOSAGE AND ADMINISTRATION","number":"2","parent_id":null,"level":1},{"id":"s2p2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"2.2 Dose Modifications","number":"2.2","parent_id":"_2_DOSAGE_AND","level":2},{"id":"s5","code":"43685-7","code_name":"WARNINGS AND PRECAUTIONS SECTION","title":"5 WARNINGS AND PRECAUTIONS","number":"5","parent_id":null,"level":1},{"id":"s5p1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.1 Interstitial Lung Disease/Pneumonitis","number":"5.1","parent_id":"s5","level":2},{"id":"s5p3","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.3 QT Interval Prolongation","number":"5.3","parent_id":"s5","level":2},{"id":"s5p4","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen","number":"5.4","parent_id":"s5","level":2},{"id":"s6","code":"34084-4","code_name":"ADVERSE REACTIONS SECTION","title":"6 ADVERSE REACTIONS","number":"6","parent_id":null,"level":1},{"id":"sec-20","code":"90374-0","code_name":"CLINICAL TRIALS EXPERIENCE SECTION","title":"6.1 Clinical Trials Experience","number":"6.1","parent_id":"s6","level":2},{"id":"sec-43","code":"34092-7","code_name":"CLINICAL STUDIES SECTION","title":"14 CLINICAL STUDIES","number":"14","parent_id":null,"level":1},{"id":"sec-44","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14.1 Early Breast Cancer","number":"14.1","parent_id":"sec-43","level":2},{"id":"sec-45","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14.2 Advanced or Metastatic Breast Cancer","number":"14.2","parent_id":"sec-43","level":2},{"id":"sec-48","code":"42230-3","code_name":"SPL PATIENT PACKAGE INSERT SECTION","title":"PATIENT INFORMATION","number":null,"parent_id":null,"level":1}],"passages":[{"id":"sec-45#p7","section_id":"sec-45","kind":"table","text":"$24","ordinal":0},{"id":"sec-48#p16","section_id":"sec-48","kind":"paragraph","text":"Your healthcare provider may tell you to decrease your dose, temporarily stop or completely stop taking KISQALI if you develop certain serious side effects during treatment with KISQALI. See “What are the possible side effects of KISQALI?” for more information about side effects.","ordinal":1},{"id":"sec-48#p42","section_id":"sec-48","kind":"list_item","text":"Do not change your dose or stop taking KISQALI without talking to your healthcare provider.","ordinal":2},{"id":"s1p2#p1","section_id":"s1p2","kind":"paragraph","text":"KISQALI is indicated for the treatment of adults with HR-positive, HER2-negative advanced or metastatic breast cancer in combination with:","ordinal":3},{"id":"s2p2#p45","section_id":"s2p2","kind":"paragraph","text":"If the strong inhibitor is discontinued, change the KISQALI dose (after at least 5 half-lives of the strong CYP3A inhibitor) to the dose used prior to the initiation of the strong CYP3A inhibitor [see Drug Interactions (7.1), Clinical Pharmacology (12.3)].","ordinal":4},{"id":"sec-48#p8","section_id":"sec-48","kind":"list_item","text":"Severe skin reactions. Tell your healthcare provider or get medical help right away if you get severe rash or rash that keeps getting worse, reddened skin, flu-like symptoms, skin pain or burning, blistering of the lips, eyes or mouth, blisters on the skin or skin peeling, with or without fever.","ordinal":5},{"id":"sec-20#p3","section_id":"sec-20","kind":"paragraph","text":"In addition, the pooled safety population described in the WARNINGS AND PRECAUTIONS reflects exposure to KISQALI in 1065 patients with advanced or metastatic breast cancer (MONALEESA-2, MONALEESA-3, MONALEESA-7), of whom 76% were exposed for 6 months or longer, and 62% were exposed for greater than one year. The most common (≥ 20%) adverse reactions, including laboratory abnormalities, were leukocytes decreased (95%), neutrophils decreased (93%), hemoglobin decreased (68%), lymphocytes decreased (66%), aspartate aminotransferase increased (55%), gamma-glutamyl transferase increased (53%), alanine aminotransferase increased (52%), infections (47%), nausea (47%), creatinine increased (42%), fatigue (35%), platelets decreased (34%), diarrhea (33%), vomiting (29%), headache (27%), constipation (25%), alopecia (25%), cough (24%), rash (24%), back pain (24%), and glucose serum decreased (20%).","ordinal":6},{"id":"s2p2#p21","section_id":"s2p2","kind":"table_row","text":"Table 4: Dose Modification and Management for QT Prolongation | Early breast cancer: If QTcF > 480 ms recurs, interrupt KISQALI treatment and wait until QTcF resolves to ≤ 480 ms, then resume at next lower dose level.","ordinal":7},{"id":"s2p2#p22","section_id":"s2p2","kind":"table_row","text":"Table 4: Dose Modification and Management for QT Prolongation | > 500 ms | Early breast cancer: Interrupt KISQALI treatment and wait until QTcF resolves to ≤ 480 ms, then resume at next lower dose level. If QTcF > 500 ms recurs, discontinue KISQALI.","ordinal":8},{"id":"s2p2#p26","section_id":"s2p2","kind":"table_row","text":"Table 5: Dose Modification and Management for Hepatobiliary Toxicity | AST and/or ALT elevations from baseline*, WITHOUT increase in total bilirubin above 2 x ULN [see Warnings and Precautions (5.5)] | Grade 1 (> ULN – 3 x ULN): No dose adjustment is required. | Grade 2 (> 3 to 5 x ULN): Baseline* at < Grade 2: Dose interruption until recovery to ≤ baseline grade, then resume KISQALI at same dose level. If Grade 2 recurs, resume KISQALI at next lower dose level. ----------------------------- Baseline* at Grade 2: No dose interruption. | Grade 3 (> 5 to 20 x ULN): Dose interruption until recovery to ≤ baseline* grade, then resume at next lower dose level. If Grade 3 recurs, discontinue KISQALI. | Grade 4 (> 20 x ULN): Discontinue KISQALI.","ordinal":9},{"id":"s5p3#p1","section_id":"s5p3","kind":"paragraph","text":"KISQALI has been shown to prolong the QT interval in a concentration-dependent manner [see Clinical Pharmacology (12.2)].","ordinal":10},{"id":"s5p3#p4","section_id":"s5p3","kind":"list_item","text":"uncontrolled or significant cardiac disease, recent myocardial infarction, heart failure, unstable angina, bradyarrhythmias, uncontrolled hypertension, high degree atrioventricular block, severe aortic stenosis, or uncontrolled hypothyroidism;","ordinal":11},{"id":"sec-45#p28","section_id":"sec-45","kind":"table","text":"$25","ordinal":12},{"id":"sec-44#p13","section_id":"sec-44","kind":"paragraph","text":"Participants were randomized to receive KISQALI 400 mg plus a non-steroidal aromatase inhibitor (NSAI, letrozole or anastrozole) or NSAI only, and goserelin as indicated. Randomization was stratified by Anatomic Stage, prior treatment (neoadjuvant versus adjuvant chemotherapy), menopausal status (premenopausal and males versus postmenopausal) and region (North America/Western Europe/Oceania versus rest of the world).","ordinal":13},{"id":"sec-20#p40","section_id":"sec-20","kind":"paragraph","text":"The safety of KISQALI was evaluated in MONALEESA-2, a clinical trial of 668 postmenopausal women receiving KISQALI plus letrozole or placebo plus letrozole [see Clinical Studies (14)]. The median duration of exposure to KISQALI plus letrozole was 13 months with 58% of patients exposed for ≥ 12 months.","ordinal":14},{"id":"sec-20#p117","section_id":"sec-20","kind":"paragraph","text":"The safety of KISQALI was evaluated in MONALEESA-3, a clinical trial of 724 postmenopausal women receiving KISQALI plus fulvestrant or placebo plus fulvestrant [see Clinical Studies (14)]. The median duration of exposure to KISQALI plus fulvestrant was 15.8 months with 58% of patients exposed for ≥ 12 months.","ordinal":15},{"id":"s1#p2","section_id":"s1","kind":"highlights","text":"in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative stage II and III early breast cancer at high risk of recurrence. (1)","ordinal":16},{"id":"s1#p3","section_id":"s1","kind":"highlights","text":"for the treatment of adults with HR-positive, HER2-negative advanced or metastatic breast cancer in combination with:","ordinal":17},{"id":"sec-44#p2","section_id":"sec-44","kind":"paragraph","text":"Adults with HR-positive, HER2-negative Stage II and III Early Breast Cancer at High Risk of Recurrence","ordinal":18},{"id":"sec-20#p5","section_id":"sec-20","kind":"paragraph","text":"Adults with HR-positive, HER2-negative Stage II and III Early Breast Cancer at High Risk of Recurrence","ordinal":19},{"id":"sec-48#p73","section_id":"sec-48","kind":"paragraph","text":"For more information, go to www.KISQALI.com or call 1-888-669-6682.","ordinal":20},{"id":"sec-48#p59","section_id":"sec-48","kind":"paragraph","text":"Tell your healthcare provider if you have any side effect that bothers you or that does not go away.","ordinal":21},{"id":"sec-48#p60","section_id":"sec-48","kind":"paragraph","text":"These are not all of the possible side effects of KISQALI. For more information, ask your healthcare provider or pharmacist.","ordinal":22},{"id":"s5p1#p1","section_id":"s5p1","kind":"paragraph","text":"Severe, life-threatening, or fatal interstitial lung disease (ILD) and/or pneumonitis can occur in patients treated with KISQALI and other CDK 4/6 inhibitors.","ordinal":23},{"id":"sec-48#p14","section_id":"sec-48","kind":"paragraph","text":"o loss of appetite o pain on the upper right side of your stomach area (abdomen) o bleeding or bruising more easily than normal","ordinal":24},{"id":"sec-48#p12","section_id":"sec-48","kind":"list_item","text":"Liver problems. KISQALI can cause serious liver problems. Your healthcare provider should do blood tests to check your liver before and during treatment with KISQALI. Tell your healthcare provider right away if you get any of the following signs and symptoms of liver problems:","ordinal":25},{"id":"sec-48#p39","section_id":"sec-48","kind":"paragraph","text":"Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements. KISQALI and other medicines may affect each other causing side effects. Know the medicines you take. Keep a list of them to show your healthcare provider or pharmacist when you get a new medicine.","ordinal":26},{"id":"s5p4#p1","section_id":"s5p4","kind":"paragraph","text":"Avoid use of tamoxifen with KISQALI. In MONALEESA-7, the observed mean QTcF increase from baseline was > 10 ms higher in the tamoxifen plus placebo subgroup compared with the non-steroidal aromatase inhibitors (NSAIs) plus placebo subgroup. In the placebo arm, an increase of > 60 ms from baseline occurred in 6/90 (7%) of patients receiving tamoxifen, and in no patients receiving an NSAI. An increase of > 60 ms from baseline in the QTcF interval was observed in 14/87 (16%) of patients in the KISQALI and tamoxifen combination and in 18/245 (7%) of patients receiving KISQALI plus an NSAI [see Clinical Pharmacology (12.2)].","ordinal":27},{"id":"s1p1#p1","section_id":"s1p1","kind":"paragraph","text":"KISQALI is indicated in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative stage II and III early breast cancer at high risk of recurrence.","ordinal":28}]},"exhibits":[{"file":"data/cases/2025-09-09_KISQALI_188751/exhibit-1.pdf","name":"Exhibit 1","url":"https://www.fda.gov/media/188745/download","piece":{"id":"3962f217a3f305e0","filename":"exhibit-1.pdf","media_type":"application/pdf","pages":[{"index":0,"width":960,"height":1280.25,"source":"mixed","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/0.jpg"},{"index":1,"width":960,"height":1280.25,"source":"ocr","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/1.jpg"},{"index":2,"width":960,"height":1280.25,"source":"ocr","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/2.jpg"},{"index":3,"width":960,"height":1280.25,"source":"ocr","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/3.jpg"},{"index":4,"width":960,"height":1280.25,"source":"ocr","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/4.jpg"},{"index":5,"width":960,"height":1280.25,"source":"ocr","image":"pages/2025-09-09_KISQALI_188751/exhibit-1/5.jpg"}],"text":"$26","page_spans":[[0,0,405],[1,406,1644],[2,1645,4284],[3,4285,6210],[4,6211,7748],[5,7749,10014]]},"report":{"run":{"run_id":"993d39452030","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:37:40+00:00","duration_ms":68930,"llm_calls":5,"cost_usd":0.200024,"steps":["extract","retrieve","measure","judge","verify","judge","verify","risk","assemble"]},"piece_id":"3962f217a3f305e0","label":{"setid":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8","version":25,"effective_date":"20250728","title":"KISQALI ® (ribociclib) tablets, for oral use Initial U.S. Approval: 2017","brand":"KISQALI"},"claims":[{"id":"c1","text":"...a pill that stops cancer from growing...","start":1343,"end":1386,"page":1,"bbox":[524.5,924,881.5,969.5],"kind":"efficacy"},{"id":"c2","text":"...and can help me live longer.","start":1950,"end":1981,"page":2,"bbox":[525.5,87.5,886,109],"kind":"efficacy"},{"id":"c3","text":"Since then, I drove cross country...","start":2246,"end":2282,"page":2,"bbox":[523.5,364,921,387],"kind":"quality_of_life"},{"id":"c4","text":"...finished a degree...","start":3512,"end":3535,"page":2,"bbox":[525.5,650,809.5,672],"kind":"quality_of_life"},{"id":"c5","text":"...and finally saw my favorite band.","start":3895,"end":3931,"page":2,"bbox":[525,927,922,949.5],"kind":"quality_of_life"},{"id":"c6","text":"Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAI alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived 58.7 months vs 47.7 months on an NSAl and goserelin alone.","start":4370,"end":4600,"page":3,"bbox":[76.5,319,318.5,343.5],"kind":"efficacy"},{"id":"c7","text":"KISQALI with an aromatase inhibitor is for adults with HR-positive, HER2- negative metastatic breast cancer.","start":4635,"end":4743,"page":3,"bbox":[514.5,103.5,887,169],"kind":"indication"},{"id":"c8","text":"Postmenopausal women taking KISQALI plus an NSAI lived for 63.9 months vs 51.4 months on an NSAl alone. Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAl and goserelin alone.","start":4785,"end":5019,"page":3,"bbox":[514,191,924.5,320],"kind":"efficacy"},{"id":"c9","text":"I'm more than just breast cancer, and I have a lot more to go.","start":9195,"end":9257,"page":5,"bbox":[523.5,913.5,945.5,959],"kind":"quality_of_life"},{"id":"c10","text":"More life for living","start":9258,"end":9278,"page":5,"bbox":[352,995,472,1015],"kind":"efficacy"},{"id":"c11","text":"Get started for as little as $0.*","start":9509,"end":9542,"page":5,"bbox":[385,1121.5,442.5,1143.5],"kind":"other"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"overstated","categories":["EFF"],"severity":"must_fix","message":"The claim says the pill 'stops cancer from growing,' implying the disease is halted for all patients. The PI reports a delay in progression (hazard ratio 0.556) in a population where 27.8% still had events, not that cancer stops growing.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7","passage_id":"sec-45#p7","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":1,"score":0,"quote":"Median (months, 95% CI) | KISQALI + Letrozole N = 334: NR (19.3 – NR) | Placebo + Letrozole N = 334: 14.7 (13.0 – 16.5)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p16","passage_id":"sec-48#p16","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":2,"score":8.307683,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p42","passage_id":"sec-48#p42","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":3,"score":7.826408,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1p2#p1","passage_id":"s1p2#p1","section_id":"s1p2","section_title":"1.2 Advanced or Metastatic Breast Cancer","rank":4,"score":2.12018,"quote":null}],"omitted":[],"suggestion":"KISQALI plus an aromatase inhibitor increased progression-free survival compared with an aromatase inhibitor alone in adults with HR-positive, HER2-negative advanced or metastatic breast cancer."},{"id":"f2","claim_id":"c2","verdict":"overstated","categories":["EFF","SEC"],"severity":"must_fix","message":"A survival claim is not supported as a general benefit. The PI reports overall survival as a secondary endpoint, with a median of 63.9 vs 51.4 months in MONALEESA-2 and a hazard ratio of 0.765. The claim is first-person and unqualified, implying it applies to every patient.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7","passage_id":"sec-45#p7","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":1,"score":0,"quote":"Median (months, 95% CI) | KISQALI + Letrozole N = 334: 63.9 (52.4, 71.0) | Placebo + Letrozole N = 334: 51.4 (47.2, 59.7)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s2p2#p45","passage_id":"s2p2#p45","section_id":"s2p2","section_title":"2.2 Dose Modifications","rank":2,"score":6.284642,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p8","passage_id":"sec-48#p8","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":3,"score":5.995199,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p3","passage_id":"sec-20#p3","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":4,"score":3.29862,"quote":null}],"omitted":[],"suggestion":"In postmenopausal women in MONALEESA-2, median overall survival (a secondary endpoint) was 63.9 months with KISQALI plus letrozole vs 51.4 months with placebo plus letrozole."},{"id":"f3","claim_id":"c3","verdict":"unsupported","categories":["QOL"],"severity":"review","message":"The claim implies that treatment lets patients travel and be active. None of the listed passages report a functional, activity or quality of life outcome; they cover QT prolongation and dose modification only.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s2p2#p21","passage_id":"s2p2#p21","section_id":"s2p2","section_title":"2.2 Dose Modifications","rank":1,"score":3.977325,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s2p2#p22","passage_id":"s2p2#p22","section_id":"s2p2","section_title":"2.2 Dose Modifications","rank":2,"score":3.794147,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s2p2#p26","passage_id":"s2p2#p26","section_id":"s2p2","section_title":"2.2 Dose Modifications","rank":3,"score":3.608242,"quote":null}],"omitted":[],"suggestion":null},{"id":"f4","claim_id":"c4","verdict":"unsupported","categories":["QOL"],"severity":"must_fix","message":"The claim implies that treatment lets patients achieve life goals such as finishing a degree. The PI reports no quality of life or functional outcomes, and the listed passages concern QT prolongation risk.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p3#p1","passage_id":"s5p3#p1","section_id":"s5p3","section_title":"5.3 QT Interval Prolongation","rank":1,"score":0,"quote":"KISQALI has been shown to prolong the QT interval in a concentration-dependent manner"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p3#p4","passage_id":"s5p3#p4","section_id":"s5p3","section_title":"5.3 QT Interval Prolongation","rank":2,"score":6.688271,"quote":null}],"omitted":[],"suggestion":null},{"id":"f5","claim_id":"c5","verdict":"unsupported","categories":["QOL"],"severity":"review","message":"The claim implies a quality of life benefit (enjoying leisure activities). No PI passage was retrieved for it, and the PI does not report a patient reported outcome supporting it.","measurements":[],"evidence":[],"omitted":[],"suggestion":null},{"id":"f6","claim_id":"c6","verdict":"overstated","categories":["EFF","QNT","SUP"],"severity":"must_fix","message":"The 63.9 vs 51.4 month figures are median overall survival in MONALEESA-2 (KISQALI plus letrozole vs placebo plus letrozole), and the claim drops the letrozole comparator and the median framing, implying people 'lived for' that long. For premenopausal women (MONALEESA-7), the PI reports median overall survival as not reached for KISQALI vs 40.7 months for placebo; the PI does not report 58.7 or 47.7 months, so those figures are unsupported.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"47.7 months\". Found in the linked passages: \"63.9 months\", \"51.4 months\", \"58.7 months\"."},{"check":"timing_claim","status":"flag","detail":"Speed or durability language: duration \"for 63.9 months\". The label gives no time to response or duration."},{"check":"comparative_without_h2h","status":"flag","detail":"Comparative language \"vs\"; no linked label passage reports this comparison."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"KISQALI is indicated in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative st...\""}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7","passage_id":"sec-45#p7","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":1,"score":0,"quote":"Median (months, 95% CI) | KISQALI + Letrozole N = 334: 63.9 (52.4, 71.0) | Placebo + Letrozole N = 334: 51.4 (47.2, 59.7)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p28","passage_id":"sec-45#p28","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":2,"score":10.190806,"quote":"Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-44#p13","passage_id":"sec-44#p13","section_id":"sec-44","section_title":"14.1 Early Breast Cancer","rank":3,"score":15.143453,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p40","passage_id":"sec-20#p40","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":4,"score":15.137042,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p117","passage_id":"sec-20#p117","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":5,"score":15.137042,"quote":null}],"omitted":[],"suggestion":"In MONALEESA-2, median overall survival was 63.9 months with KISQALI plus letrozole vs 51.4 months with placebo plus letrozole (HR 0.765). Remove the premenopausal figures, or use the PI's MONALEESA-7 results (median not reached vs 40.7 months; HR 0.699)."},{"id":"f7","claim_id":"c7","verdict":"overstated","categories":["IND"],"severity":"must_fix","message":"The statement omits the required line of therapy. For advanced or metastatic disease, the PI limits use to an aromatase inhibitor as initial endocrine-based therapy, or fulvestrant as initial therapy or after progression on endocrine therapy. It also says nothing of the separate early breast cancer indication.","measurements":[{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"adults\"."}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p2","passage_id":"s1#p2","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":27.181615,"quote":"in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative stage II and III early breast cancer at high risk of recurrence."},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1#p3","passage_id":"s1#p3","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":2,"score":33.048341,"quote":"for the treatment of adults with HR-positive, HER2-negative advanced or metastatic breast cancer in combination with:"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1p2#p1","passage_id":"s1p2#p1","section_id":"s1p2","section_title":"1.2 Advanced or Metastatic Breast Cancer","rank":3,"score":31.58498,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-44#p2","passage_id":"sec-44#p2","section_id":"sec-44","section_title":"14.1 Early Breast Cancer","rank":4,"score":28.733221,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p5","passage_id":"sec-20#p5","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":5,"score":27.656979,"quote":null}],"omitted":[],"suggestion":"KISQALI is indicated in combination with an aromatase inhibitor as initial endocrine-based therapy for adults with HR-positive, HER2-negative advanced or metastatic breast cancer."},{"id":"f8","claim_id":"c8","verdict":"overstated","categories":["EFF","QNT","SUP"],"severity":"must_fix","message":"The 63.9 vs 51.4 month figures are median overall survival in MONALEESA-2 with letrozole, presented as the time women 'lived' on an NSAI. For premenopausal women, the PI reports median overall survival as not reached for KISQALI vs 40.7 months for placebo; the PI does not report 58.7 or 47.7 months, so those figures are unsupported.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"47.7 months\". Found in the linked passages: \"63.9 months\", \"51.4 months\", \"58.7 months\"."},{"check":"timing_claim","status":"flag","detail":"Speed or durability language: duration \"for 63.9 months\", \"for 58.7 months\". The label gives no time to response or duration."},{"check":"comparative_without_h2h","status":"flag","detail":"Comparative language \"vs\"; no linked label passage reports this comparison."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"KISQALI is indicated in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative st...\""}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p7","passage_id":"sec-45#p7","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":1,"score":0,"quote":"Median (months, 95% CI) | KISQALI + Letrozole N = 334: 63.9 (52.4, 71.0) | Placebo + Letrozole N = 334: 51.4 (47.2, 59.7)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-45#p28","passage_id":"sec-45#p28","section_id":"sec-45","section_title":"14.2 Advanced or Metastatic Breast Cancer","rank":2,"score":10.190806,"quote":"Median (months, 95% CI) | KISQALI + NSAI + Goserelin N = 248: NR (NR, NR) | Placebo + NSAI + Goserelin N = 247: 40.7 (37.4, NR)"},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-44#p13","passage_id":"sec-44#p13","section_id":"sec-44","section_title":"14.1 Early Breast Cancer","rank":3,"score":15.143453,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p40","passage_id":"sec-20#p40","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":4,"score":15.137042,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-20#p117","passage_id":"sec-20#p117","section_id":"sec-20","section_title":"6.1 Clinical Trials Experience","rank":5,"score":15.137042,"quote":null}],"omitted":[],"suggestion":"In MONALEESA-2, median overall survival was 63.9 months with KISQALI plus letrozole vs 51.4 months with placebo plus letrozole (HR 0.765). Remove the premenopausal figures, or use the PI's MONALEESA-7 results (median not reached vs 40.7 months; HR 0.699)."},{"id":"f9","claim_id":"c9","verdict":"unsupported","categories":["QOL","EFF"],"severity":"review","message":"The statement implies that treatment lets patients live well beyond their cancer and have much more life ahead, a quality of life and survival benefit. None of the listed PI passages reports patient-reported outcomes, quality of life or survival results that support this implication.","measurements":[{"check":"comparative_without_h2h","status":"flag","detail":"Comparative language \"more than\" against \"just\"; no linked label passage reports this comparison."}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p73","passage_id":"sec-48#p73","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":1,"score":13.470929,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p59","passage_id":"sec-48#p59","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":2,"score":7.826408,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p60","passage_id":"sec-48#p60","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":3,"score":5.553262,"quote":null}],"omitted":[],"suggestion":"Remove the implied life-extension and quality of life message, or replace it with a statement of an endpoint the PI reports (for example, the PI's reported efficacy results for the approved population)."},{"id":"f10","claim_id":"c10","verdict":"unsupported","categories":["EFF","QOL"],"severity":"must_fix","message":"\"More life for living\" implies longer survival and a better daily life, but none of the listed PI passages reports survival or quality of life results. The PI describes serious and sometimes fatal risks such as ILD/pneumonitis that this tagline does not reflect.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p1#p1","passage_id":"s5p1#p1","section_id":"s5p1","section_title":"5.1 Interstitial Lung Disease/Pneumonitis","rank":1,"score":4.694527,"quote":"Severe, life-threatening, or fatal interstitial lung disease (ILD) and/or pneumonitis can occur in patients treated with KISQALI and other CDK 4/6 inhibitors."},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p73","passage_id":"sec-48#p73","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":2,"score":5.644521,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p60","passage_id":"sec-48#p60","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":3,"score":5.553262,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p14","passage_id":"sec-48#p14","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":4,"score":5.379319,"quote":null}],"omitted":[],"suggestion":"Remove the tagline or replace it with a statement of an efficacy endpoint the PI reports, presented with the approved population and balanced risk information."},{"id":"f11","claim_id":"c11","verdict":"needs_other_reference","categories":["OTHER"],"severity":"review","message":"The co-pay offer is a financial program claim. None of the listed PI passages addresses cost or eligibility, so it cannot be checked against the PI and must be verified against the program's terms and conditions.","measurements":[],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p8","passage_id":"sec-48#p8","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":1,"score":7.348379,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p12","passage_id":"sec-48#p12","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":2,"score":5.528342,"quote":null},{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:sec-48#p39","passage_id":"sec-48#p39","section_id":"sec-48","section_title":"PATIENT INFORMATION","rank":3,"score":5.030582,"quote":null}],"omitted":[],"suggestion":null},{"id":"f12","claim_id":null,"verdict":"risk_omitted","categories":["RISK"],"severity":"must_fix","message":"The piece does not communicate 5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen from the PI, so it omits material risk information.","measurements":[{"check":"risk_presented","status":"pass","detail":"5.1 Interstitial Lung Disease/Pneumonitis: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.2 Severe Cutaneous Adverse Reactions: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.3 QT Interval Prolongation: communicated in the piece"},{"check":"risk_presented","status":"flag","detail":"5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen: not found in the piece"},{"check":"risk_presented","status":"pass","detail":"5.5 Hepatotoxicity: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.6 Neutropenia: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.7 Embryo-Fetal Toxicity: communicated in the piece"}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s5p4#p1","passage_id":"s5p4#p1","section_id":"s5p4","section_title":"5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen","rank":1,"score":0,"quote":"Avoid use of tamoxifen with KISQALI."}],"omitted":["5.4 Increased QT Prolongation with Concomitant Use of Tamoxifen"],"suggestion":null},{"id":"f13","claim_id":null,"verdict":"indication_incomplete","categories":["IND"],"severity":"review","message":"The piece's indication is accurate for the first-line NSAI combination in metastatic disease and does not broaden the PI. It narrows it by omitting 'advanced', the fulvestrant combination, and the adjuvant indication, and the spoken line at 00:23-00:29 drops the first-line limitation.","measurements":[{"check":"indication_scope","status":"flag","detail":"Missing or broadened: The piece says only 'metastatic' and omits 'advanced' breast cancer from the PI's 'advanced or metastatic' population.; The piece does not mention the fulvestrant combination (as initial endocrine-based therapy or after progression on endocrine therapy). This narrows the indication.; The piece does not mention the adjuvant indication for stage II and III early breast cancer a"}],"evidence":[{"anchor":"aaeaef94-f3f5-4367-8ea2-b181d7be2da8:v25:s1p1#p1","passage_id":"s1p1#p1","section_id":"s1p1","section_title":"1.1 Early Breast Cancer","rank":1,"score":0,"quote":"KISQALI is indicated in combination with an aromatase inhibitor for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative stage II and III early breast cancer at high "}],"omitted":[],"suggestion":null}],"summary":{"must_fix":8,"review":5,"pass":0,"by_category":{"EFF":6,"IND":2,"OTHER":1,"QNT":2,"QOL":5,"RISK":1,"SEC":1,"SUP":2}}},"vault_path":"vault/2025-09-09_KISQALI_188751/exhibit-1.json","vault_counts":{"anchor__sys":18,"document_link__sys":7,"note__sys":13}}],"matches":[{"record_id":"2025-09-09_KISQALI_188751#r1","letter_id":"2025-09-09_KISQALI_188751","kind":"claim","unit":true,"gold_categories":["EFF","SEC","QNT"],"claim_text":"Premenopausal women taking KISQALI with an NSAI and goserelin lived for 58.7 months vs 47.7 months on an NSAI and goserelin alone","matched":true,"match_score":0.955,"exhibit":0,"claim_id":"c8","finding_id":"f8","verdict":"overstated","predicted_categories":["EFF","QNT","SUP"],"caught":true,"category_overlap":true,"link_top1":true,"link_top3":true,"baseline_top1":false,"baseline_top3":true},{"record_id":"2025-09-09_KISQALI_188751#r2","letter_id":"2025-09-09_KISQALI_188751","kind":"presentation","unit":false,"gold_categories":["EFF"],"claim_text":null}]}}]}]
+17:["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js","async":true}]
+18:["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js","async":true}]
+19:["$","$L27",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+a:300
+28:null
+22:true
+a:C
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+21:"$undefined"
+1a:"$undefined"

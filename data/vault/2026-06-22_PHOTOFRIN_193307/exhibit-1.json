@@ -1,0 +1,1272 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf",
+  "version": 15,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 91666,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "f2cd9ce8005ea118",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 followed by up to two non-thermal applications of 630 nm laser light.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 64767,
+      "text_end_index__sys": 64836
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 The first stage of PDT is the intravenous injection of PHOTOFRIN at 2 mg/kg.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1035,
+      "text_end_index__sys": 1111
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 *Whenever possible, the BE segment selected for treatment should include normal tissue margins of a few millimeters at the proximal and ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8542,
+      "text_end_index__sys": 8690
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 repeated, if needed, after gentle debridement of residual tumor 96-120 hours after initial injection",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 108,
+      "text_end_index__sys": 208
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 repeated, if needed, with a light dose of 50 J/cm of fiber optic diffuser length 96-120 hours after initial injection",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 108,
+      "text_end_index__sys": 225
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Tumor selectivity in treatment occurs through a combination of selective retention of PHOTOFRIN and selective delivery of light.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 60003,
+      "text_end_index__sys": 60131
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Clearance from a variety of tissues occurs over 40 to 72 hours, but tumors, skin, and organs of the reticuloendothelial system (includi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 61977,
+      "text_end_index__sys": 62176
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 The recommended dosage of PHOTOFRIN is 2 mg/kg of body weight administered as a single slow intravenous injection over 3 to 5 minutes.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2762,
+      "text_end_index__sys": 2896
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 Light is delivered to the tumor by cylindrical OPTIGUIDE™ fiber optic diffusers passed through the operating channel of an endoscope/bro",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2047,
+      "text_end_index__sys": 2193
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 PHOTOFRIN ® is indicated for the palliation of patients with completely obstructing esophageal cancer, or of patients with partially obs",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 46,
+      "text_end_index__sys": 318
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.2 PHOTOFRIN is indicated for the treatment of microinvasive endobronchial non-small-cell lung cancer (NSCLC) in patients for whom surgery ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 344,
+      "text_end_index__sys": 515
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Tumor death also occurs through ischemic necrosis secondary to vascular occlusion that appears to be partly mediated by thromboxane A2 ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 60496,
+      "text_end_index__sys": 60639
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 For treatment of esophageal cancer, optional debridement of residua could be performed via endoscopy 96-120 hours after PHOTOFRIN adminis",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 65398,
+      "text_end_index__sys": 65686
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 Before providing a second laser light treatment, the residual tumor should be debrided.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 5961,
+      "text_end_index__sys": 6048
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 Laser light dose of 300 J/cm of fiber optic diffuser length 40–50 hours following injection with PHOTOFRIN; repeated, if needed, 96-120 ho",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 165
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 A second laser light application may be given to a previously treated segment that shows a skip area, using a short, 2.5 cm, fiber optic",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13845,
+      "text_end_index__sys": 14069
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Serious and sometimes fatal gastrointestinal and esophageal necrosis and perforation can occur following treatment with PHOTOFRIN with P",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 17202,
+      "text_end_index__sys": 17341
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Patients with large, centrally located tumors, cavitating tumors, or extensive tumors extrinsic to the bronchus are at high risk for fat",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 17601,
+      "text_end_index__sys": 17759
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 The long-term effect of PDT on HGD in BE is unknown.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 18046,
+      "text_end_index__sys": 18098
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 If PDT is to be used before or after radiotherapy, allot sufficient time between the two therapies to ensure that the inflammatory respo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 21098,
+      "text_end_index__sys": 21322
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 As a result of PDT treatment, patients may complain of substernal chest pain because of inflammatory responses within the area of treatm",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 21701,
+      "text_end_index__sys": 21841
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 PHOTOFRIN followed by PDT can cause treatment-induced inflammation and obstruct the main airway.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 21992,
+      "text_end_index__sys": 22088
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Esophageal strictures occurred in 122 of 318 (38%) patients enrolled in three clinical studies of patients who received PHOTOFRIN with P",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 22851,
+      "text_end_index__sys": 23007
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 Hepatic or renal impairment will likely prolong the elimination of porfimer sodium leading to higher rates of toxicity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24790,
+      "text_end_index__sys": 24909
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 Thromboembolic events can occur following photodynamic therapy with PHOTOFRIN.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25115,
+      "text_end_index__sys": 25193
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.12 Based on animal studies, PHOTOFRIN may cause embryo-fetal toxicity when administered to a pregnant woman.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25412,
+      "text_end_index__sys": 25517
+     }
+    }
+   ],
+   "anchor_keys": [
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p10",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p6",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p8",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L5639d6ed-199e-4e2d-b5ef-12a0c058ab35#p3",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Le39687f4-c941-4536-9410-aee3d92e021b#p2",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p3",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L5cdc6f22-c27c-42cd-b7f8-053a73fb12a9#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L7614e5de-e1b0-4edf-b442-56e8fd0431bc#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p2",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p5",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p4",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p45",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L2481f0e1-4859-4471-8795-d4e6799a88b5#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L8be829d7-9614-4b36-8060-df6dd59ff1d4#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lce25d422-8312-4f02-a1be-9bf3cb5f04a0#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L3d60d9a6-f67a-44a5-a7cb-149bfa1519ba#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lce42e79d-104f-4336-a7e7-d3da54764ad6#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lc22693bb-ec32-4665-badb-89c3b7f16341#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L570bdc63-3657-439a-907f-b1f42f2fa1f5#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L3885e933-5da1-4650-8209-3392779e0c7a#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L6e1424ae-d877-4f30-9949-1f11371c5806#p1",
+    "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L335f05e3-3504-4abd-9c03-3cd2fa322dc8#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A 630 nanometer PDT laser Photofrin (porfimer sodium) for injection.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       611.7,
+       435.86,
+       611.7,
+       59.85,
+       598.09,
+       435.86,
+       598.09
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And an optic guide, fiber optic diffuser.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       569.49,
+       271.34,
+       569.49,
+       59.85,
+       555.89,
+       271.34,
+       555.89
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p10}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Laser treatment may be repeated up to 120 hours five days after injection if residual tumor remains.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       527.25,
+       550.32,
+       527.25,
+       59.85,
+       513.64,
+       550.32,
+       513.64,
+       59.85,
+       513.25,
+       110.11,
+       513.25,
+       59.85,
+       499.65,
+       110.11,
+       499.65
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI says a second laser treatment may be given 96 to 120 hours after injection, and in endobronchial cancer only after debridement of residual tumor. The claim gives only the upper limit and omits the 96-hour earliest time and the debridement step. It also equates 120 hours with five days.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       527.25,
+       550.32,
+       527.25,
+       59.85,
+       513.64,
+       550.32,
+       513.64,
+       59.85,
+       513.25,
+       110.11,
+       513.25,
+       59.85,
+       499.65,
+       110.11,
+       499.65
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PDT with Photofrin treats visible and non-visible tumor margins along with buried lesions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       471.05,
+       544.58,
+       471.05,
+       59.85,
+       457.44,
+       544.58,
+       457.44
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim says PDT treats visible and non-visible tumor margins and buried lesions, but the PI reports no results for margins or buried lesions. The PI describes tumor response by endoscopic or bronchoscopic visibility and says only that tumor selectivity comes from selective retention of the drug and selective delivery of light.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       471.05,
+       544.58,
+       471.05,
+       59.85,
+       457.44,
+       544.58,
+       457.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Photofrin is selectively retained in tumor cells versus healthy tissue.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       428.84,
+       428.41,
+       428.84,
+       59.85,
+       415.23,
+       428.41,
+       415.23
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L5639d6ed-199e-4e2d-b5ef-12a0c058ab35#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The PI says tumors retain porfimer sodium longer, but skin and reticuloendothelial organs also retain it. The claim contrasts tumor only with healthy tissue and omits skin retention, which underlies photosensitivity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       428.84,
+       428.41,
+       428.84,
+       59.85,
+       415.23,
+       428.41,
+       415.23
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Photofrin is administered intravenously 2 milligrams per kilogram over the course of three to 5 minutes.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       59.85,
+       91.45,
+       544.85,
+       91.45,
+       59.85,
+       77.84,
+       544.85,
+       77.84,
+       59.85,
+       77.34,
+       133.25,
+       77.34,
+       59.85,
+       63.74,
+       133.25,
+       63.74
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Le39687f4-c941-4536-9410-aee3d92e021b#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "While cancerous and normal tissues both initially absorb Photofrin, the drug is subsequently selectively retained in the tumor cells while being flushed out of the adjacent healthy tissue.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       715.53,
+       484.07,
+       715.53,
+       59.85,
+       701.93,
+       484.07,
+       701.93,
+       59.85,
+       701.43,
+       549.9,
+       701.43,
+       59.85,
+       687.82,
+       549.9,
+       687.82,
+       59.85,
+       687.43,
+       141.49,
+       687.43,
+       59.85,
+       673.82,
+       141.49,
+       673.82
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L5639d6ed-199e-4e2d-b5ef-12a0c058ab35#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI says clearance from tissues takes 40 to 72 hours and that skin and reticuloendothelial organs also retain the drug. The claim implies healthy tissue is flushed out and omits that skin retains it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       715.53,
+       484.07,
+       715.53,
+       59.85,
+       701.93,
+       484.07,
+       701.93,
+       59.85,
+       701.43,
+       549.9,
+       701.43,
+       59.85,
+       687.82,
+       549.9,
+       687.82,
+       59.85,
+       687.43,
+       141.49,
+       687.43,
+       59.85,
+       673.82,
+       141.49,
+       673.82
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Stage 2 of photodynamic therapy occurs 40 to 50 hours after photo for an injection.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       645.22,
+       512.19,
+       645.22,
+       59.85,
+       631.62,
+       512.19,
+       631.62
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "To begin this process, an Opti Guide fiber optic diffuser is placed down the working channel of the endoscope.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       603.02,
+       511.8,
+       603.02,
+       59.85,
+       589.41,
+       511.8,
+       589.41,
+       59.85,
+       589.02,
+       206.76,
+       589.02,
+       59.85,
+       575.41,
+       206.76,
+       575.41
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The Opti Guide fiber optic diffuser is placed in or near the tumor and a non-thermal red light is delivered.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       546.78,
+       531.83,
+       546.78,
+       59.85,
+       533.17,
+       531.83,
+       533.17,
+       59.85,
+       532.67,
+       154.36,
+       532.67,
+       59.85,
+       519.06,
+       154.36,
+       519.06
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:Lfb62227c-8210-4897-ad66-e183a7006067#p3}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The selectivity of Photofrin allows it to self-target tumors that are partially or completely obstructing the esophagus as well as non-visible tumors that are buried deeper into the tissue.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       490.57,
+       532.19,
+       490.57,
+       59.85,
+       476.97,
+       532.19,
+       476.97,
+       59.85,
+       476.47,
+       533.66,
+       476.47,
+       59.85,
+       462.86,
+       533.66,
+       462.86,
+       59.85,
+       462.36,
+       98.6,
+       462.36,
+       59.85,
+       448.76,
+       98.6,
+       448.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L5cdc6f22-c27c-42cd-b7f8-053a73fb12a9#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L7614e5de-e1b0-4edf-b442-56e8fd0431bc#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, IND): The claim says Photofrin self-targets partially or completely obstructing esophageal tumors and deeper non-visible tumors. The PI limits the esophageal indication to palliation of completely obstructing tumors, or partially obstructing tumors that cannot be satisfactorily treated with Nd:YAG laser. It reports no efficacy against tumors buried deeper in tissue.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       490.57,
+       532.19,
+       490.57,
+       59.85,
+       476.97,
+       532.19,
+       476.97,
+       59.85,
+       476.47,
+       533.66,
+       476.47,
+       59.85,
+       462.86,
+       533.66,
+       462.86,
+       59.85,
+       462.36,
+       98.6,
+       462.36,
+       59.85,
+       448.76,
+       98.6,
+       448.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The energy transfer generates reactive singlet oxygen which selectively destroys the cancer cells with up to a 6mm depth of ablation in a single direction or a diameter of up to 1.2cm.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       420.26,
+       519.94,
+       420.26,
+       59.85,
+       406.66,
+       519.94,
+       406.66,
+       59.85,
+       406.16,
+       545.7,
+       406.16,
+       59.85,
+       392.55,
+       545.7,
+       392.55,
+       59.85,
+       392.16,
+       99.95,
+       392.16,
+       59.85,
+       378.56,
+       99.95,
+       378.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI describes singlet oxygen and radical reactions, but it does not report a 6 mm depth of ablation or a 1.2 cm diameter. It also attributes tumor death partly to ischemic necrosis from vascular occlusion, and it does not describe apoptosis. The claim's specific measurements and its \"selectively destroys\" wording go beyond the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       420.26,
+       519.94,
+       420.26,
+       59.85,
+       406.66,
+       519.94,
+       406.66,
+       59.85,
+       406.16,
+       545.7,
+       406.16,
+       59.85,
+       392.55,
+       545.7,
+       392.55,
+       59.85,
+       392.16,
+       99.95,
+       392.16,
+       59.85,
+       378.56,
+       99.95,
+       378.56
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "This process triggers cancer cell apoptosis to begin.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       349.93,
+       344.74,
+       349.93,
+       59.85,
+       336.32,
+       344.74,
+       336.32
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): The PI describes radical reactions, singlet oxygen and ischemic necrosis as the basis of cell damage, and never mentions apoptosis. The claim presents an unsupported mechanism as established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       349.93,
+       344.74,
+       349.93,
+       59.85,
+       336.32,
+       344.74,
+       336.32
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The reactive oxygen species cause cell death.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       307.72,
+       313.57,
+       307.72,
+       59.85,
+       294.12,
+       313.57,
+       294.12
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Photodynamic therapy is proven to boost anti-tumor immunity and improves tumor cell immunogenicity, essentially training the body to attack the invading cancer.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       265.52,
+       528.82,
+       265.52,
+       59.85,
+       251.91,
+       528.82,
+       251.91,
+       59.85,
+       251.52,
+       468.48,
+       251.52,
+       59.85,
+       237.91,
+       468.48,
+       237.91
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SUP): The PI describes a photochemical mechanism and ischemic necrosis. It contains no data showing that PDT boosts anti-tumor immunity or improves tumor cell immunogenicity. \"Proven\" and \"training the body to attack the cancer\" are claims the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       265.52,
+       528.82,
+       265.52,
+       59.85,
+       251.91,
+       528.82,
+       251.91,
+       59.85,
+       251.52,
+       468.48,
+       251.52,
+       59.85,
+       237.91,
+       468.48,
+       237.91
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Excited states of Photofrin (porfimer sodium) for injection cause vasoconstriction which leads to vascular occlusion and additional tumor cell death.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       209.28,
+       532.07,
+       209.28,
+       59.85,
+       195.67,
+       532.07,
+       195.67,
+       59.85,
+       195.28,
+       382.92,
+       195.28,
+       59.85,
+       181.67,
+       382.92,
+       181.67
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L10338b62-0b79-4f57-8e9b-f3aa99d93b23#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI says vascular occlusion contributes to tumor death and appears to be only partly mediated by thromboxane A2 release. It does not state that excited states of Photofrin cause vasoconstriction, so the claim is more certain and specific than the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       209.28,
+       532.07,
+       209.28,
+       59.85,
+       195.67,
+       532.07,
+       195.67,
+       59.85,
+       195.28,
+       382.92,
+       195.28,
+       59.85,
+       181.67,
+       382.92,
+       181.67
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Following photodynamic therapy, debridement may be performed if residual tumor remains.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       153.07,
+       506.36,
+       153.07,
+       59.85,
+       139.47,
+       506.36,
+       139.47,
+       59.85,
+       138.97,
+       110.11,
+       138.97,
+       59.85,
+       125.36,
+       110.11,
+       125.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_741fe96a-7aa2-5d85-e053-2991aa0a9d22#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Additional laser applications may also be given up to 120 hours post infusion because the optic guide fiber optic diffuser provides a 360° area of treatment, diffuse circumferential disease is able to be easily treated with photodynamic therapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       96.87,
+       547.05,
+       96.87,
+       59.85,
+       83.26,
+       547.05,
+       83.26,
+       59.85,
+       82.76,
+       532.91,
+       82.76,
+       59.85,
+       69.16,
+       532.91,
+       69.16,
+       59.85,
+       68.66,
+       403.34,
+       68.66,
+       59.85,
+       55.05,
+       403.34,
+       55.05
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:id_link_7408235b-917c-ba5d-e053-2a91aa0a7656#p4}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:5c4841b4-fbc0-4163-8ee1-cb28629cbfbf:v15:L1b241d32-40b9-4a8b-80ef-5d752b3e6782#p45}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, ADM): The PI allows one repeat laser application 96-120 hours after the injection, not additional applications at any time up to 120 hours, and the PI says nothing about a 360° diffuser making diffuse circumferential disease easy to treat. The claim overstates how often light can be applied and implies an ease of treatment the PI does not report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       59.85,
+       96.87,
+       547.05,
+       96.87,
+       59.85,
+       83.26,
+       547.05,
+       83.26,
+       59.85,
+       82.76,
+       532.91,
+       82.76,
+       59.85,
+       69.16,
+       532.91,
+       69.16,
+       59.85,
+       68.66,
+       403.34,
+       68.66,
+       59.85,
+       55.05,
+       403.34,
+       55.05
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.1 Gastroesophageal Fistula and Perforation, 5.2 Pulmonary and Gastroesophageal Hemorrhage, 5.3 High-Grade Dysplasia (HGD) in Barrett’s Esophagus (BE), 5.6 Use Before or After Radiotherapy, 5.7 Chest Pain, 5.8 Airway Obstruction and Respiratory Distress, 5.9 Esophageal Strictures, 5.10 Risk of Prolonged Duration of Photosensitivity in Patients with Hepatic and Renal Impairment, 5.11 Thromboembolism, 5.12 Embryo-Fetal Toxicity from the PI, so it omits material risk information. Risk content is limited to two brief, unclear sentences (inflammation and photosensitivity) amid extensive benefit claims (selective tumor targeting, immune boosting, ablation depth), with no actual important safety information section despite the 'ISI' title.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece describes Photofrin as a treatment for obstructing esophageal cancer and HGD in Barrett's esophagus, which broadens the palliative indication and omits the Nd:YAG laser limitation for partial obstruction and the esophagectomy exclusion for Barrett's. It also leaves out the endobronchial NSCLC indications.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

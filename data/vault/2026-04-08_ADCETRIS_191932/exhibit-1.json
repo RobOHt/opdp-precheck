@@ -1,0 +1,1380 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "3904f8dd-1aef-3490-e48f-bd55f32ed67f",
+  "version": 38,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 213316,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "7ceea85db9162904",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.5 ADCETRIS is indicated for the treatment of adult patients with previously untreated sALCL or other CD30-expressing PTCL, including angio",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1491,
+      "text_end_index__sys": 1763
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 The most common adverse reactions observed ≥2% more in recipients of ADCETRIS + CHP were nausea, diarrhea, fatigue or asthenia, mucositi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 86199,
+      "text_end_index__sys": 86368
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 Adult patients with previously untreated systemic anaplastic large cell lymphoma (sALCL) or other CD30-expressing peripheral T-cell lympho",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 148
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "17 Educate patients about the risk of hyperglycemia and how to recognize associated symptoms [see Warnings and Precautions (5.13)].",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 212340,
+      "text_end_index__sys": 212468
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.5 Patients were randomized 1:1 to receive ADCETRIS plus lenalidomide and a rituximab product or to receive placebo plus lenalidomide and ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 200955,
+      "text_end_index__sys": 201161
+     }
+    }
+   ],
+   "anchor_keys": [
+    "3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1",
+    "3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_e4bc4929-6c06-bc6a-5cc5-4bc068915dc7#p129",
+    "3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_E0DAF833-36D6-82A5-5458-C9C74EBA499F#p6",
+    "3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_9E3B8AE6-5F4D-634F-DCD1-BDC456A8D4C0#p22",
+    "3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_38246c2c-3151-4b24-bdf6-e2dc4a92cb66#p3"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When making a treatment decision for previously untreated peripheral T-cell lymphoma (PTCL), learning about treatment options may help.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1523.03,
+       2518.61,
+       2142.91,
+       2518.61,
+       1523.03,
+       2497.57,
+       2142.91,
+       2497.57,
+       1524.53,
+       2499.08,
+       2141.41,
+       2499.08,
+       1524.53,
+       2479.54,
+       2141.41,
+       2479.54
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn more about ADCETRIS plus CHP as a potential treatment option.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1524.53,
+       2499.08,
+       2141.41,
+       2499.08,
+       1524.53,
+       2479.54,
+       2141.41,
+       2479.54,
+       1524.53,
+       2480.29,
+       1786.76,
+       2480.29,
+       1524.53,
+       2460.0,
+       1786.76,
+       2460.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_e4bc4929-6c06-bc6a-5cc5-4bc068915dc7#p129}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): Calling ADCETRIS plus CHP a \"potential treatment option\" and inviting readers to learn more presents the drug favorably without any risk information in the claim itself. The PI describes a boxed warning for PML and a range of common adverse reactions, and a link or disclaimer elsewhere does not cure this.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1524.53,
+       2499.08,
+       2141.41,
+       2499.08,
+       1524.53,
+       2479.54,
+       2141.41,
+       2479.54,
+       1524.53,
+       2480.29,
+       1786.76,
+       2480.29,
+       1524.53,
+       2460.0,
+       1786.76,
+       2460.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When making a treatment decision for previously untreated peripheral T-cell lymphoma (PTCL), learning about treatment options may help.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       283.27,
+       1564.37,
+       634.91,
+       1564.37,
+       283.27,
+       1543.33,
+       634.91,
+       1543.33,
+       282.52,
+       1544.83,
+       673.98,
+       1544.83,
+       282.52,
+       1523.8,
+       673.98,
+       1523.8,
+       284.02,
+       1524.55,
+       662.71,
+       1524.55,
+       284.02,
+       1505.01,
+       662.71,
+       1505.01
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Learn more about ADCETRIS plus CHP as a potential treatment option.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       284.02,
+       1524.55,
+       662.71,
+       1524.55,
+       284.02,
+       1505.01,
+       662.71,
+       1505.01,
+       283.27,
+       1505.76,
+       664.21,
+       1505.76,
+       283.27,
+       1486.23,
+       664.21,
+       1486.23
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_e4bc4929-6c06-bc6a-5cc5-4bc068915dc7#p129}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): Calling ADCETRIS plus CHP a \"potential treatment option\" and inviting readers to learn more presents the drug favorably without any risk information in the claim itself. The PI describes a boxed warning for PML and a range of common adverse reactions, and a link or disclaimer elsewhere does not cure this.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       284.02,
+       1524.55,
+       662.71,
+       1524.55,
+       284.02,
+       1505.01,
+       662.71,
+       1505.01,
+       283.27,
+       1505.76,
+       664.21,
+       1505.76,
+       283.27,
+       1486.23,
+       664.21,
+       1486.23
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Recently diagnosed with T-cell lymphoma? Discussingtreatment options can make a difference",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1295.83,
+       1018.35,
+       1870.54,
+       1018.35,
+       1295.83,
+       977.21,
+       1870.54,
+       977.21,
+       1294.62,
+       976.0,
+       1927.4,
+       976.0,
+       1294.62,
+       931.23,
+       1927.4,
+       931.23,
+       1295.83,
+       932.44,
+       1856.02,
+       932.44,
+       1295.83,
+       888.88,
+       1856.02,
+       888.88
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_E0DAF833-36D6-82A5-5458-C9C74EBA499F#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, EFF): The headline invites any recently diagnosed T-cell lymphoma patient to consider the drug and implies that treatment discussion leads to a better outcome. The PI limits the use to adults with previously untreated sALCL or other CD30-expressing PTCL, in combination with CHP, and reports no outcome tied to the discussion.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       1295.83,
+       1018.35,
+       1870.54,
+       1018.35,
+       1295.83,
+       977.21,
+       1870.54,
+       977.21,
+       1294.62,
+       976.0,
+       1927.4,
+       976.0,
+       1294.62,
+       931.23,
+       1927.4,
+       931.23,
+       1295.83,
+       932.44,
+       1856.02,
+       932.44,
+       1295.83,
+       888.88,
+       1856.02,
+       888.88
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ADCETRIS plus CHP is an FDA-approved option for adults with certain CD30-expressing T-cell lymphomas",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       2113.73,
+       1034.07,
+       2522.69,
+       1034.07,
+       2113.73,
+       998.99,
+       2522.69,
+       998.99,
+       2113.73,
+       1001.41,
+       2684.82,
+       1001.41,
+       2113.73,
+       965.11,
+       2684.82,
+       965.11,
+       2113.73,
+       968.74,
+       2604.96,
+       968.74,
+       2113.73,
+       933.65,
+       2604.96,
+       933.65,
+       2114.94,
+       934.86,
+       2301.27,
+       934.86,
+       2114.94,
+       902.19,
+       2301.27,
+       902.19
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_E0DAF833-36D6-82A5-5458-C9C74EBA499F#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The statement omits that the approval is limited to previously untreated disease and names \"certain\" T-cell lymphomas without identifying sALCL or other CD30-expressing PTCL (angioimmunoblastic T-cell lymphoma and PTCL NOS). Leaving out the untreated setting makes the approved population look broader than the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       2113.73,
+       1034.07,
+       2522.69,
+       1034.07,
+       2113.73,
+       998.99,
+       2522.69,
+       998.99,
+       2113.73,
+       1001.41,
+       2684.82,
+       1001.41,
+       2113.73,
+       965.11,
+       2684.82,
+       965.11,
+       2113.73,
+       968.74,
+       2604.96,
+       968.74,
+       2113.73,
+       933.65,
+       2604.96,
+       933.65,
+       2114.94,
+       934.86,
+       2301.27,
+       934.86,
+       2114.94,
+       902.19,
+       2301.27,
+       902.19
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When deciding on treatment for certain peripheral T-cell lymphomas, researching treatment options might be helpful.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       1523.03,
+       2518.61,
+       2100.83,
+       2518.61,
+       1523.03,
+       2497.57,
+       2100.83,
+       2497.57,
+       1523.03,
+       2499.83,
+       2141.41,
+       2499.83,
+       1523.03,
+       2478.79,
+       2141.41,
+       2478.79
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Review the study results and ask about ADCETRIS plus CHP as a treatment option.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       1523.03,
+       2499.83,
+       2141.41,
+       2499.83,
+       1523.03,
+       2478.79,
+       2141.41,
+       2478.79,
+       1523.03,
+       2480.29,
+       1755.2,
+       2480.29,
+       1523.03,
+       2459.25,
+       1755.2,
+       2459.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_9E3B8AE6-5F4D-634F-DCD1-BDC456A8D4C0#p22}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK, EFF): The claim directs readers to \"review the study results\" and ask about ADCETRIS plus CHP without stating any risk, and the passages listed for it are about other indications and counseling, not the PTCL study results. The PI has a boxed warning for PML and other risks such as hyperglycemia and peripheral neuropathy that are not conveyed in this call to action.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       1523.03,
+       2499.83,
+       2141.41,
+       2499.83,
+       1523.03,
+       2478.79,
+       2141.41,
+       2478.79,
+       1523.03,
+       2480.29,
+       1755.2,
+       2480.29,
+       1523.03,
+       2459.25,
+       1755.2,
+       2459.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Find out why others chose ADCÉTRIS plus CHP",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       284.02,
+       2247.37,
+       500.41,
+       2247.37,
+       284.02,
+       2222.57,
+       500.41,
+       2222.57,
+       284.77,
+       2225.58,
+       477.87,
+       2225.58,
+       284.77,
+       2203.04,
+       477.87,
+       2203.04,
+       283.27,
+       2204.54,
+       390.71,
+       2204.54,
+       283.27,
+       2177.49,
+       390.71,
+       2177.49
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_e4bc4929-6c06-bc6a-5cc5-4bc068915dc7#p129}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The invitation to find out why others chose ADCETRIS plus CHP implies a favorable patient preference or experience, but the PI reports no patient choice or preference data and describes adverse reactions that were more common with ADCETRIS + CHP. The claim promotes the drug without any risk information in the statement itself.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       284.02,
+       2247.37,
+       500.41,
+       2247.37,
+       284.02,
+       2222.57,
+       500.41,
+       2222.57,
+       284.77,
+       2225.58,
+       477.87,
+       2225.58,
+       284.77,
+       2203.04,
+       477.87,
+       2203.04,
+       283.27,
+       2204.54,
+       390.71,
+       2204.54,
+       283.27,
+       2177.49,
+       390.71,
+       2177.49
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "When deciding on treatment for certain peripheral T-cell lymphomas, researching treatment options might be helpful.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       283.27,
+       1567.38,
+       639.42,
+       1567.38,
+       283.27,
+       1547.84,
+       639.42,
+       1547.84,
+       284.02,
+       1547.84,
+       677.74,
+       1547.84,
+       284.02,
+       1528.3,
+       677.74,
+       1528.3,
+       282.52,
+       1529.81,
+       646.93,
+       1529.81,
+       282.52,
+       1508.77,
+       646.93,
+       1508.77
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Review the study results and ask about ADCETRIS plus CHP as a treatment option.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       282.52,
+       1529.81,
+       646.93,
+       1529.81,
+       282.52,
+       1508.77,
+       646.93,
+       1508.77,
+       282.52,
+       1511.02,
+       600.35,
+       1511.02,
+       282.52,
+       1489.98,
+       600.35,
+       1489.98
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_38246c2c-3151-4b24-bdf6-e2dc4a92cb66#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Find out why others chose ADCETRIS plus CHP",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       815.24,
+       2199.28,
+       1145.09,
+       2199.28,
+       815.24,
+       2162.46,
+       1145.09,
+       2162.46,
+       815.99,
+       2163.96,
+       1109.78,
+       2163.96,
+       815.99,
+       2131.66,
+       1109.78,
+       2131.66,
+       812.23,
+       2133.16,
+       976.78,
+       2133.16,
+       812.23,
+       2091.08,
+       976.78,
+       2091.08
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_e4bc4929-6c06-bc6a-5cc5-4bc068915dc7#p129}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The invitation to find out why others chose ADCETRIS plus CHP implies a favorable patient preference or experience, but the PI reports no patient choice or preference data and describes adverse reactions that were more common with ADCETRIS + CHP. The claim promotes the drug without any risk information in the statement itself.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       815.24,
+       2199.28,
+       1145.09,
+       2199.28,
+       815.24,
+       2162.46,
+       1145.09,
+       2162.46,
+       815.99,
+       2163.96,
+       1109.78,
+       2163.96,
+       815.99,
+       2131.66,
+       1109.78,
+       2131.66,
+       812.23,
+       2133.16,
+       976.78,
+       2133.16,
+       812.23,
+       2091.08,
+       976.78,
+       2091.08
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Making a treatment decision for T-cell lymphoma? Speaking up and asking questions really matters",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       1298.25,
+       1005.04,
+       1796.73,
+       1005.04,
+       1298.25,
+       967.53,
+       1796.73,
+       967.53,
+       1297.04,
+       968.74,
+       1840.29,
+       968.74,
+       1297.04,
+       931.23,
+       1840.29,
+       931.23,
+       1297.04,
+       931.23,
+       1782.21,
+       931.23,
+       1297.04,
+       896.14,
+       1782.21,
+       896.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ADCETRIS plus CHP is an FDA-approved option for adults with certain CD30-expressing T-cell lymphomas who haven't been treated",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       2113.73,
+       1025.61,
+       2492.44,
+       1025.61,
+       2113.73,
+       992.94,
+       2492.44,
+       992.94,
+       2111.31,
+       996.57,
+       2643.68,
+       996.57,
+       2111.31,
+       961.48,
+       2643.68,
+       961.48,
+       2111.31,
+       965.11,
+       2571.08,
+       965.11,
+       2111.31,
+       931.23,
+       2571.08,
+       931.23,
+       2111.31,
+       936.07,
+       2656.99,
+       936.07,
+       2111.31,
+       900.98,
+       2656.99,
+       900.98
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim calls ADCETRIS plus CHP an option for 'certain CD30-expressing T-cell lymphomas' without naming them. The PI limits the indication to previously untreated sALCL or other CD30-expressing PTCL (including AITL and PTCL NOS); 'T-cell lymphomas' is broader and would suggest, for example, cutaneous T-cell lymphomas, which the pivotal trial excluded.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       2113.73,
+       1025.61,
+       2492.44,
+       1025.61,
+       2113.73,
+       992.94,
+       2492.44,
+       992.94,
+       2111.31,
+       996.57,
+       2643.68,
+       996.57,
+       2111.31,
+       961.48,
+       2643.68,
+       961.48,
+       2111.31,
+       965.11,
+       2571.08,
+       965.11,
+       2111.31,
+       931.23,
+       2571.08,
+       931.23,
+       2111.31,
+       936.07,
+       2656.99,
+       936.07,
+       2111.31,
+       900.98,
+       2656.99,
+       900.98
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Diagnosed with T-cell lymphoma? Deciding on a treatment option can be an intimidating process.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       1523.78,
+       2518.61,
+       2149.67,
+       2518.61,
+       1523.78,
+       2497.57,
+       2149.67,
+       2497.57,
+       1523.78,
+       2498.32,
+       2151.18,
+       2498.32,
+       1523.78,
+       2478.79,
+       2151.18,
+       2478.79
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ADCETRIS plus CHP is FDA approved for adults with certain CD30-expressing peripheral T-cell lymphomas that have not been treated yet.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       1523.78,
+       2498.32,
+       2151.18,
+       2498.32,
+       1523.78,
+       2478.79,
+       2151.18,
+       2478.79,
+       1523.78,
+       2478.79,
+       2145.16,
+       2478.79,
+       1523.78,
+       2459.25,
+       2145.16,
+       2459.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_E0DAF833-36D6-82A5-5458-C9C74EBA499F#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The statement gives the population as 'certain CD30-expressing peripheral T-cell lymphomas' without naming sALCL, AITL or PTCL NOS, the subtypes in the PI indication. The indication is therefore incomplete, and 'not been treated yet' does not convey 'previously untreated' as precisely as the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       1523.78,
+       2498.32,
+       2151.18,
+       2498.32,
+       1523.78,
+       2478.79,
+       2151.18,
+       2478.79,
+       1523.78,
+       2478.79,
+       2145.16,
+       2478.79,
+       1523.78,
+       2459.25,
+       2145.16,
+       2459.25
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The call to action invites discussion of ADCETRIS plus CHP as a treatment choice but makes no specific efficacy claim. The listed passages (P1 to P7) do not address it, and it does not state the approved use or risk, so it should be reviewed in context with the indication and boxed warning presentation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       284.02,
+       2257.13,
+       474.87,
+       2257.13,
+       284.02,
+       2234.59,
+       474.87,
+       2234.59,
+       284.77,
+       2234.59,
+       509.43,
+       2234.59,
+       284.77,
+       2214.31,
+       509.43,
+       2214.31,
+       284.02,
+       2215.81,
+       516.19,
+       2215.81,
+       284.02,
+       2191.76,
+       516.19,
+       2191.76,
+       284.02,
+       2194.77,
+       405.74,
+       2194.77,
+       284.02,
+       2172.98,
+       405.74,
+       2172.98
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Diagnosed with T-cell lymphoma? Deciding on a treatment option can be an intimidating process.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       284.02,
+       1567.38,
+       629.65,
+       1567.38,
+       284.02,
+       1547.84,
+       629.65,
+       1547.84,
+       282.52,
+       1549.34,
+       628.9,
+       1549.34,
+       282.52,
+       1527.55,
+       628.9,
+       1527.55
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, QOL): The statement addresses everyone diagnosed with T-cell lymphoma, a broader group than the PI indication of adults with previously untreated sALCL or other CD30-expressing PTCL in combination with CHP. It reports no patient-reported or emotional benefit, and the approval statement after it does not cure the broad opening.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       284.02,
+       1567.38,
+       629.65,
+       1567.38,
+       284.02,
+       1547.84,
+       629.65,
+       1547.84,
+       282.52,
+       1549.34,
+       628.9,
+       1549.34,
+       282.52,
+       1527.55,
+       628.9,
+       1527.55
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ADCETRIS plus CHP is FDA approved for adults with certain CD30-expressing peripheral T-cell lymphomas that have not been treated yet.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       283.27,
+       1529.81,
+       667.22,
+       1529.81,
+       283.27,
+       1508.77,
+       667.22,
+       1508.77,
+       283.27,
+       1509.52,
+       668.72,
+       1509.52,
+       283.27,
+       1489.98,
+       668.72,
+       1489.98,
+       283.27,
+       1489.98,
+       700.28,
+       1489.98,
+       283.27,
+       1470.45,
+       700.28,
+       1470.45
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_E0DAF833-36D6-82A5-5458-C9C74EBA499F#p6}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim says 'certain CD30-expressing peripheral T-cell lymphomas' without naming the approved subtypes (sALCL, angioimmunoblastic T-cell lymphoma, PTCL NOS). 'Certain' is incomplete, although the adult, previously untreated, and CHP combination elements are accurate.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       283.27,
+       1529.81,
+       667.22,
+       1529.81,
+       283.27,
+       1508.77,
+       667.22,
+       1508.77,
+       283.27,
+       1509.52,
+       668.72,
+       1509.52,
+       283.27,
+       1489.98,
+       668.72,
+       1489.98,
+       283.27,
+       1489.98,
+       700.28,
+       1489.98,
+       283.27,
+       1470.45,
+       700.28,
+       1470.45
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A new T-cell lymphoma diagnosis brings many questions. Self-advocacy matters when deciding on a treatment",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       1297.04,
+       1007.46,
+       1816.09,
+       1007.46,
+       1297.04,
+       968.74,
+       1816.09,
+       968.74,
+       1297.04,
+       967.53,
+       1887.48,
+       967.53,
+       1297.04,
+       932.44,
+       1887.48,
+       932.44,
+       1298.25,
+       931.23,
+       1893.53,
+       931.23,
+       1298.25,
+       899.77,
+       1893.53,
+       899.77
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The line speaks to any new T-cell lymphoma diagnosis and implies that self-advocacy bears on treatment choice for the drug. The PI indication covers only adults with previously untreated sALCL or other CD30-expressing PTCL, in combination with CHP, and the PI says nothing about self-advocacy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       1297.04,
+       1007.46,
+       1816.09,
+       1007.46,
+       1297.04,
+       968.74,
+       1816.09,
+       968.74,
+       1297.04,
+       967.53,
+       1887.48,
+       967.53,
+       1297.04,
+       932.44,
+       1887.48,
+       932.44,
+       1298.25,
+       931.23,
+       1893.53,
+       931.23,
+       1298.25,
+       899.77,
+       1893.53,
+       899.77
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ADCETRIS plus CHP is an FDA-approved treatment for adults with certain CD30-expressing T-cell lymphomas who haven't been treated",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       2113.73,
+       1028.02,
+       2523.9,
+       1028.02,
+       2113.73,
+       989.31,
+       2523.9,
+       989.31,
+       2114.94,
+       994.15,
+       2665.46,
+       994.15,
+       2114.94,
+       961.48,
+       2665.46,
+       961.48,
+       2114.94,
+       962.69,
+       2661.83,
+       962.69,
+       2114.94,
+       931.23,
+       2661.83,
+       931.23,
+       2113.73,
+       934.86,
+       2698.12,
+       934.86,
+       2113.73,
+       900.98,
+       2698.12,
+       900.98
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:3904f8dd-1aef-3490-e48f-bd55f32ed67f:v38:ID_72e2935e-4679-4dd9-839d-274ec1f90f69#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim says 'certain CD30-expressing T-cell lymphomas' and drops 'peripheral', which broadens the population to T-cell lymphomas generally. The PI limits this use to previously untreated sALCL or other CD30-expressing PTCL, and the subtypes are not named.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       2113.73,
+       1028.02,
+       2523.9,
+       1028.02,
+       2113.73,
+       989.31,
+       2523.9,
+       989.31,
+       2114.94,
+       994.15,
+       2665.46,
+       994.15,
+       2114.94,
+       961.48,
+       2665.46,
+       961.48,
+       2114.94,
+       962.69,
+       2661.83,
+       962.69,
+       2114.94,
+       931.23,
+       2661.83,
+       931.23,
+       2113.73,
+       934.86,
+       2698.12,
+       934.86,
+       2113.73,
+       900.98,
+       2698.12,
+       900.98
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

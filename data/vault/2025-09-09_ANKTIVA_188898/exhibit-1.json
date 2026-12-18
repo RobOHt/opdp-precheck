@@ -1,0 +1,1795 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "eae31db8-3e7a-d9e0-708d-74419d1b50ff",
+  "version": 9,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 23018,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "1a626ef8f6b15795",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "11 Nogapendekin alfa inbakicept-pmln is an interleukin-15 (IL-15) receptor agonist.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13120,
+      "text_end_index__sys": 13200
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 Binding of nogapendekin alfa inbakicept-pmln to its receptor results in proliferation and activation of NK, CD8 +, and memory T cells w",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15169,
+      "text_end_index__sys": 15358
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The major efficacy outcome measures were complete response (CR) at any time (as defined by negative results for cystoscopy [with TURBT/bi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 18381,
+      "text_end_index__sys": 18585
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Complete Response Rate (95% CI) | ANKTIVA with BCG (n=77): 62% (51, 73)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20024,
+      "text_end_index__sys": 20095
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Of the 77 evaluable patients with BCG-unresponsive CIS treated with ANKTIVA with BCG in QUILT-3.032, 10% (n = 8) progressed to muscle in",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3407,
+      "text_end_index__sys": 3622
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The efficacy of ANKTIVA was evaluated in QUILT-3.032 (NCT03022825), a single-arm, multicenter trial in 77 adults",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16563,
+      "text_end_index__sys": 16675
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Delaying cystectomy in patients with BCG-unresponsive CIS could lead to development of muscle invasive or metastatic bladder cancer, whi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 3107,
+      "text_end_index__sys": 3260
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Duration of Response | Range in months | ANKTIVA with BCG (n=77): 0.0, 47.0+",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20139,
+      "text_end_index__sys": 20215
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 % (n) with duration ≥ 24 months | ANKTIVA with BCG (n=77): 40% (19)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20416,
+      "text_end_index__sys": 20483
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Duration of Response | Range in months | ANKTIVA with BCG (n=77): 0.0, 47.0+",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 19556,
+      "text_end_index__sys": 19632
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 + Denotes ongoing response Based on 48 patients that achieved a complete response at any time; reflects period from the time complete res",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20484,
+      "text_end_index__sys": 20640
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 Table 3: Efficacy Results in QUILT-3.032 | Duration of Response | % (n) with duration ≥ 12 months | ANKTIVA with BCG (n=77): 58% (28)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20216,
+      "text_end_index__sys": 20349
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinically relevant adverse reactions in <15% of patients who received ANKTIVA with BCG included fatigue (14%), nausea (14%), bladder ir",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9105,
+      "text_end_index__sys": 9290
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ANKTIVA in combination with Bacillus Calmette-Guérin (BCG) is indicated for the treatment of adult patients with BCG-unresponsive nonmuscl",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 258
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 BCG unresponsive high-risk NMIBC CIS was defined as persistent or recurrent CIS alone or with Ta/T1 disease within 12 months of completio",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16800,
+      "text_end_index__sys": 16963
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ANKTIVA is an interleukin-15 (IL-15) receptor agonist indicated with Bacillus Calmette-Guérin (BCG) for the treatment of adult patients wi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 262
+     }
+    }
+   ],
+   "anchor_keys": [
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_11#p1",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_12.1#p2",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p3",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p8",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_5.1#p2",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p1",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_5.1#p1",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p9",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p11",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p12",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p10",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_6.1#p19",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_1#p1",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p2",
+    "eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_1#p2"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The headline \"The Power of ANKTIVA\" implies strong, broad efficacy. No retrieved PI passage supports that; the PI reports a single-arm trial with a 62% complete response rate in BCG-unresponsive NMIBC with CIS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       606.24,
+       10856.8,
+       1147.1,
+       10856.8,
+       606.24,
+       10800.33,
+       1147.1,
+       10800.33
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ANKTIVA is an interleukin-15 (IL-15) superagonist, which is a type of immunotherapy that causes natural killer and T cells to increase in numbers and become more active without activating immunosuppressive T reg cells.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       145.62,
+       10767.64,
+       1610.7,
+       10767.64,
+       145.62,
+       10729.01,
+       1610.7,
+       10729.01,
+       267.46,
+       10729.01,
+       1482.91,
+       10729.01,
+       267.46,
+       10693.35,
+       1482.91,
+       10693.35
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_11#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_12.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, SUP): The PI describes ANKTIVA as an IL-15 receptor agonist, not a \"superagonist\". The term implies greater potency than other agents, which the PI does not support. The PI also says \"without proliferation\" of Treg cells, not \"without activating\" them.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       145.62,
+       10767.64,
+       1610.7,
+       10767.64,
+       145.62,
+       10729.01,
+       1610.7,
+       10729.01,
+       267.46,
+       10729.01,
+       1482.91,
+       10729.01,
+       267.46,
+       10693.35,
+       1482.91,
+       10693.35
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "duration of response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       526.0,
+       10630.94,
+       1230.31,
+       10630.94,
+       526.0,
+       10592.31,
+       1230.31,
+       10592.31
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "complete response, meaning their cancer was eliminated{",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       187.22,
+       10194.09,
+       662.7,
+       10194.09,
+       187.22,
+       10152.49,
+       662.7,
+       10152.49,
+       261.52,
+       10161.4,
+       585.44,
+       10161.4,
+       261.52,
+       10122.77,
+       585.44,
+       10122.77
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p8}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_5.1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim says the cancer was \"eliminated,\" but the PI reports a complete response rate of 62% (n=77) and describes response without saying the cancer was eliminated. The PI also reports that 10% progressed to muscle invasive disease, and that response was defined by negative cystoscopy and urine cytology, so \"eliminated\" overstates what the response shows. The nearby 71% (n=100) figure is not found in the PI, which reports 62% (n=77).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       187.22,
+       10194.09,
+       662.7,
+       10194.09,
+       187.22,
+       10152.49,
+       662.7,
+       10152.49,
+       261.52,
+       10161.4,
+       585.44,
+       10161.4,
+       261.52,
+       10122.77,
+       585.44,
+       10122.77
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "(n=100) (95% CI=61.1,79.6)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       208.02,
+       10116.83,
+       641.9,
+       10116.83,
+       208.02,
+       10060.36,
+       641.9,
+       10060.36
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p8}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QNT, EFF): The PI reports the efficacy population as n=77 with a 95% CI of 51 to 73. The figures n=100 and 95% CI 61.1 to 79.6 do not appear in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       208.02,
+       10116.83,
+       641.9,
+       10116.83,
+       208.02,
+       10060.36,
+       641.9,
+       10060.36
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Biopsy confirmed",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       300.15,
+       10054.42,
+       549.78,
+       10054.42,
+       300.15,
+       10012.81,
+       549.78,
+       10012.81
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): \"Biopsy confirmed\" implies every response was confirmed by biopsy. The PI requires biopsies only within the first 6 months, and the complete response definition says \"TURBT/biopsies as applicable\", alongside cystoscopy and urine cytology.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       300.15,
+       10054.42,
+       549.78,
+       10054.42,
+       300.15,
+       10012.81,
+       549.78,
+       10012.81
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "% of Responders Who Were Cystectomy Free At 36 Months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       121.84,
+       9935.55,
+       734.03,
+       9935.55,
+       121.84,
+       9879.08,
+       734.03,
+       9879.08,
+       83.21,
+       9879.08,
+       772.66,
+       9879.08,
+       83.21,
+       9825.59,
+       772.66,
+       9825.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_5.1#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_5.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT, RISK): The PI does not report a cystectomy-free rate among responders at 36 months, so the 84% figure has no PI support. Presenting it among responders only, without the PI's 10% progression to muscle-invasive disease and the warning on delayed cystectomy, minimizes risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       121.84,
+       9935.55,
+       734.03,
+       9935.55,
+       121.84,
+       9879.08,
+       734.03,
+       9879.08,
+       83.21,
+       9879.08,
+       772.66,
+       9879.08,
+       83.21,
+       9825.59,
+       772.66,
+       9825.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "53+ Months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1028.23,
+       10330.79,
+       1631.5,
+       10330.79,
+       1028.23,
+       10226.78,
+       1631.5,
+       10226.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QNT, EFF): The PI reports a duration of response range of 0.0 to 47.0+ months, so \"53+ months\" is not in the PI. The longest response was under 4 years, and a maximum value says nothing about the typical patient. The PI gives 58% of responders with duration of 12 months or more and 40% with 24 months or more.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1028.23,
+       10330.79,
+       1631.5,
+       10330.79,
+       1028.23,
+       10226.78,
+       1631.5,
+       10226.78
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Meaning some study participants remained NMIBC-free for over 4 years1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1111.44,
+       10176.26,
+       1545.32,
+       10176.26,
+       1111.44,
+       10137.63,
+       1545.32,
+       10137.63,
+       1078.75,
+       10149.52,
+       1578.01,
+       10149.52,
+       1078.75,
+       10107.91,
+       1578.01,
+       10107.91
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The claim says some participants stayed NMIBC-free for over 4 years, but the PI reports a maximum ongoing response of 47.0+ months (about 3.9 years) and no 53+ month duration. Duration of response also reflects complete responders only, and 'NMIBC-free' is not an endpoint the PI reports.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1111.44,
+       10176.26,
+       1545.32,
+       10176.26,
+       1111.44,
+       10137.63,
+       1545.32,
+       10137.63,
+       1078.75,
+       10149.52,
+       1578.01,
+       10149.52,
+       1078.75,
+       10107.91,
+       1578.01,
+       10107.91
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Disease-Specific Overall Survival at 36 Months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       962.85,
+       9938.52,
+       1693.91,
+       9938.52,
+       962.85,
+       9876.11,
+       1693.91,
+       9876.11,
+       1167.9,
+       9882.06,
+       1482.91,
+       9882.06,
+       1167.9,
+       9825.59,
+       1482.91,
+       9825.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI reports no disease-specific overall survival at 36 months. The major efficacy outcomes are complete response and duration of response, so a 99% survival figure implies a survival benefit the PI does not establish, from a single-arm study.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       962.85,
+       9938.52,
+       1693.91,
+       9938.52,
+       962.85,
+       9876.11,
+       1693.91,
+       9876.11,
+       1167.9,
+       9882.06,
+       1482.91,
+       9882.06,
+       1167.9,
+       9825.59,
+       1482.91,
+       9825.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The following dataset reflects an updated follow up of the 77 patients in the ANKTIVA prescribing information demonstrating the durability of response of ANKTIVA plus BCG.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       104.01,
+       9436.29,
+       1652.3,
+       9436.29,
+       104.01,
+       9391.71,
+       1652.3,
+       9391.71,
+       267.46,
+       9400.63,
+       1488.86,
+       9400.63,
+       267.46,
+       9353.08,
+       1488.86,
+       9353.08
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The claim presents an updated follow-up dataset as being in the prescribing information, but the PI reports only the Table 3 results (e.g., 58% with duration of 12 months or longer, 40% at 24 months or longer). The Kaplan-Meier figures are not in the PI, and 'demonstrating durability' presents a single-arm, non-PI analysis as established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       104.01,
+       9436.29,
+       1652.3,
+       9436.29,
+       104.01,
+       9391.71,
+       1652.3,
+       9391.71,
+       267.46,
+       9400.63,
+       1488.86,
+       9400.63,
+       267.46,
+       9353.08,
+       1488.86,
+       9353.08
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Kaplan Meier (KM) Duration of Complete Response",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       472.51,
+       9269.87,
+       1280.83,
+       9269.87,
+       472.51,
+       9228.27,
+       1280.83,
+       9228.27
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT, SEC): The PI does not report a Kaplan-Meier duration of complete response analysis; it reports the percentage of 48 complete responders with duration of 12 and 24 months or longer. The Kaplan-Meier presentation comes from an updated analysis outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       472.51,
+       9269.87,
+       1280.83,
+       9269.87,
+       472.51,
+       9228.27,
+       1280.83,
+       9228.27
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "12 Month DOR 69%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       104.01,
+       9017.27,
+       300.15,
+       9017.27,
+       104.01,
+       8975.67,
+       300.15,
+       8975.67,
+       83.21,
+       8940.01,
+       320.95,
+       8940.01,
+       83.21,
+       8835.99,
+       320.95,
+       8835.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports 58% (28) of responders with duration of 12 months or longer, not a 69% 12-month Kaplan-Meier duration of response. The 69% figure is not in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       104.01,
+       9017.27,
+       300.15,
+       9017.27,
+       104.01,
+       8975.67,
+       300.15,
+       8975.67,
+       83.21,
+       8940.01,
+       320.95,
+       8940.01,
+       83.21,
+       8835.99,
+       320.95,
+       8835.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "24 Month DOR 66%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       549.78,
+       9017.27,
+       754.83,
+       9017.27,
+       549.78,
+       8975.67,
+       754.83,
+       8975.67,
+       534.92,
+       8940.01,
+       772.66,
+       8940.01,
+       534.92,
+       8835.99,
+       772.66,
+       8835.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports 40% (19) of responders with duration of 24 months or longer, not 66%. The 66% Kaplan-Meier figure is not in the PI and is higher than the PI result.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       549.78,
+       9017.27,
+       754.83,
+       9017.27,
+       549.78,
+       8975.67,
+       754.83,
+       8975.67,
+       534.92,
+       8940.01,
+       772.66,
+       8940.01,
+       534.92,
+       8835.99,
+       772.66,
+       8835.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "36 Month DOR 59%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1001.49,
+       9017.27,
+       1206.54,
+       9017.27,
+       1001.49,
+       8975.67,
+       1206.54,
+       8975.67,
+       986.63,
+       8940.01,
+       1224.37,
+       8940.01,
+       986.63,
+       8835.99,
+       1224.37,
+       8835.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports no 36-month duration of response figure. Its durability results are limited to 12 and 24 months or longer, and the longest duration is 47.0+ months. The 59% figure is not in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1001.49,
+       9017.27,
+       1206.54,
+       9017.27,
+       1001.49,
+       8975.67,
+       1206.54,
+       8975.67,
+       986.63,
+       8940.01,
+       1224.37,
+       8940.01,
+       986.63,
+       8835.99,
+       1224.37,
+       8835.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "45 Month DOR 51%",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1453.19,
+       9017.27,
+       1658.25,
+       9017.27,
+       1453.19,
+       8975.67,
+       1658.25,
+       8975.67,
+       1444.28,
+       8942.98,
+       1667.16,
+       8942.98,
+       1444.28,
+       8835.99,
+       1667.16,
+       8835.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports no 45-month duration of response rate. The longest duration is 47.0+ months, and the 51% figure at 45 months is not in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1453.19,
+       9017.27,
+       1658.25,
+       9017.27,
+       1453.19,
+       8975.67,
+       1658.25,
+       8975.67,
+       1444.28,
+       8942.98,
+       1667.16,
+       8942.98,
+       1444.28,
+       8835.99,
+       1667.16,
+       8835.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Clinically relevant adverse reactions in <15% of patients who received ANKTIVA with BCG included fatigue (14%), nausea (14%), bladder irritation (11%), diarrhea (9%), and nocturia (7%).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       17.83,
+       7388.74,
+       1655.27,
+       7388.74,
+       17.83,
+       7350.11,
+       1655.27,
+       7350.11,
+       11.89,
+       7356.05,
+       588.41,
+       7356.05,
+       11.89,
+       7311.48,
+       588.41,
+       7311.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_6.1#p19}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Complete Response Rate (95% CI)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.6,
+       7088.59,
+       413.08,
+       7088.59,
+       41.6,
+       7046.99,
+       413.08,
+       7046.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p8}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Duration of Responsea",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       35.66,
+       7014.3,
+       291.23,
+       7014.3,
+       35.66,
+       6966.75,
+       291.23,
+       6966.75
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Range in months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       47.55,
+       6934.06,
+       222.88,
+       6934.06,
+       47.55,
+       6892.46,
+       222.88,
+       6892.46
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "% (n) with duration ≥ 12 months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       47.55,
+       6862.74,
+       350.67,
+       6862.74,
+       47.55,
+       6821.14,
+       350.67,
+       6821.14
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p10}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "% (n) with duration ≥ 24 months",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       47.55,
+       6785.47,
+       353.64,
+       6785.47,
+       47.55,
+       6746.84,
+       353.64,
+       6746.84
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "62% (51, 73)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1230.31,
+       7091.57,
+       1381.87,
+       7091.57,
+       1230.31,
+       7044.02,
+       1381.87,
+       7044.02
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p8}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The 62% (51, 73) complete response rate matches the PI, but the piece places it under n=88, which is the safety population. The PI reports efficacy in 77 patients, so the denominator is wrong, and the single-arm design is not stated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1230.31,
+       7091.57,
+       1381.87,
+       7091.57,
+       1230.31,
+       7044.02,
+       1381.87,
+       7044.02
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "0.0,47.0+",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1254.09,
+       6934.06,
+       1364.04,
+       6934.06,
+       1254.09,
+       6892.46,
+       1364.04,
+       6892.46
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The range matches the PI, but it sits under an n=88 header, and the PI bases duration of response only on the 48 patients who achieved a complete response. The upper end (47.0+, ongoing) may suggest a longer typical duration than the PI shows.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1254.09,
+       6934.06,
+       1364.04,
+       6934.06,
+       1254.09,
+       6892.46,
+       1364.04,
+       6892.46
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "58% (28)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1257.06,
+       6865.71,
+       1364.04,
+       6865.71,
+       1257.06,
+       6815.19,
+       1364.04,
+       6815.19
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The 58% (28) figure matches the PI, but it is the share of the 48 complete responders whose response lasted at least 12 months, not of all patients treated. As shown, without the responder denominator and without the median, it can read as applying to everyone treated. The nearby table also lists n=88 while the PI efficacy population is n=77.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1257.06,
+       6865.71,
+       1364.04,
+       6865.71,
+       1257.06,
+       6815.19,
+       1364.04,
+       6815.19
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "40% (19)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1263.0,
+       6794.39,
+       1364.04,
+       6794.39,
+       1263.0,
+       6743.87,
+       1364.04,
+       6743.87
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The 40% (19) figure matches the PI, but it applies only to the 48 complete responders, not to all patients treated. Presented bare, it implies durable response for a larger group than the PI shows. The nearby table also lists n=88 while the PI efficacy population is n=77.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       1263.0,
+       6794.39,
+       1364.04,
+       6794.39,
+       1263.0,
+       6743.87,
+       1364.04,
+       6743.87
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "An avid outdoorsman, Justin faced a challenging diagnosis of non-muscle invasive bladder cancer. After struggling with the side effects of his Bacillus Calmette-Guérin (BCG) treatment, he found renewed hope though his doctors' introduction to an immunothe",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       17.83,
+       4791.42,
+       778.6,
+       4791.42,
+       17.83,
+       4755.76,
+       778.6,
+       4755.76,
+       14.86,
+       4758.73,
+       826.15,
+       4758.73,
+       14.86,
+       4720.1,
+       826.15,
+       4720.1,
+       17.83,
+       4726.04,
+       817.24,
+       4726.04,
+       17.83,
+       4684.43,
+       817.24,
+       4684.43,
+       11.89,
+       4693.35,
+       671.62,
+       4693.35,
+       11.89,
+       4648.77,
+       671.62,
+       4648.77,
+       14.86,
+       4654.72,
+       748.89,
+       4654.72,
+       14.86,
+       4613.11,
+       748.89,
+       4613.11,
+       11.89,
+       4622.03,
+       121.84,
+       4622.03,
+       11.89,
+       4580.42,
+       121.84,
+       4580.42
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, IND, EFF): The testimonial implies renewed hope and relief from BCG side effects, which the PI does not report; it reports no quality of life or patient reported outcome data. It also describes the drug as for those who had a recurrence of NMIBC, broader than BCG-unresponsive NMIBC with CIS, and does not state that ANKTIVA is used with BCG.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       17.83,
+       4791.42,
+       778.6,
+       4791.42,
+       17.83,
+       4755.76,
+       778.6,
+       4755.76,
+       14.86,
+       4758.73,
+       826.15,
+       4758.73,
+       14.86,
+       4720.1,
+       826.15,
+       4720.1,
+       17.83,
+       4726.04,
+       817.24,
+       4726.04,
+       17.83,
+       4684.43,
+       817.24,
+       4684.43,
+       11.89,
+       4693.35,
+       671.62,
+       4693.35,
+       11.89,
+       4648.77,
+       671.62,
+       4648.77,
+       14.86,
+       4654.72,
+       748.89,
+       4654.72,
+       14.86,
+       4613.11,
+       748.89,
+       4613.11,
+       11.89,
+       4622.03,
+       121.84,
+       4622.03,
+       11.89,
+       4580.42,
+       121.84,
+       4580.42
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Wayne feels lucky that a friend told him about a clinical trial for patients like himself who were not cured by BCG alone.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       918.28,
+       4654.72,
+       1687.96,
+       4654.72,
+       918.28,
+       4613.11,
+       1687.96,
+       4613.11,
+       915.3,
+       4619.05,
+       1714.71,
+       4619.05,
+       915.3,
+       4580.42,
+       1714.71,
+       4580.42,
+       915.3,
+       4583.39,
+       1355.13,
+       4583.39,
+       915.3,
+       4544.76,
+       1355.13,
+       4544.76
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_14#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, IND, QOL): The testimonial implies a trial for patients not cured by BCG alone and a favorable personal outcome, but the PI does not describe patients being cured and reports no patient experience data. It also omits that ANKTIVA is given with BCG in BCG-unresponsive NMIBC with CIS, and the PI reports that 10% (n = 8) progressed to muscle invasive disease.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       918.28,
+       4654.72,
+       1687.96,
+       4654.72,
+       918.28,
+       4613.11,
+       1687.96,
+       4613.11,
+       915.3,
+       4619.05,
+       1714.71,
+       4619.05,
+       915.3,
+       4580.42,
+       1714.71,
+       4580.42,
+       915.3,
+       4583.39,
+       1355.13,
+       4583.39,
+       915.3,
+       4544.76,
+       1355.13,
+       4544.76
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "A description of how BCG and ANKTIVA work together in NMIBC CIS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       466.57,
+       3409.55,
+       793.46,
+       3409.55,
+       466.57,
+       3367.94,
+       793.46,
+       3367.94,
+       466.57,
+       3373.88,
+       823.18,
+       3373.88,
+       466.57,
+       3332.28,
+       823.18,
+       3332.28,
+       466.57,
+       3341.19,
+       647.85,
+       3341.19,
+       466.57,
+       3299.59,
+       647.85,
+       3299.59
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_1#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): This is a label for a linked mechanism of action resource whose content is not shown. The PI describes ANKTIVA as an IL-15 receptor agonist used with BCG, so the resource itself must be reviewed against section 12.1 and the indication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       466.57,
+       3409.55,
+       793.46,
+       3409.55,
+       466.57,
+       3367.94,
+       793.46,
+       3367.94,
+       466.57,
+       3373.88,
+       823.18,
+       3373.88,
+       466.57,
+       3332.28,
+       823.18,
+       3332.28,
+       466.57,
+       3341.19,
+       647.85,
+       3341.19,
+       466.57,
+       3299.59,
+       647.85,
+       3299.59
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ANKTIVA is a Novel Treatment for NMIBC CIS Patients Unresponsive to BCG",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       249.63,
+       1409.55,
+       1506.69,
+       1409.55,
+       249.63,
+       1347.14,
+       1506.69,
+       1347.14,
+       451.71,
+       1356.05,
+       1301.63,
+       1356.05,
+       451.71,
+       1287.7,
+       1301.63,
+       1287.7
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:eae31db8-3e7a-d9e0-708d-74419d1b50ff:v9:Section_1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, SUP): The headline omits that ANKTIVA is indicated only in combination with BCG, and for adults with CIS with or without papillary tumors. \"Novel\" also implies a comparison that cannot be checked from the PI; approval history would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       249.63,
+       1409.55,
+       1506.69,
+       1409.55,
+       249.63,
+       1347.14,
+       1506.69,
+       1347.14,
+       451.71,
+       1356.05,
+       1301.63,
+       1356.05,
+       451.71,
+       1287.7,
+       1301.63,
+       1287.7
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

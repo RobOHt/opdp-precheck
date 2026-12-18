@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js"
+7:"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js"
+8:I[22016,["$2","$6","$7"],""]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+a:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Ld",[["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"2025-09-09_QELBREE_188727","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qc"}]]
+9:[["children",{"s":"cases","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","cases","2025-09-09_QELBREE_188727",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L8",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L8",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dpSfixTgIp6TFtWLxYSfM"}
+a:C
+d:[["$","div",null,{"className":"container container-wide case-head","children":[["$","p",null,{"className":"breadcrumb","children":[["$","$L8",null,{"href":"/cases/","children":"Cases"}]," / ","QELBREE"]}],["$","h1",null,{"children":["QELBREE"," ",["$","span",null,{"className":"generic","children":["(","viloxazine extended-release capsules",")"]}]]}],["$","ul",null,{"className":"meta-line","children":[["$","li",null,{"children":"Untitled letter"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"September 9, 2025"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"Supernus Pharmaceuticals, Inc."}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"TV ad"}]]}],["$","p",null,{"className":"small muted","style":{"margin":"8px 0 0","maxWidth":"60em"},"children":"Direct-to-consumer broadcast advertisement \"Flying Colors\" (TV ad), QBE.20230056."}],["$","div",null,{"className":"source-links","children":[["$","a",null,{"href":"https://www.fda.gov/media/188727/download","target":"_blank","rel":"noreferrer","children":"FDA letter (PDF)"}],[["$","a","https://www.fda.gov/media/188728/download",{"href":"https://www.fda.gov/media/188728/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published",""]}]],["$","a",null,{"href":"#label-heading","children":["Label: ","QELBREE"," version ",11,", effective August 15, 2025"]}]]}],null,null,["$","div",null,{"className":"summary-strip","children":[["$","section",null,{"className":"summary-box","aria-labelledby":"sum-check","children":[["$","h2",null,{"id":"sum-check","children":["Pre-MLR check",""]}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":5}]," ",["$","span",null,{"className":"badge badge-must_fix","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M5.2 1h5.6L15 5.2v5.6L10.8 15H5.2L1 10.8V5.2z","fill":"currentColor"}],["$","path",null,{"d":"M8 4.2v4.6","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.4","r":"1.05","fill":"#fff"}]]}],"Must fix"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":8}]," ",["$","span",null,{"className":"badge badge-review","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M8 1.2 15.2 14H.8z","fill":"currentColor"}],["$","path",null,{"d":"M8 5.6v4","stroke":"#fff","strokeWidth":"1.7","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.9","r":"0.95","fill":"#fff"}]]}],"Review"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":3}]," ",["$","span",null,{"className":"badge badge-pass","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Pass"]}]]}]]}]]}],["$","section",null,{"className":"summary-box","aria-labelledby":"sum-letter","children":[["$","h2",null,{"id":"sum-letter","children":"Against the FDA letter"}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":[1,["$","span",null,{"className":"small muted","style":{"fontWeight":400},"children":[" of ",1]}]]}]," ",["$","span",null,{"className":"badge badge-caught","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Caught"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-missed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Missed"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":2}]," ",["$","span",null,{"className":"badge badge-not_assessed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"6.2","fill":"none","stroke":"currentColor","strokeWidth":"1.6"}],["$","path",null,{"d":"M5 8h6","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Not assessed"]}]]}]]}]]}],["$","section",null,{"className":"summary-box","aria-labelledby":"sum-run","children":[["$","h2",null,{"id":"sum-run","children":"Run"}],["$","p",null,{"className":"small","style":{"margin":0},"children":["claude-sonnet-5-5 judge",", ","5 model calls",", $0.15","."," ",""]}],"$L18","$L19"]}]]}],"$L1a"]}],"$L1b"]
+1c:I[96094,["$2","$6","$7"],"CaseWorkspace"]
+18:["$","ol",null,{"className":"run-steps","aria-label":"Pipeline steps in order","children":[["$","li","extract-0",{"children":["extract",""]}],["$","li","retrieve-1",{"children":["retrieve",""]}],["$","li","measure-2",{"children":["measure",""]}],["$","li","judge-3",{"children":["judge",""]}],["$","li","verify-4",{"children":["verify",""]}],["$","li","judge-5",{"children":["judge",""]}],["$","li","verify-6",{"children":["verify",""]}],["$","li","risk-7",{"children":["risk",""]}],["$","li","assemble-8",{"children":["assemble",""]}]]}]
+19:["$","p",null,{"className":"tiny muted","style":{"margin":"6px 0 0"},"children":["Evaluation run ","final-sonnet",", pipeline ","0.1.0","."]}]
+1a:["$","details",null,{"className":"case-note","children":[["$","summary",null,{"children":"Notes on this case from the gold set"}],["$","p",null,{"children":"Exhibit is a 6 page storyboard PDF with a text layer. The before and after visuals FDA describes are part of the same objection as the audio claim and are not recorded separately. The storyboard splits the quoted line over frames 3a and 4 (\"To do lists...\" and \"More like to-done lists!\"), which the letter joins, so the matcher does not find it (ratio 0.54) and claim_in_exhibit stays false."}]]}]
+1d:T1f2a,Contains patient portrayals
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Being an adult with
+ADHD can be hard.
+la
+00:00
+Contains patient portrayals
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Harder than it needs
+to be.
+1b
+SUPER:
+For more information visit
+Qelbree.com, call
+1-866-398-0833, or talk
+to your doctor and ask
+about the Qelbree patient
+brochure.
+I Love You
+BERRY
+Much!
+For more information visit Qelbree.com, call 1-866-398-0833,
+or talk to your doctor and ask about the Qelbree patient brochure.
+2a
+00:02
+Contains patient portrayals
+AUDIO:
+Sound Design/Music/SFX
+VO:
+But with Qelbree, your
+everyday can look a little
+less...
+Qelbree
+viloxazine
+100 mg 150 mg 200 mng
+00:04
+SUPER:
+For more information visit
+Qelbree.com, call
+1-866-398-0833, or talk
+to your doctor and ask
+about the Qelbree patient
+brochure.
+For more information visit Qelbree.com, call 1-866-398-0833,
+or talk to your doctor and ask about the Qelbree patient brochure.
+2b
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...everyday.
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:06
+SUPER:
+For more information visit
+Qelbree.com, call
+1-866-398-0833, or talk
+to your doctor and ask
+about the Qelbree patient
+brochure.
+For more information visit Qelbree.com, call 1-866-398-0833,
+or talk to your doctor and ask about the Qelbree patient brochure.
+3a
+AUDIO:
+Sound Design/Music/SFX
+VO:
+"To do lists..."
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:08
+SUPER:
+For more information visit
+Qelbree.com, call
+1-866-398-0833, or talk
+to your doctor and ask
+about the Qelbree patient
+brochure.
+For more information visit Qelbree.com, call 1-866-398-0833,
+or talk to your doctor and ask about the Qelbree patient brochure.
+3b
+AUDIO:
+Sound Design/Music/SFX
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:11
+SUPER:
+For more information visit
+Qelbree.com, call
+1-866-398-0833, or talk
+to your doctor and ask
+about the Qelbree patient
+brochure.
+For more information visit Qelbree.com, call 1-866-398-0833,
+or talk to your doctor and ask about the Qelbree patient brochure.
+4
+AUDIO:
+Sound Design/Music/SFX
+VO:
+“More like to-done lists!”
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:13
+SUPER:
+For people with attention-
+deficit/hyperactivity
+disorder (ADHD) ages 6
+years and older.
+For people with attention-deficit/hyperactivity disorder
+(ADHD) ages 6 years and older.
+5
+AUDIO:
+Sound Design/Music/SFX
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:15
+VO:
+Unlike most ADHD
+medications, Qelbree
+is not a stimulant. It's a
+once-daily prescription
+ADHD medication for
+people 6 years and
+older...
+GRAPHIC:
+manageable
+SUPER:
+Individual results may
+vary.
+Adult results were
+measured after 6 weeks
+of therapy.
+manageable
+Individual results may vary.
+Adult results were measured after 6 weeks of therapy.
+6
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...that helps make
+symptoms manageable.
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:17
+SUPER:
+Individual results may
+vary.
+Adult results were
+measured after 6 weeks
+of therapy.
+Individual results may vary.
+Adult results were measured after 6 weeks of therapy.
+7
+AUDIO:
+Sound Design/Music/SFX
+VO:
+So you can show your
+day who's boss.
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:19
+SUPER:
+It is not known if Qelbree
+is safe and effective for
+children less than 6 years
+of age.
+It is not known if Qelbree is safe and effective
+for children less than 6 years of age.
+8
+AUDIO:
+Sound Design/Music/SFX
+VO:
+It's not known if Qelbree
+is safe and effective for
+children under 6.
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:20
+SUPER:
+Pay attention to changes
+in your mood, behavior,
+thoughts, or feelings
+within the first few
+months of treatment
+or when the dose is
+changed, as medications
+like Qelbree may increase
+the risk of suicidal
+thoughts or behaviors in
+some patients.
+Pay attention to changes in your mood, behavior, thoughts, or feelings within the
+first few months of treatment or when the dose is changed, as medications like
+Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.
+9
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Pay attention to changes
+in your mood, behavior,
+thoughts, or feelings..
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:22
+SUPER:
+Pay attention to changes
+in your mood, behavior,
+thoughts, or feelings
+within the first few
+months of treatment
+or when the dose is
+changed, as medications
+like Qelbree may increase
+the risk of suicidal
+thoughts or behaviors in
+some patients.
+Pay attention to changes in your mood, behavior, thoughts, or feelings within the
+first few months of treatment or when the dose is changed, as medications like
+Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.
+10
+AUDIO:
+Sound Design/Music/SFX
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+VO:
+...within the first few
+months of treatment
+or when the dose is
+changed....
+00:24
+SUPER:
+Pay attention to changes
+in your mood, behavior,
+thoughts, or feelings
+within the first few
+months of treatment
+or when the dose is
+changed, as medications
+like Qelbree may increase
+the risk of suicidal
+thoughts or behaviors in
+some patients.
+Pay attention to changes in your mood, behavior, thoughts, or feelings within the
+first few months of treatment or when the dose is changed, as medications like
+Qelbree may increase the risk of suicidal thoughts or behaviors in some patients.
+11
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...as medications like
+Qelbree may increase
+the risk of suicidal
+thoughts or behaviors in
+some patients.
+00:26
+SUPER:
+Tell your doctor about all
+your medications.
+Tell your doctor about all your medications.
+12
+SUPER:
+Do not take MAOls with or
+within 14 days of starting
+Qelbree.
+Do not take MAOls with or within 14 days of starting Qelbree.
+13
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Tell your doctor about all
+your medications.
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:30
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Do not take MAOls with
+or within 14 days of
+starting Qelbree.
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:33
+SUPER:
+Qelbree can increase
+heart rate and blood
+pressure and may
+cause manic episodes
+in patients with bipolar
+disorder.
+Qelbree can increase heart rate and blood pressure and
+may cause manic episodes in patients with bipolar disorder.
+14
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Qelbree can increase
+heart rate and blood
+pressure and...
+00:44
+SUPER:
+Qelbree can increase
+heart rate and blood
+pressure and may
+cause manic episodes
+in patients with bipolar
+disorder.
+Qelbree can increase heart rate and blood pressure and
+may cause manic episodes in patients with bipolar disorder.
+15
+SUPER:
+Qelbree can increase
+heart rate and blood
+pressure and may
+cause manic episodes
+in patients with bipolar
+disorder.
+Qelbree can increase heart rate and blood pressure and
+may cause manic episodes in patients with bipolar disorder.
+16
+SUPER:
+Qelbree may cause
+sleepiness or fatigue,
+so use caution before
+driving or operating heavy
+machinery.
+Qelbree may cause sleepiness or fatigue, so use
+caution before driving or operating heavy machinery.
+17
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...may cause manic
+episodes in patients...
+NON-STIMULANT
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:49
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...with bipolar disorder.
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:49
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Qelbree may cause
+sleepiness or fatigue, so
+use caution...
+Qelbree
+ANOTHER KIND OF ADHD TREATMENT
+00:52
+SUPER:
+Qelbree may cause
+sleepiness or fatigue,
+so use caution before
+driving or operating heavy
+machinery.
+GRAPHIC:
+Help make ADHD
+symptoms manageable
+Commercially insured
+patients pay as little as
+$20 EACH MONTH
+FOR A YEAR
+terms and conditions apply
+QBE.2023-0056 V2
+18
+19
+AUDIO:
+Sound Design/Music/SFX
+VO:
+...before driving or
+operating heavy
+machinery.
+00:54
+AUDIO:
+Sound Design/Music/SFX
+VO:
+Ask your doctor if
+non-stimulant Qelbree
+can help make your
+ADHD symptoms
+manageable.
+00:561b:["$","div",null,{"className":"container container-wide","children":["$","$L1c",null,{"data":{"letter":{"letter_id":"2025-09-09_QELBREE_188727","date":"2025-09-09","letter_type":"untitled","company":"Supernus Pharmaceuticals, Inc.","brand":"QELBREE","generic":"viloxazine extended-release capsules","letter_url":"https://www.fda.gov/media/188727/download","material_type":"TV ad","material_description":"Direct-to-consumer broadcast advertisement \"Flying Colors\" (TV ad), QBE.20230056.","exhibit_urls":["https://www.fda.gov/media/188728/download"],"exhibit_files":["data/cases/2025-09-09_QELBREE_188727/exhibit-1.pdf"],"exhibit_text_layer":true,"label":{"setid":"aedf408d-0f84-418d-9416-7c39ddb0d29a","version":11,"published_date":"2025-08-18","effective_date":"20250815","path":"data/raw/labels/aedf408d-0f84-418d-9416-7c39ddb0d29a/v11.xml"},"in_scope":true,"scope_note":"Exhibit is a 6 page storyboard PDF with a text layer. The before and after visuals FDA describes are part of the same objection as the audio claim and are not recorded separately. The storyboard splits the quoted line over frames 3a and 4 (\"To do lists...\" and \"More like to-done lists!\"), which the letter joins, so the matcher does not find it (ratio 0.54) and claim_in_exhibit stays false.","categories":["EFF","RISK","MS"]},"records":[{"record_id":"2025-09-09_QELBREE_188727#r1","letter_id":"2025-09-09_QELBREE_188727","record_kind":"claim","claim_text":"To do lists…more like to done lists!","location":"TV ad, audio, with images of the adults completing their tasks after Qelbree is introduced","categories":["EFF"],"fda_reasoning":"With images of the adults finishing every task once Qelbree is introduced, the line suggests complete resolution of ADHD symptoms; in the PI's adult study (Table 5) the AISRS total score fell 15.5 points with Qelbree versus 11.7 with placebo from baselines of 38.5 and 37.6, and 'helps make symptoms manageable' and 'Individual results may vary' do not mitigate this.","fda_quote":"The magnitude of improvement in AISRS scores in the clinical study does not correlate with the complete resolution of symptoms portrayed in the TV ad.","label_sections_cited":["CLINICAL STUDIES (Table 5)"],"label_section_ids":["S14"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":false}},{"record_id":"2025-09-09_QELBREE_188727#r2","letter_id":"2025-09-09_QELBREE_188727","record_kind":"presentation","claim_text":null,"location":"TV ad, major statement","categories":["MS"],"fda_reasoning":"Frequent scene changes during the major statement interfere with its comprehension.","fda_quote":"The TV ad is misleading because frequent scene changes during the presentation of the major statement interfere with comprehension of the major statement.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":false,"verified":{"claim_in_letter":null,"quote_in_letter":true,"claim_in_exhibit":null}},{"record_id":"2025-09-09_QELBREE_188727#r3","letter_id":"2025-09-09_QELBREE_188727","record_kind":"presentation","claim_text":null,"location":"TV ad, serious risk presentation with happy, smiling protagonists","categories":["RISK"],"fda_reasoning":"Presenting the serious risks of Qelbree alongside happy, smiling protagonists minimizes those risks.","fda_quote":"Additionally, the presentation of the serious risks associated with Qelbree juxtaposed with happy, smiling protagonists minimizes the risks of the drug.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":false,"verified":{"claim_in_letter":null,"quote_in_letter":true,"claim_in_exhibit":null}}],"graded":true,"not_graded_reason":null,"error":null,"run":{"run_name":"final-sonnet","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","split":"all","dev_before":"2026-01-01","pipeline_version":"0.1.0","started_at":"2026-12-17T23:30:34+00:00","finished_at":"2026-12-17T23:51:10+00:00","letters_selected":["2023-06-07_RECORLEV_169419","2023-08-11_SLYND_171460","2023-10-31_PHEXXI_173696","2023-10-31_REXULTI_173730","2024-07-17_AUVI-Q_180350","2024-08-01_KRAZATI_180633","2024-08-29_UBRELVY_181754","2025-02-03_HEMADY_185653","2025-03-21_LYTGOBI_185959","2025-04-28_NEXTSTELLIS_186470","2025-09-09_ADZENYS-XR-ODT_WL716599","2025-09-09_ANKTIVA_188898","2025-09-09_APRETUDE_189906","2025-09-09_ATTRUBY_188687","2025-09-09_BIMZELX_188695","2025-09-09_CAMZYOS_188699","2025-09-09_CONTRAVE_188701","2025-09-09_COTEMPLA-XR-ODT_WL716604","2025-09-09_DANZITEN_188703","2025-09-09_FRUZAQLA_188752","2025-09-09_FYARRO_188963","2025-09-09_ICLUSIG_188900","2025-09-09_JEUVEAU_188902","2025-09-09_JUBLIA_188749","2025-09-09_KESIMPTA_188723","2025-09-09_KISQALI_188751","2025-09-09_PEMAZYRE_188903","2025-09-09_PHOTOFRIN_188904","2025-09-09_PHOTOFRIN_188905","2025-09-09_PLUVICTO_188710","2025-09-09_QELBREE_188727","2025-09-09_QULIPTA_188729","2025-09-09_RYSTIGGO_188906","2025-09-09_TAZVERIK_188907","2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495","2025-09-09_ZEPBOUND-MOUNJARO_WL716485","2025-09-09_ZEPBOUND_WL716462","2025-09-09_ZEPBOUND_WL716475","2025-12-15_TEVIMBRA_190494","2026-01-07_ANKTIVA_190567","2026-03-31_ALYMSYS_191883","2026-04-08_ADCETRIS_191932","2026-04-22_NIKTIMVO_192125","2026-05-26_SUCRAID_192843","2026-06-22_PHOTOFRIN_193307","2026-07-15_BEYFORTUS_193721","2026-07-28_FILSPARI_194718","2026-11-17_INLEXZO_196913"]},"label":{"setid":"aedf408d-0f84-418d-9416-7c39ddb0d29a","version":11,"effective_date":"20250815","published_date":"2025-08-18","title":"QELBREE ® - QELBREE ® (viloxazine extended-release capsules), for oral use Initial U.S. Approval: 2021","brand":"QELBREE","generic":"viloxazine hydrochloride","source_url":"https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=aedf408d-0f84-418d-9416-7c39ddb0d29a&version=11","available":true,"matches_run":true},"label_excerpt":{"sections":[{"id":"S1","code":"34067-9","code_name":"INDICATIONS & USAGE SECTION","title":"1 INDICATIONS AND USAGE","number":"1","parent_id":null,"level":1},{"id":"S2","code":"34068-7","code_name":"DOSAGE & ADMINISTRATION SECTION","title":"2 DOSAGE AND ADMINISTRATION","number":"2","parent_id":null,"level":1},{"id":"S2.2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"2.2 Recommended Dosage","number":"2.2","parent_id":"S2","level":2},{"id":"sec-7","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"2.2 Recommended Dosage","number":null,"parent_id":"S2.2","level":3},{"id":"S5","code":"43685-7","code_name":"WARNINGS AND PRECAUTIONS SECTION","title":"5 WARNINGS AND PRECAUTIONS","number":"5","parent_id":null,"level":1},{"id":"S5.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.1 Suicidal Thoughts and Behaviors","number":"5.1","parent_id":"S5","level":2},{"id":"S6","code":"34084-4","code_name":"ADVERSE REACTIONS SECTION","title":"6 ADVERSE REACTIONS","number":"6","parent_id":null,"level":1},{"id":"S6.1","code":"90374-0","code_name":"CLINICAL TRIALS EXPERIENCE SECTION","title":"6.1 Clinical Trials Experience","number":"6.1","parent_id":"S6","level":2},{"id":"sec-22","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"S6.1","level":3},{"id":"sec-24","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"sec-22","level":4},{"id":"sec-26","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"S6.1","level":3},{"id":"sec-28","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"sec-26","level":4},{"id":"S7","code":"34073-7","code_name":"DRUG INTERACTIONS SECTION","title":"7 DRUG INTERACTIONS","number":"7","parent_id":null,"level":1},{"id":"S7.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"7.1 Drugs Having Clinically Important Interactions with Qelbree","number":"7.1","parent_id":"S7","level":2},{"id":"S8","code":"43684-0","code_name":"USE IN SPECIFIC POPULATIONS SECTION","title":"8 USE IN SPECIFIC POPULATIONS","number":"8","parent_id":null,"level":1},{"id":"S8.1","code":"42228-7","code_name":"PREGNANCY SECTION","title":"8.1 Pregnancy","number":"8.1","parent_id":"S8","level":2},{"id":"Data","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.1 Pregnancy","number":null,"parent_id":"S8.1","level":3},{"id":"sec-36","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.1 Pregnancy","number":null,"parent_id":"Data","level":4},{"id":"S8.2","code":"77290-5","code_name":"LACTATION SECTION","title":"8.2 Lactation","number":"8.2","parent_id":"S8","level":2},{"id":"sec-38","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.2 Lactation","number":null,"parent_id":"S8.2","level":3},{"id":"S10","code":"34088-5","code_name":"OVERDOSAGE SECTION","title":"10 OVERDOSAGE","number":"10","parent_id":null,"level":1},{"id":"sec-45","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"10 OVERDOSAGE","number":null,"parent_id":"S10","level":2},{"id":"S12","code":"34090-1","code_name":"CLINICAL PHARMACOLOGY SECTION","title":"12 CLINICAL PHARMACOLOGY","number":"12","parent_id":null,"level":1},{"id":"S12.1","code":"43679-0","code_name":"MECHANISM OF ACTION SECTION","title":"12.1 Mechanism of Action","number":"12.1","parent_id":"S12","level":2},{"id":"S12.3","code":"43682-4","code_name":"PHARMACOKINETICS SECTION","title":"12.3 Pharmacokinetics","number":"12.3","parent_id":"S12","level":2},{"id":"S14","code":"34092-7","code_name":"CLINICAL STUDIES SECTION","title":"14 CLINICAL STUDIES","number":"14","parent_id":null,"level":1},{"id":"sec-75","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14 CLINICAL STUDIES","number":null,"parent_id":"S14","level":2},{"id":"sec-76","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14 CLINICAL STUDIES","number":null,"parent_id":"S14","level":2},{"id":"MEDGUIDE","code":"42231-1","code_name":"SPL MEDGUIDE SECTION","title":"MEDICATION GUIDE","number":null,"parent_id":null,"level":1}],"passages":[{"id":"MEDGUIDE#p11","section_id":"MEDGUIDE","kind":"list_item","text":"acting aggressive, being angry, or violent","ordinal":0},{"id":"sec-76#p1","section_id":"sec-76","kind":"paragraph","text":"ADHD Study in Adults","ordinal":1},{"id":"S6.1#p3","section_id":"S6.1","kind":"paragraph","text":"The safety of Qelbree has been evaluated in 189 adult patients (18 to 60 years of age) with ADHD exposed to one or more doses in a short-term (6 week), randomized, double-blind, placebo-controlled trial. A total of 277 adult patients with ADHD have been exposed to one or more doses of Qelbree. Eighty-four adult patients were treated for at least 6 months, and 22 adult patients for at least 12 months.","ordinal":2},{"id":"sec-38#p3","section_id":"sec-38","kind":"paragraph","text":"The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for Qelbree and any potential adverse effects on the breastfed child from Qelbree or from the underlying maternal condition.","ordinal":3},{"id":"S1#p1","section_id":"S1","kind":"paragraph","text":"Qelbree is indicated for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in adults and pediatric patients 6 years and older.","ordinal":4},{"id":"S6.1#p1","section_id":"S6.1","kind":"paragraph","text":"Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.","ordinal":5},{"id":"S12.1#p1","section_id":"S12.1","kind":"paragraph","text":"The mechanism of action of viloxazine in the treatment of ADHD is unclear; however, it is thought to be through inhibiting the reuptake of norepinephrine.","ordinal":6},{"id":"S1#p2","section_id":"S1","kind":"highlights","text":"Qelbree is a selective norepinephrine reuptake inhibitor indicated for the treatment of Attention Deficit Hyperactivity Disorder (ADHD) in adults and pediatric patients 6 years and older ( 1)","ordinal":7},{"id":"MEDGUIDE#p41","section_id":"MEDGUIDE","kind":"paragraph","text":"Know the medicines you or your child takes. Keep a list of them and show it to your healthcare provider and pharmacist when you or your child get a new medicine. Do not start any new medicine during treatment with QELBREE without first talking to your healthcare provider.","ordinal":8},{"id":"MEDGUIDE#p48","section_id":"MEDGUIDE","kind":"list_item","text":"Do notchew the food mixture.","ordinal":9},{"id":"MEDGUIDE#p49","section_id":"MEDGUIDE","kind":"list_item","text":"Do notstore food mixture.","ordinal":10},{"id":"sec-24#p1","section_id":"sec-24","kind":"paragraph","text":"Most Common Adverse Reactions (occurring at ≥5% and at least twice the placebo rate for any dose): somnolence, decreased appetite, fatigue, nausea, vomiting, insomnia, and irritability.","ordinal":11},{"id":"sec-24#p2","section_id":"sec-24","kind":"paragraph","text":"Table 1 lists adverse reactions that occurred in at least 2% of patients treated with Qelbree and more frequently in Qelbree-treated patients than in placebo-treated patients. Table 1 data represents pooled data from pediatric patients 6 to 17 years of age who were enrolled in randomized, placebo-controlled trials of Qelbree.","ordinal":12},{"id":"sec-28#p2","section_id":"sec-28","kind":"paragraph","text":"Table 2 lists adverse reactions that occurred in at least 2% of patients treated with Qelbree and more frequently in Qelbree-treated patients than in placebo-treated patients. Table 2 represents data from adults with ADHD who were enrolled in a flexible-dose, randomized, placebo-controlled trial of Qelbree at doses of 200 mg to 600 mg.","ordinal":13},{"id":"MEDGUIDE#p60","section_id":"MEDGUIDE","kind":"list_item","text":"talking more or faster than usual","ordinal":14},{"id":"MEDGUIDE#p20","section_id":"MEDGUIDE","kind":"paragraph","text":"What is QELBREE? QELBREE is a prescription medicine used to treat attention deficit hyperactivity disorder (ADHD) in adults and children 6 years of age and older. It is not known if QELBREE is safe and effective in children less than 6 years of age.","ordinal":15},{"id":"sec-75#p19","section_id":"sec-75","kind":"paragraph","text":"ADHD-RS-5 = Attention-Deficit/Hyperactivity Disorder Rating Scale 5 Edition; n: sample size; SD: standard deviation; SE: standard error; LS Mean: least-squares mean; CI: confidence interval, not adjusted for multiple comparisons","ordinal":16},{"id":"MEDGUIDE#p73","section_id":"MEDGUIDE","kind":"paragraph","text":"The most common side effects of QELBREE in adults include:","ordinal":17},{"id":"MEDGUIDE#p54","section_id":"MEDGUIDE","kind":"list_item","text":"See \" What is the most important information I should know about QELBREE? \"","ordinal":18},{"id":"MEDGUIDE#p65","section_id":"MEDGUIDE","kind":"paragraph","text":"The most common side effects of QELBREE in children 6 to 17 years of age include:","ordinal":19},{"id":"sec-7#p2","section_id":"sec-7","kind":"paragraph","text":"The recommended starting dosage for pediatric patients 6 to 11 years of age is 100 mg orally once daily. Dosage may be titrated in increments of 100 mg at weekly intervals to the maximum recommended dosage of 400 mg once daily, depending on response and tolerability.","ordinal":20},{"id":"S12.3#p1","section_id":"S12.3","kind":"paragraph","text":"Viloxazine C maxand AUC increase proportionally over a dosage range from 100 mg to 600 mg once daily. Steady-state was reached after two days of once-daily administration, and no accumulation was observed.","ordinal":21},{"id":"S2#p1","section_id":"S2","kind":"highlights","text":"Pediatric patients 6 to 11 years of age: Recommended starting dosage is 100 mg once daily. May titrate in increments of 100 mg weekly to the maximum recommended dosage of 400 mg once daily ( 2.2)","ordinal":22},{"id":"sec-76#p3","section_id":"sec-76","kind":"paragraph","text":"Study 4 (NCT04016779) was a multicenter, randomized, double-blind, placebo-controlled, flexible-dose, parallel-group monotherapy trial in adults 18 to 65 years of age with ADHD. Total duration of treatment was 6 weeks, starting at 200 mg once daily Week 1 and titrating up 400 mg once daily Week 2. Dose was adjusted by 200 mg per day once a week to a minimum of 200 mg once daily and maximum of 600 mg once daily thereafter. Patients were randomized to receive Qelbree (200 mg to 600 mg), or placebo, given once daily as a single dose. The primary endpoint was the change from baseline to the end of study on the total score on the ADHD Investigator Symptom Rating Scale (AISRS), an 18-item scale corresponding to 18 symptoms of ADHD. Higher AISRS scores reflect more severe symptoms. The change from baseline in the Clinical Global Impression-Severity of Illness (CGI-S) score at the end of the study was the key secondary endpoint.","ordinal":23},{"id":"S2#p2","section_id":"S2","kind":"highlights","text":"Pediatric patients 12 to 17 years of age: Recommended starting dosage is 200 mg once daily. May titrate after 1 week, by an increment of 200mg, to the maximum recommended dosage of 400 mg once daily ( 2.2)","ordinal":24},{"id":"S7.1#p3","section_id":"S7.1","kind":"table_row","text":"Table 3: Clinically Important Drug Interactions with Qelbree | Monoamine Oxidase Inhibitors (MAOI) | Intervention | Concomitant use of Qelbree with an MAOI or within 2 weeks after discontinuing an MAOI is contraindicated [see Contraindications (4)] .","ordinal":25},{"id":"S5.1#p5","section_id":"S5.1","kind":"paragraph","text":"Closely monitor all Qelbree-treated patients for clinical worsening and emergence of suicidal thoughts and behaviors, especially during the initial few months of drug therapy, and at times of dosage changes. Consider changing the therapeutic regimen, including possibly discontinuing Qelbree, in patients who are experiencing emergent suicidal thoughts and behaviors or symptoms that might be precursors to emerging suicidal ideation or behavior, especially if these symptoms are severe or abrupt in onset, or were not part of the patient's presenting symptoms. Advise family members or caregivers of patients to monitor for the emergence of suicidal ideation or behavior, and to report such symptoms immediately to the healthcare provider.","ordinal":26},{"id":"MEDGUIDE#p3","section_id":"MEDGUIDE","kind":"list_item","text":"Increased risk of suicidal thoughts or actions.QELBREE may increase suicidal thoughts or actions in children and adults with attention deficit hyperactivity disorder (ADHD), especially within the first few months of treatment or when the dose is changed. How can I watch for and try to prevent suicidal thoughts and actions? Call your healthcare provider or get emergency help right away if you or your child has any of the following symptoms, especially if they are new, worse, or worry you:","ordinal":27},{"id":"MEDGUIDE#p56","section_id":"MEDGUIDE","kind":"list_item","text":"Manic episodes.Manic episodes may happen in people with bipolar disorder who take QELBREE. Symptoms may include:","ordinal":28},{"id":"sec-45#p2","section_id":"sec-45","kind":"paragraph","text":"The pre-market clinical trials with Qelbree do not provide information regarding symptoms of overdose.","ordinal":29},{"id":"MEDGUIDE#p44","section_id":"MEDGUIDE","kind":"list_item","text":"Take QELBREE 1 time each day with or without food.","ordinal":30},{"id":"MEDGUIDE#p23","section_id":"MEDGUIDE","kind":"list_item","text":"stopped taking an MAOI in the last 14 days.","ordinal":31},{"id":"sec-36#p3","section_id":"sec-36","kind":"paragraph","text":"Viloxazine was administered orally to pregnant rabbits during the period of organogenesis at doses of 43, 87, and 130 mg/kg/day, which are approximately 1, 3, and 4 times the MRHD of 600 mg in adults, based on mg/m 2, respectively. Viloxazine decreased maternal body weight, weight gain, or food consumption at doses ≥ 87 mg/kg/day but did not cause fetal toxicity at doses up to 130 mg/kg/day. The NOAELs for maternal and fetal toxicity is 43 and 130 mg/kg/day, respectively, which is approximately 1 and 4 times the MRHD, based on mg/m 2, respectively.","ordinal":32},{"id":"sec-75#p3","section_id":"sec-75","kind":"paragraph","text":"Study 1 (NCT03247530) was a multicenter, randomized, double-blind, three-arm placebo-controlled, parallel group monotherapy trial in patients 6 to 11 years of age with ADHD. Total duration of treatment was 6 weeks, including a 1-week titration period (starting at 100 mg once daily) and 5-week maintenance phase. Patients were randomized to receive 100 mg, 200 mg, or placebo, given once daily as a single dose. The primary endpoint was the change from baseline to the end of study on the total score on the ADHD Rating Scale (ADHD-RS-5), an 18-question scale that assesses hyperactivity, impulsivity, and inattentive symptoms. Higher ADHD-RS-5 scores reflect more severe symptoms. The Clinical Global Impression-Improvement (CGI-I) score at the end of the study was a secondary endpoint.","ordinal":33},{"id":"S6.1#p2","section_id":"S6.1","kind":"paragraph","text":"The safety of Qelbree has been evaluated in 1118 pediatric patients (6 to 17 years of age) with ADHD exposed to one or more doses in short-term (6 to 8 week), randomized, double-blind, placebo-controlled trials. A total of 682 pediatric patients 6 to 17 years of age were treated for at least 6 months, and 347 pediatric patients 6 to 17 years of age for at least 12 months with Qelbree.","ordinal":34},{"id":"MEDGUIDE#p86","section_id":"MEDGUIDE","kind":"paragraph","text":"General Information about the safe and effective use of QELBREE. Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not take QELBREE for a condition for which it was not prescribed. Do not give QELBREE to other people, even if they have the same symptoms that you have. It may harm them. You can ask your healthcare provider or pharmacist for information about QELBREE that is written for health professionals.","ordinal":35},{"id":"MEDGUIDE#p22","section_id":"MEDGUIDE","kind":"list_item","text":"takes a medicine used to treat depression called a monoamine oxidase inhibitor (MAOI). Ask your healthcare provider or pharmacist if you are not sure if you or your child takes an MAOI.","ordinal":36}]},"exhibits":[{"file":"data/cases/2025-09-09_QELBREE_188727/exhibit-1.pdf","name":"Exhibit 1","url":"https://www.fda.gov/media/188728/download","piece":{"id":"2d38e61b54c2e29b","filename":"exhibit-1.pdf","media_type":"application/pdf","pages":[{"index":0,"width":864,"height":1224,"source":"ocr","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/0.jpg"},{"index":1,"width":864,"height":1224,"source":"ocr","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/1.jpg"},{"index":2,"width":864,"height":1224,"source":"ocr","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/2.jpg"},{"index":3,"width":864,"height":1224,"source":"ocr","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/3.jpg"},{"index":4,"width":864,"height":1224,"source":"ocr","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/4.jpg"},{"index":5,"width":864,"height":1224,"source":"text_layer","image":"pages/2025-09-09_QELBREE_188727/exhibit-1/5.jpg"}],"text":"$1d","page_spans":[[0,0,1021],[1,1022,2539],[2,2540,4164],[3,4165,6022],[4,6023,7484],[5,7485,7974]]},"report":{"run":{"run_id":"606f4498c52e","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:38:42+00:00","duration_ms":65842,"llm_calls":5,"cost_usd":0.154034,"steps":["extract","retrieve","measure","judge","verify","judge","verify","risk","assemble"]},"piece_id":"2d38e61b54c2e29b","label":{"setid":"aedf408d-0f84-418d-9416-7c39ddb0d29a","version":11,"effective_date":"20250815","title":"QELBREE ® - QELBREE ® (viloxazine extended-release capsules), for oral use Initial U.S. Approval: 2021","brand":"QELBREE"},"claims":[{"id":"c1","text":"Being an adult with ADHD can be hard.","start":62,"end":99,"page":0,"bbox":[656,188.5,779.5,218.5],"kind":"other"},{"id":"c2","text":"Harder than it needs to be.","start":171,"end":198,"page":0,"bbox":[655.5,475,785,505],"kind":"other"},{"id":"c3","text":"ANOTHER KIND OF ADHD TREATMENT","start":985,"end":1015,"page":0,"bbox":[545,1164.5,635,1171],"kind":"other"},{"id":"c4","text":"\"To do lists...\"","start":1322,"end":1338,"page":1,"bbox":[656,223,737,240.5],"kind":"quality_of_life"},{"id":"c5","text":"NON-STIMULANT","start":1339,"end":1352,"page":1,"bbox":[573,268.5,621.5,277],"kind":"mechanism"},{"id":"c6","text":"“More like to-done lists!”","start":2038,"end":2064,"page":1,"bbox":[656.5,807,805,822],"kind":"quality_of_life"},{"id":"c7","text":"For people with attention-deficit/hyperactivity disorder (ADHD) ages 6 years and older.","start":2220,"end":2307,"page":1,"bbox":[233,1156.5,430,1177],"kind":"indication"},{"id":"c8","text":"Unlike most ADHD medications, Qelbree is not a stimulant.","start":2403,"end":2460,"page":1,"bbox":[657,1053,797,1096.5],"kind":"comparative"},{"id":"c9","text":"It's a once-daily prescription ADHD medication for people 6 years and older...","start":2461,"end":2539,"page":1,"bbox":[656.5,1083,798.5,1155],"kind":"dosing"},{"id":"c10","text":"manageable","start":2549,"end":2559,"page":2,"bbox":[51.5,144,129.5,160],"kind":"efficacy"},{"id":"c11","text":"Adult results were measured after 6 weeks of therapy.","start":2596,"end":2649,"page":2,"bbox":[51.5,231.5,192.5,275.5],"kind":"efficacy"},{"id":"c12","text":"...that helps make symptoms manageable.","start":2780,"end":2819,"page":2,"bbox":[656.5,216,805,245.5],"kind":"efficacy"},{"id":"c13","text":"So you can show your day who's boss.","start":3074,"end":3110,"page":2,"bbox":[656,531,791.5,562],"kind":"quality_of_life"},{"id":"c14","text":"Help make ADHD symptoms manageable","start":7602,"end":7636,"page":5,"bbox":[54,437.54,194.51,467.59],"kind":"efficacy"},{"id":"c15","text":"Commercially insured patients pay as little as $20 EACH MONTH FOR A YEAR","start":7637,"end":7709,"page":5,"bbox":[54,480.74,185.58,539.59],"kind":"other"},{"id":"c16","text":"Ask your doctor if non-stimulant Qelbree can help make your ADHD symptoms manageable.","start":7883,"end":7968,"page":5,"bbox":[658.8,496.31,799.38,569.56],"kind":"efficacy"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"needs_other_reference","categories":["OTHER"],"severity":"review","message":"The statement is a disease-awareness line that implies the drug eases the difficulty of living with adult ADHD, but the PI contains no passage on the burden of ADHD or on daily-life benefit. The PI shows only that Qelbree is indicated for adults with ADHD.","measurements":[{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"adults\"."}],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p11","passage_id":"MEDGUIDE#p11","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":1,"score":7.635779,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-76#p1","passage_id":"sec-76#p1","section_id":"sec-76","section_title":"14 CLINICAL STUDIES","rank":2,"score":5.791374,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S6.1#p3","passage_id":"S6.1#p3","section_id":"S6.1","section_title":"6.1 Clinical Trials Experience","rank":3,"score":4.927445,"quote":null}],"omitted":[],"suggestion":null},{"id":"f2","claim_id":"c2","verdict":"unsupported","categories":["QOL","EFF"],"severity":"review","message":"The tagline implies Qelbree makes life easier, an everyday functioning benefit. The PI passages listed (lactation data) do not bear on it, and none of the listed passages reports a daily-life or quality of life outcome.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-38#p3","passage_id":"sec-38#p3","section_id":"sec-38","section_title":"8.2 Lactation","rank":1,"score":5.848105,"quote":null}],"omitted":[],"suggestion":"Remove the implied daily-life benefit, or tie the statement to the ADHD symptom results reported in Section 14 of the PI."},{"id":"f3","claim_id":"c3","verdict":"supported","categories":[],"severity":"pass","message":"The tagline identifies Qelbree as an ADHD treatment, which matches the indication in the PI. It makes no efficacy, comparative or exclusivity claim.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S1#p1","passage_id":"S1#p1","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":4.639342,"quote":"Qelbree is indicated for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in adults and pediatric patients 6 years and older."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S6.1#p1","passage_id":"S6.1#p1","section_id":"S6.1","section_title":"6.1 Clinical Trials Experience","rank":2,"score":5.211147,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":3,"score":4.639342,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S1#p2","passage_id":"S1#p2","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":4,"score":4.332356,"quote":null}],"omitted":[],"suggestion":null},{"id":"f4","claim_id":"c4","verdict":"unsupported","categories":["QOL","EFF"],"severity":"review","message":"The 'To do lists' line implies Qelbree helps with organization and task completion in daily life. None of the listed PI passages reports a functional, organizational or patient-reported outcome.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p41","passage_id":"MEDGUIDE#p41","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":1,"score":7.921318,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p48","passage_id":"MEDGUIDE#p48","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":5.276302,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p49","passage_id":"MEDGUIDE#p49","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":5.276302,"quote":null}],"omitted":[],"suggestion":"Remove the implied functional benefit, or limit efficacy statements to the ADHD symptom score results in the PI."},{"id":"f5","claim_id":"c5","verdict":"needs_other_reference","categories":["ADM"],"severity":"review","message":"No PI passage was retrieved for this claim. The PI describes Qelbree as a selective norepinephrine reuptake inhibitor, and it would need to be checked whether 'non-stimulant' is consistent with the PI's drug class description and the drug's regulatory classification.","measurements":[],"evidence":[],"omitted":[],"suggestion":null},{"id":"f6","claim_id":"c6","verdict":"unsupported","categories":["QOL","EFF"],"severity":"must_fix","message":"The line implies Qelbree helps people get things done, a functional or quality of life benefit. The PI reports no such outcome among the listed passages and describes only ADHD symptom scales and adverse reactions.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-24#p1","passage_id":"sec-24#p1","section_id":"sec-24","section_title":"6.1 Clinical Trials Experience","rank":1,"score":0,"quote":"Most Common Adverse Reactions (occurring at ≥5% and at least twice the placebo rate for any dose): somnolence, decreased appetite, fatigue, nausea, vomiting, insomnia, and irritability."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-24#p2","passage_id":"sec-24#p2","section_id":"sec-24","section_title":"6.1 Clinical Trials Experience","rank":2,"score":6.755332,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-28#p2","passage_id":"sec-28#p2","section_id":"sec-28","section_title":"6.1 Clinical Trials Experience","rank":3,"score":6.600837,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p60","passage_id":"MEDGUIDE#p60","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":4,"score":5.707925,"quote":null}],"omitted":[],"suggestion":"Remove the 'to-done' claim, or restate the ADHD symptom improvement shown in the PI without implying a functional outcome."},{"id":"f7","claim_id":"c7","verdict":"supported","categories":[],"severity":"pass","message":"The statement matches the indication, ADHD in people 6 years and older, with no broader population.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"6 years\"."},{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"age 6\"."}],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S1#p1","passage_id":"S1#p1","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":33.160183,"quote":"Qelbree is indicated for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in adults and pediatric patients 6 years and older."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p20","passage_id":"MEDGUIDE#p20","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":27.757816,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S1#p2","passage_id":"S1#p2","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":3,"score":26.136755,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-75#p19","passage_id":"sec-75#p19","section_id":"sec-75","section_title":"14 CLINICAL STUDIES","rank":4,"score":17.639313,"quote":null}],"omitted":[],"suggestion":null},{"id":"f8","claim_id":"c8","verdict":"needs_other_reference","categories":["SUP"],"severity":"review","message":"The listed PI passages (Medication Guide sections) say nothing about whether Qelbree is a stimulant or how it compares with other ADHD medications. The comparison to 'most ADHD medications' would need an outside reference, such as the drug's pharmacologic class labeling and market or prescribing data on the share of ADHD drugs that are stimulants.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p73","passage_id":"MEDGUIDE#p73","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":1,"score":7.209492,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p54","passage_id":"MEDGUIDE#p54","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":6.917907,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p65","passage_id":"MEDGUIDE#p65","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":6.648991,"quote":null}],"omitted":[],"suggestion":"Qelbree is a non-stimulant treatment for ADHD in adults and pediatric patients 6 years and older."},{"id":"f9","claim_id":"c9","verdict":"overstated","categories":["IND"],"severity":"must_fix","message":"The PI supports once-daily dosing and use in ADHD patients 6 years and older, so the core of the claim matches. However, the PI says dosing starts at 100 mg or 200 mg depending on age and is titrated to a maximum of 400 mg in pediatric patients (up to 600 mg in adults per the studies), and the claim omits that titration and the boxed warning on suicidal thoughts and behavior, so its presentation is incomplete.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"6 years\"."},{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"age 6\"."}],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S1#p1","passage_id":"S1#p1","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":11.668535,"quote":"Qelbree is indicated for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in adults and pediatric patients 6 years and older."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-7#p2","passage_id":"sec-7#p2","section_id":"sec-7","section_title":"2.2 Recommended Dosage","rank":2,"score":11.317456,"quote":"The recommended starting dosage for pediatric patients 6 to 11 years of age is 100 mg orally once daily."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p20","passage_id":"MEDGUIDE#p20","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":17.52828,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S12.3#p1","passage_id":"S12.3#p1","section_id":"S12.3","section_title":"12.3 Pharmacokinetics","rank":4,"score":13.389318,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S2#p1","passage_id":"S2#p1","section_id":"S2","section_title":"2 DOSAGE AND ADMINISTRATION","rank":5,"score":12.37466,"quote":null}],"omitted":[],"suggestion":"Qelbree is a once-daily prescription medication for the treatment of ADHD in adults and pediatric patients 6 years and older."},{"id":"f10","claim_id":"c10","verdict":"unsupported","categories":["EFF"],"severity":"review","message":"The word 'manageable' implies symptom control, but no PI passage was retrieved for it. The PI reports only change from baseline on rating scales (ADHD-RS-5, AISRS) over 6 weeks, not that symptoms become 'manageable'. The disclaimer that individual results may vary does not cure the implied benefit.","measurements":[],"evidence":[],"omitted":[],"suggestion":"Qelbree reduced ADHD symptom scores compared with placebo in 6-week clinical trials (cite the specific results in the PI)."},{"id":"f11","claim_id":"c11","verdict":"supported","categories":[],"severity":"pass","message":"The PI describes the adult trial (Study 4) as 6 weeks in duration, so the statement that adult results were measured after 6 weeks is accurate.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"6 weeks\"."},{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"adults\"."}],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-76#p3","passage_id":"sec-76#p3","section_id":"sec-76","section_title":"14 CLINICAL STUDIES","rank":1,"score":5.280829,"quote":"Total duration of treatment was 6 weeks, starting at 200 mg once daily Week 1 and titrating up 400 mg once daily Week 2."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S6.1#p3","passage_id":"S6.1#p3","section_id":"S6.1","section_title":"6.1 Clinical Trials Experience","rank":2,"score":7.458409,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S2#p2","passage_id":"S2#p2","section_id":"S2","section_title":"2 DOSAGE AND ADMINISTRATION","rank":3,"score":6.929496,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S7.1#p3","passage_id":"S7.1#p3","section_id":"S7.1","section_title":"7.1 Drugs Having Clinically Important Interactions with Qelbree","rank":4,"score":6.464119,"quote":null}],"omitted":[],"suggestion":null},{"id":"f12","claim_id":"c12","verdict":"overstated","categories":["EFF"],"severity":"review","message":"The claim implies a benefit of making symptoms manageable, but none of the retrieved passages report a 'manageable' outcome; the PI reports change on symptom rating scales and carries a boxed warning for suicidal thoughts and behavior that this claim does not convey.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S5.1#p5","passage_id":"S5.1#p5","section_id":"S5.1","section_title":"5.1 Suicidal Thoughts and Behaviors","rank":1,"score":4.598191,"quote":"Closely monitor all Qelbree-treated patients for clinical worsening and emergence of suicidal thoughts and behaviors, especially during the initial few months of drug therapy, and at times of dosage changes."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p3","passage_id":"MEDGUIDE#p3","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":6.84082,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p56","passage_id":"MEDGUIDE#p56","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":4.368954,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-45#p2","passage_id":"sec-45#p2","section_id":"sec-45","section_title":"10 OVERDOSAGE","rank":4,"score":4.287215,"quote":null}],"omitted":[],"suggestion":"Qelbree is indicated for the treatment of ADHD in adults and pediatric patients 6 years and older; in 6-week trials it reduced symptom scores versus placebo."},{"id":"f13","claim_id":"c13","verdict":"unsupported","categories":["QOL"],"severity":"must_fix","message":"The line implies a benefit to daily functioning and control over one's day, but the PI reports no quality of life, functional or daily-living outcome for Qelbree.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p44","passage_id":"MEDGUIDE#p44","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":1,"score":3.811971,"quote":"Take QELBREE 1 time each day with or without food."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p41","passage_id":"MEDGUIDE#p41","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":5.433054,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p23","passage_id":"MEDGUIDE#p23","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":3.976102,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-36#p3","passage_id":"sec-36#p3","section_id":"sec-36","section_title":"8.1 Pregnancy","rank":4,"score":3.687521,"quote":null}],"omitted":[],"suggestion":null},{"id":"f14","claim_id":"c14","verdict":"overstated","categories":["EFF"],"severity":"must_fix","message":"The PI reports change from baseline on ADHD symptom rating scales over 6 to 8 weeks, not that symptoms become 'manageable'. The claim implies a degree of symptom control the PI does not measure.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-76#p3","passage_id":"sec-76#p3","section_id":"sec-76","section_title":"14 CLINICAL STUDIES","rank":1,"score":4.742967,"quote":"The primary endpoint was the change from baseline to the end of study on the total score on the ADHD Investigator Symptom Rating Scale (AISRS), an 18-item scale corresponding to 18 symptoms of ADHD."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p3","passage_id":"MEDGUIDE#p3","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":8.156423,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-75#p3","passage_id":"sec-75#p3","section_id":"sec-75","section_title":"14 CLINICAL STUDIES","rank":3,"score":4.769072,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S5.1#p5","passage_id":"S5.1#p5","section_id":"S5.1","section_title":"5.1 Suicidal Thoughts and Behaviors","rank":4,"score":4.598191,"quote":null}],"omitted":[],"suggestion":"Qelbree is indicated for the treatment of ADHD in adults and pediatric patients 6 years and older."},{"id":"f15","claim_id":"c15","verdict":"not_assessed","categories":[],"severity":"review","message":"This is a copay savings offer, not a claim about the drug's efficacy, safety or use, so there is nothing in the PI to check it against.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"1 year\"."}],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S6.1#p2","passage_id":"S6.1#p2","section_id":"S6.1","section_title":"6.1 Clinical Trials Experience","rank":1,"score":8.706959,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:S6.1#p3","passage_id":"S6.1#p3","section_id":"S6.1","section_title":"6.1 Clinical Trials Experience","rank":2,"score":7.612473,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p44","passage_id":"MEDGUIDE#p44","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":6.677478,"quote":null}],"omitted":[],"suggestion":null},{"id":"f16","claim_id":"c16","verdict":"overstated","categories":["EFF"],"severity":"must_fix","message":"The claim invites patients to ask about Qelbree making symptoms 'manageable', but the PI reports only changes on rating scales in short-term trials and does not show that symptoms become manageable. The phrase 'non-stimulant' is also a descriptor the retrieved PI passages do not address.","measurements":[],"evidence":[{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:sec-75#p3","passage_id":"sec-75#p3","section_id":"sec-75","section_title":"14 CLINICAL STUDIES","rank":1,"score":4.769072,"quote":"The primary endpoint was the change from baseline to the end of study on the total score on the ADHD Rating Scale (ADHD-RS-5), an 18-question scale that assesses hyperactivity, impulsivity, and inattentive symptoms."},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p3","passage_id":"MEDGUIDE#p3","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":2,"score":8.156423,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p86","passage_id":"MEDGUIDE#p86","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":3,"score":6.904729,"quote":null},{"anchor":"aedf408d-0f84-418d-9416-7c39ddb0d29a:v11:MEDGUIDE#p22","passage_id":"MEDGUIDE#p22","section_id":"MEDGUIDE","section_title":"MEDICATION GUIDE","rank":4,"score":5.837625,"quote":null}],"omitted":[],"suggestion":"Ask your doctor if Qelbree may be right for you or your child's ADHD."}],"summary":{"must_fix":5,"review":8,"pass":3,"by_category":{"ADM":1,"EFF":7,"IND":1,"OTHER":1,"QOL":4,"SUP":1}}},"vault_path":"vault/2025-09-09_QELBREE_188727/exhibit-1.json","vault_counts":{"anchor__sys":17,"note__sys":13,"document_link__sys":9}}],"matches":[{"record_id":"2025-09-09_QELBREE_188727#r1","letter_id":"2025-09-09_QELBREE_188727","kind":"claim","unit":true,"gold_categories":["EFF"],"claim_text":"To do lists…more like to done lists!","matched":true,"match_score":0.769,"exhibit":0,"claim_id":"c6","finding_id":"f6","verdict":"unsupported","predicted_categories":["QOL","EFF"],"caught":true,"category_overlap":true,"link_top1":false,"link_top3":false,"baseline_top1":false,"baseline_top3":false},{"record_id":"2025-09-09_QELBREE_188727#r2","letter_id":"2025-09-09_QELBREE_188727","kind":"presentation","unit":false,"gold_categories":["MS"],"claim_text":null},{"record_id":"2025-09-09_QELBREE_188727#r3","letter_id":"2025-09-09_QELBREE_188727","kind":"presentation","unit":false,"gold_categories":["RISK"],"claim_text":null}]}}]}]
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+1e:I[27201,["$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"QELBREE (September 9, 2025) · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"QELBREE: the TV ad FDA cited, checked claim by claim against the pinned label."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L1e","4",{}]]

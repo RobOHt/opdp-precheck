@@ -1,0 +1,968 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "fb973a8d-7fea-4a7a-963f-2a8e67a46e55",
+  "version": 9,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 90394,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "f594a2d5ba3ed7eb",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 The efficacy of PLUVICTO was evaluated in VISION (NCT03511664), a randomized (2:1), multicenter, open-label trial of PLUVICTO plus BSoC",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 80912,
+      "text_end_index__sys": 81136
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 PLUVICTO is indicated for the treatment of adult patients with prostate-specific membrane antigen (PSMA)-positive metastatic castration-re",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 276
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 PLUVICTO is a radioligand therapeutic agent indicated for the treatment of adult patients with prostate-specific membrane antigen (PSMA)-p",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 284
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 the beta-minus emission from lutetium-177 delivers radiation to PSMA-expressing cells, as well as to surrounding cells, and induces DNA",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 72106,
+      "text_end_index__sys": 72278
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Median, months (95% CI) | PLUVICTO: 9.3 (7, NE) | ARPI: 5.6 (4, 6)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 79134,
+      "text_end_index__sys": 79200
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Patients with measurable disease at baseline | PLUVICTO: N = 72 | ARPI: N = 72",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 78102,
+      "text_end_index__sys": 78180
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 ORR (CR + PR), n (%) (95% CI) | PLUVICTO: 35 (49) (37, 61) | ARPI: 10 (14) (7, 24)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 79986,
+      "text_end_index__sys": 80068
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Patients were considered appropriate for delay of taxane-based chemotherapy by the investigator.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 75727,
+      "text_end_index__sys": 75823
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 have received prior taxane-based chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 343,
+      "text_end_index__sys": 389
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 The major efficacy outcome measure was radiographic progression-free survival (rPFS) as determined by blinded independent central revie",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 76739,
+      "text_end_index__sys": 77004
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 The safety and efficacy of PLUVICTO have not been established in females.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 30040,
+      "text_end_index__sys": 30113
+     }
+    }
+   ],
+   "anchor_keys": [
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-40#p2",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p1",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p4",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s12p1#p1",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p12",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p9",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p21",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p2",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p3",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p5",
+    "fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s5p4#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL): The tagline \"Everyday Victories\" implies the drug improves daily life or function, but no passage listed reports a quality of life, symptom or daily functioning benefit. The PI efficacy sections describe rPFS, OS and ORR as outcome measures.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       42.34,
+       1898.57,
+       486.87,
+       1898.57,
+       42.34,
+       1881.93,
+       486.87,
+       1881.93
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "What do you do when things get tough? You don't give up.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1716.12,
+       345.24,
+       1716.12,
+       41.83,
+       1705.03,
+       345.24,
+       1705.03
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-40#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): In a prescription drug ad for metastatic prostate cancer, \"You don't give up\" implies that PLUVICTO helps patients persevere and keep going through a difficult illness, a benefit to daily life and resilience. The PI describes the open-label VISION trial design and reports no quality of life, symptom, or patient-reported outcome result that supports this implication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1716.12,
+       345.24,
+       1716.12,
+       41.83,
+       1705.03,
+       345.24,
+       1705.03
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "If you've been diagnosed with metastatic prostate cancer and have tried homone therapy...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       1715.61,
+       755.0,
+       1715.61,
+       422.86,
+       1705.53,
+       755.0,
+       1705.53,
+       422.86,
+       1705.03,
+       512.57,
+       1705.03,
+       422.86,
+       1694.95,
+       512.57,
+       1694.95
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim says anyone with metastatic prostate cancer who has tried hormone therapy may be a candidate. The PI limits use to adult patients with PSMA-positive mCRPC treated with an ARPI who are appropriate to delay taxane chemotherapy or have had prior taxane chemotherapy. Hormone therapy is not the same as ARPI therapy, and PSMA-positivity and castration resistance are omitted.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       1715.61,
+       755.0,
+       1715.61,
+       422.86,
+       1705.53,
+       755.0,
+       1705.53,
+       422.86,
+       1705.03,
+       512.57,
+       1705.03,
+       422.86,
+       1694.95,
+       512.57,
+       1694.95
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Diagnosed with metastatic prostate cancer",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       1690.92,
+       552.39,
+       1690.92,
+       422.86,
+       1680.84,
+       552.39,
+       1680.84,
+       422.86,
+       1680.33,
+       481.83,
+       1680.33,
+       422.86,
+       1670.25,
+       481.83,
+       1670.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The super names only metastatic prostate cancer as the qualifying diagnosis. The PI limits use to PSMA-positive, castration-resistant disease after ARPI therapy, so this broadens the population.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       1690.92,
+       552.39,
+       1690.92,
+       422.86,
+       1680.84,
+       552.39,
+       1680.84,
+       422.86,
+       1680.33,
+       481.83,
+       1680.33,
+       422.86,
+       1670.25,
+       481.83,
+       1670.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Tried hormone therapy",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       612.37,
+       1691.42,
+       729.8,
+       1691.42,
+       612.37,
+       1680.33,
+       729.8,
+       1680.33
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): \"Tried hormone therapy\" is broader than the PI's requirement of prior ARPI therapy (such as abiraterone, enzalutamide, darolutamide or apalutamide). It also omits the requirement to be appropriate to delay taxane chemotherapy or to have had prior taxane chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       612.37,
+       1691.42,
+       729.8,
+       1691.42,
+       612.37,
+       1680.33,
+       729.8,
+       1680.33
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For patients with PSMA+ advanced prostate cancer",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       42.34,
+       1479.23,
+       201.1,
+       1479.23,
+       42.34,
+       1469.15,
+       201.1,
+       1469.15,
+       41.83,
+       1468.65,
+       101.31,
+       1468.65,
+       41.83,
+       1458.57,
+       101.31,
+       1458.57
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p4}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): \"PSMA+ advanced prostate cancer\" leaves out the metastatic castration-resistant setting, the prior ARPI requirement and the taxane-related criteria in the PI's indication. \"Advanced\" is broader than the approved population.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       42.34,
+       1479.23,
+       201.1,
+       1479.23,
+       42.34,
+       1469.15,
+       201.1,
+       1469.15,
+       41.83,
+       1468.65,
+       101.31,
+       1468.65,
+       41.83,
+       1458.57,
+       101.31,
+       1458.57
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PLUVICTO is not chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       249.99,
+       1546.77,
+       315.0,
+       1546.77,
+       249.99,
+       1538.71,
+       315.0,
+       1538.71
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s12p1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI describes PLUVICTO as a radioligand therapeutic agent and does not address whether it is classed as chemotherapy. The statement also invites an implied safety or tolerability advantage that the PI does not show. A classification reference would be needed, and the claim should not imply fewer side effects.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       249.99,
+       1546.77,
+       315.0,
+       1546.77,
+       249.99,
+       1538.71,
+       315.0,
+       1538.71
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PLUVICTO is not chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       230.84,
+       1510.99,
+       385.06,
+       1510.99,
+       230.84,
+       1502.42,
+       385.06,
+       1502.42,
+       229.83,
+       1501.91,
+       286.28,
+       1501.91,
+       229.83,
+       1490.32,
+       286.28,
+       1490.32
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s12p1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI describes PLUVICTO as a radioligand therapeutic agent and does not address whether it is classed as chemotherapy. The statement also invites an implied safety or tolerability advantage that the PI does not show. A classification reference would be needed, and the claim should not imply fewer side effects.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       230.84,
+       1510.99,
+       385.06,
+       1510.99,
+       230.84,
+       1502.42,
+       385.06,
+       1502.42,
+       229.83,
+       1501.91,
+       286.28,
+       1501.91,
+       229.83,
+       1490.32,
+       286.28,
+       1490.32
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM): None of the listed passages (CYP450, transporter, pharmacokinetic and preparation text) addresses whether PLUVICTO is or is not chemotherapy. Confirming the 'not chemotherapy' framing needs a source outside these passages, such as the PI's description of the drug class or its pharmacologic classification.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       230.33,
+       1489.31,
+       382.04,
+       1489.31,
+       230.33,
+       1477.72,
+       382.04,
+       1477.72
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): 'A different treatment' implies a distinction from chemotherapy and hormone therapy, but the listed passages (storage, handling, radiation safety, dosimetry and dose modification) do not address how PLUVICTO differs from other treatments. A comparison or classification source outside these passages would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       421.85,
+       1511.99,
+       565.5,
+       1511.99,
+       421.85,
+       1501.41,
+       565.5,
+       1501.41,
+       422.36,
+       1501.41,
+       465.7,
+       1501.41,
+       422.36,
+       1491.33,
+       465.7,
+       1491.33
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...that targets PSMA-positive cells.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       606.32,
+       1511.49,
+       748.95,
+       1511.49,
+       606.32,
+       1501.41,
+       748.95,
+       1501.41,
+       603.8,
+       1501.41,
+       680.41,
+       1501.41,
+       603.8,
+       1491.33,
+       680.41,
+       1491.33
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s12p1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Men who received PLUVICTO saw more time without their cancer progressing, with a median of 9.3 months vs 5.6 months with a second hormone therapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.36,
+       1486.79,
+       715.19,
+       1486.79,
+       422.36,
+       1476.21,
+       715.19,
+       1476.21,
+       422.86,
+       1476.71,
+       741.39,
+       1476.71,
+       422.86,
+       1466.63,
+       741.39,
+       1466.63
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "49% of men who received PLUVICTO saw their tumors shrink or disappear (vs 14%).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       421.85,
+       1458.06,
+       727.79,
+       1458.06,
+       421.85,
+       1447.48,
+       727.79,
+       1447.48
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p21}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT, EFF): The claim presents 49% vs 14% as applying to all men who received PLUVICTO, but the PI reports these rates only in the subset with measurable disease at baseline (N = 72 per arm). The 49% combines 21% complete and 28% partial responses, so 'shrink or disappear' also needs to be tied to that subset.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       421.85,
+       1458.06,
+       727.79,
+       1458.06,
+       421.85,
+       1447.48,
+       727.79,
+       1447.48
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It's now FDA-approved after one hormone therapy and before chemotherapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1314.42,
+       410.26,
+       1314.42,
+       41.83,
+       1303.33,
+       410.26,
+       1303.33
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:s1#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim omits that the indication is limited to PSMA-positive mCRPC and that use before chemotherapy applies to patients considered appropriate to delay taxane-based chemotherapy. It also omits that the indication includes patients who have received prior taxane-based chemotherapy, so 'before chemotherapy' is incomplete.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1314.42,
+       410.26,
+       1314.42,
+       41.83,
+       1303.33,
+       410.26,
+       1303.33
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Men who received PLUVICTO saw more time without their cancer progressing, with a median of 9.3 months vs 5.6 months with a second hormone therapy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1288.21,
+       396.65,
+       1288.21,
+       41.83,
+       1276.12,
+       396.65,
+       1276.12,
+       41.83,
+       1277.63,
+       297.87,
+       1277.63,
+       41.83,
+       1267.55,
+       297.87,
+       1267.55
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "49% of men who received PLUVICTO saw their tumors shrink or disappear (vs 14%).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1258.98,
+       347.76,
+       1258.98,
+       41.83,
+       1246.89,
+       347.76,
+       1246.89
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p9}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p21}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT, EFF): The claim presents 49% vs 14% as applying to all men who received PLUVICTO, but the PI reports these rates only in the subset with measurable disease at baseline (N = 72 per arm). The 49% combines 21% complete and 28% partial responses, so 'shrink or disappear' also needs to be tied to that subset.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       41.83,
+       1258.98,
+       347.76,
+       1258.98,
+       41.83,
+       1246.89,
+       347.76,
+       1246.89
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Because every day without cancer progression..",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       216.7,
+       561.46,
+       216.7,
+       422.86,
+       206.62,
+       561.46,
+       206.62,
+       421.85,
+       207.12,
+       526.18,
+       207.12,
+       421.85,
+       196.54,
+       526.18,
+       196.54
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:fb973a8d-7fea-4a7a-963f-2a8e67a46e55:v9:sec-39#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim implies that every day without cancer progression is a meaningful benefit for patients taking PLUVICTO. The PI reports rPFS as a measured outcome but does not describe a patient benefit in terms of days without progression, and it says nothing about daily life or symptom benefit. The open-label VISION design (P7) also limits how far the result can be read.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       422.86,
+       216.7,
+       561.46,
+       216.7,
+       422.86,
+       206.62,
+       561.46,
+       206.62,
+       421.85,
+       207.12,
+       526.18,
+       207.12,
+       421.85,
+       196.54,
+       526.18,
+       196.54
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The line \"...IS a victory\" implies that treatment brings a personal win or a benefit to daily life. No passage retrieved for this claim bears on it, and the PI provided reports no quality of life or patient reported outcome. The Hall of Fame sponsorship text nearby is not itself a drug claim, but the tagline is judged by what it implies.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       613.38,
+       226.27,
+       753.99,
+       226.27,
+       613.38,
+       216.19,
+       753.99,
+       216.19
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.4 Embryo-Fetal Toxicity from the PI, so it omits material risk information. Risk information is delivered in a rapid sequence of brief VO lines and disclaimer supers after the benefit claims, with the myelosuppression, kidney, and infertility risks compressed into one short sentence and severity (severe, life-threatening) not conveyed, so it is not clearly comparable to the benefit messaging.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1980.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The disclaimer states adults, PSMA-positive mCRPC, and prior hormone therapy, but it replaces ARPI with the broader \"hormone therapy\" and leaves out the taxane-related criteria (appropriate to delay taxane chemotherapy or prior taxane). Other on-screen text further broadens the population to \"advanced\" or \"metastatic\" prostate cancer without castration resistance.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       1980.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
+  "version": 5,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 53231,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "f56ff063c0a089d6",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "Instructions For Use SLYND (slind) (drospirenone) tablets, for oral use If you have vomiting or diarrhea for more than 1 day, your birth con",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 48432,
+      "text_end_index__sys": 48532
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 SLYND progestin-only oral contraceptive lowers the risk of becoming pregnant primarily by suppressing ovulation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 23572,
+      "text_end_index__sys": 23684
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 Based on subject diaries from four clinical trials of SLYND, 64.4% of females experienced unscheduled bleeding at Cycle 1. This percenta",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11114,
+      "text_end_index__sys": 11284
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 Females using SLYND may experience unscheduled (breakthrough or intracyclic) bleeding and spotting, especially during the first three mo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10749,
+      "text_end_index__sys": 10897
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION SLYND (slind) (drospirenone) tablets, for oral use Tell your healthcare provider if you have or have had any of these co",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 38891,
+      "text_end_index__sys": 39043
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION SLYND (slind) (drospirenone) tablets, for oral use They do not protect against HIV infection (AIDS) and other sexually t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 36586,
+      "text_end_index__sys": 36682
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 SLYND contains drospirenone, a progestin, which has anti-mineralocorticoid activity, including the potential for hyperkalemia in high-ri",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6882,
+      "text_end_index__sys": 7075
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Epidemiological studies have not indicated an association between progestin-only preparations and an increased risk of myocardial infarc",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8423,
+      "text_end_index__sys": 8617
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 Treatment with SLYND leads to decreased estradiol serum levels.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9391,
+      "text_end_index__sys": 9454
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 Some studies suggest that use of combination hormonal contraceptives containing progestin and estradiol has been associated with an incr",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9559,
+      "text_end_index__sys": 9760
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 Discontinue SLYND if jaundice or acute or chronic disturbances of liver function develop.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9926,
+      "text_end_index__sys": 10015
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 Be alert to the possibility of ectopic pregnancy in females who become pregnant or complain of lower abdominal pain while on SLYND.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10283,
+      "text_end_index__sys": 10414
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 Some patients receiving progestins, including SLYND, may exhibit a decrease in insulin sensitivity.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10467,
+      "text_end_index__sys": 10566
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Carefully observe females for a history of depression and discontinue SLYND if depression recurs to a serious degree.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11986,
+      "text_end_index__sys": 12103
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 SLYND is a progestin indicated for use by females of reproductive potential to prevent pregnancy.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24,
+      "text_end_index__sys": 121
+     }
+    }
+   ],
+   "anchor_keys": [
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:sec-71#p14",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S12.1#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.8#p2",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.8#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:PI#p18",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:PI#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.1#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.2#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.3#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.4#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.5#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.6#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.7#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.9#p1",
+    "db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Estrogen-free birth control pills now have a 24-hour missed pill window, comparable to combined oral contraceptives, designed to give patients more freedom with progestin-only birth control options.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       262.5,
+       526.0,
+       520.5,
+       526.0,
+       262.5,
+       511.5,
+       520.5,
+       511.5,
+       262.5,
+       512.5,
+       507.0,
+       512.5,
+       262.5,
+       499.5,
+       507.0,
+       499.5,
+       262.5,
+       499.5,
+       496.0,
+       499.5,
+       262.5,
+       486.0,
+       496.0,
+       486.0,
+       262.0,
+       487.0,
+       510.0,
+       487.0,
+       262.0,
+       473.0,
+       510.0,
+       473.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:sec-71#p14}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF, QOL, ADM): The claim says SLYND has a 24-hour missed pill window comparable to combined oral contraceptives and gives patients more freedom, but the passages listed do not report a missed pill window or any comparison with combined oral contraceptives. No quality of life or patient reported outcome result about freedom is reported either. The PI also says efficacy can be reduced by vomiting or diarrhea and that back-up contraception is needed, which undercuts the impression of flexibility.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       262.5,
+       526.0,
+       520.5,
+       526.0,
+       262.5,
+       511.5,
+       520.5,
+       511.5,
+       262.5,
+       512.5,
+       507.0,
+       512.5,
+       262.5,
+       499.5,
+       507.0,
+       499.5,
+       262.5,
+       499.5,
+       496.0,
+       499.5,
+       262.5,
+       486.0,
+       496.0,
+       486.0,
+       262.0,
+       487.0,
+       510.0,
+       487.0,
+       262.0,
+       473.0,
+       510.0,
+       473.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Offer your patients estrogen-free birth control with periods on a schedule.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       276.0,
+       313.5,
+       463.5,
+       313.5,
+       276.0,
+       289.5,
+       463.5,
+       289.5,
+       275.5,
+       291.5,
+       465.5,
+       291.5,
+       275.5,
+       266.5,
+       465.5,
+       266.5,
+       276.0,
+       268.0,
+       475.0,
+       268.0,
+       276.0,
+       246.0,
+       475.0,
+       246.0,
+       276.0,
+       245.5,
+       419.5,
+       245.5,
+       276.0,
+       224.0,
+       419.5,
+       224.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.8#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:S5.8#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, RISK): The claim suggests periods that run on a predictable schedule, but the PI reports unscheduled bleeding in 64.4% of females at Cycle 1, still 40.3% by cycle 13. The PI also warns of bleeding irregularities and amenorrhea. The claim leaves this out.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       276.0,
+       313.5,
+       463.5,
+       313.5,
+       276.0,
+       289.5,
+       463.5,
+       289.5,
+       275.5,
+       291.5,
+       465.5,
+       291.5,
+       275.5,
+       266.5,
+       465.5,
+       266.5,
+       276.0,
+       268.0,
+       475.0,
+       268.0,
+       276.0,
+       246.0,
+       475.0,
+       246.0,
+       276.0,
+       245.5,
+       419.5,
+       245.5,
+       276.0,
+       224.0,
+       419.5,
+       224.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): \"A different pill\" implies the product differs from other birth control pills, but none of the listed passages (missed pill and pack instructions) addresses how it differs. Support for that difference would need a source outside the PI, such as approval history or comparative data.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       282.5,
+       207.5,
+       525.0,
+       207.5,
+       282.5,
+       189.5,
+       525.0,
+       189.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Find the right birth control for your patients!",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       261.5,
+       141.5,
+       443.5,
+       141.5,
+       261.5,
+       125.5,
+       443.5,
+       125.5,
+       261.5,
+       126.5,
+       312.0,
+       126.5,
+       261.5,
+       110.5,
+       312.0,
+       110.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:PI#p18}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:db32bc55-f295-4d87-9dbb-0a2f45573dcf:v5:PI#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The claim implies this product is a fit for patients generally, but the PI lists conditions that call for a different method and notes that the pill does not protect against HIV or other STDs. Product choice depends on individual patient factors.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       261.5,
+       141.5,
+       443.5,
+       141.5,
+       261.5,
+       125.5,
+       443.5,
+       125.5,
+       261.5,
+       126.5,
+       312.0,
+       126.5,
+       261.5,
+       110.5,
+       312.0,
+       110.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.1 Hyperkalemia, 5.2 Thromboembolic Disorders, 5.3 Bone Loss, 5.4 Cervical Cancer, 5.5 Liver Disease, 5.6 Ectopic Pregnancy, 5.7 Risk of Hyperglycemia in Patients with Diabetes, 5.8 Bleeding Irregularities and Amenorrhea, 5.9 Depression from the PI, so it omits material risk information. The piece presents only benefit claims (24-hour missed pill window, estrogen-free, periods on a schedule) and contains no risk information at all, so risk prominence is not comparable to the benefit claims.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece contains no statement of indication and never says SLYND is indicated to prevent pregnancy in females of reproductive potential. The 'periods on a schedule' claim suggests a cycle-control benefit beyond the labeled use.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

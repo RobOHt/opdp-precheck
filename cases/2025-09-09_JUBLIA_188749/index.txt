@@ -1,0 +1,234 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js"
+7:"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js"
+8:I[22016,["$2","$6","$7"],""]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+a:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Ld",[["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"2025-09-09_JUBLIA_188749","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qc"}]]
+9:[["children",{"s":"cases","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","cases","2025-09-09_JUBLIA_188749",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L8",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L8",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dpSfixTgIp6TFtWLxYSfM"}
+a:C
+d:[["$","div",null,{"className":"container container-wide case-head","children":[["$","p",null,{"className":"breadcrumb","children":[["$","$L8",null,{"href":"/cases/","children":"Cases"}]," / ","JUBLIA"]}],["$","h1",null,{"children":["JUBLIA"," ",["$","span",null,{"className":"generic","children":["(","efinaconazole",")"]}]]}],["$","ul",null,{"className":"meta-line","children":[["$","li",null,{"children":"Untitled letter"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"September 9, 2025"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"Bausch Health Companies Inc."}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"TV ad"}]]}],["$","p",null,{"className":"small muted","style":{"margin":"8px 0 0","maxWidth":"60em"},"children":"Direct-to-consumer broadcast advertisement (JUB.0058.USA.24) (TV ad)"}],["$","div",null,{"className":"source-links","children":[["$","a",null,{"href":"https://www.fda.gov/media/188749/download","target":"_blank","rel":"noreferrer","children":"FDA letter (PDF)"}],[["$","a","https://www.fda.gov/media/188742/download",{"href":"https://www.fda.gov/media/188742/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published",""]}]],["$","a",null,{"href":"#label-heading","children":["Label: ","JUBLIA"," version ",21,", effective July 1, 2025"]}]]}],null,null,["$","div",null,{"className":"summary-strip","children":[["$","section",null,{"className":"summary-box","aria-labelledby":"sum-check","children":[["$","h2",null,{"id":"sum-check","children":["Pre-MLR check",""]}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-must_fix","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M5.2 1h5.6L15 5.2v5.6L10.8 15H5.2L1 10.8V5.2z","fill":"currentColor"}],["$","path",null,{"d":"M8 4.2v4.6","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.4","r":"1.05","fill":"#fff"}]]}],"Must fix"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":7}]," ",["$","span",null,{"className":"badge badge-review","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M8 1.2 15.2 14H.8z","fill":"currentColor"}],["$","path",null,{"d":"M8 5.6v4","stroke":"#fff","strokeWidth":"1.7","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.9","r":"0.95","fill":"#fff"}]]}],"Review"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":2}]," ",["$","span",null,{"className":"badge badge-pass","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Pass"]}]]}]]}]]}],["$","section",null,{"className":"summary-box","aria-labelledby":"sum-letter","children":[["$","h2",null,{"id":"sum-letter","children":"Against the FDA letter"}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":[1,["$","span",null,{"className":"small muted","style":{"fontWeight":400},"children":[" of ",1]}]]}]," ",["$","span",null,{"className":"badge badge-caught","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Caught"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-missed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Missed"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":2}]," ",["$","span",null,{"className":"badge badge-not_assessed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"6.2","fill":"none","stroke":"currentColor","strokeWidth":"1.6"}],["$","path",null,{"d":"M5 8h6","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Not assessed"]}]]}]]}]]}],["$","section",null,{"className":"summary-box","aria-labelledby":"sum-run","children":[["$","h2",null,{"id":"sum-run","children":"Run"}],["$","p",null,{"className":"small","style":{"margin":0},"children":["claude-sonnet-5-5 judge",", ","4 model calls",", $0.09","."," ",""]}],"$L18","$L19"]}]]}],"$L1a"]}],"$L1b"]
+1c:I[96094,["$2","$6","$7"],"CaseWorkspace"]
+18:["$","ol",null,{"className":"run-steps","aria-label":"Pipeline steps in order","children":[["$","li","extract-0",{"children":["extract",""]}],["$","li","retrieve-1",{"children":["retrieve",""]}],["$","li","measure-2",{"children":["measure",""]}],["$","li","judge-3",{"children":["judge",""]}],["$","li","verify-4",{"children":["verify",""]}],["$","li","judge-5",{"children":["judge",""]}],["$","li","verify-6",{"children":["verify",""]}],["$","li","risk-7",{"children":["risk",""]}],["$","li","assemble-8",{"children":["assemble",""]}]]}]
+19:["$","p",null,{"className":"tiny muted","style":{"margin":"6px 0 0"},"children":["Evaluation run ","final-sonnet",", pipeline ","0.1.0","."]}]
+1a:["$","details",null,{"className":"case-note","children":[["$","summary",null,{"children":"Notes on this case from the gold set"}],["$","p",null,{"children":"TV ad storyboard with a text layer. The complete cure and immediate results impressions come mostly from the visuals and are recorded as presentations; the repeated claim “don't fear the fungus” is the checkable claim."}]]}]
+1d:Tfa4,JUB.0058.USA.24 Jublia Commercial storyboard
+Scene
+#
+1
+Screen
+Actor portrayal
+2
+On-screen Copy
+Actor portrayal
+Audio
+SFX/VFX
+Timing
+Male Student:
+“Is it my pose?”
+Female Instructor:
+“Actually, it’s your toes. You may
+have a contagious nail fungus.”
+Scene opens with Female
+Instructor crossing yoga studio
+to speak with a Male Student
+who is in a yoga pose. He is
+apprehensive seeing her come
+his way.
+0:00­
+00:09
+After the instructor says
+“actually, it’s your toes,” we
+see his foot with a discolored
+toenail.
+After the Instructor says,
+“contagious nail fungus”, we
+see a female student in the
+class quickly move over.
+Male Student: “Ahhh!”
+The Male Student looks down
+at his infected toenail in
+bewilderment. He then looks
+up to see his image in a mirror
+and is startled as he imagines
+his foot, with the infected
+toenail, appears as a Bigfoot
+foot.
+0:10­
+00:18
+Don’t fear the fungus
+Female Instructor: “I had it too.
+My doctor prescribed a
+topical treatment. Don’t fear the
+fungus.”
+“Don’t fear the fungus”
+appears on-screen as she
+says it.
+Apply to afected toenails
+for 48 weeks. Individual
+results may vary.
+Scene
+#
+3
+4
+Screen
+On-screen Copy
+Audio
+SFX/VFX
+Timing
+Male enters his home. As he
+walks toward the computer,
+he passes a hanging photo in
+which he notices himself
+and once again is startled by
+his imaginary Bigfoot.
+He hears the instructor’s
+voice in his head,“Don’t fear
+the fungus.”
+00:19­
+00:22
+Female Instructor’s voice in his
+head: “Don’t fear the fungus.”
+Within the side bar:
+JUBLIA logo
+Don’t fear the fungus
+Talk to a doctor at
+JubliaRX.com
+VO: “JUBLIA is the #1
+prescribed topical brand used to
+treat toenail fungal infections,
+also known as onychomycosis.”
+View from over the shoulder
+into the laptop screen with
+JubliaRx.com home page
+visible. We see a Bigfoot
+fgurine on his desk.
+00:23­
+00:28
+Branded side bar with
+JUBLIA logo, Don’t fear the
+fungus, QR code linking
+JubliaRx.com, and Talk to a
+doctor at JubliaRx.com.
+JUBLIA is a prescription
+medicine used to treat
+fungal infections on
+toenails in patients
+6 years & older.
+Scene
+#
+5
+6
+7
+Screen
+On-screen Copy
+Audio
+SFX/VFX
+Timing
+Apply JUBLIA to clean,
+dry afected toenails and
+surrounding skin only.
+Don’t use in your mouth,
+eyes, or vagina. JUBLIA
+may cause irritation.
+VO: “Apply JUBLIA to clean,
+dry afected toenails and
+surrounding skin only. Don’t use
+in your mouth, eyes, or vagina.
+JUBLIA may cause irritation.”
+Male applying JUBLIA to his
+toenail.
+00:29­
+00:36
+The most common side
+efects include ingrown
+toenail, application site
+redness, itching,
+swelling, burning or
+stinging, blisters, and
+pain.
+VO: “The most common side
+efects include ingrown toenail,
+application site redness, itching,
+swelling, burning or stinging,
+blisters, and pain.”
+Male doing yoga (slowly) in
+his living room.
+00:37­
+00:45
+May pay as little as $0
+co-pay
+Eligibility restrictions may
+apply.
+VO: “Most commercially insured
+patients may pay as little as $0
+co-pay. Eligibility restrictions
+may apply. Go to JubliaRx.com
+for terms and conditions.”
+Male doing yoga (slowly) in
+his living room. Branded side
+bar with JUBLIA logo, Don’t
+fear the fungus, QR code
+linking JubliaRx.com, and
+Talk to a doctor at JubliaRx.
+com will appear until the end
+of the commercial.
+00:46­
+00:51
+Scene
+#
+8
+9
+Screen
+On-screen Copy
+Audio
+SFX/VFX
+Timing
+Visit JubliaRX.com,
+talk to your doctor or call
+1-800-321-4576
+for full prescribing
+information.
+VO: “Talk to your doctor to see if
+JUBLIA is right for you.”
+The Male Student
+confdently goes back
+to yoga.
+00:52­
+00:57
+Male sitting on a yoga mat,
+similar to the yoga setting
+in the opening scene. Male
+confdently looks around and
+smiles.
+Male Student: “Don’t fear the
+fungus, with JUBLIA.”
+He reaches down to his toes
+and lowers his head.
+00:58­
+01:00
+Ortho Dermatologics logo
+JUBLIA is a trademark
+of Ortho Dermatologics’
+afliated entities.
+© 2025 Ortho
+Dermatologics’
+afliated entities.
+JUB.0058.USA.241b:["$","div",null,{"className":"container container-wide","children":["$","$L1c",null,{"data":{"letter":{"letter_id":"2025-09-09_JUBLIA_188749","date":"2025-09-09","letter_type":"untitled","company":"Bausch Health Companies Inc.","brand":"JUBLIA","generic":"efinaconazole","letter_url":"https://www.fda.gov/media/188749/download","material_type":"TV ad","material_description":"Direct-to-consumer broadcast advertisement (JUB.0058.USA.24) (TV ad)","exhibit_urls":["https://www.fda.gov/media/188742/download"],"exhibit_files":["data/cases/2025-09-09_JUBLIA_188749/exhibit-1.pdf"],"exhibit_text_layer":true,"label":{"setid":"922d4d25-c530-11e1-9b21-0800200c9a66","version":21,"published_date":"2025-08-18","effective_date":"20250701","path":"data/raw/labels/922d4d25-c530-11e1-9b21-0800200c9a66/v21.xml"},"in_scope":true,"scope_note":"TV ad storyboard with a text layer. The complete cure and immediate results impressions come mostly from the visuals and are recorded as presentations; the repeated claim “don't fear the fungus” is the checkable claim.","categories":["EFF"]},"records":[{"record_id":"2025-09-09_JUBLIA_188749#r1","letter_id":"2025-09-09_JUBLIA_188749","record_kind":"claim","claim_text":"don’t fear the fungus","location":"repeated in the voiceover, on-screen supers and branded side panels","categories":["EFF"],"fda_reasoning":"With the Bigfoot foot gone after treatment, the claim minimizes onychomycosis and implies it is easily treated and cured with Jublia. The PI's Clinical Studies show complete cure in only 17.8% and 15.2% of Jublia patients versus 3.3% and 5.5% on vehicle, so treatment does not guarantee a complete cure.","fda_quote":"However, per the results stated above, treatment with Jublia does not guarantee a complete cure for onychomycosis in all patients, and claims and representations that suggest such, are unsupported and misleading.","label_sections_cited":["CLINICAL STUDIES"],"label_section_ids":["s14"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2025-09-09_JUBLIA_188749#r2","letter_id":"2025-09-09_JUBLIA_188749","record_kind":"presentation","claim_text":null,"location":"post-treatment yoga class scenes","categories":["EFF"],"fda_reasoning":"The man returns to yoga class with no sign of the Bigfoot foot, touching his bare feet among classmates who no longer move away, implying all treated patients can expect a complete cure; the PI's complete cure rates were 17.8% and 15.2%.","fda_quote":"The TV ad is misleading because it creates a misleading impression that all patients, once treated with Jublia, can expect a complete cure, when this has not been demonstrated.","label_sections_cited":["CLINICAL STUDIES"],"label_section_ids":["s14"],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":false,"verified":{"claim_in_letter":null,"quote_in_letter":true,"claim_in_exhibit":null}},{"record_id":"2025-09-09_JUBLIA_188749#r3","letter_id":"2025-09-09_JUBLIA_188749","record_kind":"presentation","claim_text":null,"location":"scenes after a single application","categories":["EFF"],"fda_reasoning":"The ad shows the infection resolved shortly after one application, implying immediate results, while the PI assesses efficacy at week 52 after 48 weeks of once-daily treatment; the early “Apply to affected toenails for 48 weeks” super does not cure this.","fda_quote":"Additionally, the TV ad is misleading because it creates the impression that Jublia can offer immediate results treating onychomycosis, when this has not been demonstrated.","label_sections_cited":["CLINICAL STUDIES","DOSAGE AND ADMINISTRATION"],"label_section_ids":["s14","s2"],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":false,"verified":{"claim_in_letter":null,"quote_in_letter":true,"claim_in_exhibit":null}}],"graded":true,"not_graded_reason":null,"error":null,"run":{"run_name":"final-sonnet","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","split":"all","dev_before":"2026-01-01","pipeline_version":"0.1.0","started_at":"2026-12-17T23:30:34+00:00","finished_at":"2026-12-17T23:51:10+00:00","letters_selected":["2023-06-07_RECORLEV_169419","2023-08-11_SLYND_171460","2023-10-31_PHEXXI_173696","2023-10-31_REXULTI_173730","2024-07-17_AUVI-Q_180350","2024-08-01_KRAZATI_180633","2024-08-29_UBRELVY_181754","2025-02-03_HEMADY_185653","2025-03-21_LYTGOBI_185959","2025-04-28_NEXTSTELLIS_186470","2025-09-09_ADZENYS-XR-ODT_WL716599","2025-09-09_ANKTIVA_188898","2025-09-09_APRETUDE_189906","2025-09-09_ATTRUBY_188687","2025-09-09_BIMZELX_188695","2025-09-09_CAMZYOS_188699","2025-09-09_CONTRAVE_188701","2025-09-09_COTEMPLA-XR-ODT_WL716604","2025-09-09_DANZITEN_188703","2025-09-09_FRUZAQLA_188752","2025-09-09_FYARRO_188963","2025-09-09_ICLUSIG_188900","2025-09-09_JEUVEAU_188902","2025-09-09_JUBLIA_188749","2025-09-09_KESIMPTA_188723","2025-09-09_KISQALI_188751","2025-09-09_PEMAZYRE_188903","2025-09-09_PHOTOFRIN_188904","2025-09-09_PHOTOFRIN_188905","2025-09-09_PLUVICTO_188710","2025-09-09_QELBREE_188727","2025-09-09_QULIPTA_188729","2025-09-09_RYSTIGGO_188906","2025-09-09_TAZVERIK_188907","2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495","2025-09-09_ZEPBOUND-MOUNJARO_WL716485","2025-09-09_ZEPBOUND_WL716462","2025-09-09_ZEPBOUND_WL716475","2025-12-15_TEVIMBRA_190494","2026-01-07_ANKTIVA_190567","2026-03-31_ALYMSYS_191883","2026-04-08_ADCETRIS_191932","2026-04-22_NIKTIMVO_192125","2026-05-26_SUCRAID_192843","2026-06-22_PHOTOFRIN_193307","2026-07-15_BEYFORTUS_193721","2026-07-28_FILSPARI_194718","2026-11-17_INLEXZO_196913"]},"label":{"setid":"922d4d25-c530-11e1-9b21-0800200c9a66","version":21,"effective_date":"20250701","published_date":"2025-08-18","title":"JUBLIA ® (efinaconazole) topical solution Initial U.S. Approval: 2014","brand":"JUBLIA","generic":"efinaconazole","source_url":"https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=922d4d25-c530-11e1-9b21-0800200c9a66&version=21","available":true,"matches_run":true},"label_excerpt":{"sections":[{"id":"s1","code":"34067-9","code_name":"INDICATIONS & USAGE SECTION","title":"1 INDICATIONS AND USAGE","number":"1","parent_id":null,"level":1},{"id":"s2","code":"34068-7","code_name":"DOSAGE & ADMINISTRATION SECTION","title":"2 DOSAGE AND ADMINISTRATION","number":"2","parent_id":null,"level":1},{"id":"s6","code":"34084-4","code_name":"ADVERSE REACTIONS SECTION","title":"6 ADVERSE REACTIONS","number":"6","parent_id":null,"level":1},{"id":"s6.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":"6.1","parent_id":"s6","level":2},{"id":"s17","code":"34076-0","code_name":"INFORMATION FOR PATIENTS SECTION","title":"17 PATIENT COUNSELING INFORMATION","number":"17","parent_id":null,"level":1},{"id":"PatInfo","code":"42230-3","code_name":"SPL PATIENT PACKAGE INSERT SECTION","title":"PATIENT INFORMATION","number":null,"parent_id":null,"level":1},{"id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","code":"59845-8","code_name":"INSTRUCTIONS FOR USE SECTION","title":"INSTRUCTIONS FOR USE","number":null,"parent_id":"PatInfo","level":2}],"passages":[{"id":"s1#p1","section_id":"s1","kind":"paragraph","text":"JUBLIA (efinaconazole) topical solution, 10% is an azole antifungal indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes.","ordinal":0},{"id":"s1#p2","section_id":"s1","kind":"highlights","text":"JUBLIA is an azole antifungal indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes. (1)","ordinal":1},{"id":"PatInfo#p25","section_id":"PatInfo","kind":"paragraph","text":"Medicines are sometimes prescribed for purposes other than those listed in a Patient Information leaflet. You can ask your pharmacist or healthcare provider for information about JUBLIA that is written for healthcare professionals. Do not use JUBLIA for a condition for which it was not prescribed. Do not give JUBLIA to other people, even if they have the same condition you have. It may harm them.","ordinal":2},{"id":"PatInfo#p19","section_id":"PatInfo","kind":"paragraph","text":"Call your doctor for medical advice about side effects. You may report side effects to the FDA at 1‑800-FDA-1088.","ordinal":3},{"id":"s2#p3","section_id":"s2","kind":"highlights","text":"Apply JUBLIA to affected toenails once daily for 48 weeks using the integrated flow-through brush applicator. (2)","ordinal":4},{"id":"s2#p1","section_id":"s2","kind":"paragraph","text":"Apply JUBLIA to affected toenails once daily for 48 weeks, using the integrated flow-through brush applicator. When applying JUBLIA, ensure the toenail, the toenail folds, toenail bed, hyponychium, and the undersurface of the toenail plate, are completely covered.","ordinal":5},{"id":"PatInfo#p12","section_id":"PatInfo","kind":"list_item","text":"JUBLIA is used for 48 weeks.","ordinal":6},{"id":"s6.1#p2","section_id":"s6.1","kind":"paragraph","text":"In two clinical trials, 1227 subjects were treated with JUBLIA, 1161 for at least 24 weeks and 780 for 48 weeks. Adverse reactions reported within 48 weeks of treatment and in at least 1% of subjects treated with JUBLIA and those reported in subjects treated with the vehicle are presented in Table 1.","ordinal":7},{"id":"PatInfo#p3","section_id":"PatInfo","kind":"paragraph","text":"What is JUBLIA? JUBLIA is a prescription medicine used to treat fungal infections of the toenails. It is not known if JUBLIA is safe and effective for use in children under 6 years of age.","ordinal":8},{"id":"s17#p3","section_id":"s17","kind":"list_item","text":"Apply JUBLIA once daily to clean dry toenails. Wait for at least 10 minutes after showering, bathing, or washing before applying.","ordinal":9},{"id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p4","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","kind":"paragraph","text":"Important information: JUBLIA is for use on toenails and surrounding skin only. Do not use JUBLIA in your mouth, eyes or vagina.","ordinal":10},{"id":"PatInfo#p2","section_id":"PatInfo","kind":"paragraph","text":"Important information: JUBLIA is for use on toenails and surrounding skin only. Do not use JUBLIA in your mouth, eyes, or vagina.","ordinal":11},{"id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p7","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","kind":"paragraph","text":"Your toenails should be clean and dry before you apply JUBLIA. Wait at least 10 minutes after showering, bathing, or washing before applying JUBLIA.","ordinal":12},{"id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p17","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","kind":"paragraph","text":"Step 5: After applying JUBLIA, the entire toenail and surrounding skin should be covered with the solution. Let the treated area dry completely before covering it with bedding, socks, or other clothing.","ordinal":13},{"id":"s6.1#p7","section_id":"s6.1","kind":"table_row","text":"Table 1: Adverse Reactions Reported by at Least 1% of Subjects Treated for up to 48 Weeks | Application site vesicles | 20 (1.6%) | 0 (0.0%)","ordinal":14},{"id":"s6.1#p3","section_id":"s6.1","kind":"table","text":"Table 1: Adverse Reactions Reported by at Least 1% of Subjects Treated for up to 48 Weeks || Adverse Event, n (%) | JUBLIA (N=1,227) | Vehicle (N=413) || Ingrown toenail | 28 (2.3%) | 3 (0.7%) || Application site dermatitis | 27 (2.2%) | 1 (0.2%) || Application site vesicles | 20 (1.6%) | 0 (0.0%) || Application site pain | 13 (1.1%) | 1 (0.2%)","ordinal":15},{"id":"s6#p1","section_id":"s6","kind":"highlights","text":"The most common adverse reactions (incidence >1%) were ingrown toenails, application site dermatitis, application site vesicles, and application site pain. (6.1)","ordinal":16},{"id":"PatInfo#p17","section_id":"PatInfo","kind":"paragraph","text":"JUBLIA may cause irritation at the treated site. The most common side effects include: ingrown toenail, redness, itching, swelling, burning or stinging, blisters, and pain. Tell your healthcare provider if you have any side effects that bother you or that do not go away.","ordinal":17}]},"exhibits":[{"file":"data/cases/2025-09-09_JUBLIA_188749/exhibit-1.pdf","name":"Exhibit 1","url":"https://www.fda.gov/media/188742/download","piece":{"id":"3e8cabc8a5ba2672","filename":"exhibit-1.pdf","media_type":"application/pdf","pages":[{"index":0,"width":792,"height":612,"source":"text_layer","image":"pages/2025-09-09_JUBLIA_188749/exhibit-1/0.jpg"},{"index":1,"width":792,"height":612,"source":"text_layer","image":"pages/2025-09-09_JUBLIA_188749/exhibit-1/1.jpg"},{"index":2,"width":792,"height":612,"source":"text_layer","image":"pages/2025-09-09_JUBLIA_188749/exhibit-1/2.jpg"},{"index":3,"width":792,"height":612,"source":"text_layer","image":"pages/2025-09-09_JUBLIA_188749/exhibit-1/3.jpg"}],"text":"$1d","page_spans":[[0,0,1111],[1,1112,2052],[2,2053,3241],[3,3242,3900]]},"report":{"run":{"run_id":"326843850bd7","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:37:04+00:00","duration_ms":58822,"llm_calls":4,"cost_usd":0.09261,"steps":["extract","retrieve","measure","judge","verify","judge","verify","risk","assemble"]},"piece_id":"3e8cabc8a5ba2672","label":{"setid":"922d4d25-c530-11e1-9b21-0800200c9a66","version":21,"effective_date":"20250701","title":"JUBLIA ® (efinaconazole) topical solution Initial U.S. Approval: 2014","brand":"JUBLIA"},"claims":[{"id":"c1","text":"Don’t fear the fungus","start":863,"end":884,"page":0,"bbox":[341.22,482.83,432.83,495.44],"kind":"other"},{"id":"c2","text":"I had it too. My doctor prescribed a topical treatment. Don’t fear the fungus.","start":905,"end":983,"page":0,"bbox":[459.04,470.83,595.56,519.44],"kind":"other"},{"id":"c3","text":"Apply to afected toenails for 48 weeks.","start":1043,"end":1082,"page":0,"bbox":[341.22,530.83,450.58,555.44],"kind":"dosing"},{"id":"c4","text":"JUBLIA is the #1 prescribed topical brand used to treat toenail fungal infections, also known as onychomycosis.","start":1568,"end":1679,"page":1,"bbox":[460.48,305,597.96,353.61],"kind":"comparative"},{"id":"c5","text":"Apply JUBLIA to clean, dry afected toenails and surrounding skin only.","start":2110,"end":2180,"page":2,"bbox":[343.34,82.99,450.21,119.6],"kind":"administration"},{"id":"c6","text":"May pay as little as $0 co-pay","start":2792,"end":2822,"page":2,"bbox":[343.34,413.11,438.37,437.72],"kind":"other"},{"id":"c7","text":"Most commercially insured patients may pay as little as $0 co-pay.","start":2864,"end":2930,"page":2,"bbox":[462.6,413.11,601.03,449.72],"kind":"other"},{"id":"c8","text":"Don’t fear the fungus, with JUBLIA.","start":3649,"end":3684,"page":3,"bbox":[462.6,297.22,590.79,321.83],"kind":"other"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"unsupported","categories":["OTHER","EFF"],"severity":"review","message":"No PI passage bears on this tagline. It implies that the fungal infection need not be feared and that treatment resolves it, but the PI reports only a limited complete cure rate versus vehicle. Net impression of reassurance is not substantiated by the PI.","measurements":[],"evidence":[],"omitted":[],"suggestion":"Use wording tied to the indication, such as 'JUBLIA is a topical treatment for onychomycosis of the toenail(s) due to T. rubrum and T. mentagrophytes.'"},{"id":"f2","claim_id":"c2","verdict":"overstated","categories":["IND","EFF"],"severity":"review","message":"The statement that a doctor prescribed 'a topical treatment' paired with 'Don't fear the fungus' implies a reliable fix and does not name the indication limits. The PI indicates JUBLIA only for toenail onychomycosis due to T. rubrum and T. mentagrophytes.","measurements":[],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s1#p1","passage_id":"s1#p1","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":7.223917,"quote":"JUBLIA (efinaconazole) topical solution, 10% is an azole antifungal indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes."},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s1#p2","passage_id":"s1#p2","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":2,"score":6.525977,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p25","passage_id":"PatInfo#p25","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":3,"score":5.18691,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p19","passage_id":"PatInfo#p19","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":4,"score":4.954996,"quote":null}],"omitted":[],"suggestion":"I was prescribed JUBLIA, a topical treatment for toenail fungal infection (onychomycosis) due to T. rubrum and T. mentagrophytes."},{"id":"f3","claim_id":"c3","verdict":"supported","categories":[],"severity":"pass","message":"The PI directs application to affected toenails once daily for 48 weeks, which matches the claim.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"48 weeks\"."}],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s2#p3","passage_id":"s2#p3","section_id":"s2","section_title":"2 DOSAGE AND ADMINISTRATION","rank":1,"score":10.034172,"quote":"Apply JUBLIA to affected toenails once daily for 48 weeks using the integrated flow-through brush applicator."},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s2#p1","passage_id":"s2#p1","section_id":"s2","section_title":"2 DOSAGE AND ADMINISTRATION","rank":2,"score":9.20671,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p12","passage_id":"PatInfo#p12","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":3,"score":7.625551,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s6.1#p2","passage_id":"s6.1#p2","section_id":"s6.1","section_title":"6.1 Clinical Trials Experience","rank":4,"score":6.338448,"quote":null}],"omitted":[],"suggestion":null},{"id":"f4","claim_id":"c4","verdict":"needs_other_reference","categories":["SUP"],"severity":"review","message":"The claim that JUBLIA is the #1 prescribed topical brand for toenail fungal infections is a market-share claim. The PI describes the indication and the vehicle-controlled trials, but it contains no prescription data and no comparison with other topical brands, so it neither supports nor contradicts the claim. Prescription audit data (for example IQVIA) covering the stated period and the topical onychomycosis class would be needed.","measurements":[{"check":"exclusivity_language","status":"flag","detail":"Exclusivity or priority language \"#1\"; a label does not establish being first, only or leading, so this needs other substantiation."}],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p3","passage_id":"PatInfo#p3","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":1,"score":20.534714,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s1#p2","passage_id":"s1#p2","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":2,"score":11.179486,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s1#p1","passage_id":"s1#p1","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":3,"score":10.815493,"quote":null}],"omitted":[],"suggestion":"Remove the '#1 prescribed' claim unless current, dated prescription data substantiate it and the source and time period are cited. Otherwise: 'JUBLIA is a prescription medicine used to treat fungal infections of the toenails.'"},{"id":"f5","claim_id":"c5","verdict":"supported","categories":[],"severity":"pass","message":"The PI directs application to clean, dry toenails and limits use to toenails and surrounding skin, matching the claim.","measurements":[],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s17#p3","passage_id":"s17#p3","section_id":"s17","section_title":"17 PATIENT COUNSELING INFORMATION","rank":1,"score":12.372539,"quote":"Apply JUBLIA once daily to clean dry toenails."},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p4","passage_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p4","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","section_title":"INSTRUCTIONS FOR USE","rank":2,"score":11.910439,"quote":"Important information: JUBLIA is for use on toenails and surrounding skin only. Do not use JUBLIA in your mouth, eyes or vagina."},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p2","passage_id":"PatInfo#p2","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":3,"score":12.475622,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p7","passage_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p7","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","section_title":"INSTRUCTIONS FOR USE","rank":4,"score":12.110116,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p17","passage_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38#p17","section_id":"ID_02f90102-380d-4c02-948f-6dc9db8cfd38","section_title":"INSTRUCTIONS FOR USE","rank":5,"score":10.751475,"quote":null}],"omitted":[],"suggestion":null},{"id":"f6","claim_id":"c6","verdict":"needs_other_reference","categories":["OTHER"],"severity":"review","message":"Co-pay savings terms are not addressed by the PI; the claim would need to be checked against the program's terms and conditions. The listed adverse reaction passages do not bear on this claim.","measurements":[],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s6.1#p7","passage_id":"s6.1#p7","section_id":"s6.1","section_title":"6.1 Clinical Trials Experience","rank":1,"score":3.723335,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s6.1#p3","passage_id":"s6.1#p3","section_id":"s6.1","section_title":"6.1 Clinical Trials Experience","rank":2,"score":2.468504,"quote":null}],"omitted":[],"suggestion":null},{"id":"f7","claim_id":"c7","verdict":"needs_other_reference","categories":["OTHER"],"severity":"review","message":"The PI does not address cost or co-pay; 'most commercially insured patients' would need to be substantiated by the co-pay program's terms and data.","measurements":[],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s6#p1","passage_id":"s6#p1","section_id":"s6","section_title":"6 ADVERSE REACTIONS","rank":1,"score":3.793381,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s6.1#p7","passage_id":"s6.1#p7","section_id":"s6.1","section_title":"6.1 Clinical Trials Experience","rank":2,"score":3.723335,"quote":null},{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:PatInfo#p17","passage_id":"PatInfo#p17","section_id":"PatInfo","section_title":"PATIENT INFORMATION","rank":3,"score":3.65856,"quote":null}],"omitted":[],"suggestion":null},{"id":"f8","claim_id":"c8","verdict":"unsupported","categories":["OTHER","EFF"],"severity":"review","message":"No PI passage bears on this tagline. It implies that using JUBLIA removes reason to fear the fungus and gives confidence, a benefit the PI does not show.","measurements":[],"evidence":[],"omitted":[],"suggestion":"Use a factual statement of the indication instead, such as 'JUBLIA is indicated for the topical treatment of onychomycosis of the toenail(s) due to T. rubrum and T. mentagrophytes.'"},{"id":"f9","claim_id":null,"verdict":"indication_incomplete","categories":["IND"],"severity":"review","message":"The piece's indication is broader than the PI because it covers any toenail fungal infection rather than onychomycosis due to T. rubrum and T. mentagrophytes. It also states an age limit (6 years and older) that does not appear in the PI indication provided.","measurements":[{"check":"indication_scope","status":"flag","detail":"Missing or broadened: The causative organisms (Trichophyton rubrum and Trichophyton mentagrophytes) are not stated; The piece says 'fungal infections on toenails' and does not name onychomycosis in the indication statement (the voiceover mentions 'also known as onychomycosis'), which broadens the condition to any toenail fungal infection; The piece adds a patient age of 6 years and older that is n"}],"evidence":[{"anchor":"922d4d25-c530-11e1-9b21-0800200c9a66:v21:s1#p1","passage_id":"s1#p1","section_id":"s1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":0,"quote":"JUBLIA (efinaconazole) topical solution, 10% is an azole antifungal indicated for the topical treatment of onychomycosis of the toenail(s) due to Trichophyton rubrum and Trichophyton mentagrophytes."}],"omitted":[],"suggestion":null}],"summary":{"must_fix":0,"review":7,"pass":2,"by_category":{"EFF":3,"IND":2,"OTHER":4,"SUP":1}}},"vault_path":"vault/2025-09-09_JUBLIA_188749/exhibit-1.json","vault_counts":{"anchor__sys":8,"note__sys":7,"document_link__sys":3}}],"matches":[{"record_id":"2025-09-09_JUBLIA_188749#r1","letter_id":"2025-09-09_JUBLIA_188749","kind":"claim","unit":true,"gold_categories":["EFF"],"claim_text":"don’t fear the fungus","matched":true,"match_score":1,"exhibit":0,"claim_id":"c1","finding_id":"f1","verdict":"unsupported","predicted_categories":["OTHER","EFF"],"caught":true,"category_overlap":true,"link_top1":false,"link_top3":false,"baseline_top1":false,"baseline_top3":false},{"record_id":"2025-09-09_JUBLIA_188749#r2","letter_id":"2025-09-09_JUBLIA_188749","kind":"presentation","unit":false,"gold_categories":["EFF"],"claim_text":null},{"record_id":"2025-09-09_JUBLIA_188749#r3","letter_id":"2025-09-09_JUBLIA_188749","kind":"presentation","unit":false,"gold_categories":["EFF"],"claim_text":null}]}}]}]
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+1e:I[27201,["$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"JUBLIA (September 9, 2025) · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"JUBLIA: the TV ad FDA cited, checked claim by claim against the pinned label."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L1e","4",{}]]

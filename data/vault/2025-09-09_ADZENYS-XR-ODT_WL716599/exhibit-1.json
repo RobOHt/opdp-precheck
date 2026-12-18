@@ -1,0 +1,619 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "c1179269-00b5-48ea-972d-31e614e99b7e",
+  "version": 13,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 82940,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "6514de28132ddbad",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.5 If switching from any other amphetamine products, discontinue that treatment, and titrate with ADZENYS XR-ODT using the titration schedu",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 4364,
+      "text_end_index__sys": 4502
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.5 Patients taking ADDERALL XR may be switched to ADZENYS XR-ODT at the equivalent dose taken once daily",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2907,
+      "text_end_index__sys": 3008
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 The safety and efficacy of ADZENYS XR-ODT has been established based on adequate and well-controlled studies of mixed salts of a single-e",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 59457,
+      "text_end_index__sys": 59671
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.3 Pharmacokinetics A single dose of ADZENYS XR-ODT 18.8 mg provided comparable plasma concentration profiles of both d-amphetamine and l-",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 51608,
+      "text_end_index__sys": 51833
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE ADZENYS XR-ODT is a central nervous system (CNS) stimulant prescription medicine. It is used for the treatment of Attention",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 67783,
+      "text_end_index__sys": 67945
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "WARNING: ABUSE, MISUSE AND ADDICTION ADZENYS XR-ODT has a high potential for abuse and misuse, which can lead to the development of a substa",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 260,
+      "text_end_index__sys": 401
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 ADZENYS XR-ODT has a high potential for abuse and misuse.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 6683,
+      "text_end_index__sys": 6740
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Sudden death has been reported in patients with structural cardiac abnormalities or other serious cardiac disease who were treated with ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 7826,
+      "text_end_index__sys": 8008
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 CNS stimulants cause an increase in blood pressure (mean increase about 2 to 4 mm Hg) and heart rate (mean increase about 3 to 6 bpm).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8238,
+      "text_end_index__sys": 8372
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.4 Psychiatric Adverse Reactions Exacerbation Pre-existing Psychosis",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 8570,
+      "text_end_index__sys": 8605
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 9737,
+      "text_end_index__sys": 9839
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 CNS stimulants, including ADZENYS XR-ODT, used to treat ADHD are associated with peripheral vasculopathy, including Raynaud's phenomenon",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10134,
+      "text_end_index__sys": 10271
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 Serotonin syndrome, a potentially life-threatening reaction, may occur when amphetamines are used in combination with other drugs that a",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 10999,
+      "text_end_index__sys": 11239
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 CNS stimulants, including amphetamine, have been associated with the onset or exacerbation of motor and verbal tics.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 12807,
+      "text_end_index__sys": 12923
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Medication errors, including substitution and dispensing errors, between ADZENYS XR-ODT and other amphetamine products could occur, lead",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13354,
+      "text_end_index__sys": 13517
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 ADZENYS XR-ODT is a central nervous system (CNS) stimulant indicated for the treatment of Attention Deficit Hyperactivity Disorder (ADHD) ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25,
+      "text_end_index__sys": 222
+     }
+    }
+   ],
+   "anchor_keys": [
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_72df6afe-8f67-4b85-b848-468fb64767b0#p5",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_72df6afe-8f67-4b85-b848-468fb64767b0#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_f4312503-6741-4e4e-a6f0-dadd488932a4#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_c774f4f0-74b7-4852-b799-ebf0f250d5f4#p12",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_81302771-56c0-4a19-a466-a7f7932efe1f#p25",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_eccf353d-16cb-4adc-b791-b55642ef4195#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_f57ac243-7ebd-454c-a663-e8773d39c42b#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_0358dd78-b55a-4ebb-85c2-b2d06bf3a6a8#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_3ab1cf01-a9e4-44c5-b7e4-f8778834f7a5#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_daa5667f-4138-470f-a190-f8292ca70bd5#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_1f9a9a5a-37dc-43af-9c2a-7a7b99911d06#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_b8068d5b-564f-4ef1-8cec-7f24bd6a7d59#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_5ea7fca7-74d2-4f4a-8503-487b552945ef#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_e57672c5-d91b-43d8-a7f6-ec0bc9200f89#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:id_link_08a09999-6d65-895c-e063-6294a90a8401#p1",
+    "c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_e0eae4fd-a094-4a5b-a0dc-48a4150db49f#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI says nothing about co-pay or cost, so the claim of no co-pay can only be checked against the savings program terms. The claim also appears with no safety information, and the PI's boxed warning on abuse, misuse and addiction is not conveyed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       77.5,
+       659.5,
+       443.0,
+       659.5,
+       77.5,
+       643.0,
+       443.0,
+       643.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Having a hard time finding Adderall XR? Equivalent option to Adderall XR® is available.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       77.0,
+       638.0,
+       480.0,
+       638.0,
+       77.0,
+       625.0,
+       480.0,
+       625.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_72df6afe-8f67-4b85-b848-468fb64767b0#p5}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_72df6afe-8f67-4b85-b848-468fb64767b0#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (SUP, EFF, ADM): The claim calls Adzenys XR-ODT an equivalent option to Adderall XR, but the PI provides a dose conversion table with different milligram strengths (for example 18.8 mg to 30 mg) and does not state the products are equivalent. The PI only reports comparable plasma concentrations at those doses, and the claim leaves out the indication and risk information.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       77.0,
+       638.0,
+       480.0,
+       638.0,
+       77.0,
+       625.0,
+       480.0,
+       625.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI does not address cost or savings, so \"Save on ADHD Prescription\" can only be checked against the savings program terms. The claim names the drug for ADHD without the boxed warning risk information, and no PI passage bears on savings.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.5,
+       533.5,
+       444.5,
+       533.5,
+       80.5,
+       516.5,
+       444.5,
+       516.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Extended-Release Tablets - Adzenys XR-ODT for ADHD",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       415.0,
+       431.0,
+       415.0,
+       79.0,
+       400.0,
+       431.0,
+       400.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_f4312503-6741-4e4e-a6f0-dadd488932a4#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, RISK): The line presents the drug for ADHD without the limits in the PI's indication (patients 6 years and older) or any mention of the boxed warning for abuse, misuse and addiction. The PI also states that efficacy rests on studies of the mixed salts product, not Adzenys XR-ODT itself.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       415.0,
+       431.0,
+       415.0,
+       79.0,
+       400.0,
+       431.0,
+       400.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Impacted by the Adderall shortage? There is a comparable option to Adderall XR®.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       393.5,
+       533.5,
+       393.5,
+       79.0,
+       382.0,
+       533.5,
+       382.0,
+       78.5,
+       378.5,
+       369.5,
+       378.5,
+       78.5,
+       366.0,
+       369.5,
+       366.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_c774f4f0-74b7-4852-b799-ebf0f250d5f4#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (SUP, EFF): The PI shows comparable plasma concentrations after a single dose at specific doses, not comparable clinical effect. The claim implies general interchangeability for patients affected by a shortage, which the PI does not state. The PI describes switching with different dose strengths and does not mention any shortage.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       79.0,
+       393.5,
+       533.5,
+       393.5,
+       79.0,
+       382.0,
+       533.5,
+       382.0,
+       78.5,
+       378.5,
+       369.5,
+       378.5,
+       78.5,
+       366.0,
+       369.5,
+       366.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Impacted by the Adderall shortage? There is a comparable option to Adderall XR",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       77.5,
+       253.5,
+       525.0,
+       253.5,
+       77.5,
+       242.0,
+       525.0,
+       242.0,
+       78.0,
+       238.0,
+       515.0,
+       238.0,
+       78.0,
+       226.5,
+       515.0,
+       226.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_c774f4f0-74b7-4852-b799-ebf0f250d5f4#p12}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (SUP, EFF): The claim says Adzenys XR-ODT is a comparable option to Adderall XR, but the PI reports only comparable plasma concentration profiles at specific doses, not comparable efficacy or safety. The PI does not address the shortage and gives no risk information in the claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       77.5,
+       253.5,
+       525.0,
+       253.5,
+       77.5,
+       242.0,
+       525.0,
+       242.0,
+       78.0,
+       238.0,
+       515.0,
+       238.0,
+       78.0,
+       226.5,
+       515.0,
+       226.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Save on ADHD Prescription - Adzenys XR- ODT for ADHD",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       82.0,
+       482.5,
+       350.5,
+       482.5,
+       82.0,
+       468.0,
+       350.5,
+       468.0,
+       82.0,
+       465.0,
+       177.5,
+       465.0,
+       82.0,
+       450.0,
+       177.5,
+       450.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:c1179269-00b5-48ea-972d-31e614e99b7e:v13:LINK_81302771-56c0-4a19-a466-a7f7932efe1f#p25}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER, IND): The savings part cannot be checked against the PI. The ADHD use is consistent with the PI but is stated without the age limit (6 years and older) or the boxed warning on abuse, misuse and addiction.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       82.0,
+       482.5,
+       350.5,
+       482.5,
+       82.0,
+       468.0,
+       350.5,
+       468.0,
+       82.0,
+       465.0,
+       177.5,
+       465.0,
+       82.0,
+       450.0,
+       177.5,
+       450.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI says nothing about pre-authorization or co-pay requirements, so these access claims can only be verified against payer coverage data and the savings program terms. No PI passage bears on the claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       80.5,
+       139.0,
+       452.0,
+       139.0,
+       80.5,
+       123.0,
+       452.0,
+       123.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, ADM): The ad says Adzenys XR-ODT is an 'equivalent' or 'comparable' option to Adderall XR and offers savings, but none of the listed PI passages compare Adzenys XR-ODT with Adderall XR or address bioequivalence, supply, or cost. Support would need a bioequivalence or comparability reference and the approval or supply history. The claim also gives no risk information, such as the boxed warning on abuse and misuse.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       77.0,
+       663.5,
+       422.0,
+       663.5,
+       77.0,
+       648.0,
+       422.0,
+       648.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The 30-day supply and copay terms describe a savings program and are not PI content. None of the listed passages (P8 to P14) address copay, pre-authorization, or supply length, so they cannot be checked against the PI. The program terms would need to be verified against the sponsor's offer documentation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       78.5,
+       491.0,
+       525.0,
+       491.0,
+       78.5,
+       478.0,
+       525.0,
+       478.0,
+       78.0,
+       475.5,
+       518.0,
+       475.5,
+       78.0,
+       462.5,
+       518.0,
+       462.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate WARNING: ABUSE, MISUSE AND ADDICTION, 5.1 Abuse, Misuse, and Addiction, 5.2 Risks to Patients with Serious Cardiac Disease, 5.3 Increased Blood Pressure and Heart Rate, 5.4 Psychiatric Adverse Reactions, 5.5 Long-Term Suppression of Growth in Pediatric Patients, 5.6 Peripheral Vasculopathy, including Raynaud's Phenomenon, 5.7 Serotonin Syndrome, 5.8 Motor and Verbal Tics, and Worsening of Tourette’s Syndrome, 5.9 Potential for Overdose Due to Medication Errors from the PI, including the boxed warning, so it omits material risk information. The ads make benefit and convenience claims (equivalent to Adderall XR, no co-pay, no pre-authorization, savings) while no risk information is stated, and 'Side Effects' and 'Important Safety Info' appear only as links or navigation labels.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece only says 'for ADHD' and never states the approved population (patients 6 years and older) or that the drug is a CNS stimulant. It also claims to be an 'Equivalent option' or 'comparable option' to Adderall XR, a claim that goes beyond the PI's indication.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       756.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1920 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js"
+7:"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js"
+8:I[22016,["$2","$6","$7"],""]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+a:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Ld",[["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"2023-10-31_REXULTI_173730","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qc"}]]
+9:[["children",{"s":"cases","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","cases","2023-10-31_REXULTI_173730",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L8",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L8",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dpSfixTgIp6TFtWLxYSfM"}
+a:C
+d:[["$","div",null,{"className":"container container-wide case-head","children":[["$","p",null,{"className":"breadcrumb","children":[["$","$L8",null,{"href":"/cases/","children":"Cases"}]," / ","REXULTI"]}],["$","h1",null,{"children":["REXULTI"," ",["$","span",null,{"className":"generic","children":["(","brexpiprazole",")"]}]]}],["$","ul",null,{"className":"meta-line","children":[["$","li",null,{"children":"Untitled letter"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"October 31, 2023"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"Otsuka Pharmaceutical Development and Commercialization, Inc"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"TV ad + display banner"}]]}],["$","p",null,{"className":"small muted","style":{"margin":"8px 0 0","maxWidth":"60em"},"children":"DTC TV ad \"REXULTI MDD 2023-B TV Ad - See the Signs\" (11US22EBC0039) and DTC banner \"2023 MDD Consumer Campaign Desktop Display Banners A\" (11US23EBC0168)."}],["$","div",null,{"className":"source-links","children":[["$","a",null,{"href":"https://www.fda.gov/media/173730/download","target":"_blank","rel":"noreferrer","children":"FDA letter (PDF)"}],[["$","a","https://www.fda.gov/media/173731/download",{"href":"https://www.fda.gov/media/173731/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published"," 1"]}],["$","a","https://www.fda.gov/media/173732/download",{"href":"https://www.fda.gov/media/173732/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published"," 2"]}]],["$","a",null,{"href":"#label-heading","children":["Label: ","Rexulti"," version ",21,", effective May 15, 2023"]}]]}],null,null,["$","div",null,{"className":"summary-strip","children":[["$","section",null,{"className":"summary-box","aria-labelledby":"sum-check","children":[["$","h2",null,{"id":"sum-check","children":["Pre-MLR check",", 2 exhibits"]}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":21}]," ",["$","span",null,{"className":"badge badge-must_fix","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M5.2 1h5.6L15 5.2v5.6L10.8 15H5.2L1 10.8V5.2z","fill":"currentColor"}],["$","path",null,{"d":"M8 4.2v4.6","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.4","r":"1.05","fill":"#fff"}]]}],"Must fix"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":20}]," ",["$","span",null,{"className":"badge badge-review","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","path",null,{"d":"M8 1.2 15.2 14H.8z","fill":"currentColor"}],["$","path",null,{"d":"M8 5.6v4","stroke":"#fff","strokeWidth":"1.7","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.9","r":"0.95","fill":"#fff"}]]}],"Review"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":3}]," ",["$","span",null,{"className":"badge badge-pass","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Pass"]}]]}]]}]]}],["$","section",null,{"className":"summary-box","aria-labelledby":"sum-letter","children":[["$","h2",null,{"id":"sum-letter","children":"Against the FDA letter"}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":[3,["$","span",null,{"className":"small muted","style":{"fontWeight":400},"children":[" of ",3]}]]}]," ",["$","span",null,{"className":"badge badge-caught","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Caught"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-missed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Missed"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":0}]," ",["$","span",null,{"className":"badge badge-not_assessed","children":[["$","svg",null,{"viewBox":"0 0 16 16","className":"$undefined","aria-hidden":"true","children":["$L18","$L19"]}],"Not assessed"]}]]}]]}]]}],"$L1a"]}],"$L1b"]}],"$L1c"]
+1d:I[96094,["$2","$6","$7"],"CaseWorkspace"]
+18:["$","circle",null,{"cx":"8","cy":"8","r":"6.2","fill":"none","stroke":"currentColor","strokeWidth":"1.6"}]
+19:["$","path",null,{"d":"M5 8h6","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round"}]
+1a:["$","section",null,{"className":"summary-box","aria-labelledby":"sum-run","children":[["$","h2",null,{"id":"sum-run","children":"Run"}],["$","p",null,{"className":"small","style":{"margin":0},"children":["claude-sonnet-5-5 judge",", ","13 model calls",", $0.65","."," ",""]}],["$","ol",null,{"className":"run-steps","aria-label":"Pipeline steps in order","children":[["$","li","extract-0",{"children":["extract",""]}],["$","li","retrieve-1",{"children":["retrieve",""]}],["$","li","measure-2",{"children":["measure",""]}],["$","li","judge-3",{"children":["judge",""]}],["$","li","verify-4",{"children":["verify",""]}],["$","li","risk-5",{"children":["risk",""]}],["$","li","assemble-6",{"children":["assemble",""]}]]}],["$","p",null,{"className":"tiny muted","style":{"margin":"6px 0 0"},"children":["Evaluation run ","final-sonnet",", pipeline ","0.1.0","."]}]]}]
+1b:["$","details",null,{"className":"case-note","children":[["$","summary",null,{"children":"Notes on this case from the gold set"}],["$","p",null,{"children":"Exhibits are a TV ad storyboard and a banner frame set, both PDFs with no text layer (OCR only)."}]]}]
+1e:T1a68,Frame 1
+PARTIALRESPONSE
+TO-DEPRESSIONTREATMENT?
+Frame 2
+Actor portrayals
+PARTIAL RESPONSE
+TO DEPRESSION TREATMENT?
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: OPEN ON A WOMAN IN A GROCERY STORE. SHE HOLDS
+UP HER BRAVE FACE-MASK TO THE STORE CLERK. A NEON
+SIGN IN THE BACKGROUND READS “PARTIAL RESPONSE TO
+DEPRESSION TREATMENT?"
+AVO: If you're takingan antidepressant...
+SUPER: Actor portrayals
+VISUAL: CUT TO AN OFFICE MEETING. SHE HOLDS UP HER
+BRAVE FACE-MASK TO SOME COLLEAGUES. BEHIND HER,
+A WHITEBOARD READS “PARTIAL RESPONSE TO DEPRESSION
+TREATMENT?"
+AVO: ...but you're still masking your depression...
+Frame 3
+VISUAL: CUT TO THE WOMAN IN HER LIVING ROOM CHECKING
+HER PHONE. SHE'S STILL HOLDING UP HER BRAVE FACE-MASK.
+AVO: ...you could be...
+Frame 4
+Samantha
+Don't forget lunch tomorrow!
+I wish but I can't
+VISUAL: SHE CANCELS PLANS ON PHONE.
+AVO: ...experiencing...
+DECEMBER 2022
+11US22EBC0039
+Frame 5
+PARTIAL RESPONSE
+TO DEPRESSION TREATMENT?
+Frame 6
+Frame 7
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: CUT TO THE WOMAN NEXT TO A PILLOW ON THE COUCH
+THAT READS "PARTIAL RESPONSE TO DEPRESSION TREATMENT?"
+SHE'S STILL HOLDING UP HER BRAVE FACE-MASK.
+AvO: ...a partial response to your antidepressant.
+VISUAL: CUT TO THE WOMAN ON ANOTHER DAY, WITH HER
+DOCTOR.
+DOCTOR: Partial response happens when your antidepressant
+alone isn't enough.
+VISUAL: SHE LISTENS TO HER DOCTOR.
+DOCTOR: Let's try adding REXULTI.
+Frame 8
+REXULTI®
+brexpiprazole
+2mg tablets
+Available by Rx only.
+VISUAL: CUT TO REXULTI LOGO.
+DOCTOR: When added to an antidepressant, REXULTI...
+SUPER: Available by Rx only.
+DECEMBER 2022
+11US22EBC0039
+Frame 9
+ANTIDEPRESSANT
+REXULTI
+(2mg) tablets
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+6 week study in adults, with ongoing symptoms of depression,
+still taking an antidepressant. Individual results may vary.
+Frame 10
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: WE SEE A CLOSE-UP OF A TABLET DEMONSTRATING THE
+STUDY RESULT GRAPHIC. THE GRAPHIC CONTINUES TO ANIMATE.
+DOCTOR: ...was proven to reduce depression symptoms 62% more
+than the antidepressant alone.
+SUPER: 6 week study in adults,with ongoing symptoms of
+depression, still taking an antidepressant. Indivídual results may
+vary.
+VISUAL: THE WOMAN CONTINUES LISTENING TO HER DOCTOR.
+DOCTOR: So you can build on your progress.
+Frame 11
+REXULTI
+REXULTI is not for everyone.
+Frame 12
+REXULTI
+REXULTI is not approved for dementia.
+VISUAL: THE WOMAN TUCKS HER MASK INTO HER BAG.
+AVO: REXULTI can cause serious side effects.
+SUPER: REXULTI is not for everyone.
+ON-SCREEN: REXULTI Iogo
+VISUAL: CUT TO THE WOMAN AND HER HUSBAND STANDING
+BEHIND THEIR CAR'S OPEN BACK DOOR. THEIR DAUGHTER
+GRABS A SOCCER BALL AND LEAVES.
+AVO: Elderly dementia patients have increased risk of death or
+stroke.
+SUPER: REXULTI is not approved for dementia.
+ON-SCREEN: REXULTI Iogo
+DECEMBER 2022
+11US22EBC0039
+Frame 13
+REXULTI
+TICERSI
+REXULTI is not approvad for depression in those under 18.
+Frame 14
+REXULTI
+REXULTI is not approvəd for depression in those under 18.
+Frame 15
+REXULTI
+Call your doctor if you experience any of these symptoms.
+Frame 16
+REXULTI
+Call your doctor if you experience any of these symptoms.
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: THE WOMAN AND HER HUSBAND TAKE SIGNS OUT
+FROM THE BACK OF THEIR CAR.
+AVO: Antidepressants may increase suicidal thoughts and
+actions and worsen depression...
+SUPER: REXULTI is not approved for depression in those under 18.
+ON-SCREEN: REXULTI Iogo
+VISUAL: CUT TO THE WOMAN AND HUSBAND HANDING
+OUT SIGNS AMONG OTHER PARENTS.
+AVO: ...in children and young adults.
+SUPER: REXULTI is not approved for depression in those under 18.
+ON-SCREEN: REXULTI Iogo
+VISUAL: SCENE CONTINUES
+AVO: Report fever, stiff muscles, and confusion, which can be
+life-threatening,...
+suPER: Call your doctor if you experience any of these symptoms.
+ON-SCREEN: REXULTI Iogo
+VISUAL: SCENE CONTINUES
+AVO: ...or uncontrolled muscle movements,...
+sUPER: Call your doctor if you experience any of these symptoms.
+ON-SCREEN: REXULTI Iogo
+DECEMBER 2022
+11US22EBC0039
+Frame 17
+REXULTI
+Call your doctor if you experience any of these symptoms.
+Frame 18
+REXULTI
+Very high blood sugar can lead to coma or death. Monitor if you
+have or are at risk for diabetes. Other blood tests may be needed.
+Frame 19
+REXULTI
+Very high blood sugar can lead to coma or death. Monitor if you
+have or are at risk for diabetes. Other blood tests may be needed.
+Frame 20
+TIGERSI
+REXULTI
+TIGEKD!
+★
+RS
+ō#
+8
+Learn about uncontrolled unusual urges, readMedication Guide at REXULTl.com.
+These are not all of the side effects.
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: CUT TO THE WOMAN AND HER HUSBAND WATCHING
+THE GAME.
+AVO: ...which maybe permanent.
+SuPER: Call your doctor if you experience any of these symptoms.
+ON-SCREEN: REXULTI Iogo
+VISUAL: SCENE CONTINUES.
+AVO: Increased cholesterol; weight gain;...
+sUPER: Very high blood sugar can lead to coma or death. Monitor if
+you have or are at risk for diabetes. Other blood tests may be needed.
+ON-SCREEN: REXULTI Iogo
+VISUAL: CLOSE-UP SHOT OF SOCCER PLAYERS RUNNING WITH
+THE BALL.
+AVO: ...high blood sugar; low white blood cells;...
+SUPER: Very high blood sugar can lead to coma or death. Monitor if
+you have or are at risk for diabetes. Other blood tests may be needed.
+ON-SCREEN: REXULTI Iogo
+VISUAL: WIDER SHOT OF THE WOMAN AND HER HUSBAND WITH
+OTHER PARENTS.
+AVO: ...unusual urges; dizziness on standing; falls; seizures;...
+sUPER: Learn about uncontrolled unusual urges, read Medication
+Guide at REXULTI.com. These are not all of the side effects.
+ON-SCREEN: REXULTIIogo
+DECEMBER 2022
+11US22EBC0039
+Frame 21
+REXULTI
+Learn about uncontrolled unusual urges, read Medication Guide at REXULTI.com.
+These are not all of the side effects.
+Frame 22
+ICERSI
+Keep Moving Forward
+REXULTI MDD CAMPAIGN - SEE THE SIGNS TV SPOT :6O
+VISUAL: CLOSE-UP SHOT OF THE WOMAN AND HER HUSBAND.
+AVO: ...trouble swallowing, or sleepiness may occur.
+SUPER: Learn about uncontrolled unusual urges, read Medication
+Guide at REXULTI.com. These are not all of the side effects.
+ON-SCREEN: REXULTI Iogo
+VISUAL: THE WOMAN AND HER FAMILY WALK TOWARDS THE
+CAMERA."Keep Moving Forward”BAND ANIMATES IN.
+AVO: When depression sets you back, keep moving forward.
+SUPER: Keep Moving Forward.
+Frame 23
+REXULTI
+Make an appointment. Talk to your doctor.
+Savings and pricing at REXULTI.com*
+"Terms and conditions apply. 1-855-REXULTI
+VISUAL: CUT TO END CARD.
+AVO: Ask your doctor about adding REXULTI to your antidepressant.
+ON-SCREEN: REXULTI Iogo
+SUPER: Make an appointment. Talk to your doctor.
+SUPER: Savings and pricing at REXULTI.com*
+SUPER: *Terms and conditions apply.
+SUPER: 1-855-REXULTI
+DECEMBER 2022 11US22EBC00391f:Td2bc,Desktop 300x250
+On an antidepressant
+but still putting on a brave face?
+WHEN ADDED TO AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+REXULTI
+brexpiprazole
+zm tablets
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+GREATER REDUCTION
+62%
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+"6 week study in adults, with ongoing symptoms of depression,
+sti taking an antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+When depression
+sets you back,
+Keep Moving
+Forward.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the symptom
+questionnaire to pel started.
+REXULTI
+ACTOR
+PORTTIAYAL
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Frame 1
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Links to: https://www.rexulti.com/
+depression-symptom-questionnaire
+Desktop 300x250 | Ad Choice
+On an antidepressant
+but still putting on a brave face?
+WHEN ADDED TO AN ANTIDEPRESSANT,
+D
+ANTIDEPRESSANT
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+x
+REXULTI
+ANTIDEPRESSANT
+brexpiprazole
+zm tablets
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+GREATER REDUCTION
+62%
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+"6 week study in adults, with ongoing symptoms of depression,
+stil taking an antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+When depression
+sets you back,
+Keep Moving
+Forward.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the symptom
+questionnaire to pel started.
+REXULTI
+A
+AGTOR
+PORTTIAYAL
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Frame 1
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Important Safety Information, 300x250
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+- Increased risk of suicidal thoughts and actions.
+REXULTI and antidepressant medicines may increase
+suicidal thoughts and actions in some people 24 years
+of age and younger, especially within the first few
+months of treatment or when the dose is changed.
+Depression and other mental illnesses are the most
+important causes of suicidal thoughts and actions.
+Patients on antidepressants and their families or
+caregivers should watch for new or worsening
+depression symptoms, especially sudden changes in
+mood, behaviors, thoughts, or feelings. Report any
+change in these symptoms immediately to the doctor.
+Do not take REXULTI if you are allergic to brexpiprazole or any
+of the ingredients in REXULTI.
+REXULTI may cause serious side effects, including:
+· Cerebrovascular problems, including stroke, in elderly
+people with dementia-related psychosis that can lead
+to death.
+· Neuroleptic malignant syndrome (NMS) is a serious
+condition that can lead to death. Call your healthcare
+provider or go to the nearest hospital emergency room right
+away if you have some or all of the following signs and
+symptoms of NMS: high fever; changes in your pulse.
+blood pressure, heart rate, and breathing: stiff muscles;
+confusion; increased sweating
+Uncontrolled body movements (tardive dyskinesia).
+REXULTI may cause movements that you cannot control in
+your face, tongue, or other body parts. Tardive dyskinesia
+may not go away, even if you stop taking REXULTI. Tardive
+dyskinesia may also start after you stop taking REXULTI.
+· Problems with your metabolism such as:
+• high blood sugar (hyperglycemia) and diabetes.
+Increases in blood sugar can happen in some people
+who take REXULTI. Extremely high blood sugar can
+lead to coma or death. Your healthcare provider
+should check your blood sugar before you start, or
+soon after you start REXULTI and then regularly during
+long term treatment with REXULTI.
+Call your healthcare provider if you have any of
+these symptoms of high blood sugar during
+treatment with REXULTI:
+• feel very thirsty
+• feel very hungry
+•feel sick to your stomach
+• need to urinate more than usual
+• feel weak or tired
+• feel confused, or your breath smells fruity
+* increased fat levels (cholesterol and triglycerides)
+in your blood. Your healthcare provider should check
+the fat levels in your blood before you start, or soon
+after you start REXULTI, and then periodically during
+treatment with REXULTI.
+• weight gain. You and your healthcare provider should
+check your weight before you start and often during
+treatment with REXULTI.
+· Unusual and uncontrollable (compulsive) urges. Some
+people taking REXULTI have had strong unusual urges, to
+gamble and gambling that cannot be controlled
+(compulsive gambling). Other compulsive urges include
+sexual urges, shopping, and eating or binge eating. If you
+or your family members notice that you are having new or
+unusual strong urges or behaviors, talk to your healthcare
+provider.
+• Low white blood cell count. Your healthcare provider may
+do blood tests during the first few months of treatment with
+REXULTI.
+· Decreased blood pressure (orthostatic hypotension)
+and fainting. You may feel dizzy, lightheaded or pass out
+(faint) when you rise too quickly from a sitting or lying
+position.
+· Falls. REXULTI may make you sleepy or dizzy, may cause a
+decrease in your blood pressure when changing position
+(orthostatic hypotension), and can slow your thinking and
+motor skills which may lead to falls that can cause
+fractures or other injuries.
+· Seizures (convulsions).
+· Problems controlling your body temperature so that
+you feel too warm. Do not become too hot or dehydrated
+during treatment with REXULTI. Do not exercise too much.
+In hot weather, stay inside in a cool place if possible. Stay
+out of the sun. Do not wear too much clothing or heavy
+clothing. Drink plenty of water.
+· Difficulty swallowing that can cause food or liquid to get
+into your lungs.
+· Sleepiness, drowsiness, feeling tired, difficulty thinking
+and doing normal activities. Do not drive a car, operate
+machinery, or do other dangerous activities until you know
+how REXULTi affects you. REXULTI may make you feel
+drowsy.
+Before taking REXULTI, tell your healthcare provider about
+all of your medical conditions, including if you:
+• have or have had heart problems or a stroke
+• have or have had low or high blood pressure
+· have or have had diabetes or high blood sugar or a family
+history of diabetes or high blood sugar. Your healthcare
+provider should check your blood sugar before you start
+REXULTI and during treatment with REXULTI.
+• have or have had high levels of total cholesterol, LDL
+cholesterol, or triglycerides, or low levels of HDL
+cholesterol
+• have or have had seizures (convulsions)
+• have or have had kidney or liver problems
+• have or have had a low white blood cell count
+• are pregnant or plan to become pregnant. REXULTI may
+harm your unborn baby. Taking REXULTI during your third
+trimester of pregnancy may cause your baby to have
+abnormal muscle movements or withdrawal symptoms
+after birth. Talk to your healthcare provider about the risk to
+your unborn baby if you take REXULTI during pregnancy.
+• Tell your healthcare provider if you become pregnant
+or think you are pregnant during treatment with
+REXULTI.
+There is a pregnancy exposure registry for women
+who are exposed to REXULTI during pregnancy. If you
+become pregnant during treatment with REXULTI, talk
+to your healthcare provider about registering with the
+National Pregnancy Registry for Atypical
+Antipsychotics. You can register by calling
+1-866-961-2388 or visit http://
+womensmentalhealth.org/clinical-and-research-
+programs/pregnancyregistry/.
+• are breastfeeding or plan to breastfeed. It is not known if
+REXULTI passes into your breast milk. Talk to your
+healthcare provider about the best way to feed your baby
+during treatment with REXULTI.
+Tell your healthcare provider about all the medicines you
+take, including prescription and over-the-counter medicines,
+vitamins, and herbal supplements. REXULTI and other
+medicines may affect each other causing possible serious side
+effects. REXULTI may affect the way other medicines work, and
+other medicines may affect how REXULTI works. Your
+healthcare provider can tell you if it is safe to take REXULTI with
+your other medicines. Do not start or stop any medicines during
+treatment with REXULTI without first talking to your healthcare
+provider.
+The most common side effects of REXULTI include weight
+gain, sleepiness, dizziness, common cold symptoms, and
+restlessness or feeling like you need to move (akathisia).
+These are not al the possible side effects of REXULTI. For more
+information, ask your healthcare provider or pharmacist.
+You are encouraged to report side effects of REXULTI
+(brexpiprazole). Please contact Otsuka America
+Pharmaceutical, Inc. at 1-800-438-9927 or FDA at 1-800-
+FDA-1088 (www,fda.gov/medwatch).
+Please read FULL PRESCRIBING INFORMATION, including
+BOXED WARNING, and MEDICATION GUIDE.
+Otsuka
+Loedbecky
+© 2023 Otsuka America Pharmaceutical, Inc.
+May 2023
+11US23EBC0168
+Desktop 300x600
+On an antidepressant but
+still putting on a brave face?
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+REXULTI
+brexpiprazole
+2mg) tablets
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+*6 week study in adults, with ongoing
+symptoms of depression, still taking an
+antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+When depression
+sets yoù back,
+Keep Moving
+Forward.
+REXULTI
+2mg tablets
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the
+symptom
+questionnaire
+to get started.
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+ACTOR PORTRAYAL
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+Frame 1
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Desktop 300x600 | Ad Choice
+On an antidepressant but
+still putting on a brave face?
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+D
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+ANTIDEPRESSANT
+REXULTI
+brexpiprazole
+(2mg) tablets
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+· Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+· Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+When depression
+sets you back,
+Keep Moving
+Forward.
+*6 week study in adults, with ongoing
+symptoms of depression, still taking an
+antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+· Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+REXULTI
+brexpiprazole
+2mg tablets
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the
+symptom
+questionnaire
+to get started.
+ACTOR PORTRAYAL
+FULL PRESCRIBING INFORMATION, including BOXED
+WARNING, and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+• Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+Frame 1
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Important Safety Information, 300x600
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+- Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+- Increased risk of suicidal thoughts and actions.
+REXULTI and antidepressant medicines may increase
+suicidal thoughts and actions in some people 24 years
+of age and younger, especially within the first few
+months of treatment or when the dose is changed.
+Depression and other mental illnesses are the most
+important causes of suicidal thoughts and actions.
+Patients on antidepressants and their families or
+caregivers should watch for new or worsening
+depression symptoms, especially sudden changes in
+mood, behaviors, thoughts, or feelings. Report any
+change in these symptoms immediately to the doctor.
+Do not take REXULTI if you are allergic to brexpiprazole or any
+of the ingredients in REXULTI.
+REXULTI may cause serious side effects, including:
+· Cerebrovascular problems, including stroke, in elderly
+people with dementia-related psychosis that can lead
+to death.
+• Neuroleptic malignant syndrome (NMS) is a serious
+condition that can lead to death. Call your healthcare
+provider or go to the nearest hospital emergency room right
+away if you have some or all of the following signs and
+symptoms of NMS: high fever; changes in your pulse,
+blood pressure, heart rate, and breathing: stiff muscles:
+confusion; increased sweating
+· Uncontrolled body movements (tardive dyskinesia).
+REXULTI may cause movements that you cannot control in
+your face, tongue, or other body parts. Tardive dyskinesia
+may not go away, even if you stop taking REXULTI. Tardive
+dyskinesia may also start after you stop taking REXULTI.
+· Problems with your metabolism such as:
+- high blood sugar (hyperglycemia) and diabetes.
+Increases in blood sugar can happen in some people
+who take REXULTI. Extremely high blood sugar can
+lead to coma or death. Your healthcare provider
+should check your blood sugar before you start, or
+soon after you start REXULTI and then regularly during
+long term treatment with REXULTI.
+Call your healthcare provider if you have any of
+these symptoms of high blood sugar during
+treatment with REXULTI:
+• feel very thirsty
+• feel very hungry
+• feel sick to your stomach
+• need to urinate more than usual
+•feel weak or tired
+• feel confused, or your breath smells fruity
+- increased fat levels (cholesterol and triglycerides)
+in your blood. Your healthcare provider should check
+the fat levels in your blood before you start, or soon
+after you start REXULTI, and then periodically during
+treatment with REXULTI.
+weight gain. You and your healthcare provider should
+check your weight before you start and often during
+treatment with REXULTI.
+· Unusual and uncontrollable (compulsive) urges. Some
+people taking REXULTI have had strong unusual urges, to
+gamble and gambling that cannot be controlled
+(compulsive gambling). Other compulsive urges include
+sexual urges, shopping, and eating or binge eating. If you
+or your family members notice that you are having new or
+unusual strong urges or behaviors, talk to your
+healthcare provider.
+• Low white blood cell count. Your healthcare provider may
+do blood tests during the first few months of treatment with
+REXULTI.
+· Decreased blood pressure (orthostatic hypotension)
+and fainting, You may feel dizzy, lightheaded or pass out
+(faint) when you rise too quickly from a sitting or lying
+position.
+• Falls. REXULTI may make you sleepy or dizzy, may cause a
+decrease in your blood pressure when changing position
+(orthostatic hypotension), and can slow your thinking and
+motor skills which may lead to falls that can cause
+fractures or other injuries.
+· Seizures (convulsions).
+· Problems controlling your body temperature so that
+you feel too warm. Do not become too hot or dehydrated
+during treatment with REXULTI. Do not exercise too much.
+In hot weather, stay inside in a cool place if possible. Stay
+out of the sun. Do not wear too much clothing or heavy
+clothing. Drink plenty of water.
+· Difficulty swallowing that can cause food or liquid to get
+into your lungs.
+· Sleepiness, drowsiness, feeling tired, difficulty thinking
+and doing normal activities. Do not drive a car, operate
+machinery, or do other dangerous activities until you know
+how REXULTI affects you. REXULTI may make you feel
+drowsy.
+Before taking REXULTI, tell your healthcare provider about
+all of your medical conditions, including if you:
+• have or have had heart problems or a stroke
+• have or have had low or high blood pressure
+• have or have had diabetes or high blood sugar or a family
+history of diabetes or high blood sugar. Your healthcare
+provider should check your blood sugar before you start
+REXULTI and during treatment with REXULTI.
+• have or have had high levels of total cholesterol, LDL
+cholesterol, or triglycerides, or low levels of HDL
+cholesterol
+• have or have had seizures (convulsions)
+• have or have had kidney or liver problems
+• have or have had a low white blood cell count
+• are pregnant or plan to become pregnant. REXULTI may
+harm your unborn baby. Taking REXULTI during your third
+trimester of pregnancy may cause your baby to have
+abnormal muscle movements or withdrawal symptoms
+after birth. Talk to your healthcare provider about the risk to
+your unborn baby if you take REXULTI during pregnancy.
+Tell your healthcare provider if you become pregnant
+or think you are pregnant during treatment with
+REXULTI.
+• There is a pregnancy exposure registry for women
+who are exposed to REXULTi during pregnancy. If you
+become pregnant during treatment with REXULTI, talk
+to your healthcare provider about registering with the
+National Pregnancy Registry for Atypical
+Antipsychotics. You can register by calling
+1-866-961-2388 or visit http://
+womensmentalhealth.org/clinical-and-research-
+programs/pregnancyregistry/.
+• are breastfeeding or plan to breastfeed. It is not known if
+REXULTI passes into your breast milk. Talk to your
+healthcare provider about the best way to feed your baby
+during treatment with REXULTI.
+Tell your healthcare provider about all the medicines you
+take, including prescription and over-the-counter medicines,
+vitamins, and herbal supplements. REXULTI and other
+medicines may affect each other causing possible serious side
+effects. REXULTi may affect the way other medicines work, and
+other medicines may affect how REXULTI works. Your
+healthcare provider can tell you if it is safe to take REXULTI with
+your other medicines. Do not start or stop any medicines during
+treatment with REXULTI without first talking to your healthcare
+provider.
+The most common side effects of REXULTI include weight
+gain, sleepiness, dizziness, common cold symptoms, and
+restlessness or feeling like you need to move (akathisia).
+These are not all the possible side effects of REXULTI. For more
+information, ask your healthcare provider or pharmacist.
+You are encouraged to report side effects of REXULTI
+(brexpiprazole). Please contact Otsuka America
+Pharmaceutical, Inc. at 1-800-438-9927 or FDA at 1-800-
+FDA-1088 (www.fda.gov/medwatch).
+Please read FULL PRESCRIBING INFORMATION, including
+BOXED WARNING, and MEDICATION GUIDE.
+Otsuka
+Ludbech
+©2023 Otsuka America Pharmaceutical, Inc.
+May 2023
+11US23EBC0168
+Desktop 160x600
+On an
+antidepressant but
+still putting on a
+brave face?
+Frame 1
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REYUI TI can raie
+Frame 2
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
++REXULTI
+ANTIDEPRESSANT
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+·Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+Frame 3
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+"6 week study in adults, with
+ongoing symptoms of
+depression, still taking an
+antidepressant. Individual
+results may vary.
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+·Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REYUI TI can rai
+Frame 4
+When depression
+sets you back,
+Keep Moving
+Forward.
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+- Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REYUII TI can raise
+Frame 5
+REXULTI
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the symptom
+questionnaire to
+get started.
+ACTOR PO
+RTRAYAL
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+·Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REYUII TI ca
+Frame 6
+Desktop 160x600 | Ad Choice
+A
+On an
+antidepressant but
+still putting on a
+brave face?
+Frame 1
+D
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXUI TI can raise
+Frame 2
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXUI TI can raise
+Frame 3
+WHEN ADDED TO
+AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN
+TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+*6 week study in adults, with
+ongoing symptoms of
+depression, still taking an
+antidepressant. Individual
+resuits may vary.
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTi is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXUI TI can rais
+Frame 4
+When depression
+sets you back,
+Keep Moving
+Forward.
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXUI TI can raise
+Frame 5
+REXULTI
+Ask your doctor today
+about adding REXULTI
+to your antidepressant.
+Take the symptom
+questionnaire to
+get started.
+ACTOR POR
+RTRAYAL
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+·Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXUI TI can rai
+Frame 6
+Important Safety Information, 160x600
+INDICATION and
+IMPORTANT SAFETY
+INFORMATION
+REXULTI is a prescription
+medicine used along with
+antidepressant medicines to
+treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is
+safe and effective in children
+with MDD.
+IMPORTANT SAFETY
+INFORMATION:
+· Increased risk of death
+in elderly people with
+dementia-related
+psychosis. Medicines
+like REXULTI can raise
+the risk of death in
+elderly people who have
+lost touch with reality
+(psychosis) due to
+confusion and memory
+loss (dementia). REXULTI
+is not approved for the
+treatment of people with
+dementia-related
+psychosis without
+agitation that may
+happen with dementia
+due to Alzheimer's
+disease.
+· Increased risk of suicidal
+thoughts and actions.
+REXULTI and
+antidepressant
+medicines may increase
+suicidal thoughts and
+actions in some people
+24 years of age and
+younger, especially
+within the first few
+months of treatment or
+when the dose is
+changed. Depression
+and other mental
+illnesses are the most
+important causes of
+suicidal thoughts and
+actions. Patients on
+antidepressants and
+their families or
+caregivers should watch
+for new or worsening
+depression symptoms,
+especially sudden
+changes in mood,
+behaviors, thoughts, or
+feelings. Report
+any change in these
+symptoms immediately
+to the doctor.
+Do not take REXULTI if you
+are allergic to brexpiprazole
+or any of the ingredients
+in REXULTI.
+REXULTI may cause serious
+side effects, including:
+·Cerebrovascular
+problems, including
+stroke, in elderly people
+with dementia-related
+psychosis that can lead
+to death.
+· Neuroleptic malignant
+syndrome (NMS) is a
+serious condition that
+can lead to death. Call
+your healthcare provider
+or go to the nearest
+hospital emergency room
+right away if you have
+some or all of the
+following signs and
+symptoms of NMS: high
+fever; changes in your
+pulse, blood pressure.
+heart rate, and breathing:
+stiff muscles; confusion:
+increased sweating
+·Uncontrolled body
+movements (tardive
+dyskinesia). REXULTI may
+cause movements that
+you cannot control in your
+face, tongue, or other
+body parts. Tardive
+dyskinesia may not go
+away, even if you stop
+taking REXULTI. Tardive
+dyskinesia may also
+start after you stop
+taking REXULTI.
+· Problems with your
+metabolism such as:
+high blood sugar
+(hyperglycemia) and
+diabetes. Increases in
+blood sugar can happen
+in some people who take
+REXULTI. Extremely high
+blood sugar can lead to
+coma or death. Your
+healthcare provider
+should check your blood
+sugar before you start, or
+soon after you start
+REXULTI and then
+regularly during long
+term treatment with
+REXULTI.
+Call your healthcare
+provider if you have any
+of these symptoms of
+high blood sugar during
+treatment with REXULTI:
+• feel very thirsty
+feel very hungry
+feel sick to your
+stomach
+• need to urinate more
+than usual
+• feel weak or tired
+• feel confused, or your
+breath smells fruity
+- increased fat levels
+(cholesterol and
+triglycerides) in your
+blood. Your healthcare
+provider should check
+the fat levels in your
+blood before you start,
+or soon after you start
+REXULTI, and then
+periodically during
+treatment with REXULTI.
+* weight gain. You and
+your healthcare provider
+should check your
+weight before you start
+and often during
+treatment with REXULTI.
+· Unusual and
+uncontrollable
+(compulsive) urges.
+Some people taking
+REXULTI have had strong
+unusual urges, to gamble
+and gambling that cannot
+be controlled (compulsive
+gambling). Other
+compulsive urges include
+sexual urges, shopping.
+and eating or binge eating.
+If you or your family
+members notice that you
+are having new or unusual
+strong urges or behaviors,
+talk to your healthcare
+provider.
+· Low white blood cell
+count. Your healthcare
+provider may do blood
+tests during the first few
+months of treatment with
+REXULTI.
+· Decreased blood
+pressure (orthostatic
+hypotension) and
+fainting. You may feel
+dizzy, lightheaded or pass
+out (faint) when when you
+rise too quickly from a
+sitting or lying position.
+· Falls. REXULTI may make
+you sleepy or dizzy, may
+cause a decrease in your
+blood pressure when
+changing position
+(orthostatic hypotension).
+and can slow your thinking
+and motor skills which may
+lead to falls that can cause
+fractures or other injuries.
+· Seizures (convulsions).
+· Problems controlling
+your body temperature
+so that you feel too
+warm. Do not become too
+hot or dehydrated during
+treatment with REXULTI.
+Do not exercise too much.
+In hot weather, stay inside
+in a cool place if possible.
+Stay out of the sun. Do
+not wear too much
+clothing or heavy clothing.
+Drink plenty of water.
+· Difficulty swallowing that
+can cause food or liquid to
+get into your lungs.
+· Sleepiness, drowsiness,
+feeling tired, difficulty
+thinking and doing
+normal activities. Do not
+drive a car, operate
+machinery, or do other
+dangerous activities until
+you know how REXULTI
+affects you. REXULTi may
+make you feel drowsy.
+Before taking REXULTI, tell
+your healthcare provider
+about all of your medical
+conditions, including if you:
+have or have had heart
+problems or a stroke
+• have or have had low or
+high blood pressure
+• have or have had diabetes
+or high blood sugar or a
+family history of diabetes
+or high blood sugar. Your
+healthcare provider should
+check your blood sugar
+before you start REXULTI
+and during treatment
+with REXULTI.
+• have or have had high
+levels of total cholesterol.
+LDL cholesterol, or
+triglycerides, or low levels
+of HDL cholesterol
+• have or have had
+seizures (convulsions)
+• have or have had kidney
+or liver problems
+• have or have had a low
+white blood cell count
+• are pregnant or plan to
+become pregnant.
+REXULTI may harm your
+unborn baby. Taking
+REXULTI during your third
+trimester of pregnancy
+may cause your baby to
+have abnormal muscle
+movements or withdrawal
+symptoms after birth. Talk
+to your healthcare provider
+about the risk to your
+unborn baby if you take
+REXULTI during
+pregnancy.
+Tell your healthcare
+provider if you become
+pregnant or think you are
+pregnant during
+treatment with REXULTI.
+There is a pregnancy
+exposure registry for
+women who are exposed
+to REXULTI during
+pregnancy. If you
+become pregnant during
+treatment with REXULTI.
+talk to your healthcare
+provider about registering
+with the National
+Pregnancy Registry for
+Atypical Antipsychotics.
+You can register by
+calling 1-866-961-2388
+or visit
+http://womensmentalh
+ealth.org/clinical-and-
+research-programs/
+pregnancyregistry/.
+· are breastfeeding or plan
+to breastfeed. It is not
+known if REXULTI passes
+into your breast milk. Talk
+to your healthcare
+provider about the best
+way to feed your baby
+during treatment with
+REXULTI.
+Tell your healthcare provider
+about all the medicines you
+take, including prescription and
+over-the-counter medicines.
+vitamins, and herbal
+supplements. REXULTI and
+other medicines may affect
+each other causing possible
+serious side effects. REXULTI
+may affect the way other
+medicines work, and other
+medicines may affect how
+REXULTI works. Your
+healthcare provider can tell you
+if it is safe to take REXULTI with
+your other medicines. Do not
+start or stop any medicines
+during treatment with REXULTI
+without fist talking to your
+healthcare provider.
+The most common side
+effects of REXULTI include
+weight gain, sleepiness,
+dizziness, common cold
+symptoms, and restlessness or
+feeling like you need to move
+(akathisia).
+These are not all te possible
+side effects of REXULTI. For
+more information, ask your
+healthcare provider or
+pharmacist.
+You are encouraged to report
+side effects of REXULTI
+(brexpiprazole). Please contact
+Otsuka America
+Pharmaceutical, Inc, at
+1-800-438-9927 or FDA at
+1-800-FDA-1088
+(www.fda.gov/medwatch).
+Please read FULL
+PRESCRIBING
+INFORMATION, including
+BOXED WARNING, and
+MEDICATION GUIDE
+Otsuka Lodldy
+2023 Otsuka America
+Pharmaceutical, Inc.
+May 2023 11US23EBC0168
+Desktop 728x90
+On an antidepressant but
+still putting on a brave face?
+Frame 1
+WHEN ADDED TO AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+REXULTI
+brexpiprazole
+2mg) tablets
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+*6 week study in adults, with ongoing symptoms of depression,
+still taking an antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+REXULTI
+brexpiprazole
+2mg tablets
+ACTOR PORTRAYAL
+When depression
+sets you back,
+Keep Moving
+Forward.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Ask your doctor today about adding
+REXULTI to your antidepressant.
+Take the symptom
+questionnaire to get started.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Desktop 728x90 | Ad Choice
+On an antidepressant but
+still putting on a brave face?
+D
+Frame 1
+WHEN ADDED TO AN ANTIDEPRESSANT,
+ANTIDEPRESSANT
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+ANTIDEPRESSANT
+REXULTI
+brexpiprazole
+(2mg) tablets
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+WHEN ADDED TO AN ANTIDEPRESSANT,
+REXULTI WAS PROVEN TO PROVIDE A
+62%
+GREATER REDUCTION
+IN DEPRESSION SYMPTOMS
+VS. THE ANTIDEPRESSANT ALONE.*
+*6 week study in adults, with ongoing symptoms of depression,
+still taking an antidepressant. Individual results may vary.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+When depression
+sets you back,
+Keep Moving
+Forward.
+D
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+REXULTI
+brexpiprazole
+2mg)tablets
+ACTOR PORTRAYAL
+Ask your doctor today about adding
+REXULTI to your antidepressant.
+Take the symptom
+questionnaire to get started.
+FULL PRESCRIBING INFORMATION, including BOXED WARNING,
+and MEDICATION GUIDE.
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+Frame 2
+Frame 3
+Frame 4
+Frame 5
+Frame 6
+Important Safety Information, 728x90
+INDICATION and IMPORTANT SAFETY INFORMATION
+REXULTI is a prescription medicine used along with
+antidepressant medicines to treat major depressive disorder
+(MDD) in adults.
+It is not known if REXULTI is safe and effective in children with
+MDD.
+IMPORTANT SAFETY INFORMATION:
+• Increased risk of death in elderly people with
+dementia-related psychosis. Medicines like REXULTI
+can raise the risk of death in elderly people who have
+lost touch with reality (psychosis) due to confusion and
+memory loss (dementia). REXULTI is not approved for
+the treatment of people with dementia-related
+psychosis without agitation that may happen with
+dementia due to Alzheimer's disease.
+· Increased risk of suicidal thoughts and actions.
+REXULTI and antidepressant medicines may increase
+suicidal thoughts and actions in some people 24 years
+of age and younger, especially within the first few
+months of treatment or when the dose is changed.
+Depression and other mental illnesses are the most
+important causes of suicidal thoughts and actions.
+Patients on antidepressants and their families or
+caregivers should watch for new or worsening
+depression symptoms, especially sudden changes in
+mood, behaviors, thoughts, or feelings. Report any
+change in these symptoms immediately to the doctor.
+Do not take REXULTI if you are allergic to brexpiprazole or any
+of the ingredients in REXULTI.
+REXULTI may cause serious side effects, including:
+· Cerebrovascular problems, including stroke, in elderly
+people with dementia-related psychosis that can lead
+to death.
+· Neuroleptic malignant syndrome (NMS) is a serious
+condition that can lead to death. Call your healthcare
+provider or go to the nearest hospital emergency room right
+away if you have some or all of the following signs and
+symptoms of NMS: high fever; changes in your pulse,
+blood pressure, heart rate, and breathing; stiff muscles;
+confusion; increased sweating
+· Uncontrolled body movements (tardive dyskinesia).
+REXULTI may cause movements that you cannot control in
+your face, tongue, or other body parts. Tardive dyskinesia
+may not go away, even if you stop taking REXULTI. Tardive
+dyskinesia may also start after you stop taking REXULTI.
+· Problems with your metabolism such as:
+high blood sugar (hyperglycemia) and diabetes.
+Increases in blood sugar can happen in some people
+who take REXULTI. Extremely high blood sugar can
+lead to coma or death. Your healthcare provider
+should check your blood sugar before you start, or
+soon after you start REXULTI and then regularly during
+long term treatment with REXULTI.
+Call your healthcare provider if you have any of
+these symptoms of high blood sugar during
+treatment with REXULTI:
+• feel very thirsty
+• feel very hungry
+feel sick to your stomach
+• need to urinate more than usual
+feel weak or tired
+• feel confused, or your breath smells fruity
+increased fat levels (cholesterol and triglycerides)
+in your blood. Your healthcare provider should check
+the fat levels in your blood before you start, or soon
+after you start REXULTI, and then periodically during
+treatment with REXULTI.
+weight gain. You and your healthcare provider should
+check your weight before you start and often during
+treatment with REXULTI.
+· Unusual and uncontrollable (compulsive) urges. Some
+people taking REXULTI have had strong unusual urges, to
+gamble and gambling that cannot be controlled
+(compulsive gambling). Other compulsive urges include
+sexual urges, shopping, and eating or binge eating. If you
+or your family members notice that you are having new or
+unusual strong urges or behaviors, talk to your healthcare
+provider.
+· Low white blood cell count. Your healthcare provider may
+do blood tests during the first few months of treatment with
+REXULTI.
+· Decreased blood pressure (orthostatic hypotension)
+and fainting. You may feel dizzy, lightheaded or pass out
+(faint) when you rise too quickly from a sitting or lying
+position.
+· Falls. REXULTI may make you sleepy or dizzy, may cause a
+decrease in your blood pressure when changing position
+(orthostatic hypotension), and can slow your thinking and
+motor skills which may lead to falls that can cause
+fractures or other injuries.
+· Seizures (convulsions).
+· Problems controlling your body temperature so that
+you feel too warm. Do not become too hot or dehydrated
+during treatment with REXULTI. Do not exercise too much.
+In hot weather, stay inside in a cool place if possible. Stay
+out of the sun. Do not wear too much clothing or heavy
+clothing. Drink plenty of water.
+· Difficulty swallowing that can cause food or liquid to get
+into your lungs.
+· Sleepiness, drowsiness, feeling tired, difficulty thinking
+and doing normal activities. Do not drive a car, operate
+machinery, or do other dangerous activities until you know
+how REXULTI affects you. REXULTI may make you feel
+drowsy.
+Before taking REXULTI, tell your healthcare provider about
+all of your medical conditions, including if you:
+• have or have had heart problems or a stroke
+• have or have had low or high blood pressure
+• have or have had diabetes or high blood sugar or a family
+history of diabetes or high blood sugar. Your healthcare
+provider should check your blood sugar before you start
+REXULTI and during treatment with REXULTI.
+• have or have had high levels of total cholesterol, LDL
+cholesterol, or triglycerides, or low levels of HDL
+cholesterol
+• have or have had seizures (convulsions)
+• have or have had kidney or liver problems
+• have or have had a low white blood cell count
+• are pregnant or plan to become pregnant. REXULTI may
+harm your unborn baby. Taking REXULTI during your third
+trimester of pregnancy may cause your baby to have
+abnormal muscle movements or withdrawal symptoms
+after birth. Talk to your healthcare provider about the risk to
+your unborn baby if you take REXULTI during pregnancy.
+Tell your healthcare provider if you become pregnant
+or think you are pregnant during treatment with
+REXULTI.
+There is a pregnancy exposure registry for women
+who are exposed to REXULTI during pregnancy. If you
+become pregnant during treatment with REXULTI, talk
+to your healthcare provider about registering with the
+National Pregnancy Registry for Atypical
+Antipsychotics. You can register by calling
+1-866-961-2388 or visithttp://
+womensmentalhealth.org/clinical-and-research-
+programs/pregnancyregistry/.
+• are breastfeeding or plan to breastfeed. It is not known if
+REXULTI passes into your breast milk. Talk to your
+healthcare provider about the best way to feed your baby
+during treatment with REXULTI.
+Tell your healthcare provider about all the medicines you
+take, including prescription and over-the-counter medicines,
+vitamins, and herbal supplements. REXULTI and other
+medicines may affect each other causing possible serious side
+effects. REXULTI may affect the way other medicines work, and
+other medicines may affect how REXULTI works. Your
+healthcare provider can tell you if it is safe to take REXULTI with
+your other medicines. Do not start or stop any medicines during
+treatment with REXULTI without first talking to your healthcare
+provider.
+The most common side effects of REXULTI include weight
+gain, sleepiness, dizziness, common cold symptoms, and
+restlessness or feeling like you need to move (akathisia).
+These are not all the possible side effects of REXULTI. For more
+information, ask your healthcare provider or pharmacist.
+You are encouraged to report side effects of REXULTI
+(brexpiprazole). Please contact Otsuka America
+Pharmaceutical, Inc. at 1-800-438-9927 or FDA at 1-800-
+FDA-1088 (www.fda.gov/medwatch).
+Please read FULL PRESCRIBING INFORMATION, including
+BOXED WARNING, and MEDICATION GUIDE.
+Otsuka
+Lmdbecck
+© 2023 Otsuka America Pharmaceutical, Inc.
+May 2023
+11US23EBC01681c:["$","div",null,{"className":"container container-wide","children":["$","$L1d",null,{"data":{"letter":{"letter_id":"2023-10-31_REXULTI_173730","date":"2023-10-31","letter_type":"untitled","company":"Otsuka Pharmaceutical Development and Commercialization, Inc","brand":"REXULTI","generic":"brexpiprazole","letter_url":"https://www.fda.gov/media/173730/download","material_type":"TV ad + display banner","material_description":"DTC TV ad \"REXULTI MDD 2023-B TV Ad - See the Signs\" (11US22EBC0039) and DTC banner \"2023 MDD Consumer Campaign Desktop Display Banners A\" (11US23EBC0168).","exhibit_urls":["https://www.fda.gov/media/173731/download","https://www.fda.gov/media/173732/download"],"exhibit_files":["data/cases/2023-10-31_REXULTI_173730/exhibit-1.pdf","data/cases/2023-10-31_REXULTI_173730/exhibit-2.pdf"],"exhibit_text_layer":false,"label":{"setid":"2d301358-6291-4ec1-bd87-37b4ad9bd850","version":21,"published_date":"2023-05-23","effective_date":"20230515","path":"data/raw/labels/2d301358-6291-4ec1-bd87-37b4ad9bd850/v21.xml"},"in_scope":true,"scope_note":"Exhibits are a TV ad storyboard and a banner frame set, both PDFs with no text layer (OCR only).","categories":["EFF","QNT"]},"records":[{"record_id":"2023-10-31_REXULTI_173730#r1","letter_id":"2023-10-31_REXULTI_173730","record_kind":"claim","claim_text":"When added to an antidepressant, REXULTI was proven to reduce depression symptoms 62% more than the antidepressant alone.","location":"TV ad, voiceover, frames 8-9","categories":["EFF","QNT"],"fda_reasoning":"The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.","fda_quote":"These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.","label_sections_cited":["CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"],"label_section_ids":["S14.1"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2023-10-31_REXULTI_173730#r2","letter_id":"2023-10-31_REXULTI_173730","record_kind":"claim","claim_text":"When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms","location":"banner, frame 3","categories":["EFF","QNT"],"fda_reasoning":"The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.","fda_quote":"These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.","label_sections_cited":["CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"],"label_section_ids":["S14.1"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2023-10-31_REXULTI_173730#r3","letter_id":"2023-10-31_REXULTI_173730","record_kind":"claim","claim_text":"When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms vs. the antidepressant alone.","location":"banner, frame 4","categories":["EFF","QNT"],"fda_reasoning":"The 62% is a relative difference that suggests patients can expect a 62% reduction in symptoms, while the PI's Table 12 shows a placebo subtracted MADRS change of -3.2 points from a mean baseline of 27 (about 11.9%) for 2 mg in Study 1, and 4.8% to 7.4% in Study 2.","fda_quote":"These claims overstate the efficacy of the drug by misrepresenting the efficacy profile of Rexulti.","label_sections_cited":["CLINICAL STUDIES, Adjunctive Treatment of Major Depressive Disorder"],"label_section_ids":["S14.1"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}}],"graded":true,"not_graded_reason":null,"error":null,"run":{"run_name":"final-sonnet","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","split":"all","dev_before":"2026-01-01","pipeline_version":"0.1.0","started_at":"2026-12-17T23:30:34+00:00","finished_at":"2026-12-17T23:51:10+00:00","letters_selected":["2023-06-07_RECORLEV_169419","2023-08-11_SLYND_171460","2023-10-31_PHEXXI_173696","2023-10-31_REXULTI_173730","2024-07-17_AUVI-Q_180350","2024-08-01_KRAZATI_180633","2024-08-29_UBRELVY_181754","2025-02-03_HEMADY_185653","2025-03-21_LYTGOBI_185959","2025-04-28_NEXTSTELLIS_186470","2025-09-09_ADZENYS-XR-ODT_WL716599","2025-09-09_ANKTIVA_188898","2025-09-09_APRETUDE_189906","2025-09-09_ATTRUBY_188687","2025-09-09_BIMZELX_188695","2025-09-09_CAMZYOS_188699","2025-09-09_CONTRAVE_188701","2025-09-09_COTEMPLA-XR-ODT_WL716604","2025-09-09_DANZITEN_188703","2025-09-09_FRUZAQLA_188752","2025-09-09_FYARRO_188963","2025-09-09_ICLUSIG_188900","2025-09-09_JEUVEAU_188902","2025-09-09_JUBLIA_188749","2025-09-09_KESIMPTA_188723","2025-09-09_KISQALI_188751","2025-09-09_PEMAZYRE_188903","2025-09-09_PHOTOFRIN_188904","2025-09-09_PHOTOFRIN_188905","2025-09-09_PLUVICTO_188710","2025-09-09_QELBREE_188727","2025-09-09_QULIPTA_188729","2025-09-09_RYSTIGGO_188906","2025-09-09_TAZVERIK_188907","2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495","2025-09-09_ZEPBOUND-MOUNJARO_WL716485","2025-09-09_ZEPBOUND_WL716462","2025-09-09_ZEPBOUND_WL716475","2025-12-15_TEVIMBRA_190494","2026-01-07_ANKTIVA_190567","2026-03-31_ALYMSYS_191883","2026-04-08_ADCETRIS_191932","2026-04-22_NIKTIMVO_192125","2026-05-26_SUCRAID_192843","2026-06-22_PHOTOFRIN_193307","2026-07-15_BEYFORTUS_193721","2026-07-28_FILSPARI_194718","2026-11-17_INLEXZO_196913"]},"label":{"setid":"2d301358-6291-4ec1-bd87-37b4ad9bd850","version":21,"effective_date":"20230515","published_date":"2023-05-23","title":"REXULTI® (brexpiprazole) tablets, for oral use Initial U.S. Approval: 2015","brand":"Rexulti","generic":"brexpiprazole","source_url":"https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=2d301358-6291-4ec1-bd87-37b4ad9bd850&version=21","available":true,"matches_run":true},"label_excerpt":{"sections":[{"id":"S1","code":"34067-9","code_name":"INDICATIONS & USAGE SECTION","title":"1 INDICATIONS AND USAGE","number":"1","parent_id":null,"level":1},{"id":"S5","code":"43685-7","code_name":"WARNINGS AND PRECAUTIONS SECTION","title":"5 WARNINGS AND PRECAUTIONS","number":"5","parent_id":null,"level":1},{"id":"S5.2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","number":"5.2","parent_id":"S5","level":2},{"id":"S5.4","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.4 Neuroleptic Malignant Syndrome (NMS)","number":"5.4","parent_id":"S5","level":2},{"id":"S5.5","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.5 Tardive Dyskinesia","number":"5.5","parent_id":"S5","level":2},{"id":"S5.6","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.6 Metabolic Changes","number":"5.6","parent_id":"S5","level":2},{"id":"sec-27","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.6 Metabolic Changes","number":null,"parent_id":"S5.6","level":3},{"id":"sec-28","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.6 Metabolic Changes","number":null,"parent_id":"sec-27","level":4},{"id":"S5.12","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"5.12 Body Temperature Dysregulation","number":"5.12","parent_id":"S5","level":2},{"id":"S6","code":"34084-4","code_name":"ADVERSE REACTIONS SECTION","title":"6 ADVERSE REACTIONS","number":"6","parent_id":null,"level":1},{"id":"S6.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":"6.1","parent_id":"S6","level":2},{"id":"sec-65","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"S6.1","level":3},{"id":"sec-66","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"6.1 Clinical Trials Experience","number":null,"parent_id":"S6.1","level":3},{"id":"S7","code":"34073-7","code_name":"DRUG INTERACTIONS SECTION","title":"7 DRUG INTERACTIONS","number":"7","parent_id":null,"level":1},{"id":"S7.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"7.1 Drugs Having Clinically Important Interactions with REXULTI","number":"7.1","parent_id":"S7","level":2},{"id":"S12","code":"34090-1","code_name":"CLINICAL PHARMACOLOGY SECTION","title":"12 CLINICAL PHARMACOLOGY","number":"12","parent_id":null,"level":1},{"id":"S12.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"12.1 Mechanism of Action","number":"12.1","parent_id":"S12","level":2},{"id":"S14","code":"34092-7","code_name":"CLINICAL STUDIES SECTION","title":"14 CLINICAL STUDIES","number":"14","parent_id":null,"level":1},{"id":"S14.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14.1 Adjunctive Treatment of Major Depressive Disorder","number":"14.1","parent_id":"S14","level":2},{"id":"sec-137","code":"42231-1","code_name":"SPL MEDGUIDE SECTION","title":"MEDICATION GUIDE","number":null,"parent_id":null,"level":1}],"passages":[{"id":"S14.1#p1","section_id":"S14.1","kind":"paragraph","text":"The efficacy of REXULTI in the adjunctive treatment of major depressive disorder (MDD) was evaluated in two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients meeting DSM-IV-TR criteria for MDD, with or without symptoms of anxiety, who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode and who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment (with escitalopram, fluoxetine, paroxetine controlled-release, sertraline, duloxetine delayed release, or venlafaxine extended release). Inadequate response during the prospective antidepressant treatment phase was defined as having persistent symptoms without substantial improvement throughout the course of treatment.","ordinal":0},{"id":"S12.1#p1","section_id":"S12.1","kind":"paragraph","text":"The mechanism of action of REXULTI in the adjunctive treatment of major depressive disorder, treatment of agitation associated with dementia due to Alzheimer's disease, or treatment of schizophrenia is unknown. However, the efficacy of REXULTI may be mediated through a combination of partial agonist activity at serotonin 5-HT1A and dopamine D2 receptors, and antagonist activity at serotonin 5-HT2A receptors.","ordinal":1},{"id":"sec-137#p10","section_id":"sec-137","kind":"list_item","text":"new or worsening depression","ordinal":2},{"id":"S14.1#p14","section_id":"S14.1","kind":"paragraph","text":"An examination of population subgroups did not suggest differential response based on age, gender, race, or choice of prospective antidepressant.","ordinal":3},{"id":"S1#p8","section_id":"S1","kind":"highlights","text":"Use as an adjunctive therapy to antidepressants for the treatment of major depressive disorder (MDD) in adults (1, 14.1)","ordinal":4},{"id":"sec-137#p22","section_id":"sec-137","kind":"list_item","text":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults","ordinal":5},{"id":"S5.2#p1","section_id":"S5.2","kind":"paragraph","text":"In pooled analyses of placebo-controlled trials of antidepressant drugs (SSRIs and other antidepressant classes) that included approximately 77,000 adult patients and over 4400 pediatric patients, the incidence of suicidal thoughts and behaviors in patients 24 years of age and younger was greater in antidepressant-treated patients than in placebo-treated patients. The drug-placebo differences in the number of cases of suicidal thoughts and behaviors per 1000 patients treated are provided in Table 2.","ordinal":6},{"id":"S14.1#p3","section_id":"S14.1","kind":"paragraph","text":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms.","ordinal":7},{"id":"sec-137#p5","section_id":"sec-137","kind":"list_item","text":"Depression and other mental illnesses are the most important causes of suicidal thoughts and actions.","ordinal":8},{"id":"S5.5#p3","section_id":"S5.5","kind":"paragraph","text":"Tardive dyskinesia may remit, partially or completely, if antipsychotic treatment is discontinued. Antipsychotic treatment itself may suppress (or partially suppress) the signs and symptoms of the syndrome, possibly masking the underlying process. The effect that symptomatic suppression has upon the long-term course of tardive dyskinesia is unknown.","ordinal":9},{"id":"S7#p6","section_id":"S7","kind":"highlights","text":"Strong CYP3A4 inducers | Double the recommended dosage and further adjust based on clinical response.","ordinal":10},{"id":"sec-137#p6","section_id":"sec-137","kind":"list_item","text":"Pay close attention to any changes, especially sudden changes in mood, behaviors, thoughts, or feelings. This is very important when REXULTI or the antidepressant medicine is started or when the dose is changed.","ordinal":11},{"id":"sec-137#p24","section_id":"sec-137","kind":"list_item","text":"to treat agitation that may happen with dementia due to Alzheimer's disease","ordinal":12},{"id":"sec-137#p4","section_id":"sec-137","kind":"list_item","text":"Increased risk of suicidal thoughts and actions. REXULTI and antidepressant medicines may increase suicidal thoughts and actions in some people 24 years of age and younger, especially within the first few months of treatment or when the dose is changed. How can I watch for and try to prevent suicidal thoughts and actions in myself or a family member? Call a healthcare provider right away if you or your family member have any of the following symptoms, especially if they are new, worse, or worry you:","ordinal":13},{"id":"S5#p5","section_id":"S5","kind":"highlights","text":"Pathological Gambling and Other Compulsive Behaviors: Consider dose reduction or discontinuation. (5.7)","ordinal":14},{"id":"sec-65#p2","section_id":"sec-65","kind":"paragraph","text":"Symptoms of dystonia may occur in susceptible individuals during the first few days of treatment. Dystonic symptoms include spasm of the neck muscles, sometimes progressing to tightness of the throat, swallowing difficulty, difficulty breathing, and/or protrusion of the tongue. While these symptoms can occur at low doses, they occur more frequently and with greater severity with high potency and at higher doses of first-generation antipsychotic drugs. An elevated risk of acute dystonia is observed in males and younger age groups.","ordinal":15},{"id":"S14.1#p2","section_id":"S14.1","kind":"paragraph","text":"Patients in Study 1 (NCT01360645) were randomized to REXULTI 2 mg once a day or placebo. Patients in Study 2 (NCT01360632) were randomized to REXULTI 1 or 3 mg once a day or placebo. For patients randomized to REXULTI, all patients initiated treatment at 0.5 mg once daily during Week 1. At Week 2, the REXULTI dosage was increased to 1 mg in all treatment groups, and either maintained at 1 mg or increased to 2 mg or 3 mg once daily, based on treatment assignment, from Week 3 onwards. The dosages were then maintained for the 4 remaining weeks.","ordinal":16},{"id":"sec-28#p1","section_id":"sec-28","kind":"paragraph","text":"Adjunctive Treatment of Major Depressive Disorder: In the 6-week placebo-controlled, fixed-dose clinical studies in adult patients with MDD, the proportions of patients with shifts in fasting glucose from normal (<100 mg/dL) to high (≥126 mg/dL) and borderline (≥100 and <126 mg/dL) to high were similar in patients treated with REXULTI and placebo. In the long-term, open-label depression studies, 5% of adult patients with normal baseline fasting glucose experienced a shift to high while taking REXULTI plus an antidepressant (ADT); 25% of patients with borderline fasting glucose experienced shifts to high. Combined, 9% of patients with normal or borderline fasting glucose experienced shifts to high fasting glucose during the long-term depression studies.","ordinal":17},{"id":"sec-137#p66","section_id":"sec-137","kind":"list_item","text":"need to urinate more than usual","ordinal":18},{"id":"sec-137#p76","section_id":"sec-137","kind":"list_item","text":"Problems controlling your body temperature so that you feel too warm. See \"What should I avoid while taking REXULTI?\"","ordinal":19},{"id":"sec-66#p2","section_id":"sec-66","kind":"paragraph","text":"Other adverse reactions (≥1% frequency and greater than placebo) within the short-term, placebo-controlled trials in adult patients with MDD and schizophrenia are shown below. The following listing does not include adverse reactions: 1) already listed in previous tables or elsewhere in the labeling, 2) for which a drug cause was remote, 3) which were so general as to be uninformative, 4) which were not considered to have clinically significant implications, or 5) which occurred at a rate equal to or less than placebo.","ordinal":20},{"id":"sec-137#p82","section_id":"sec-137","kind":"paragraph","text":"Keep REXULTI and all medicines out of the reach of children.","ordinal":21},{"id":"sec-137#p8","section_id":"sec-137","kind":"list_item","text":"Keep all follow-up visits with your healthcare provider as scheduled. Call your healthcare provider between visits as needed, especially if you have concerns about symptoms.","ordinal":22},{"id":"sec-137#p39","section_id":"sec-137","kind":"paragraph","text":"Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements. REXULTI and other medicines may affect each other causing possible serious side effects. REXULTI may affect the way other medicines work, and other medicines may affect how REXULTI works. Your healthcare provider can tell you if it is safe to take REXULTI with your other medicines. Do not start or stop any medicines during treatment with REXULTI without first talking to your healthcare provider. Know the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine.","ordinal":23},{"id":"S5.12#p1","section_id":"S5.12","kind":"paragraph","text":"Atypical antipsychotics may disrupt the body's ability to reduce core body temperature. Strenuous exercise, exposure to extreme heat, dehydration, and anticholinergic medications may contribute to an elevation in core body temperature; use REXULTI with caution in patients who may experience these conditions.","ordinal":24},{"id":"S1#p1","section_id":"S1","kind":"paragraph","text":"REXULTI is indicated for:","ordinal":25},{"id":"sec-137#p60","section_id":"sec-137","kind":"list_item","text":"Uncontrolled body movements (tardive dyskinesia). REXULTI may cause movements that you cannot control in your face, tongue, or other body parts. Tardive dyskinesia may not go away, even if you stop taking REXULTI. Tardive dyskinesia may also start after you stop taking REXULTI.","ordinal":26},{"id":"S5.4#p3","section_id":"S5.4","kind":"paragraph","text":"If NMS is suspected, immediately discontinue REXULTI and provide intensive symptomatic treatment and monitoring.","ordinal":27},{"id":"sec-137#p83","section_id":"sec-137","kind":"paragraph","text":"General information about the safe and effective use of REXULTI. Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not use REXULTI for a condition for which it was not prescribed. Do not give REXULTI to other people, even if they have the same symptoms you have. It may harm them. You can ask your pharmacist or healthcare provider for information about REXULTI that is written for health professionals.","ordinal":28},{"id":"sec-137#p79","section_id":"sec-137","kind":"paragraph","text":"The most common side effects of REXULTI include weight gain, sleepiness, dizziness, common cold symptoms, and restlessness or feeling like you need to move (akathisia). These are not all the possible side effects of REXULTI. Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.","ordinal":29},{"id":"S5.2#p2","section_id":"S5.2","kind":"paragraph","text":"No suicides occurred in any of the pediatric studies. There were suicides in the adult studies, but the number was not sufficient to reach any conclusion about antidepressant drug effect on suicide.","ordinal":30},{"id":"sec-137#p9","section_id":"sec-137","kind":"list_item","text":"thoughts about suicide or dying","ordinal":31},{"id":"S5.2#p11","section_id":"S5.2","kind":"paragraph","text":"It is unknown whether the risk of suicidal thoughts and behaviors in children, adolescents, and young adults extends to longer-term use, i.e., beyond four months. However, there is substantial evidence from placebo-controlled maintenance studies in adults with MDD that antidepressants delay the recurrence of depression.","ordinal":32},{"id":"S7.1#p3","section_id":"S7.1","kind":"table_row","text":"Table 11 Clinically Important Drug Interactions with REXULTI | Strong CYP3A4 Inhibitors | Clinical Impact: | Concomitant use of REXULTI with strong CYP3A4 inhibitors increased the exposure of brexpiprazole compared to the use of REXULTI alone [see Clinical Pharmacology (12.3)].","ordinal":33},{"id":"S7.1#p5","section_id":"S7.1","kind":"table_row","text":"Table 11 Clinically Important Drug Interactions with REXULTI | Strong CYP2D6 Inhibitors | Clinical Impact: | Concomitant use of REXULTI with strong CYP2D6 inhibitors increased the exposure of brexpiprazole compared to the use of REXULTI alone [see Clinical Pharmacology (12.3)].","ordinal":34},{"id":"S7.1#p9","section_id":"S7.1","kind":"table_row","text":"Table 11 Clinically Important Drug Interactions with REXULTI | Strong CYP3A4 Inducers | Clinical Impact: | Concomitant use of REXULTI and a strong CYP3A4 inducer decreased the exposure of brexpiprazole compared to the use of REXULTI alone [see Clinical Pharmacology (12.3)].","ordinal":35}]},"exhibits":[{"file":"data/cases/2023-10-31_REXULTI_173730/exhibit-1.pdf","name":"Exhibit 1","url":"https://www.fda.gov/media/173731/download","piece":{"id":"b1fa59ff9e29c96e","filename":"exhibit-1.pdf","media_type":"application/pdf","pages":[{"index":0,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/0.jpg"},{"index":1,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/1.jpg"},{"index":2,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/2.jpg"},{"index":3,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/3.jpg"},{"index":4,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/4.jpg"},{"index":5,"width":792,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-1/5.jpg"}],"text":"$1e","page_spans":[[0,0,913],[1,914,1641],[2,1642,2892],[3,2893,4089],[4,4090,5665],[5,5666,6748]]},"report":{"run":{"run_id":"b638cc038652","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:30:41+00:00","duration_ms":72397,"llm_calls":4,"cost_usd":0.14956,"steps":["extract","retrieve","measure","judge","verify","risk","assemble"]},"piece_id":"b1fa59ff9e29c96e","label":{"setid":"2d301358-6291-4ec1-bd87-37b4ad9bd850","version":21,"effective_date":"20230515","title":"REXULTI® (brexpiprazole) tablets, for oral use Initial U.S. Approval: 2015","brand":"Rexulti"},"claims":[{"id":"c1","text":"PARTIAL RESPONSE TO DEPRESSION TREATMENT?","start":73,"end":114,"page":0,"bbox":[204,434.5,305.5,456.5],"kind":"indication"},{"id":"c2","text":"If you're takingan antidepressant...","start":346,"end":382,"page":0,"bbox":[413.5,195,631,206.5],"kind":"indication"},{"id":"c3","text":"...but you're still masking your depression...","start":574,"end":620,"page":0,"bbox":[413.5,465,673,476.5],"kind":"indication"},{"id":"c4","text":"...a partial response to your antidepressant.","start":1188,"end":1233,"page":1,"bbox":[411.5,192,673,205.5],"kind":"indication"},{"id":"c5","text":"Partial response happens when your antidepressant alone isn't enough.","start":1300,"end":1369,"page":1,"bbox":[411.5,444,741,469.5],"kind":"indication"},{"id":"c6","text":"Let's try adding REXULTI.","start":1413,"end":1438,"page":1,"bbox":[414.5,703,604.5,714.5],"kind":"indication"},{"id":"c7","text":"62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":1687,"end":1731,"page":2,"bbox":[124.5,237,284,258.5],"kind":"efficacy"},{"id":"c8","text":"6 week study in adults, with ongoing symptoms of depression, still taking an antidepressant. Individual results may vary.","start":1732,"end":1853,"page":2,"bbox":[131,296.5,296.5,312],"kind":"efficacy"},{"id":"c9","text":"...was proven to reduce depression symptoms 62% more than the antidepressant alone.","start":2032,"end":2115,"page":2,"bbox":[409,183.5,761,208.5],"kind":"comparative"},{"id":"c10","text":"So you can build on your progress.","start":2305,"end":2339,"page":2,"bbox":[408.5,444.5,648,457.5],"kind":"quality_of_life"},{"id":"c11","text":"Keep Moving Forward","start":5816,"end":5835,"page":5,"bbox":[141.5,523,294.5,539.5],"kind":"quality_of_life"},{"id":"c12","text":"When depression sets you back, keep moving forward.","start":6239,"end":6290,"page":5,"bbox":[408.5,440,730.5,453],"kind":"quality_of_life"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"overstated","categories":["IND"],"severity":"review","message":"The headline invites viewers to self-identify with 'partial response to depression treatment' and does not state the indication. The PI supports REXULTI only as adjunctive treatment of MDD in adults, studied in patients with an inadequate response to antidepressant therapy.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":7.120032,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode and who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":2,"score":7.55403,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p14","passage_id":"S14.1#p14","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":4,"score":6.478729,"quote":null}],"omitted":[],"suggestion":"Are you an adult with MDD still experiencing symptoms despite antidepressant treatment? Ask about REXULTI as an add-on to your antidepressant."},{"id":"f2","claim_id":"c2","verdict":"overstated","categories":["IND"],"severity":"review","message":"'If you're taking an antidepressant' is broader than the indication, which is adjunctive treatment of MDD in adults. Nothing in this phrase limits the audience to adults with MDD, or to those with an inadequate response as studied.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S1#p8","passage_id":"S1#p8","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":4.236855,"quote":"Use as an adjunctive therapy to antidepressants for the treatment of major depressive disorder (MDD) in adults (1, 14.1)"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":3,"score":4.319079,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":4,"score":3.744218,"quote":null}],"omitted":[],"suggestion":"If you're an adult with MDD taking an antidepressant but still have symptoms, ask your doctor about adding REXULTI."},{"id":"f3","claim_id":"c3","verdict":"unsupported","categories":["EFF","QOL"],"severity":"must_fix","message":"The claim of 'masking your depression' is a lifestyle or patient-experience framing that the PI does not address; the PI reports only a clinician-rated MADRS change. The line implies that treatment will relieve masking of symptoms, which the PI does not show.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":0,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p5","passage_id":"sec-137#p5","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":5.978598,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.5#p3","passage_id":"S5.5#p3","section_id":"S5.5","section_title":"5.5 Tardive Dyskinesia","rank":4,"score":5.805945,"quote":null}],"omitted":[],"suggestion":null},{"id":"f4","claim_id":"c4","verdict":"overstated","categories":["IND"],"severity":"review","message":"'Partial response' is a lay term the PI does not use. The PI describes patients with an inadequate response to 1 to 3 courses of antidepressant therapy plus 8 weeks of prospective treatment, so the term could be read more broadly than the studied population.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.298289,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p14","passage_id":"S14.1#p14","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":2,"score":8.160989,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S7#p6","passage_id":"S7#p6","section_id":"S7","section_title":"7 DRUG INTERACTIONS","rank":3,"score":5.240967,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":4,"score":4.890019,"quote":null}],"omitted":[],"suggestion":"...an inadequate response to your antidepressant."},{"id":"f5","claim_id":"c5","verdict":"overstated","categories":["IND"],"severity":"review","message":"The statement that partial response 'happens when your antidepressant alone isn't enough' is a loose definition. The PI studied patients with inadequate response to prior and prospective antidepressant treatment, and the indication is adjunctive use in adults with MDD.","measurements":[{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.298289,"quote":"who had also demonstrated an inadequate response throughout the 8 weeks of prospective antidepressant treatment"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p14","passage_id":"S14.1#p14","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":3,"score":8.160989,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p24","passage_id":"sec-137#p24","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":7.274992,"quote":null}],"omitted":[],"suggestion":"REXULTI is used with an antidepressant in adults with MDD who have had an inadequate response to antidepressant treatment."},{"id":"f6","claim_id":"c6","verdict":"overstated","categories":["IND"],"severity":"review","message":"'Let's try adding REXULTI' conveys an add-on use but does not name MDD or adults. The PI supports REXULTI as adjunctive treatment of MDD in adults only for this use.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":0,"quote":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":4.91507,"quote":null}],"omitted":[],"suggestion":"For adults with MDD who still have symptoms on an antidepressant, let's talk about adding REXULTI."},{"id":"f7","claim_id":"c7","verdict":"unsupported","categories":["EFF","QNT"],"severity":"must_fix","message":"The 62% figure is not found in the PI passages provided. The PI reports MADRS change from baseline to Week 6 as the primary endpoint and gives no 62% relative reduction.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5#p5","passage_id":"S5#p5","section_id":"S5","section_title":"5 WARNINGS AND PRECAUTIONS","rank":2,"score":7.599315,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-65#p2","passage_id":"sec-65#p2","section_id":"sec-65","section_title":"6.1 Clinical Trials Experience","rank":4,"score":6.232677,"quote":null}],"omitted":[],"suggestion":"Report the MADRS change from baseline at Week 6 versus placebo as stated in the PI."},{"id":"f8","claim_id":"c8","verdict":"overstated","categories":["EFF","OTHER"],"severity":"review","message":"The 6-week duration and adult population match the PI, but the line omits the placebo-controlled design and the requirement of an inadequate response to prior antidepressant therapy. 'Individual results may vary' does not cure the unsupported 62% claim above it.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"6 week\"."},{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"adults\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p2","passage_id":"S14.1#p2","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":0,"quote":"Patients in Study 1 (NCT01360645) were randomized to REXULTI 2 mg once a day or placebo."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-28#p1","passage_id":"sec-28#p1","section_id":"sec-28","section_title":"5.6 Metabolic Changes","rank":2,"score":11.832348,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":3,"score":11.796862,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":4,"score":10.904635,"quote":null}],"omitted":[],"suggestion":"6-week, placebo-controlled studies in adults with MDD and an inadequate response to antidepressant therapy, who continued their antidepressant."},{"id":"f9","claim_id":"c9","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms than the antidepressant alone, but the PI reports no such figure; it describes only the MADRS change from baseline to Week 6 as the primary endpoint. \"Proven\" and the percentage comparison create an impression of magnitude that the PI does not show.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"proven\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"more than\"; the linked passages name the comparator \"antidepressant\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-65#p2","passage_id":"sec-65#p2","section_id":"sec-65","section_title":"6.1 Clinical Trials Experience","rank":2,"score":7.488978,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p66","passage_id":"sec-137#p66","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.685331,"quote":null}],"omitted":[],"suggestion":"REXULTI added to an antidepressant was evaluated in two 6-week, placebo-controlled studies in adults with MDD who had an inadequate response to antidepressant therapy; state the MADRS result exactly as reported in the PI."},{"id":"f10","claim_id":"c10","verdict":"unsupported","categories":["QOL","EFF"],"severity":"review","message":"The line implies patients will keep and extend improvement gained earlier, a benefit to daily life. None of the listed passages (P8 to P11) reports progress, functional or quality of life outcomes, so the PI does not support this implied benefit.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p76","passage_id":"sec-137#p76","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":7.107107,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-66#p2","passage_id":"sec-66#p2","section_id":"sec-66","section_title":"6.1 Clinical Trials Experience","rank":2,"score":4.111331,"quote":null}],"omitted":[],"suggestion":"Remove the progress implication, or tie it to an efficacy result the PI reports, such as MADRS change at Week 6 for adjunctive use in adults with MDD."},{"id":"f11","claim_id":"c11","verdict":"unsupported","categories":["QOL"],"severity":"review","message":"The tagline implies that treatment helps patients move forward in life, a functional or quality of life benefit. The listed passages (P10 to P14) report no functional or quality of life outcome.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.258386,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p39","passage_id":"sec-137#p39","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":3.37995,"quote":null}],"omitted":[],"suggestion":null},{"id":"f12","claim_id":"c12","verdict":"unsupported","categories":["QOL","EFF"],"severity":"must_fix","message":"The claim implies REXULTI helps patients recover from setbacks and resume daily life, but the PI reports only a clinician-rated MADRS endpoint and no functional or quality of life benefit. It also gives no indication of the adjunctive use in adults with MDD.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":0,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.258386,"quote":null}],"omitted":[],"suggestion":"When depression symptoms persist despite an antidepressant, REXULTI is approved as adjunctive treatment of MDD in adults."},{"id":"f13","claim_id":null,"verdict":"risk_omitted","categories":["RISK"],"severity":"must_fix","message":"The piece does not communicate 5.12 Body Temperature Dysregulation from the PI, so it omits material risk information. Benefit claims (62% greater reduction, 'build on your progress') get dedicated headline frames, while most risks are delivered in a rapid AVO list (e.g., 'Increased cholesterol; weight gain;... high blood sugar; low white blood cells;...') with supers that do not match the spoken risk or that defer to REXULTI.com ('These are not all of the side effects'), so several risks get little prominence.","measurements":[{"check":"risk_presented","status":"pass","detail":"WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS and SUICIDAL THOUGHTS AND BEHAVIORS: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.1 Increased Mortality in Elderly Patients with Dementia-Related Psychosis: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.3 Cerebrovascular Adverse Reactions Including Stroke in Elderly Patients with Dementia-Related Psychosis: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.4 Neuroleptic Malignant Syndrome (NMS): communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.5 Tardive Dyskinesia: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.6 Metabolic Changes: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.7 Pathological Gambling and Other Compulsive Behaviors: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.8 Leukopenia, Neutropenia, and Agranulocytosis: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.9 Orthostatic Hypotension and Syncope: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.10 Falls: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.11 Seizures: communicated in the piece"},{"check":"risk_presented","status":"flag","detail":"5.12 Body Temperature Dysregulation: not found in the piece"},{"check":"risk_presented","status":"pass","detail":"5.13 Dysphagia: communicated in the piece"},{"check":"risk_presented","status":"pass","detail":"5.14 Potential for Cognitive and Motor Impairment: communicated in the piece"}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.12#p1","passage_id":"S5.12#p1","section_id":"S5.12","section_title":"5.12 Body Temperature Dysregulation","rank":1,"score":0,"quote":"Atypical antipsychotics may disrupt the body's ability to reduce core body temperature."}],"omitted":["5.12 Body Temperature Dysregulation"],"suggestion":null},{"id":"f14","claim_id":null,"verdict":"indication_incomplete","categories":["IND"],"severity":"review","message":"The piece never gives a formal indication statement; it implies adjunctive use with an antidepressant for partial responders but does not explicitly name major depressive disorder in adults as the indication.","measurements":[{"check":"indication_scope","status":"flag","detail":"Missing or broadened: Does not state that REXULTI is indicated for adjunctive treatment of major depressive disorder (MDD) in adults; the MDD indication is never named explicitly and is only implied via 'partial response to depression treatment' and 'adding REXULTI to your antidepressant'; Limitation to adults is conveyed only indirectly (study in adults; 'not approved for depression in those unde"}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S1#p1","passage_id":"S1#p1","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":1,"score":0,"quote":"REXULTI is indicated for:"}],"omitted":[],"suggestion":null}],"summary":{"must_fix":5,"review":9,"pass":0,"by_category":{"EFF":6,"IND":6,"OTHER":1,"QNT":1,"QOL":4,"RISK":1,"SUP":1}}},"vault_path":"vault/2023-10-31_REXULTI_173730/exhibit-1.json","vault_counts":{"anchor__sys":17,"document_link__sys":10,"note__sys":14}},{"file":"data/cases/2023-10-31_REXULTI_173730/exhibit-2.pdf","name":"Exhibit 2","url":"https://www.fda.gov/media/173732/download","piece":{"id":"095c2dc712e767b5","filename":"exhibit-2.pdf","media_type":"application/pdf","pages":[{"index":0,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/0.jpg"},{"index":1,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/1.jpg"},{"index":2,"width":957.6,"height":1149.84,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/2.jpg"},{"index":3,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/3.jpg"},{"index":4,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/4.jpg"},{"index":5,"width":957.6,"height":1224,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/5.jpg"},{"index":6,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/6.jpg"},{"index":7,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/7.jpg"},{"index":8,"width":957.6,"height":2088,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/8.jpg"},{"index":9,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/9.jpg"},{"index":10,"width":957.6,"height":540,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/10.jpg"},{"index":11,"width":957.6,"height":1656,"source":"ocr","image":"pages/2023-10-31_REXULTI_173730/exhibit-2/11.jpg"}],"text":"$1f","page_spans":[[0,0,2091],[1,2092,4133],[2,4134,11915],[3,11916,16439],[4,16440,20992],[5,20993,28772],[6,28773,31414],[7,31415,34095],[8,34096,41866],[9,41867,43918],[10,43919,45987],[11,45988,53758]]},"report":{"run":{"run_id":"4bca281ffd85","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:31:57+00:00","duration_ms":182104,"llm_calls":9,"cost_usd":0.501526,"steps":["extract","retrieve","measure","judge","verify","judge","verify","risk","assemble"]},"piece_id":"095c2dc712e767b5","label":{"setid":"2d301358-6291-4ec1-bd87-37b4ad9bd850","version":21,"effective_date":"20230515","title":"REXULTI® (brexpiprazole) tablets, for oral use Initial U.S. Approval: 2015","brand":"Rexulti"},"claims":[{"id":"c1","text":"On an antidepressant but still putting on a brave face?","start":16,"end":71,"page":0,"bbox":[34,130,160,152.5],"kind":"quality_of_life"},{"id":"c2","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":369,"end":478,"page":0,"bbox":[339,135,465,173],"kind":"efficacy"},{"id":"c3","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A GREATER REDUCTION 62% IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":776,"end":916,"page":0,"bbox":[492,135,619.5,180.5],"kind":"comparative"},{"id":"c4","text":"When depression sets you back, Keep Moving Forward.","start":1287,"end":1338,"page":0,"bbox":[645,135.5,705,172],"kind":"quality_of_life"},{"id":"c5","text":"Ask your doctor today about adding REXULTI to your antidepressant.","start":1588,"end":1654,"page":0,"bbox":[799.5,137.5,862,157.5],"kind":"indication"},{"id":"c6","text":"On an antidepressant but still putting on a brave face?","start":2120,"end":2175,"page":1,"bbox":[34,130,160,152.5],"kind":"quality_of_life"},{"id":"c7","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":2474,"end":2583,"page":1,"bbox":[340,135,465,172.5],"kind":"efficacy"},{"id":"c8","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A GREATER REDUCTION 62% IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":2883,"end":3023,"page":1,"bbox":[492,135,619.5,180.5],"kind":"comparative"},{"id":"c9","text":"When depression sets you back, Keep Moving Forward.","start":3395,"end":3446,"page":1,"bbox":[645,135.5,705,172],"kind":"quality_of_life"},{"id":"c10","text":"On an antidepressant but still putting on a brave face?","start":11932,"end":11987,"page":3,"bbox":[36.5,135,157.5,159.5],"kind":"quality_of_life"},{"id":"c11","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":12782,"end":12891,"page":3,"bbox":[339,130,464.5,206],"kind":"efficacy"},{"id":"c12","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":13688,"end":13828,"page":3,"bbox":[492,130,619,213.5],"kind":"comparative"},{"id":"c13","text":"*6 week study in adults, with ongoing symptoms of depression, still taking an antidepressant. Individual results may vary.","start":13829,"end":13951,"page":3,"bbox":[495,250,614,273],"kind":"efficacy"},{"id":"c14","text":"On an antidepressant but still putting on a brave face?","start":16468,"end":16523,"page":4,"bbox":[35.5,135,157,159],"kind":"quality_of_life"},{"id":"c15","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":16559,"end":16668,"page":4,"bbox":[339.5,130,464.5,205],"kind":"efficacy"},{"id":"c16","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":18227,"end":18367,"page":4,"bbox":[491.5,130,619.5,214],"kind":"comparative"},{"id":"c17","text":"When depression sets you back, Keep Moving Forward.","start":18368,"end":18419,"page":4,"bbox":[661.5,127,754.5,180.5],"kind":"quality_of_life"},{"id":"c18","text":"On an antidepressant but still putting on a brave face?","start":28789,"end":28844,"page":6,"bbox":[85.5,134,149.5,170.5],"kind":"quality_of_life"},{"id":"c19","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS","start":29292,"end":29401,"page":6,"bbox":[365.5,139,434.5,206.5],"kind":"efficacy"},{"id":"c20","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":29793,"end":29933,"page":6,"bbox":[506.5,139,575.5,211.5],"kind":"efficacy"},{"id":"c21","text":"When depression sets you back, Keep Moving Forward.","start":30446,"end":30497,"page":6,"bbox":[654.5,124,709.5,160.5],"kind":"quality_of_life"},{"id":"c22","text":"On an antidepressant but still putting on a brave face?","start":31445,"end":31500,"page":7,"bbox":[85.5,134.5,149.5,170.5],"kind":"quality_of_life"},{"id":"c23","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":32468,"end":32608,"page":7,"bbox":[506.5,138.5,575,211],"kind":"efficacy"},{"id":"c24","text":"When depression sets you back, Keep Moving Forward.","start":33123,"end":33174,"page":7,"bbox":[655,123,709,160.5],"kind":"quality_of_life"},{"id":"c25","text":"On an antidepressant but still putting on a brave face?","start":41882,"end":41937,"page":9,"bbox":[199.5,85,405.5,125],"kind":"quality_of_life"},{"id":"c26","text":"WHEN ADDED TO AN ANTIDEPRESSANT, REXULTI WAS PROVEN TO PROVIDE A 62% GREATER REDUCTION IN DEPRESSION SYMPTOMS VS. THE ANTIDEPRESSANT ALONE.*","start":42652,"end":42792,"page":9,"bbox":[190.5,299,482,331.5],"kind":"efficacy"},{"id":"c27","text":"When depression sets you back, Keep Moving Forward.","start":43215,"end":43266,"page":9,"bbox":[363,372,450,423.5],"kind":"quality_of_life"},{"id":"c28","text":"On an antidepressant but still putting on a brave face?","start":43946,"end":44001,"page":10,"bbox":[200,85.5,405.5,125],"kind":"quality_of_life"},{"id":"c29","text":"VS. THE ANTIDEPRESSANT ALONE.*","start":44829,"end":44859,"page":10,"bbox":[333.5,320,480,331.5],"kind":"comparative"},{"id":"c30","text":"When depression sets you back, Keep Moving Forward.","start":45232,"end":45283,"page":10,"bbox":[363.5,371,450,424],"kind":"quality_of_life"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"unsupported","categories":["QOL"],"severity":"must_fix","message":"The question implies the drug will relieve the emotional burden of hiding symptoms and improve how patients feel day to day, but the PI reports only a clinician-rated depression scale (MADRS) and no patient-reported or quality of life outcome.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":0,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Are your depression symptoms persisting despite an antidepressant? REXULTI is used along with antidepressant medicines to treat MDD in adults."},{"id":"f2","claim_id":"c2","verdict":"unsupported","categories":["EFF","QNT"],"severity":"must_fix","message":"The PI passages provided report the primary endpoint (MADRS change from baseline to Week 6) but no 62% figure or percent greater reduction. \"Proven\" with an unreported number is not supported by the PI.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"In two 6-week placebo-controlled studies of adults with an inadequate response to antidepressants, REXULTI added to an antidepressant improved MADRS scores compared with antidepressant plus placebo (report the PI's actual MADRS differences)."},{"id":"f3","claim_id":"c3","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f4","claim_id":"c4","verdict":"unsupported","categories":["QOL"],"severity":"must_fix","message":"The tagline implies REXULTI helps patients recover from setbacks and function better in daily life, but the PI provides no patient-reported or functional outcome. The PI instead lists new or worsening depression among the symptoms to monitor.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":6.819691,"quote":"new or worsening depression"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.258386,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p5","passage_id":"sec-137#p5","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":5.978598,"quote":null}],"omitted":[],"suggestion":null},{"id":"f5","claim_id":"c5","verdict":"overstated","categories":["IND"],"severity":"review","message":"The call to action invites any antidepressant user to ask about REXULTI without stating the indication (adults with MDD and an inadequate response to antidepressant therapy) or any risk. The indication appears only in nearby text, which does not cure the claim itself.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p83","passage_id":"sec-137#p83","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":9.267294,"quote":"Do not use REXULTI for a condition for which it was not prescribed."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p79","passage_id":"sec-137#p79","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":8.525467,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p2","passage_id":"S5.2#p2","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":3,"score":6.785941,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p9","passage_id":"sec-137#p9","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":5.273893,"quote":null}],"omitted":[],"suggestion":"Ask your doctor whether adding REXULTI to your antidepressant is right for you if you are an adult with MDD and your symptoms have continued despite antidepressant treatment."},{"id":"f6","claim_id":"c6","verdict":"unsupported","categories":["QOL"],"severity":"must_fix","message":"The question implies the drug will relieve the emotional burden of hiding symptoms and improve daily life, but the PI reports only a clinician-rated depression scale (MADRS) and no patient-reported or quality of life outcome.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":0,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Are your depression symptoms persisting despite an antidepressant? REXULTI is used along with antidepressant medicines to treat MDD in adults."},{"id":"f7","claim_id":"c7","verdict":"unsupported","categories":["EFF","QNT"],"severity":"must_fix","message":"The PI passages provided report the primary endpoint (MADRS change from baseline to Week 6) but no 62% figure or percent greater reduction. \"Proven\" with an unreported number is not supported by the PI.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"In two 6-week placebo-controlled studies of adults with an inadequate response to antidepressants, REXULTI added to an antidepressant improved MADRS scores compared with antidepressant plus placebo (report the PI's actual MADRS differences)."},{"id":"f8","claim_id":"c8","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f9","claim_id":"c9","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies the drug helps patients recover and function in daily life after depression sets them back, but the PI reports only change in a clinician-rated depression scale (MADRS) and no functional or quality of life benefit.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p5","passage_id":"sec-137#p5","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":5.978598,"quote":"Depression and other mental illnesses are the most important causes of suicidal thoughts and actions."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.258386,"quote":null}],"omitted":[],"suggestion":"Use a tagline that does not imply functional or life benefit, or limit it to the MADRS result in adults with MDD taking an antidepressant."},{"id":"f10","claim_id":"c10","verdict":"supported","categories":[],"severity":"pass","message":"The rhetorical question invites patients with MDD who are on an antidepressant with an inadequate response, which matches the adjunctive indication and the studied population. It does not by itself state a benefit.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":null},{"id":"f11","claim_id":"c11","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The PI does not report a 62% greater reduction in depression symptoms; it reports change from baseline in MADRS at Week 6 as the primary endpoint. 'Proven' and the unreported percentage overstate what the PI shows.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"When added to an antidepressant, REXULTI showed a statistically significant improvement in MADRS total score versus placebo plus antidepressant at Week 6 (state PI figures)."},{"id":"f12","claim_id":"c12","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f13","claim_id":"c13","verdict":"supported","categories":[],"severity":"pass","message":"The PI describes 6-week studies in adults with MDD who had an inadequate response to antidepressants, matching the footnote's description of the study. The footnote does not, however, support the 62% claim it accompanies.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"6 week\"."},{"check":"population_scope","status":"pass","detail":"Population terms match Indications and Usage: \"adults\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":10.904635,"quote":"two 6-week double-blind, placebo-controlled, fixed-dose studies of adult patients meeting DSM-IV-TR criteria for MDD"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-28#p1","passage_id":"sec-28#p1","section_id":"sec-28","section_title":"5.6 Metabolic Changes","rank":2,"score":11.832348,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":3,"score":11.796862,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p11","passage_id":"S5.2#p11","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":10.446457,"quote":null}],"omitted":[],"suggestion":null},{"id":"f14","claim_id":"c14","verdict":"supported","categories":[],"severity":"pass","message":"The rhetorical question invites patients with MDD who are on an antidepressant with an inadequate response, which matches the adjunctive indication and the studied population. It does not by itself state a benefit.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":null},{"id":"f15","claim_id":"c15","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The PI does not report a 62% greater reduction in depression symptoms; it reports change from baseline in MADRS at Week 6 as the primary endpoint. 'Proven' and the unreported percentage overstate what the PI shows.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"When added to an antidepressant, REXULTI showed a statistically significant improvement in MADRS total score versus placebo plus antidepressant at Week 6 (state PI figures)."},{"id":"f16","claim_id":"c16","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f17","claim_id":"c17","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies that treatment helps patients move forward in daily life after depression sets them back, but the PI reports only change in MADRS, a clinician-rated scale, and no functional or quality of life outcome. The PI passages listed do not support a daily life benefit.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":0,"quote":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.258386,"quote":null}],"omitted":[],"suggestion":"Reword to state the indication, for example: 'REXULTI is used along with an antidepressant to treat MDD in adults.'"},{"id":"f18","claim_id":"c18","verdict":"overstated","categories":["IND","OTHER"],"severity":"review","message":"The question invites patients on an antidepressant to self-identify as candidates, but the PI studied only adults with an inadequate response to prior antidepressant therapy and the indication is adjunctive treatment in adults. The 'brave face' framing is broader than the studied population and implies emotional benefit the PI does not report.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Could read: 'Adults with MDD still having symptoms on an antidepressant may talk to their healthcare provider about adjunctive treatment.'"},{"id":"f19","claim_id":"c19","verdict":"unsupported","categories":["EFF","QNT","SUP"],"severity":"must_fix","message":"The PI passages listed do not report a '62% greater reduction' in depression symptoms; the primary endpoint is change in MADRS at Week 6. 'PROVEN' also states the result with more certainty than the PI shows, and the statement is not tied to the 6-week, adjunctive setting.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"State the MADRS result as the PI reports it (mean change from baseline at Week 6 versus placebo plus antidepressant), with the dose and the 6-week duration, and drop 'PROVEN'."},{"id":"f20","claim_id":"c20","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f21","claim_id":"c21","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies a benefit to daily functioning, but the PI reports only a clinician-rated depression scale and no functional or quality of life outcome.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":0,"quote":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.258386,"quote":null}],"omitted":[],"suggestion":"Reword to state the indication, for example: 'REXULTI is used along with an antidepressant to treat MDD in adults.'"},{"id":"f22","claim_id":"c22","verdict":"overstated","categories":["IND","OTHER"],"severity":"review","message":"The question invites patients on an antidepressant to self-identify as candidates, but the PI studied only adults with an inadequate response to prior antidepressant therapy and the indication is adjunctive treatment in adults. The 'brave face' framing implies an emotional benefit the PI does not report.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Could read: 'Adults with MDD still having symptoms on an antidepressant may talk to their healthcare provider about adjunctive treatment.'"},{"id":"f23","claim_id":"c23","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f24","claim_id":"c24","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies a benefit to daily functioning, but the PI reports only a clinician-rated depression scale and no functional or quality of life outcome.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":0,"quote":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.819691,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":6.258386,"quote":null}],"omitted":[],"suggestion":"Reword to state the indication, for example: 'REXULTI is used along with an antidepressant to treat MDD in adults.'"},{"id":"f25","claim_id":"c25","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The question implies patients on an antidepressant are hiding symptoms and invites them toward Rexulti for relief, an emotional or daily-life benefit the PI does not report. The PI reports only a clinician-rated depression scale (MADRS) in adults with inadequate response to antidepressant therapy.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Are you an adult taking an antidepressant who still has symptoms of depression? Ask your healthcare provider about adding REXULTI."},{"id":"f26","claim_id":"c26","verdict":"unsupported","categories":["EFF","SUP"],"severity":"must_fix","message":"The claim states a 62% greater reduction in depression symptoms versus antidepressant alone, but the listed PI passages do not report a 62% figure. The PI describes the primary endpoint as change in MADRS at Week 6 and the passages provided give no result supporting \"proven\" or this relative magnitude.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"62%\"."},{"check":"superlatives","status":"flag","detail":"Superlative or absolute efficacy language \"PROVEN\"."},{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p3","passage_id":"S14.1#p3","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":8.077997,"quote":"The primary endpoint was change from baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS), a 10-item clinician-related scale used to assess the degree of depressive symptomatology, with 0 representing no symptoms and 60 representing worst symptoms."},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p6","passage_id":"sec-137#p6","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":9.315626,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p4","passage_id":"sec-137#p4","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":8.002638,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.4#p3","passage_id":"S5.4#p3","section_id":"S5.4","section_title":"5.4 Neuroleptic Malignant Syndrome (NMS)","rank":4,"score":7.656241,"quote":null}],"omitted":[],"suggestion":"REXULTI is indicated as adjunctive treatment to antidepressants for MDD in adults. In a 6-week study, REXULTI plus an antidepressant reduced MADRS total score more than placebo plus an antidepressant (state the PI's actual difference)."},{"id":"f27","claim_id":"c27","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies Rexulti helps patients recover from setbacks and function better in daily life, a benefit the PI does not report; the PI shows only a change in a clinician-rated depression scale. The Medication Guide also lists new or worsening depression as a risk to watch for.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":6.819691,"quote":"new or worsening depression"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.258386,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p5","passage_id":"sec-137#p5","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":5.978598,"quote":null}],"omitted":[],"suggestion":null},{"id":"f28","claim_id":"c28","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The question implies patients on an antidepressant are hiding symptoms and invites them toward Rexulti for relief, an emotional or daily-life benefit the PI does not report. The PI reports only a clinician-rated depression scale (MADRS) in adults with inadequate response to antidepressant therapy.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Adjunctive Treatment of Major Depressive Disorder","rank":1,"score":3.744218,"quote":"who had an inadequate response to prior antidepressant therapy (1 to 3 courses) in the current episode"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p60","passage_id":"sec-137#p60","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":6.100824,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":4.540806,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S5.2#p1","passage_id":"S5.2#p1","section_id":"S5.2","section_title":"5.2 Suicidal Thoughts and Behaviors in Children, Adolescents, and Young Adults","rank":4,"score":4.319079,"quote":null}],"omitted":[],"suggestion":"Are you an adult taking an antidepressant who still has symptoms of depression? Ask your healthcare provider about adding REXULTI."},{"id":"f29","claim_id":"c29","verdict":"unsupported","categories":["EFF","QNT","SUP"],"severity":"must_fix","message":"This comparison to the antidepressant alone is tied to a 62% greater reduction that the PI does not report. The PI describes Rexulti as used along with antidepressants and the passages give no figure for the comparison versus the antidepressant alone.","measurements":[{"check":"comparative_without_h2h","status":"info","detail":"Comparative language \"VS.\"; the linked passages name the comparator \"ANTIDEPRESSANT\"."},{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"monotherapy\". Indication: \"REXULTI is indicated for: Adjunctive treatment of major depressive disorder (MDD) in adults Treatment of schizophrenia in adults and pediatric patients ages 13 years and older Treatment of agitatio...\""}],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p22","passage_id":"sec-137#p22","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":4.540806,"quote":"along with antidepressant medicines to treat major depressive disorder (MDD) in adults"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S7.1#p3","passage_id":"S7.1#p3","section_id":"S7.1","section_title":"7.1 Drugs Having Clinically Important Interactions with REXULTI","rank":2,"score":4.474274,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S7.1#p5","passage_id":"S7.1#p5","section_id":"S7.1","section_title":"7.1 Drugs Having Clinically Important Interactions with REXULTI","rank":3,"score":4.474274,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:S7.1#p9","passage_id":"S7.1#p9","section_id":"S7.1","section_title":"7.1 Drugs Having Clinically Important Interactions with REXULTI","rank":4,"score":4.474274,"quote":null}],"omitted":[],"suggestion":"REXULTI is used along with an antidepressant to treat MDD in adults; compare to placebo plus antidepressant only using the PI's reported MADRS results."},{"id":"f30","claim_id":"c30","verdict":"overstated","categories":["QOL"],"severity":"review","message":"The tagline implies Rexulti helps patients recover from setbacks and function better in daily life, a benefit the PI does not report; the PI shows only a change in a clinician-rated depression scale. The Medication Guide also lists new or worsening depression as a risk to watch for.","measurements":[],"evidence":[{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p10","passage_id":"sec-137#p10","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":1,"score":6.819691,"quote":"new or worsening depression"},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p82","passage_id":"sec-137#p82","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":2,"score":7.655427,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p8","passage_id":"sec-137#p8","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":3,"score":6.258386,"quote":null},{"anchor":"2d301358-6291-4ec1-bd87-37b4ad9bd850:v21:sec-137#p5","passage_id":"sec-137#p5","section_id":"sec-137","section_title":"MEDICATION GUIDE","rank":4,"score":5.978598,"quote":null}],"omitted":[],"suggestion":null}],"summary":{"must_fix":16,"review":11,"pass":3,"by_category":{"EFF":13,"IND":3,"OTHER":2,"QNT":4,"QOL":11,"SUP":11}}},"vault_path":"vault/2023-10-31_REXULTI_173730/exhibit-2.json","vault_counts":{"anchor__sys":36,"document_link__sys":30,"note__sys":27}}],"matches":[{"record_id":"2023-10-31_REXULTI_173730#r1","letter_id":"2023-10-31_REXULTI_173730","kind":"claim","unit":true,"gold_categories":["EFF","QNT"],"claim_text":"When added to an antidepressant, REXULTI was proven to reduce depression symptoms 62% more than the antidepressant alone.","matched":true,"match_score":0.8,"exhibit":0,"claim_id":"c9","finding_id":"f9","verdict":"unsupported","predicted_categories":["EFF","SUP"],"caught":true,"category_overlap":true,"link_top1":true,"link_top3":true,"baseline_top1":false,"baseline_top3":true},{"record_id":"2023-10-31_REXULTI_173730#r2","letter_id":"2023-10-31_REXULTI_173730","kind":"claim","unit":true,"gold_categories":["EFF","QNT"],"claim_text":"When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms","matched":true,"match_score":1,"exhibit":1,"claim_id":"c2","finding_id":"f2","verdict":"unsupported","predicted_categories":["EFF","QNT"],"caught":true,"category_overlap":true,"link_top1":true,"link_top3":true,"baseline_top1":false,"baseline_top3":true},{"record_id":"2023-10-31_REXULTI_173730#r3","letter_id":"2023-10-31_REXULTI_173730","kind":"claim","unit":true,"gold_categories":["EFF","QNT"],"claim_text":"When added to an antidepressant, Rexulti was proven to provide a 62% greater reduction in depression symptoms vs. the antidepressant alone.","matched":true,"match_score":1,"exhibit":1,"claim_id":"c3","finding_id":"f3","verdict":"unsupported","predicted_categories":["EFF","SUP"],"caught":true,"category_overlap":true,"link_top1":true,"link_top3":true,"baseline_top1":false,"baseline_top3":true}]}}]}]
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+20:I[27201,["$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"REXULTI (October 31, 2023) · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"REXULTI: the TV ad + display banner FDA cited, checked claim by claim against the pinned label."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L20","4",{}]]

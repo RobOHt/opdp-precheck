@@ -1,0 +1,500 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "d288d165-3505-49bb-9b2e-124490d65f49",
+  "version": 3,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 147369,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "aee78c48ddcfe5fa",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 DANZITEN is indicated for the treatment of adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 901,
+      "text_end_index__sys": 1065
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.2 DANZITEN is indicated for the treatment of adult patients with chronic phase and accelerated phase Philadelphia chromosome positive chro",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1410,
+      "text_end_index__sys": 1645
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 The recommended dosage of DANZITEN is 142 mg orally twice daily at approximately 12-hour intervals with or without food",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2785,
+      "text_end_index__sys": 2904
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "17 Patients should not consume grapefruit products and other foods that are known to inhibit CYP3A4 at any time during DANZITEN treatment",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 130083,
+      "text_end_index__sys": 130217
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 Nilotinib is available in different formulations, recommended dosages, and tablet strengths, and for different indications.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 19831,
+      "text_end_index__sys": 19954
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 Treatment with DANZITEN can cause Grade 3/4 thrombocytopenia, neutropenia, and anemia.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 20754,
+      "text_end_index__sys": 20840
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.5 Cardiovascular events, including arterial vascular occlusive events, were reported in a randomized, clinical trial in newly diagnosed CM",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 23059,
+      "text_end_index__sys": 23299
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.6 Nilotinib can cause increases in serum lipase [see Adverse Reactions (6.1)].",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 24586,
+      "text_end_index__sys": 24662
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 Nilotinib may result in hepatotoxicity as measured by elevations in bilirubin, aspartate aminotransferase (AST), alanine aminotransferas",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25018,
+      "text_end_index__sys": 25188
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 The use of nilotinib can cause hypophosphatemia, hypokalemia, hyperkalemia, hypocalcemia, and hyponatremia.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25596,
+      "text_end_index__sys": 25703
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.9 Tumor lysis syndrome (TLS) cases have been reported in nilotinib treated patients with resistant or intolerant CML.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 25906,
+      "text_end_index__sys": 26021
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.10 Serious hemorrhagic events, including fatal events, have occurred in patients with CML treated with nilotinib.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 26294,
+      "text_end_index__sys": 26404
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.11 Since the exposure of nilotinib is reduced in patients with total gastrectomy, perform more frequent monitoring of these patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 27257,
+      "text_end_index__sys": 27387
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.12 Complete blood counts should be performed every 2 weeks for the first 2 months and then monthly thereafter.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 27538,
+      "text_end_index__sys": 27645
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.13 In the randomized trial in patients with newly diagnosed Ph+ CML in chronic phase, severe (Grade 3 or 4) fluid retention occurred in 3.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 28666,
+      "text_end_index__sys": 28906
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.14 Growth retardation has been reported in pediatric patients with Ph+ CML in chronic phase treated with nilotinib.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 29872,
+      "text_end_index__sys": 29984
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.15 Based on findings from animal studies and its mechanism of action, DANZITEN can cause fetal harm when administered to a pregnant woman.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 30461,
+      "text_end_index__sys": 30596
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.16 Monitoring of BCR-ABL Transcript Levels in Patients Who Discontinued Nilotinib Monitor BCR-ABL transcript levels in patients eligible f",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 31378,
+      "text_end_index__sys": 31618
+     }
+    }
+   ],
+   "anchor_keys": [
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_1.1#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_1.2#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_2.2#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_16#p2",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.1#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.2#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.5#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.6#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.7#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.8#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.9#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.10#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.11#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.12#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.13#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.14#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.15#p1",
+    "d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_5.16#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For Adult Patients Taking Tasigna® (nilotinib) capsules'",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       156.5,
+       506.0,
+       634.5,
+       506.0,
+       156.5,
+       479.5,
+       634.5,
+       479.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_1.1#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_1.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The header addresses adults taking Tasigna but does not state the indication. The PI limits DANZITEN to adults with newly diagnosed Ph+ CML in chronic phase, or chronic or accelerated phase Ph+ CML resistant or intolerant to prior therapy that included imatinib. A switching message to all adults on Tasigna implies a broader population.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       156.5,
+       506.0,
+       634.5,
+       506.0,
+       156.5,
+       479.5,
+       634.5,
+       479.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Danziten™M: is the Only Nilotinib Without Mealtime Restrictions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       29.0,
+       371.0,
+       223.0,
+       371.0,
+       29.0,
+       356.0,
+       223.0,
+       356.0,
+       30.0,
+       356.0,
+       221.0,
+       356.0,
+       30.0,
+       341.0,
+       221.0,
+       341.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_2.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI says DANZITEN can be taken with or without food, but it cannot establish that it is the 'only' nilotinib without mealtime restrictions. That exclusivity claim needs a source outside the PI, such as the current labeling of all marketed nilotinib products. The PI also tells patients not to consume grapefruit and other CYP3A4-inhibiting foods, so 'without mealtime restrictions' is not unqualified.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       29.0,
+       371.0,
+       223.0,
+       371.0,
+       29.0,
+       356.0,
+       223.0,
+       356.0,
+       30.0,
+       356.0,
+       221.0,
+       356.0,
+       30.0,
+       341.0,
+       221.0,
+       341.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Eat Whenever You Want!2,a,*",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       26.5,
+       329.0,
+       224.0,
+       329.0,
+       26.5,
+       311.5,
+       224.0,
+       311.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_16#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_2.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, RISK): 'Eat Whenever You Want!' implies no dietary limits at all, but the PI prohibits grapefruit and other CYP3A4-inhibiting foods at any time and requires dosing about 12 hours apart. The PI supports only taking DANZITEN with or without food. The footnote does not cure the broad headline.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       26.5,
+       329.0,
+       224.0,
+       329.0,
+       26.5,
+       311.5,
+       224.0,
+       311.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "a. Patients should not consume grapefruit products and other foods that are known to inhibit CYP3A4 at any time during Danziten™ treatment.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       12.0,
+       237.0,
+       236.0,
+       237.0,
+       12.0,
+       227.5,
+       236.0,
+       227.5,
+       19.5,
+       230.0,
+       138.0,
+       230.0,
+       19.5,
+       221.5,
+       138.0,
+       221.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_16#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Patients on Tasigna® should avoid food 2 hours before and 1 hour after taking dose.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       19.0,
+       203.0,
+       216.0,
+       203.0,
+       19.0,
+       194.0,
+       216.0,
+       194.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:d288d165-3505-49bb-9b2e-124490d65f49:v3:Section_16#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The 2-hours-before and 1-hour-after fasting requirement for Tasigna is not in the DANZITEN PI, so this comparative claim can only be checked against the Tasigna prescribing information, which is cited in the piece. The DANZITEN PI supports only that DANZITEN can be taken with or without food.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       19.0,
+       203.0,
+       216.0,
+       203.0,
+       19.0,
+       194.0,
+       216.0,
+       194.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.1 Substitution with Other Nilotinib Products and Risk of Medication Errors, 5.2 Myelosuppression, 5.5 Cardiac and Arterial Vascular Occlusive Events, 5.6 Pancreatitis and Elevated Serum Lipase, 5.7 Hepatotoxicity, 5.8 Electrolyte Abnormalities, 5.9 Tumor Lysis Syndrome, 5.10 Hemorrhage, 5.11 Total Gastrectomy, 5.12 Monitoring Laboratory Tests, 5.13 Fluid Retention, 5.14 Effects on Growth and Development, 5.15 Embryo-Fetal Toxicity, 5.16 Monitoring of BCR-ABL Transcript Levels from the PI, so it omits material risk information. The headline benefit claim 'Eat Whenever You Want!' leads the piece, while the boxed warning appears only at the end as a summary that refers readers to the full PI. The grapefruit and CYP3A4 caveat sits in a footnote, and nearly all other Warnings and Precautions risks are omitted.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece never states what DANZITEN is indicated for. It says only 'For Adult Patients Taking Tasigna (nilotinib) capsules', and leaves out the Ph+ CML disease, the newly diagnosed chronic phase and imatinib-resistant or intolerant chronic and accelerated phase populations, and the adult-only limit.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       576.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1105 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "2f08fa60-f674-432d-801b-1f9514bd9b39",
+  "version": 27,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 52910,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "386c711b23ca7887",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION Your child should receive BEYFORTUS before or during the RSV season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 50731,
+      "text_end_index__sys": 50799
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.5 RSV LRTI hospitalizations occurred in 11 of 4,037 infants in the BEYFORTUS group (incidence rate=0.001) and in 60 of 4,021 infants in t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 46799,
+      "text_end_index__sys": 47004
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "8.4 The safety and effectiveness of BEYFORTUS have been established for the prevention of RSV lower respiratory tract disease in neonates an",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16717,
+      "text_end_index__sys": 17025
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION It is not known if BEYFORTUS is safe and effective in children older than 24 months of age.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 49650,
+      "text_end_index__sys": 49741
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION BEYFORTUS is a prescription medicine that is used to help prevent a serious lung disease caused by Respiratory Syncytial",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 49208,
+      "text_end_index__sys": 49344
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 BEYFORTUS was administered once on Study Day 1 followed by 4 monthly IM doses of placebo; palivizumab was administered IM monthly for 5 ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 13564,
+      "text_end_index__sys": 13707
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.3 based on the relative risk reduction was 60.2% (95% CI -14.6, 86.2; p=0.09), through 150 days post dose.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 41469,
+      "text_end_index__sys": 41573
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION Your child may still get RSV disease after receiving BEYFORTUS.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 50986,
+      "text_end_index__sys": 51049
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 Neonates and infants born during or entering their first RSV season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 68
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 For neonates and infants born during the RSV season, administer BEYFORTUS starting from birth.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 410,
+      "text_end_index__sys": 504
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "PATIENT INFORMATION newborns and babies under 1 year of age born during or entering their first RSV season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 49345,
+      "text_end_index__sys": 49432
+     }
+    }
+   ],
+   "anchor_keys": [
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p13",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.5#p2",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S8.4#p1",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p5",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p2",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S6.1#p17",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.3#p11",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p14",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S1#p5",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S2.1#p2",
+    "2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p3"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "[Are your immunizations trailing off during RSV season?]",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       675.9,
+       420.57,
+       675.9,
+       93.72,
+       663.3,
+       420.57,
+       663.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p13}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER): The email subject line asks about immunizations 'trailing off' during RSV season, which relies on external immunization data. The PI does not report immunization rate trends, and the line does not state the drug's indication or limits. It implies a need for the drug without naming the approved population.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       675.9,
+       420.57,
+       675.9,
+       93.72,
+       663.3,
+       420.57,
+       663.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "[ALT Subject 1: Help to increase immunization rates for RSV season]",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       645.42,
+       438.8,
+       645.42,
+       93.72,
+       632.82,
+       438.8,
+       632.82
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.5#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The subject line implies that using Beyfortus will increase RSV immunization rates, but the PI reports only the effect on RSV LRTI hospitalization in individual infants and has no data on immunization rates or uptake. The claim needs outside data on coverage.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       645.42,
+       438.8,
+       645.42,
+       93.72,
+       632.82,
+       438.8,
+       632.82
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "[ALT Subject 2: Your role contributes to population health]",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       630.18,
+       383.01,
+       630.18,
+       93.72,
+       617.58,
+       383.01,
+       617.58
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.5#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The line implies that using Beyfortus changes population health, but the PI shows only individual-level prevention of RSV LRTI hospitalization in a randomized open-label trial and reports no population health outcome.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       630.18,
+       383.01,
+       630.18,
+       93.72,
+       617.58,
+       383.01,
+       617.58
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Help prevent RSV disease in infants with Beyfortus® and see how you can affect population health",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       553.76,
+       493.17,
+       553.76,
+       93.72,
+       537.38,
+       493.17,
+       537.38,
+       93.72,
+       536.99,
+       221.09,
+       536.99,
+       93.72,
+       524.39,
+       221.09,
+       524.39
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S8.4#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND, EFF): The claim says 'prevent RSV disease in infants' without the PI's limits: RSV lower respiratory tract disease, infants born during or entering their first RSV season, and children up to 24 months who remain vulnerable in their second season. It also implies a population health effect that the PI does not report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       553.76,
+       493.17,
+       553.76,
+       93.72,
+       537.38,
+       493.17,
+       537.38,
+       93.72,
+       536.99,
+       221.09,
+       536.99,
+       93.72,
+       524.39,
+       221.09,
+       524.39
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "As you may know, immunizing infants to help protect against the risk of RSV disease remains important through the entirety of the RSV season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       476.03,
+       519.75,
+       476.03,
+       93.72,
+       463.44,
+       519.75,
+       463.44,
+       93.72,
+       463.05,
+       516.66,
+       463.05,
+       93.72,
+       450.46,
+       516.66,
+       450.46
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S8.4#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The statement that immunization remains important through the entire RSV season is a public health statement the PI does not address. The PI gives no duration of protection across the whole season in this passage, and the claim would need an outside source such as CDC or ACIP guidance.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       476.03,
+       519.75,
+       476.03,
+       93.72,
+       463.44,
+       519.75,
+       463.44,
+       93.72,
+       463.05,
+       516.66,
+       463.05,
+       93.72,
+       450.46,
+       516.66,
+       450.46
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim cites 2024-2025 surveillance and immunization uptake data (declining December infant immunization and maternal vaccination rates, rising hospitalizations). The PI has no passage that supports or contradicts it, so the cited external sources need to be checked.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       463.05,
+       516.66,
+       463.05,
+       93.72,
+       450.46,
+       516.66,
+       450.46,
+       93.72,
+       450.07,
+       514.09,
+       450.07,
+       93.72,
+       437.47,
+       514.09,
+       437.47,
+       93.72,
+       437.09,
+       505.43,
+       437.09,
+       93.72,
+       424.49,
+       505.43,
+       424.49
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim about an increase in RSV hospitalization rates in December is epidemiologic data from outside the PI. The PI reports hospitalization only in Trial 09, not seasonal population trends, so the cited references would be needed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       437.09,
+       505.43,
+       437.09,
+       93.72,
+       424.49,
+       505.43,
+       424.49,
+       93.72,
+       424.47,
+       237.36,
+       424.47,
+       93.72,
+       411.51,
+       237.36,
+       411.51
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "MORE can be done to help protect infants this RSV season with Beyfortus",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       235.59,
+       491.4,
+       235.59,
+       93.72,
+       222.99,
+       491.4,
+       222.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, IND): The claim says more can be done to protect 'infants this RSV season' without limiting to the approved population: infants born during or entering their first RSV season, and children up to 24 months who remain vulnerable in their second season. 'MORE' implies a greater benefit than the PI shows and the PI makes no comparison.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       235.59,
+       491.4,
+       235.59,
+       93.72,
+       222.99,
+       491.4,
+       222.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Beyfortus is a monoclonal antibody that helps prevent RSV disease starting from Day 1 after injection.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       205.11,
+       499.07,
+       205.11,
+       93.72,
+       192.51,
+       499.07,
+       192.51,
+       93.72,
+       192.13,
+       490.93,
+       192.13,
+       93.72,
+       179.53,
+       490.93,
+       179.53
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p5}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S6.1#p17}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): The PI describes BEYFORTUS as a monoclonal antibody that helps prevent RSV disease for 5 months, but it reports no onset of protection from Day 1 after injection. 'Study Day 1' in the PI is the day of dosing, not a time to protection.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       205.11,
+       499.07,
+       205.11,
+       93.72,
+       192.51,
+       499.07,
+       192.51,
+       93.72,
+       192.13,
+       490.93,
+       192.13,
+       93.72,
+       179.53,
+       490.93,
+       179.53
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Beyfortus has been studied in clinical trials and real-world settings for its effectiveness against infant RSV hospitalization.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       192.13,
+       490.93,
+       192.13,
+       93.72,
+       179.53,
+       490.93,
+       179.53,
+       93.72,
+       179.15,
+       490.13,
+       179.15,
+       93.72,
+       166.55,
+       490.13,
+       166.55
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.5#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.3#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The PI does describe RSV hospitalization results from clinical trials and from the open-label, real-world-conditions Trial 09 (83.2% relative risk reduction). However, the claim implies consistent effectiveness against hospitalization, while Trial 04 (infants born at 35 weeks or later) showed 60.2% (95% CI -14.6, 86.2; p=0.09), which was not statistically significant. No real-world observational studies are described in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       192.13,
+       490.93,
+       192.13,
+       93.72,
+       179.53,
+       490.93,
+       179.53,
+       93.72,
+       179.15,
+       490.13,
+       179.15,
+       93.72,
+       166.55,
+       490.13,
+       166.55
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI contains no real-world studies or population health impact analyses, so this claim cannot be checked against it. The cited references 4-8 would be needed to verify what those studies evaluated and found.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       179.15,
+       490.13,
+       179.15,
+       93.72,
+       166.55,
+       490.13,
+       166.55,
+       93.72,
+       164.27,
+       416.79,
+       164.27,
+       93.72,
+       151.31,
+       416.79,
+       151.31
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF, OTHER): The PI reports individual-level efficacy but no community or population health burden outcomes. The claim depends on real-world population studies (refs 4-8) that are outside the PI, and it implies a population-level benefit the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       133.43,
+       503.48,
+       133.43,
+       93.72,
+       120.83,
+       503.48,
+       120.83,
+       93.72,
+       120.45,
+       492.15,
+       120.45,
+       93.72,
+       107.85,
+       492.15,
+       107.85
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (QNT, SUP): The 53.8% combined maternal and Beyfortus coverage rate is a real-world figure the PI does not report; the figure was found in a PI passage only as a number match, with no PI text describing coverage. The cited sources must be verified. The wording 'only' and 'leaving every other infant vulnerable' implies about half of infants are unprotected, which the cited data must also support. The PI notes that infants may still get RSV after receiving Beyfortus.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       93.72,
+       120.45,
+       492.15,
+       120.45,
+       93.72,
+       107.85,
+       492.15,
+       107.85,
+       93.72,
+       107.47,
+       500.36,
+       107.47,
+       93.72,
+       94.87,
+       500.36,
+       94.87,
+       93.72,
+       94.84,
+       169.12,
+       94.84,
+       93.72,
+       81.89,
+       169.12,
+       81.89
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It is important to keep immunization efforts strong throughout the RSV season to help protect infants from RSV-LRTI when they need it most.1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       708.63,
+       510.13,
+       708.63,
+       93.72,
+       696.04,
+       510.13,
+       696.04,
+       93.72,
+       696.01,
+       411.64,
+       696.01,
+       93.72,
+       683.05,
+       411.64,
+       683.05
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p14}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S1#p5}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): The PI supports use before or during the RSV season to help prevent RSV LRTI, but this statement refers to 'infants' generally and does not mention that protection is not complete or that the indication is limited to infants born during or entering their first season and to certain children in their second season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       708.63,
+       510.13,
+       708.63,
+       93.72,
+       696.04,
+       510.13,
+       696.04,
+       93.72,
+       696.01,
+       411.64,
+       696.01,
+       93.72,
+       683.05,
+       411.64,
+       683.05
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, not assessed (no category): This is an inventory and ordering prompt, not a claim about the drug's efficacy, safety or use.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       120.36,
+       449.85,
+       494.88,
+       449.85,
+       120.36,
+       437.25,
+       494.88,
+       437.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "As a healthcare professional, you play an important role in addressing the population health burden of RSV disease.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       401.76,
+       519.75,
+       401.76,
+       93.72,
+       389.16,
+       519.75,
+       389.16,
+       93.72,
+       388.78,
+       486.53,
+       388.78,
+       93.72,
+       376.18,
+       486.53,
+       376.18
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S8.4#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The statement implies that administering Beyfortus addresses the population health burden of RSV, but the PI establishes only prevention of RSV lower respiratory tract disease in the indicated infants and children and reports no population-level outcome. The advice to give Beyfortus in the hospital after birth also needs to stay within the first-season indication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       401.76,
+       519.75,
+       401.76,
+       93.72,
+       389.16,
+       519.75,
+       389.16,
+       93.72,
+       388.78,
+       486.53,
+       388.78,
+       93.72,
+       376.18,
+       486.53,
+       376.18
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Help to maintain consistent immunization rates throughout the entirety of the RSV season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       388.78,
+       486.53,
+       388.78,
+       93.72,
+       376.18,
+       486.53,
+       376.18,
+       93.72,
+       375.79,
+       310.21,
+       375.79,
+       93.72,
+       363.2,
+       310.21,
+       363.2
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S14.5#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (OTHER, EFF): The claim says Beyfortus helps maintain consistent immunization rates throughout the entire RSV season. The PI reports no immunization rate data or population-level uptake outcome, only clinical efficacy and safety results.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       388.78,
+       486.53,
+       388.78,
+       93.72,
+       376.18,
+       486.53,
+       376.18,
+       93.72,
+       375.79,
+       310.21,
+       375.79,
+       93.72,
+       363.2,
+       310.21,
+       363.2
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Take the opportunity to administer Beyfortus at the hospital after birth, or at the first week well-baby visit, to help protect infants from RSV-LRTI.9¶",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       345.31,
+       511.67,
+       345.31,
+       93.72,
+       332.72,
+       511.67,
+       332.72,
+       93.72,
+       332.69,
+       402.44,
+       332.69,
+       93.72,
+       319.73,
+       402.44,
+       319.73
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S2.1#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:sec-40#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, EFF): The PI supports giving Beyfortus from birth to infants born during the RSV season, but it does not mention the hospital or the first-week well-baby visit. It also limits use to infants born during or entering their first RSV season, or to certain children in their second season. The claim does not state that population, and 'help protect' is not tied to the PI's wording on preventing RSV lower respiratory tract disease.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       93.72,
+       345.31,
+       511.67,
+       345.31,
+       93.72,
+       332.72,
+       511.67,
+       332.72,
+       93.72,
+       332.69,
+       402.44,
+       332.69,
+       93.72,
+       319.73,
+       402.44,
+       319.73
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Thank you for doing your part to help protect infants from RSV disease this season.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       93.72,
+       708.63,
+       509.76,
+       708.63,
+       93.72,
+       696.04,
+       509.76,
+       696.04
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:2f08fa60-f674-432d-801b-1f9514bd9b39:v27:S8.4#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, IND): The statement 'help protect infants from RSV disease' is broader than the indication. The PI covers prevention of RSV lower respiratory tract disease in neonates and infants born during or entering their first RSV season, and in certain children up to 24 months entering their second season, not RSV disease generally.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       93.72,
+       708.63,
+       509.76,
+       708.63,
+       93.72,
+       696.04,
+       509.76,
+       696.04
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): This is an offer of assistance with raising immunization coverage. It makes no claim about efficacy or safety, and the PI contains nothing on immunization coverage. Any coverage or uptake claim would need sources outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       93.72,
+       678.16,
+       512.25,
+       678.16,
+       93.72,
+       665.56,
+       512.25,
+       665.56,
+       93.72,
+       665.17,
+       212.24,
+       665.17,
+       93.72,
+       652.58,
+       212.24,
+       652.58
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

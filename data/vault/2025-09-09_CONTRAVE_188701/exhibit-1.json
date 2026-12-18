@@ -1,0 +1,540 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "485ff360-32c8-11df-928b-0002a5d5c51b",
+  "version": 25,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 142669,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "eb941d5aa265fe7d",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 CONTRAVE is indicated as an adjunct to a reduced-calorie diet and increased physical activity for chronic weight management in adults with",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1161,
+      "text_end_index__sys": 1336
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "MEDICATION GUIDE that may help some obese or overweight adults, who also have weight related medical problems, lose weight and keep the weig",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 130272,
+      "text_end_index__sys": 130402
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Changes in glycemic control observed from baseline to Week 56 among patients with type 2 diabetes and obesity assigned t",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 116362,
+      "text_end_index__sys": 116545
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 The exact neurochemical effects of CONTRAVE leading to weight loss are not fully understood.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 64889,
+      "text_end_index__sys": 64981
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.1 CONTRAVE contains bupropion, a dopamine and norepinephrine re-uptake inhibitor that is similar to some drugs used for the treatment of d",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 7071,
+      "text_end_index__sys": 7217
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.2 CONTRAVE is not approved for smoking cessation treatment, but serious neuropsychiatric adverse events have been reported in patients tak",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 15215,
+      "text_end_index__sys": 15387
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.3 Bupropion, a component of CONTRAVE, can cause seizures.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 17086,
+      "text_end_index__sys": 17141
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.8 Bupropion, a component of CONTRAVE, is a drug used for the treatment of depression.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 26651,
+      "text_end_index__sys": 26734
+     }
+    }
+   ],
+   "anchor_keys": [
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S1#p1",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-114#p22",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-107#p2",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S12.1#p1",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S5.1#p1",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S5.2#p1",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S5.3#p1",
+    "485ff360-32c8-11df-928b-0002a5d5c51b:v25:S5.8#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CONTRAVE is an oral weight management medication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       44.5,
+       298.28,
+       189.5,
+       298.28,
+       44.5,
+       289.28,
+       189.5,
+       289.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:S1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (IND): The claim calls CONTRAVE an oral weight management medication but leaves out that the PI limits use to an adjunct to a reduced-calorie diet and increased physical activity in adults with a BMI of 30 or greater, or 27 or greater with a weight-related comorbidity. The supers nearby carry some of these limits, but the claim itself is incomplete.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       44.5,
+       298.28,
+       189.5,
+       298.28,
+       44.5,
+       289.28,
+       189.5,
+       289.28
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CONTRAVE helps keep those cravings away.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       18.0,
+       235.28,
+       253.5,
+       235.28,
+       18.0,
+       224.78,
+       253.5,
+       224.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-114#p22}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim says CONTRAVE keeps cravings away, but the PI reports no craving endpoint and no craving results. The PI says only that the exact neurochemical effects leading to weight loss are not fully understood, and that it may help some adults lose weight.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       18.0,
+       235.28,
+       253.5,
+       235.28,
+       18.0,
+       224.78,
+       253.5,
+       224.78
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): This is a rhetorical question inviting patients to see weight loss as a difficulty that CONTRAVE addresses. The PI neither supports nor contradicts the premise, and it reports weight loss results only in its clinical studies section. Reviewers should confirm the net impression with the rest of the spot and the data context.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       440.0,
+       234.28,
+       550.0,
+       234.28,
+       440.0,
+       225.78,
+       550.0,
+       225.78
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...because it can be difficult to control cravings?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       18.5,
+       218.78,
+       205.0,
+       218.78,
+       18.5,
+       208.28,
+       205.0,
+       208.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-107#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The question implies CONTRAVE addresses difficulty controlling cravings, but the PI reports no craving endpoint or craving results. The passages listed report weight and glycemic measures, not cravings.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 6,
+      "coordinates__sys": [
+       18.5,
+       218.78,
+       205.0,
+       218.78,
+       18.5,
+       208.28,
+       205.0,
+       208.28
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CONTRAVE contains extended-release (ER) naltrexone and bupropion. The exact way CONTRAVE works to help people lose weight is not fully understood.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       44.0,
+       305.78,
+       261.0,
+       305.78,
+       44.0,
+       295.78,
+       261.0,
+       295.78,
+       44.0,
+       298.28,
+       237.5,
+       298.28,
+       44.0,
+       289.28,
+       237.5,
+       289.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:S12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It is designed to work in 2 ways...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       18.0,
+       219.28,
+       155.5,
+       219.28,
+       18.0,
+       207.78,
+       155.5,
+       207.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:S12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM): The claim says the drug is designed to work in 2 ways, which presents the mechanism as established. The PI describes effects in two brain areas only as nonclinical findings and says the exact effects leading to weight loss are not fully understood.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       18.0,
+       219.28,
+       155.5,
+       219.28,
+       18.0,
+       207.78,
+       155.5,
+       207.78
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "REDUCE HUNGER",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       466.0,
+       411.28,
+       531.5,
+       411.28,
+       466.0,
+       395.78,
+       531.5,
+       395.78,
+       463.0,
+       396.78,
+       534.0,
+       396.78,
+       463.0,
+       378.28,
+       534.0,
+       378.28
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:S5.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): The claim states that CONTRAVE reduces hunger, but the PI reports no hunger endpoint or results. The PI states only that nonclinical studies suggest effects on appetite regulation and that the mechanism is not fully understood.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       466.0,
+       411.28,
+       531.5,
+       411.28,
+       466.0,
+       395.78,
+       531.5,
+       395.78,
+       463.0,
+       396.78,
+       534.0,
+       396.78,
+       463.0,
+       378.28,
+       534.0,
+       378.28
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CONTROL CRAVINGS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       587.0,
+       411.78,
+       666.5,
+       411.78,
+       587.0,
+       395.28,
+       666.5,
+       395.28,
+       585.5,
+       395.78,
+       668.0,
+       395.78,
+       585.5,
+       378.78,
+       668.0,
+       378.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-107#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, ADM): The claim states that CONTRAVE controls cravings, but the PI reports no craving endpoint or results. The listed passages do not address cravings.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       587.0,
+       411.78,
+       666.5,
+       411.78,
+       587.0,
+       395.28,
+       666.5,
+       395.28,
+       585.5,
+       395.78,
+       668.0,
+       395.78,
+       585.5,
+       378.78,
+       668.0,
+       378.78
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "...to help reduce hunger and control cravings.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       439.5,
+       219.28,
+       618.5,
+       219.28,
+       439.5,
+       207.78,
+       618.5,
+       207.78
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:485ff360-32c8-11df-928b-0002a5d5c51b:v25:sec-114#p22}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (ADM, EFF): The claim says CONTRAVE reduces hunger and controls cravings, but the PI describes only weight loss and weight maintenance in some adults. None of the listed passages reports an effect on hunger or cravings, and the on-screen text itself states the exact way CONTRAVE works is not fully understood, so the mechanism claim is not supported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 10,
+      "coordinates__sys": [
+       439.5,
+       219.28,
+       618.5,
+       219.28,
+       439.5,
+       207.78,
+       618.5,
+       207.78
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, risk omitted (RISK): The piece does not communicate 5.2 Neuropsychiatric Adverse Events and Suicide Risk in Smoking Cessation Treatment, 5.3 Seizures, 5.8 Activation of Mania from the PI, so it omits material risk information.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       559.28
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2728 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "16d804b6-4957-43ee-b18c-3b36ec37c5ac",
+  "version": 17,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 194638,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "d64af429e78433bc",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 13: Demographic and Disease Characteristics for OPTIC | T315I mutation at baseline | ICLUSIG 45 mg → 15 mg (N = 94",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 153947,
+      "text_end_index__sys": 154078
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Of the patients with one or more BCR::ABL kinase domain mutations detected at entry, 37 unique mutations were detected.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 164985,
+      "text_end_index__sys": 165104
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES T315I mutation testing was performed on peripheral blood by Sanger Sequencing of the p190 or p210 BCR::ABL region.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 150891,
+      "text_end_index__sys": 151005
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES With a minimum follow-up of 60 months, the median durations of MCyR (range: 1 day to 70.1 months) and MMR (range: 1 day ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 168333,
+      "text_end_index__sys": 168494
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES The efficacy of ICLUSIG was evaluated in PACE (NCT01207440), a single-arm, open-label, international, multicenter trial.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 159692,
+      "text_end_index__sys": 159812
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 Chronic phase (CP) CML with resistance or intolerance to at least two prior kinase inhibitors.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2626,
+      "text_end_index__sys": 2720
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1 Accelerated phase (AP) or blast phase (BP) CML for whom no other kinase inhibitors are indicated.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 2721,
+      "text_end_index__sys": 2818
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE || Cytogenetic Response | Major (M",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 165163,
+      "text_end_index__sys": 165312
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Patients with T315I mutation | % (n/N) | ICLUSIG 45 mg → 15 mg (N = 93): 44% (11/25)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 154897,
+      "text_end_index__sys": 154981
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Major (MC",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 166125,
+      "text_end_index__sys": 166344
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience At study completion (60 months of follow-up), the median duration of treatment with ICLUSIG was 32 months in ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 89034,
+      "text_end_index__sys": 89276
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.2 Second | Dosage for Patients with CP-CML: 15 mg orally once daily | Dosage for Patients with AP-CML, BP-CML, and Ph+ ALL Monotherapy: 15",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 11992,
+      "text_end_index__sys": 12225
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2 Recommended Dosage in CP-CML: Starting dose is 45 mg orally once daily with a reduction to 15 mg once daily upon achievement of ≤1% BCR::A",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 0,
+      "text_end_index__sys": 148
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Patients who received a starting dose of ICLUSIG 45 mg orally once daily had a mandatory dose reduction to 15",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 73028,
+      "text_end_index__sys": 73185
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.2 A relationship between higher ponatinib exposures and higher incidence of adverse reactions, including thrombocytopenia (Grade ≥3) and ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 131812,
+      "text_end_index__sys": 131966
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Of the 45 patients who had a dose reduction after achieving ≤1% BCR::ABL1, 28 patients (62%) maintained their response a",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 159232,
+      "text_end_index__sys": 159392
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 13: Demographic and Disease Characteristics for OPTIC | Resistant to Prior Kinase Inhibitor, n (%) | ICLUSIG 45 mg",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 153181,
+      "text_end_index__sys": 153328
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 13: Demographic and Disease Characteristics for OPTIC | ECOG 0 or 1 | ICLUSIG 45 mg → 15 mg (N = 94): 93 (99%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 152898,
+      "text_end_index__sys": 153014
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 13: Demographic and Disease Characteristics for OPTIC | Presence of one or more BCR::ABL kinase domain mutations, ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 153329,
+      "text_end_index__sys": 153497
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 14: Efficacy Results in Patients with CP-CML Who Received ICLUSIG at Starting Dose of 45 mg in OPTIC | Patients wi",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 156526,
+      "text_end_index__sys": 156722
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.1 Recommended Dosage The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 4034,
+      "text_end_index__sys": 4182
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Complete ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 166582,
+      "text_end_index__sys": 166804
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 15: Demographic and Disease Characteristics for PACE | Resistant to Prior Kinase Inhibitor, n (%) | Efficacy Popul",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 163611,
+      "text_end_index__sys": 163757
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Table 16: Efficacy of ICLUSIG in Patients with Resistant or Intolerant CP-CML in PACE | Cytogenetic Response | Major Mol",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 167042,
+      "text_end_index__sys": 167273
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14 CLINICAL STUDIES Hematologic Response | Major (MaHR) | AP-CML Overall (N = 83): 57% | BP-CML Overall (N = 62): 31% | Ph+ ALL Overall (N =",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 168627,
+      "text_end_index__sys": 168756
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "5.7 single agent ICLUSIG 45 mg once daily increased the risk of serious adverse reactions 2-fold compared to single agent imatinib 400 mg on",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 31921,
+      "text_end_index__sys": 32066
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Hematology | Platelet count decreased | CP-CML (N = 270) (%): 35 | AP-CML (N = 85) (%): 49 | BP-CML (N = 62) ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 112209,
+      "text_end_index__sys": 112352
+     }
+    }
+   ],
+   "anchor_keys": [
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p65",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p27",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p50",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S1#p6",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S1#p7",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p29",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p30",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-41#p2",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S2.2#p22",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S2#p3",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-40#p2",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S12.2#p2",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p60",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p58",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p61",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p76",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-12#p9",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p32",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p17",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p34",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p39",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S5.7#p1",
+    "16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-42#p2"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The claim about T315I being the most common mutation in TKI-resistant CML is epidemiologic and rests on literature outside the PI. The PI only reports T315I frequency within its own trials (27% in OPTIC, 29% in PACE) and does not say it is the most common mutation. The cited publications would need to be checked.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       301.08,
+       4658.06,
+       565.27,
+       4658.06,
+       301.08,
+       4628.3,
+       565.27,
+       4628.3,
+       268.95,
+       4635.44,
+       597.41,
+       4635.44,
+       268.95,
+       4598.55,
+       597.41,
+       4598.55
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Among patients with a BCR::ABL1 mutation, the frequency of the T3151 mutation was 10-27%2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       195.17,
+       4594.98,
+       670.0,
+       4594.98,
+       195.17,
+       4573.56,
+       670.0,
+       4573.56
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p65}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p27}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, OTHER): The claim gives a 10-27% frequency of the T315I mutation among patients with a BCR::ABL1 mutation, which comes from literature reviews. The PI reports only that 27% of OPTIC patients (25 of 94) had T315I at baseline, which is a trial enrollment characteristic and not a frequency among mutated patients. The PI has no 10-27% range.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       195.17,
+       4594.98,
+       670.0,
+       4594.98,
+       195.17,
+       4573.56,
+       670.0,
+       4573.56
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI does not describe T315I as causing resistance to first- or second-generation TKIs; it only lists T315I-positive patients as an indicated population. The statement depends on the clinical literature cited on the page.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.92,
+       4429.57,
+       520.05,
+       4429.57,
+       80.92,
+       4406.95,
+       520.05,
+       4406.95
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "BCR::ABL1 mutation testing helps inform TKI treatment choices",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.92,
+       4414.1,
+       386.77,
+       4414.1,
+       80.92,
+       4395.05,
+       386.77,
+       4395.05
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p50}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI describes mutation testing in the trials but does not state that testing informs TKI treatment choice. This general clinical-practice statement would need guideline or literature support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       80.92,
+       4414.1,
+       386.77,
+       4414.1,
+       80.92,
+       4395.05,
+       386.77,
+       4395.05
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Prior to the approval of therapies in T315l+ CML, the overall survival of T315l+ CML patients at 5 years was 0-30%1.9,b",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       69.02,
+       4379.58,
+       759.25,
+       4379.58,
+       69.02,
+       4355.78,
+       759.25,
+       4355.78,
+       67.83,
+       4361.73,
+       360.59,
+       4361.73,
+       67.83,
+       4327.22,
+       360.59,
+       4327.22
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF): The 0-30% five-year survival figure describes historical outcomes before ponatinib and comes from outside literature. The PI reports no overall survival for T315I-positive CML before approval, so it neither supports nor contradicts the figure. A 0-30% range from small, heterogeneous series also sets a low baseline that invites comparison with ICLUSIG results.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       69.02,
+       4379.58,
+       759.25,
+       4379.58,
+       69.02,
+       4355.78,
+       759.25,
+       4355.78,
+       67.83,
+       4361.73,
+       360.59,
+       4361.73,
+       67.83,
+       4327.22,
+       360.59,
+       4327.22
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG is the only third-generation pan-mutational TKI that delivers proven long- term efficacy for patients with a T315l mutation10-12",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       70.21,
+       4147.52,
+       754.49,
+       4147.52,
+       70.21,
+       4124.91,
+       754.49,
+       4124.91,
+       67.83,
+       4130.86,
+       505.77,
+       4130.86,
+       67.83,
+       4099.92,
+       505.77,
+       4099.92
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, EFF): The PI does not establish that ICLUSIG is the 'only' third-generation pan-mutational TKI, and it does not use 'proven long-term efficacy'. The PI's efficacy data come from single-arm, open-label PACE and from OPTIC, a dose-optimization trial. The exclusivity claim needs outside substantiation and the 'proven' wording should be removed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       70.21,
+       4147.52,
+       754.49,
+       4147.52,
+       70.21,
+       4124.91,
+       754.49,
+       4124.91,
+       67.83,
+       4130.86,
+       505.77,
+       4130.86,
+       67.83,
+       4099.92,
+       505.77,
+       4099.92
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP, IND): 'Preferred treatment option' reflects an NCCN recommendation, which is outside the PI. The PI indicates ICLUSIG for T315I-positive CML in any phase but does not rank it as preferred over other treatments. Presenting an NCCN category as a label-level claim without naming the source and without the PI's risk information could mislead.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       126.15,
+       3978.54,
+       739.02,
+       3978.54,
+       126.15,
+       3959.5,
+       739.02,
+       3959.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It is also a treatment option for CP-CML with resistance or intolerance to at least two prior TKIs, or for patients with AP-CML or BP-CML for whom no other TKI is indicated.?",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       147.57,
+       3961.88,
+       716.41,
+       3961.88,
+       147.57,
+       3941.64,
+       716.41,
+       3941.64,
+       148.76,
+       3946.4,
+       721.17,
+       3946.4,
+       148.76,
+       3924.98,
+       721.17,
+       3924.98
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S1#p6}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S1#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "66% estimated at 5 years (95% CI: 51%, 78%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       227.3,
+       3757.19,
+       346.3,
+       3757.19,
+       227.3,
+       3682.21,
+       346.3,
+       3682.21,
+       215.4,
+       3620.33,
+       346.3,
+       3620.33,
+       215.4,
+       3601.29,
+       346.3,
+       3601.29,
+       217.78,
+       3604.86,
+       341.54,
+       3604.86,
+       217.78,
+       3585.82,
+       341.54,
+       3585.82
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p29}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim presents a 5-year overall survival estimate of 66% (95% CI: 51%, 78%), but the PI reports no overall survival estimate at 5 years for PACE. The PACE trial was single-arm and open-label, and the PI efficacy results for CP-CML are cytogenetic and molecular response rates. The 66% figure and its population are not in the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       227.3,
+       3757.19,
+       346.3,
+       3757.19,
+       227.3,
+       3682.21,
+       346.3,
+       3682.21,
+       215.4,
+       3620.33,
+       346.3,
+       3620.33,
+       215.4,
+       3601.29,
+       346.3,
+       3601.29,
+       217.78,
+       3604.86,
+       341.54,
+       3604.86,
+       217.78,
+       3585.82,
+       341.54,
+       3585.82
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "50% estimated at 5 years (95% CI: 32%, 65%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       521.24,
+       3758.38,
+       642.63,
+       3758.38,
+       521.24,
+       3681.02,
+       642.63,
+       3681.02,
+       508.15,
+       3620.33,
+       637.87,
+       3620.33,
+       508.15,
+       3600.1,
+       637.87,
+       3600.1,
+       511.72,
+       3604.86,
+       633.11,
+       3604.86,
+       511.72,
+       3585.82,
+       633.11,
+       3585.82
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The claim gives a 5-year progression-free survival estimate of 50% (95% CI: 32%, 65%), but the PI reports no PFS endpoint or 5-year estimate for PACE. The PI reports response rates from a single-arm, open-label trial, so the PFS figure cannot be verified against it.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       521.24,
+       3758.38,
+       642.63,
+       3758.38,
+       521.24,
+       3681.02,
+       642.63,
+       3681.02,
+       508.15,
+       3620.33,
+       637.87,
+       3620.33,
+       508.15,
+       3600.1,
+       637.87,
+       3600.1,
+       511.72,
+       3604.86,
+       633.11,
+       3604.86,
+       511.72,
+       3585.82,
+       633.11,
+       3585.82
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "70% of CP-CML patients with a T315I mutation in the PACE trial (n=64) achieved MCyR, and responses were deep and durable12",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       229.68,
+       3493.0,
+       342.73,
+       3493.0,
+       229.68,
+       3427.54,
+       342.73,
+       3427.54,
+       389.15,
+       3485.86,
+       650.96,
+       3485.86,
+       389.15,
+       3468.0,
+       650.96,
+       3468.0,
+       389.15,
+       3470.38,
+       635.49,
+       3470.38,
+       389.15,
+       3450.15,
+       635.49,
+       3450.15,
+       387.96,
+       3454.91,
+       641.44,
+       3454.91,
+       387.96,
+       3434.68,
+       641.44,
+       3434.68
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p30}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p29}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The 70% MCyR rate in the T315I cohort (n=64) matches the PI. However, \"deep and durable\" goes beyond what the PI shows for this subgroup. The PI reports durability only for the overall CP-CML population, where the median duration of MCyR had not been reached, and it gives no T315I-specific duration. The data come from a single-arm, open-label trial.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       229.68,
+       3493.0,
+       342.73,
+       3493.0,
+       229.68,
+       3427.54,
+       342.73,
+       3427.54,
+       389.15,
+       3485.86,
+       650.96,
+       3485.86,
+       389.15,
+       3468.0,
+       650.96,
+       3468.0,
+       389.15,
+       3470.38,
+       635.49,
+       3470.38,
+       389.15,
+       3450.15,
+       635.49,
+       3450.15,
+       387.96,
+       3454.91,
+       641.44,
+       3454.91,
+       387.96,
+       3434.68,
+       641.44,
+       3434.68
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG 5-year safety data in CP- CML",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       109.48,
+       3134.79,
+       396.29,
+       3134.79,
+       109.48,
+       3112.18,
+       396.29,
+       3112.18,
+       229.68,
+       3114.56,
+       276.09,
+       3114.56,
+       229.68,
+       3088.38,
+       276.09,
+       3088.38
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-41#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (RISK, OTHER): The PI describes PACE safety with 60 months of follow-up, so a 5-year safety label is consistent in timing. The specific safety data the piece presents are not in the listed passages and must be checked against the page. The heading also draws attention to safety data without conveying the boxed warning risks (arterial occlusive events, VTE, heart failure, hepatotoxicity).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       109.48,
+       3134.79,
+       396.29,
+       3134.79,
+       109.48,
+       3112.18,
+       396.29,
+       3112.18,
+       229.68,
+       3114.56,
+       276.09,
+       3114.56,
+       229.68,
+       3088.38,
+       276.09,
+       3088.38
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG simple once-daily oral dosing",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       481.97,
+       3134.79,
+       742.59,
+       3134.79,
+       481.97,
+       3112.18,
+       742.59,
+       3112.18,
+       580.74,
+       3113.37,
+       645.01,
+       3113.37,
+       580.74,
+       3087.19,
+       645.01,
+       3087.19
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S2.2#p22}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S2#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (ADM, RISK): Once-daily oral dosing is accurate, but \"simple\" implies ease that the PI does not fully show. Dosing involves a response-based reduction, multiple adverse-reaction dose-reduction steps, and adjustments with strong CYP3A inhibitors (P35).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       481.97,
+       3134.79,
+       742.59,
+       3134.79,
+       481.97,
+       3112.18,
+       742.59,
+       3112.18,
+       580.74,
+       3113.37,
+       645.01,
+       3113.37,
+       580.74,
+       3087.19,
+       645.01,
+       3087.19
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "OPTIC trial: Optimize ICLUSIG [ponatinib] efficacy with a response-based dosing strategy1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       232.15,
+       6256.59,
+       632.85,
+       6256.59,
+       232.15,
+       6229.56,
+       632.85,
+       6229.56,
+       187.63,
+       6229.56,
+       674.19,
+       6229.56,
+       187.63,
+       6200.94,
+       674.19,
+       6200.94
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-40#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S12.2#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Optimize efficacy\" implies the response-based strategy improves efficacy, but the PI describes this dosing regimen without any comparison showing it is better. The PI also reports that higher exposure is linked to more adverse reactions, including AOEs, and the claim says nothing about risk.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       232.15,
+       6256.59,
+       632.85,
+       6256.59,
+       232.15,
+       6229.56,
+       632.85,
+       6229.56,
+       187.63,
+       6229.56,
+       674.19,
+       6229.56,
+       187.63,
+       6200.94,
+       674.19,
+       6200.94
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG achieved and maintained a clinically meaningful depth of response with a 45 mg 15 mg dose reduction upon achievement of s1% CR:ABL1 In patients with CP-CML",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       216.25,
+       6192.99,
+       647.16,
+       6192.99,
+       216.25,
+       6172.32,
+       647.16,
+       6172.32,
+       221.02,
+       6181.86,
+       642.39,
+       6181.86,
+       221.02,
+       6161.19,
+       642.39,
+       6161.19
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC, QNT): \"Achieved and maintained a clinically meaningful depth of response\" implies broad, durable benefit. The PI shows only 62% of patients who reduced the dose maintained response for at least 90 days, and 64% of those 28 for one year, with no median duration reached. \"Clinically meaningful\" is not a characterization the PI makes.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       216.25,
+       6192.99,
+       647.16,
+       6192.99,
+       216.25,
+       6172.32,
+       647.16,
+       6172.32,
+       221.02,
+       6181.86,
+       642.39,
+       6181.86,
+       221.02,
+       6161.19,
+       642.39,
+       6161.19
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "OPTIC TRIAL DESIGN: Utilizing a response-based dosing strategy with ICLUSIG",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       6021.26,
+       718.72,
+       6021.26,
+       69.96,
+       5997.41,
+       718.72,
+       5997.41
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-40#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PATIENT CHARACTERISTICS REVEAL HIGH TKI RESISTANCE AND MUTATIONS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       5614.2,
+       701.22,
+       5614.2,
+       69.96,
+       5590.35,
+       701.22,
+       5590.35
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, OTHER): The headline characterizes the population as having 'high TKI resistance and mutations', but the PI table shows 44% had kinase domain mutations (P14) and does not frame the population this way. The heading generalizes beyond what the PI reports and the trial (OPTIC) is not named in the claim.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       5614.2,
+       701.22,
+       5614.2,
+       69.96,
+       5590.35,
+       701.22,
+       5590.35
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "98% of participants were resistant to their prior therapy²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       189.22,
+       4730.12,
+       289.39,
+       4730.12,
+       189.22,
+       4669.7,
+       289.39,
+       4669.7,
+       289.39,
+       4728.53,
+       615.36,
+       4728.53,
+       289.39,
+       4706.27,
+       615.36,
+       4706.27,
+       287.8,
+       4707.86,
+       364.13,
+       4707.86,
+       287.8,
+       4679.24,
+       364.13,
+       4679.24
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p60}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "99% were heavily pretreated with TKIs2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       195.58,
+       4629.95,
+       286.21,
+       4629.95,
+       195.58,
+       4582.24,
+       286.21,
+       4582.24,
+       286.21,
+       4623.58,
+       554.94,
+       4623.58,
+       286.21,
+       4596.55,
+       554.94,
+       4596.55
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p58}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (OTHER): The 99% figure in the PI is for ECOG performance status 0 or 1, not prior TKI treatment. The PI passages provided do not report a 99% 'heavily pretreated' figure, so the number appears to be taken from a different row; the indication requires at least two prior kinase inhibitors, but 'heavily pretreated' with 99% is not shown here.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       195.58,
+       4629.95,
+       286.21,
+       4629.95,
+       195.58,
+       4582.24,
+       286.21,
+       4582.24,
+       286.21,
+       4623.58,
+       554.94,
+       4623.58,
+       286.21,
+       4596.55,
+       554.94,
+       4596.55
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "44% of participants had mutations in BCR::ABL2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       197.17,
+       4536.13,
+       284.62,
+       4536.13,
+       197.17,
+       4493.2,
+       284.62,
+       4493.2,
+       286.21,
+       4532.95,
+       615.36,
+       4532.95,
+       286.21,
+       4504.33,
+       615.36,
+       4504.33
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p61}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG 45 mg→ 15 mg: The path to maximizing benefit and mitigating risk1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       4450.27,
+       696.45,
+       4450.27,
+       69.96,
+       4426.42,
+       696.45,
+       4426.42
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-40#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "IKLUSIG demonstrated response rates (≤1% BCR:ABL1°) at 12 months, irrespective of mutation status2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       4410.51,
+       535.86,
+       4410.51,
+       69.96,
+       4391.43,
+       535.86,
+       4391.43
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p76}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Results from OPTiC demonstrate a benefi in a highil esistant CP-CMI, population across dosing cohorts.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       4389.84,
+       782.32,
+       4389.84,
+       68.37,
+       4365.99,
+       782.32,
+       4365.99
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p50}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The claim says a benefit was demonstrated 'across dosing cohorts', but the PI describes efficacy results only for the 45 mg starting dose cohort and reports no results for the 30 mg or 15 mg cohorts. The PACE data in P29 to P32 are from a different trial.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       4389.84,
+       782.32,
+       4389.84,
+       68.37,
+       4365.99,
+       782.32,
+       4365.99
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "However, optimal benefitrisk outcomes occurred in the cohort with a 45 mg starting dose that reduced to 15 mg upon achievement of ≤1% BCR:ABL10",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       4389.84,
+       782.32,
+       4389.84,
+       68.37,
+       4365.99,
+       782.32,
+       4365.99,
+       68.37,
+       4373.94,
+       787.09,
+       4373.94,
+       68.37,
+       4351.68,
+       787.09,
+       4351.68
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p50}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-12#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (SUP, EFF): The PI recommends the 45 mg to 15 mg regimen but does not report efficacy or safety for the other cohorts, so it provides no comparison showing 'optimal benefit-risk outcomes'. The claim is a comparative superiority statement the PI does not support.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       4389.84,
+       782.32,
+       4389.84,
+       68.37,
+       4365.99,
+       782.32,
+       4365.99,
+       68.37,
+       4373.94,
+       787.09,
+       4373.94,
+       68.37,
+       4351.68,
+       787.09,
+       4351.68
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "The recommended starting dose is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR:ABL1,",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       4373.94,
+       787.09,
+       4373.94,
+       68.37,
+       4351.68,
+       787.09,
+       4351.68,
+       69.96,
+       4356.45,
+       760.06,
+       4356.45,
+       69.96,
+       4338.96,
+       760.06,
+       4338.96
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-12#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dose of 30 mg or 45 mg orally once daly.:",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       4356.45,
+       760.06,
+       4356.45,
+       69.96,
+       4338.96,
+       760.06,
+       4338.96,
+       69.96,
+       4343.73,
+       356.18,
+       4343.73,
+       69.96,
+       4323.06,
+       356.18,
+       4323.06
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-12#p9}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "44%a (95% Cl: 32, 57)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       306.89,
+       4246.74,
+       403.88,
+       4246.74,
+       306.89,
+       4192.67,
+       403.88,
+       4192.67,
+       300.52,
+       4206.98,
+       397.52,
+       4206.98,
+       300.52,
+       4181.54,
+       397.52,
+       4181.54
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (QNT): The PI reports the overall ≤1% BCR::ABL1 rate as 44% with a 95% CI of (34%, 55%). The claim pairs 44% with a CI of 32, 57, which matches the PI's interval for patients without T315I (32%, 57%) rather than the overall population, so the interval is mismatched to the figure.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       306.89,
+       4246.74,
+       403.88,
+       4246.74,
+       306.89,
+       4192.67,
+       403.88,
+       4192.67,
+       300.52,
+       4206.98,
+       397.52,
+       4206.98,
+       300.52,
+       4181.54,
+       397.52,
+       4181.54
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "44%ab (95% CI: 24,65)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       537.45,
+       4245.15,
+       631.26,
+       4245.15,
+       537.45,
+       4194.26,
+       631.26,
+       4194.26,
+       529.5,
+       4206.98,
+       621.72,
+       4206.98,
+       529.5,
+       4181.54,
+       621.72,
+       4181.54
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p71}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "DURABLE RESPONSE WAS OBSERVED AT A REDUCED DOSE OF 15 mg²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       3928.72,
+       648.75,
+       3928.72,
+       68.37,
+       3901.69,
+       648.75,
+       3901.69
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The headline 'durable response' implies lasting benefit broadly, but the PI reports only that 62% of the 45 patients who dose-reduced maintained response for at least 90 days, and the median duration was not reached. A 90-day maintenance among a subset who reduced dose is a short window to call durable.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       68.37,
+       3928.72,
+       648.75,
+       3928.72,
+       68.37,
+       3901.69,
+       648.75,
+       3901.69
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Median duration of follow up in the 45 mg-15 mg arm was 27.0 months2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       3888.97,
+       405.47,
+       3888.97,
+       69.96,
+       3868.3,
+       405.47,
+       3868.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p50}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "62% of patients (n=28/45) maintained response at a reduced dose of 15 mg2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       228.97,
+       3796.74,
+       345.05,
+       3796.74,
+       228.97,
+       3725.19,
+       345.05,
+       3725.19,
+       387.98,
+       3807.87,
+       655.11,
+       3807.87,
+       387.98,
+       3787.2,
+       655.11,
+       3787.2,
+       389.57,
+       3790.38,
+       561.3,
+       3790.38,
+       389.57,
+       3769.71,
+       561.3,
+       3769.71
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "100% of patients (n=28/28) who maintained ≤1% BCR-ABL1 at 15 mg did so for ≥90 days²",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       389.57,
+       3769.71,
+       594.69,
+       3769.71,
+       389.57,
+       3750.63,
+       594.69,
+       3750.63,
+       389.57,
+       3752.22,
+       623.31,
+       3752.22,
+       389.57,
+       3733.14,
+       623.31,
+       3733.14,
+       387.98,
+       3737.91,
+       521.55,
+       3737.91,
+       387.98,
+       3712.47,
+       521.55,
+       3712.47
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-91#p91}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI does not report '100% of patients (28/28)'; the 90-day figure is the definition of the 62% (28/45) who maintained response. Presenting 28/28 as 100% is circular and implies every patient sustained response, while the PI shows 62% of the 45 who reduced dose and only 64% of those 28 maintained response for at least one year.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       389.57,
+       3769.71,
+       594.69,
+       3769.71,
+       389.57,
+       3750.63,
+       594.69,
+       3750.63,
+       389.57,
+       3752.22,
+       623.31,
+       3752.22,
+       389.57,
+       3733.14,
+       623.31,
+       3733.14,
+       387.98,
+       3737.91,
+       521.55,
+       3737.91,
+       387.98,
+       3712.47,
+       521.55,
+       3712.47
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF): The claim is a heading for Kaplan-Meier OS and PFS curves from OPTIC. None of the listed passages (pharmacokinetics, fertility, pregnancy, dosing) report OS or PFS for OPTIC, and the PI does not describe these endpoints; the curves would need to be checked against the OPTIC publication or study report.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       69.96,
+       3570.95,
+       709.17,
+       3570.95,
+       69.96,
+       3548.69,
+       709.17,
+       3548.69,
+       69.96,
+       3548.69,
+       168.55,
+       3548.69,
+       69.96,
+       3524.84,
+       168.55,
+       3524.84
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In PACE, ICLUSIG demonstrated durable efficacy in CML",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       166.96,
+       3194.1,
+       701.22,
+       3194.1,
+       166.96,
+       3170.25,
+       701.22,
+       3170.25
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p32}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The claim says ICLUSIG showed durable efficacy in CML broadly, but the PI reports durability only for CP-CML (medians of MCyR and MMR not reached) from a single-arm, open-label trial. The PI reports no durability result for AP-CML or BP-CML, where treatment durations were short.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       166.96,
+       3194.1,
+       701.22,
+       3194.1,
+       166.96,
+       3170.25,
+       701.22,
+       3170.25
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PACE 5-year data in CML: ICLUSIS (ponatinia) delilvered deep and durable efficacy\"",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       303.44,
+       7578.16,
+       560.78,
+       7578.16,
+       303.44,
+       7551.28,
+       560.78,
+       7551.28,
+       289.99,
+       7539.75,
+       572.31,
+       7539.75,
+       289.99,
+       7520.55,
+       572.31,
+       7520.55
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Deep and durable efficacy\" in CML is broader than the PI shows. Durability data (median not reached) apply to CP-CML responders from a single-arm, open-label trial, and \"deep\" is not a PI-defined term; MMR was 40% overall in CP-CML.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       303.44,
+       7578.16,
+       560.78,
+       7578.16,
+       303.44,
+       7551.28,
+       560.78,
+       7551.28,
+       289.99,
+       7539.75,
+       572.31,
+       7539.75,
+       289.99,
+       7520.55,
+       572.31,
+       7520.55
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In PACE, patients received a starting dose of ICLUSIG 45 mg arlyonce daly",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       67.22,
+       7305.45,
+       731.71,
+       7305.45,
+       67.22,
+       7282.41,
+       731.71,
+       7282.41
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-41#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CF-CML patients in the PACE trial had highly-reoistamt diowe-80% of patients wene nesistant to prior TKI therapy and 24% had at least one BCl:-ABL1 mutation=",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       67.22,
+       6664.01,
+       754.75,
+       6664.01,
+       67.22,
+       6642.88,
+       754.75,
+       6642.88,
+       71.06,
+       6646.73,
+       124.83,
+       6646.73,
+       71.06,
+       6629.44,
+       124.83,
+       6629.44
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The PI does not report the 80% resistant or 24% BCR-ABL1 mutation figures for the CP-CML subgroup (n=270); the passages listed address eligibility and dosing only. The figures would need to be checked against the PACE publication or the full baseline table.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       67.22,
+       6664.01,
+       754.75,
+       6664.01,
+       67.22,
+       6642.88,
+       754.75,
+       6642.88,
+       71.06,
+       6646.73,
+       124.83,
+       6646.73,
+       71.06,
+       6629.44,
+       124.83,
+       6629.44
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "AT ENROLLMENT, FEW STUDY PATIENTS HAD PREVIOUSLY RESPONDED TO A PRIOR TKP3",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       6014.88,
+       758.59,
+       6014.88,
+       71.06,
+       5991.84,
+       758.59,
+       5991.84,
+       67.22,
+       5997.6,
+       113.31,
+       5997.6,
+       67.22,
+       5966.87,
+       113.31,
+       5966.87
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p17}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (EFF): The PI does not report best response to prior TKI therapy (26% MCyR or better, 3% MMR), so these figures cannot be checked against it. The PI gives only that 88% of the efficacy population was resistant to a prior kinase inhibitor; the baseline data would need to be verified against the PACE publication.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       6014.88,
+       758.59,
+       6014.88,
+       71.06,
+       5991.84,
+       758.59,
+       5991.84,
+       67.22,
+       5997.6,
+       113.31,
+       5997.6,
+       67.22,
+       5966.87,
+       113.31,
+       5966.87
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "IN PACE, TKI-RESISTANT PATIENTS ACHIEVED DEEP, CLINICALLY SIGNIFICANT RESPONSES AND HIGH RATES OF MMR1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       5619.26,
+       708.66,
+       5619.26,
+       71.06,
+       5594.3,
+       708.66,
+       5594.3,
+       71.06,
+       5596.22,
+       399.46,
+       5596.22,
+       71.06,
+       5573.17,
+       399.46,
+       5573.17
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p34}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The claim calls MMR rates \"high\" and responses \"deep, clinically significant,\" but the PI reports MMR in 40% overall (35% in the R/I cohort) from a single-arm trial. The PI includes no clinical significance or depth characterization.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       5619.26,
+       708.66,
+       5619.26,
+       71.06,
+       5594.3,
+       708.66,
+       5594.3,
+       71.06,
+       5596.22,
+       399.46,
+       5596.22,
+       71.06,
+       5573.17,
+       399.46,
+       5573.17
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Proven long-term benefit in patients with TKI-resistant CP-CML (n=267)1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       140.2,
+       5555.89,
+       724.03,
+       5555.89,
+       140.2,
+       5530.92,
+       724.03,
+       5530.92
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): \"Proven long-term benefit\" overstates a single-arm, open-label trial that reports response rates (MCyR 55%, MMR 40%) and a median duration not yet reached; it provides no controlled evidence of clinical benefit such as survival.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       140.2,
+       5555.89,
+       724.03,
+       5555.89,
+       140.2,
+       5530.92,
+       724.03,
+       5530.92
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG ACHIEVED A DEEP AND DURABLE RESPONSE OVER 5 YEARS IN CP-CML, TKI-RESISTANT, AND T315I PATIENTS1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       69.14,
+       5239.0,
+       735.55,
+       5239.0,
+       69.14,
+       5215.96,
+       735.55,
+       5215.96,
+       71.06,
+       5215.96,
+       382.18,
+       5215.96,
+       71.06,
+       5192.91,
+       382.18,
+       5192.91
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p34}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim says a 'deep and durable response over 5 years' was achieved in CP-CML patients, implying most patients had lasting responses. The PI reports MCyR in 55% and MMR in 40% of patients, and the median duration of response was not reached, so durability for the group as a whole is not established.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       69.14,
+       5239.0,
+       735.55,
+       5239.0,
+       69.14,
+       5215.96,
+       735.55,
+       5215.96,
+       71.06,
+       5215.96,
+       382.18,
+       5215.96,
+       71.06,
+       5192.91,
+       382.18,
+       5192.91
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CONSISTENT ESTIMATED OS/PFS THROUGH YEAR 5, EVEN IN PATIENTS WITH A T315I MUTATION2",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       4712.79,
+       772.04,
+       4712.79,
+       71.06,
+       4689.74,
+       772.04,
+       4689.74,
+       69.14,
+       4691.66,
+       170.92,
+       4691.66,
+       69.14,
+       4666.7,
+       170.92,
+       4666.7
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p29}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The claim says OS and PFS were consistent through year 5, even in patients with a T315I mutation. The PI reports no OS or PFS estimates for PACE. It reports only response rates and notes that median durations of MCyR and MMR had not been reached, and PACE was a single-arm trial that cannot establish survival consistency.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       4712.79,
+       772.04,
+       4712.79,
+       71.06,
+       4689.74,
+       772.04,
+       4689.74,
+       69.14,
+       4691.66,
+       170.92,
+       4691.66,
+       69.14,
+       4666.7,
+       170.92,
+       4666.7
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG demonstrated long-term efficacy in the PACE trial",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       149.8,
+       4194.26,
+       714.42,
+       4194.26,
+       149.8,
+       4167.37,
+       714.42,
+       4167.37
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The claim states 'long-term efficacy' without qualification. The PI describes PACE as a single-arm, open-label trial that reports response rates, and the listed passages show no controlled long-term efficacy outcomes. Safety risks including AOEs in 26% of patients are not conveyed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       149.8,
+       4194.26,
+       714.42,
+       4194.26,
+       149.8,
+       4167.37,
+       714.42,
+       4167.37
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "ICLUSIG DEMONSTRATED EFFICACY IN AP- AND BP-CML PATIENTS WITH RESISTANT OR INTOLERANT ADVANCED DISEASE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       4065.58,
+       670.25,
+       4065.58,
+       71.06,
+       4042.54,
+       670.25,
+       4042.54,
+       71.06,
+       4040.62,
+       482.04,
+       4040.62,
+       71.06,
+       4021.41,
+       482.04,
+       4021.41
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p39}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC, IND): The PI reports major hematologic response of 57% in AP-CML and 31% in BP-CML in a single-arm, open-label trial. 'Demonstrated efficacy' without these rates and design limits, and without the PI indication wording (no other kinase inhibitors indicated), could overstate the evidence.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       4065.58,
+       670.25,
+       4065.58,
+       71.06,
+       4042.54,
+       670.25,
+       4042.54,
+       71.06,
+       4040.62,
+       482.04,
+       4040.62,
+       71.06,
+       4021.41,
+       482.04,
+       4021.41
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "PATIENTS IN PACE ACHIEVED AND SUSTAINED RESPONSES1",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       3612.35,
+       566.55,
+       3612.35,
+       71.06,
+       3589.3,
+       566.55,
+       3589.3
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p38}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-92#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT, SEC): 'Achieved and sustained responses' implies most patients had lasting responses. Responses were seen in a subset of patients in a single-arm, open-label trial; the nearby text gives median MaHR durations of 14 months in AP-CML and 6.5 months in BP-CML, which are not the sustained responses the wording suggests for all patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       71.06,
+       3612.35,
+       566.55,
+       3612.35,
+       71.06,
+       3589.3,
+       566.55,
+       3589.3
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "An established safety profile CP-CML",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       96.02,
+       3020.84,
+       409.06,
+       3020.84,
+       96.02,
+       2997.79,
+       409.06,
+       2997.79
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:S5.7#p1}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:16d804b6-4957-43ee-b18c-3b36ec37c5ac:v17:sec-42#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (RISK): 'An established safety profile' is an unqualified positive safety statement that minimizes the risks of ICLUSIG. The PI carries a boxed warning for arterial occlusive events, VTE, heart failure and hepatotoxicity, and reports frequent Grade 3 or 4 hematologic abnormalities such as platelet count decreased in 35% of CP-CML patients.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       96.02,
+       3020.84,
+       409.06,
+       3020.84,
+       96.02,
+       2997.79,
+       409.06,
+       2997.79
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (ADM, SUP): The claim describes a 'distinct' inhibitory mechanism in CP-CML. None of the listed passages describes ponatinib's mechanism of action or compares it with other TKIs, so the claim would need to be checked against the PI's Mechanism of Action section (12.1) and supporting literature.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       472.44,
+       3020.84,
+       752.83,
+       3020.84,
+       472.44,
+       2997.79,
+       752.83,
+       2997.79,
+       472.44,
+       2997.79,
+       750.91,
+       2997.79,
+       472.44,
+       2974.74,
+       750.91,
+       2974.74
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

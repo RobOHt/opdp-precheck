@@ -1,0 +1,1268 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js"
+7:"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js"
+8:I[22016,["$2","$6","$7"],""]
+1d:"ViewportBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$2"],"$1f"]
+21:"$Sreact.suspense"
+22:I[27201,["$2"],"IconMark"]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"container container-wide case-head","children":[["$","p",null,{"className":"breadcrumb","children":[["$","$L8",null,{"href":"/cases/","children":"Cases"}]," / ","KRAZATI"]}],["$","h1",null,{"children":["KRAZATI"," ",["$","span",null,{"className":"generic","children":["(","adagrasib",")"]}]]}],["$","ul",null,{"className":"meta-line","children":[["$","li",null,{"children":"Untitled letter"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"August 1, 2024"}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"Mirati Therapeutics Inc., a Bristol Myers Squibb Co."}],["$","li",null,{"aria-hidden":"true","children":"·"}],["$","li",null,{"children":"HCP webpage"}]]}],["$","p",null,{"className":"small muted","style":{"margin":"8px 0 0","maxWidth":"60em"},"children":"The \"KRYSTAL-1 Efficacy\" webpage of the KRAZATI healthcare provider website (US-KRA-22-00152), with its ORR, DCR, Intracranial ORR, OS, PFS and DOR tabs."}],["$","div",null,{"className":"source-links","children":[["$","a",null,{"href":"https://www.fda.gov/media/180633/download","target":"_blank","rel":"noreferrer","children":"FDA letter (PDF)"}],[["$","a","https://www.fda.gov/media/180634/download",{"href":"https://www.fda.gov/media/180634/download","target":"_blank","rel":"noreferrer","children":["Exhibit FDA published",""]}]],["$","a",null,{"href":"#label-heading","children":["Label: ","KRAZATI"," version ",8,", effective June 27, 2024"]}]]}],null,null,["$","div",null,{"className":"summary-strip","children":[["$","section",null,{"className":"summary-box","aria-labelledby":"sum-check","children":[["$","h2",null,{"id":"sum-check","children":["Pre-MLR check",""]}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":19}]," ",["$","span",null,{"className":"badge badge-must_fix","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","path",null,{"d":"M5.2 1h5.6L15 5.2v5.6L10.8 15H5.2L1 10.8V5.2z","fill":"currentColor"}],["$","path",null,{"d":"M8 4.2v4.6","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}],["$","circle",null,{"cx":"8","cy":"11.4","r":"1.05","fill":"#fff"}]]}],"Must fix"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":11}]," ",["$","span",null,{"className":"badge badge-review","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":["$L11","$L12","$L13"]}],"Review"]}]]}],"$L14"]}]]}],"$L15","$L16"]}],"$L17"]}],"$L18"],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"id","t":"d","k":"2024-08-01_KRAZATI_180633","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"cases","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L8",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L8",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"KRAZATI (August 1, 2024) · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"KRAZATI: the HCP webpage FDA cited, checked claim by claim against the pinned label."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L22","4",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$a"}},"u":"$@24","b":"dpSfixTgIp6TFtWLxYSfM"}
+25:I[96094,["$2","$6","$7"],"CaseWorkspace"]
+27:I[97367,["$2"],"OutletBoundary"]
+11:["$","path",null,{"d":"M8 1.2 15.2 14H.8z","fill":"currentColor"}]
+12:["$","path",null,{"d":"M8 5.6v4","stroke":"#fff","strokeWidth":"1.7","strokeLinecap":"round"}]
+13:["$","circle",null,{"cx":"8","cy":"11.9","r":"0.95","fill":"#fff"}]
+14:["$","li",null,{"children":[["$","strong",null,{"children":5}]," ",["$","span",null,{"className":"badge badge-pass","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Pass"]}]]}]
+15:["$","section",null,{"className":"summary-box","aria-labelledby":"sum-letter","children":[["$","h2",null,{"id":"sum-letter","children":"Against the FDA letter"}],["$","ul",null,{"className":"summary-counts","children":[["$","li",null,{"children":[["$","strong",null,{"children":[6,["$","span",null,{"className":"small muted","style":{"fontWeight":400},"children":[" of ",7]}]]}]," ",["$","span",null,{"className":"badge badge-caught","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m4.8 8.2 2.2 2.2 4.2-4.6","stroke":"#fff","strokeWidth":"1.8","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"}]]}],"Caught"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":1}]," ",["$","span",null,{"className":"badge badge-missed","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"7","fill":"currentColor"}],["$","path",null,{"d":"m5.4 5.4 5.2 5.2m0-5.2-5.2 5.2","stroke":"#fff","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Missed"]}]]}],["$","li",null,{"children":[["$","strong",null,{"children":1}]," ",["$","span",null,{"className":"badge badge-not_assessed","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","children":[["$","circle",null,{"cx":"8","cy":"8","r":"6.2","fill":"none","stroke":"currentColor","strokeWidth":"1.6"}],["$","path",null,{"d":"M5 8h6","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round"}]]}],"Not assessed"]}]]}]]}]]}]
+16:["$","section",null,{"className":"summary-box","aria-labelledby":"sum-run","children":[["$","h2",null,{"id":"sum-run","children":"Run"}],["$","p",null,{"className":"small","style":{"margin":0},"children":["claude-sonnet-5-5 judge",", ","10 model calls",", $0.54","."," ",""]}],["$","ol",null,{"className":"run-steps","aria-label":"Pipeline steps in order","children":[["$","li","extract-0",{"children":["extract",""]}],["$","li","retrieve-1",{"children":["retrieve",""]}],["$","li","measure-2",{"children":["measure",""]}],["$","li","judge-3",{"children":["judge",""]}],["$","li","verify-4",{"children":["verify",""]}],["$","li","judge-5",{"children":["judge",""]}],["$","li","verify-6",{"children":["verify",""]}],["$","li","risk-7",{"children":["risk",""]}],["$","li","assemble-8",{"children":["assemble",""]}]]}],["$","p",null,{"className":"tiny muted","style":{"margin":"6px 0 0"},"children":["Evaluation run ","final-sonnet",", pipeline ","0.1.0","."]}]]}]
+17:["$","details",null,{"className":"case-note","children":[["$","summary",null,{"children":"Notes on this case from the gold set"}],["$","p",null,{"children":"Exhibit is a 12 page PDF with no text layer (OCR only). The intracranial ORR claim rests on post hoc analysis details (prior brain radiation) that the PI does not contain."}]]}]
+26:Tc0c2,KRAZATI
+(adagrasib)ı
+200 mg
+TABLETS
+NSCLC
+SWITCH INDICATIONS
+KRAS G12C in NSCLC
+V
+OTHER NSCLC
+KRAZATI MOA
+Clinical Data
+Dosage
+Resources & Support
+Study Design
+• Efficacy
+Safety
+STAY CONNECTED
+IMPORTANT SAFETY INFORMATION
+PRESCRIBING INFORMATION
+REFERENCES
+VISIT PATIENT SITE
+KRYSTAL-1 EFFICACY
+Scroll to see the efficacy of KRAZATI.
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patients using supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Withhold, reduce the dose, or permanently discontinue
+INDICATION
+KRAZATI is indicated for the treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+This indication is approved under accelerated approval based on objective
+re sponse rate (ORR) and duration of response (DOR). Continued approval for this
+KRAZATI"
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+Primary endpoint
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+REGISTRATIONAL PHASE 2 COHORT
+43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE³0
+STAY CONNECTED
+DOR
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+43% ORR*
+(n=112; 95% CI: 34-53)
+58% HAD A RESPONSE DURATION OF ≥6 MONTHS³0
+Median time to response was 1.4 months
+(range: 0.9-7.2)51
+At data cutoff, treatment was ongoing in 50%
+(24/48) of patients who experienced aresponse
+Median DOR: 8.5 months(95% CI: 6.2-13.8)30
+Median OS: 12.6 months (95% CI: 9.2-19.2)³
+Median PFS: 6.5 months (95% CI: 4.7–8.4)
+Single-arm trials do not adequately characterize time-to-event endpoints such as OS and
+PFS. Thus, these data from KRYSTAL-1 cannot be interpreted as having OS and PFS benefit.
+CATEGORY 2A
+NCCN
+RECOMMENDED
+NCCN Qul dellness
+(KRAZA)s qunt
+therapy option for
+metast atle NSOLC
+after progresd on
+(Category 2A))
+O
+*Tumorresponse was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021 (median foll ow-up: 12.9m onths). Data cutoff for 0S: January15, 2022 (median follow-up: 15.8 months) Additional follow-up planned.
+Included inthis analysis were patientslost to fdlow-up(15%)who werenotevaluated.
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever) during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI andthe relatedlogo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+1
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S.residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE33
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stabie Disease
+Partial Response
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S. residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stable Disease
+37°
+Partial Response
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, withmore
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myers Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S.residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stable Disease
+Partial Response
+42%
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, asindicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S. residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+a
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stable Disease
+Partial Response
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S. residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE33
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stable Disease
+Partial Response
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S. residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+STAY CONNECTED
+DOR
+PER BL LINE
+20
+-20 -
+-40 –
+-60
+-80
+-100
+REGISTRATIONAL PHASE 2 COHORT
+DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*
+Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.
+Median follow-uptime was 12.9 months*
+75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3
+PATIENTS WITH MEASURABLE DISEASE AT BASELINE
+Click a button to see
+the best tumor response
+Stabie Disease
+37%
+Partial Response
+42%
+Complete Response
+Progressive Disease
+Secondline provides the first opportunity to target KRAS G12C with KRAZATI.
+*Tumor response was assessed by BICR. Phase 2 data cutoff: Oçtober 15, 2021. Additional follow-up planned.
+BICR=blinded independe nt ce ntral review; Cl=confidence interval; DCR=disease control rate.
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+O
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, withmore
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myers Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S.residents 18 years of age or older.
+KRAZATI"
+(adagrasib)ı
+I 2
+KRAS G12C in NSCLC
+V
+NSCLC
+SWITCH INDICATIONS
+THE NSIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Ihtracranial ORR
+Post hoç analysis
+os
+Resources & Suppart
+PFS
+STAY CONNECTED
+DOR
+POST HOC ANALYSIS
+33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES³1
+MPORTANT SAFETY INFORMATION
+PRESCRBING INFORMATION
+REBRANCES
+VISIT PATIENT SITE
+INTRACRANIAL
+33% ORR*
+(n-33; 95% Cl: 18.0-51.8)
+Post hoc subgroup analysis of KRAS G12C-mutatedNSCLC patients
+with stable, adequately treated brain metastases (n=42).*
+Median follow-uptime was 15.4 months.
+Data cutoff: December 31, 2021
+INTRACRANIAL DCR IN PATIENTS WITH
+BRAIN METASTASES: 85% (n=33: 95% CF 68–95)23
+Patients identified by BICR as having brain metastases at baseline were evaluated by mRANO-BM;
+33 were considered radiographically evaluable (ie, with ≥1 on-study scan).†
+INTRACRANIAL ORR AND DCR CANNOT BE ATTRIBUTED TO KRAZATI ALONE, GIVEN BRAIN METASTASES WERE PREVIOUSLY
+TREATED, SOME WITH RECENT PRIOR RADIATION. THESE RESULTS SHOULD BE INTERPRETED WITH CAUTION.
+CATEGORY 2A
+NCCN
+RECOMMENDED
+NCCN Quldelino s for ONS
+adagr aslb (KRAZATI) as a
+for pati ents with KRAS
+NSCLC with brain
+metast ases (Category
+2AL2
+*Patients wereeligible if brainmetastases were adequately treated and patients were neurologically stable ≥2 weeks prior toenrollment withoutthe use of çortiçosteroids or were on à stable or decreasing dose of
+0mg daily prednisone (orequivalent).
+Modifiçations to RAN0-BM indluded≥5mm lesions, corticosteroiduse monitared per concomitant mediçations, and EC00 PS ratherthan Karnofsky Performançe Sçale).
+BICR=blinded independent centralreview; Cl=çonfidençe interval; CNS-central nervous system; DCR-disease controlrate; ECOG PS=Eastem Cooperative Onçology Group Perfomânçe Status; mRANO-BM=modified
+Response Assessment inNeuro-Onçology BrainMetastases; NCCN=National Comprehensive Cançer Network; NSCLC=nor- Small cell lung cânçer; ORR=objectiveresponse rate.
+SAFETY→
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+GastrointestinalAdverse Reaçtions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patients using supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Withhold, reduce the dose, or permanently discontinue
+KRAZATI başed on severity
+QTçInterval Prolongation
+KRAZATI can cause QTcinterval prolongation, which can increase the risk for ventricular
+tachyarrhythmias(eg, torsades de pointes)or sudden death
+Avoid concomitant use of KRAZATI with other products with a known potential to prolong the
+QTc interval. Avoid use of KRAZATIin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and electrolytes prior to starting KRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalities, and in patients who are taking medications that are known to prolong the QT
+inter val. Withhold, reduce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxiçity
+KRAZATI can cause hepatotoxicity, which may lead to drug-inducedliver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin) prior to
+the start of KRAZATI, and monthly for 3 months or as clinically indicated, with more
+frequent testing in patients who develop transaminase elevations. Reduce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitiallung disease (ILDypneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+Themost common adverse reactionsin NSCLC patients(≥20%)are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+inter val prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproduçtive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males of reproductive potential
+Please see Full Prescribing Ihformation.
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined
+by anFDA-approved test, who have received at least one prior systemic therapy.
+This indication is approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingent upon verification and description of a clinical
+benefitin a confirmatorytrial(s).
+Bristol Myers Squibb
+⑤ 2024 Mirati Therapéutics, Inc., a Bristol Myers Squibb company.
+KRAZATIº andthe related logo aréregisteredtrademarks ofMirati Therapéutics, Inc.
+US-KRA-22-00152 v8 B/24
+LEGAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+7
+This wębsitę is intended for U.S. residęnts 18years of age of older.
+KRAZATI"
+(adagrasib)ı
+I 2
+KRAS G12C in NSCLC
+V
+NSCLC
+SWITCH INDICATIONS
+THE NSIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+OS
+Descriptive analysis
+Resources & Suppart
+PFS
+STAY CONNECTED
+DOR
+MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS32
+MPORTANT SAFETY INFORMATION
+PRESCRBING INFORMATION
+REFERENCES
+VISIT PATIENT SITE
+Surabbail praiy
+0.8
+0.6
+0.4 -
+0.2
++ Censored
+0
+No.
+at risk
+132
+111
+6
+85
+9
+70
+14.1
+MONTHS
+(N=132: 95% CI: 9.2-19.2)
+Median follow-up time was 15.9 months.
+Data cutoff: January 15, 2022
+12
+15
+18
+Time (months)
+39
+59
+19
+21
+24
+27
+30
+5
+0
+Single-arm trials do not adequately characterize time-to-eventendpoints such as OS. Thus, these data from KRY STAL-1 cannot be interpreted as having OS benefit.
+Cl=çonfidençe interval; OS=overall șurvival.
+SAFETY→
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reaçtions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patients using supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Withhold, reduce the dose, or permanently discontinue
+KRAZATI başed on severity
+OTçInterval Prolongation
+KRAZATI can cause QTcinterval prolongation, which can increase the risk for ventricular
+tachyarrhythmias(eg, torsades de pointes)or sudden death
+Avoid concomitant use of KRAZATI with other products with a known potential to prolong the
+QTc interval. Avoid use of KRAZATIin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and electrolytes prior to starting KRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalities, and in patients who are taking medications that are known to prolong the QT
+inter val. Withhold, reduce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxiçity
+KRAZATI can cause hepatotoxicity, which may lead to drug-inducedliver injury and
+hepatitis
+Monitor liver laboratory tests(AST, ALT, alkaline phosphatase, and total bilirubin) prior to
+the start of KRAZATI, and monthly for 3 months or as clinically indicated, with more
+frequent testing in patients who develop transaminase elevations. Reduce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitiallung disease (ILDypneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+Themost common adverse reactionsin NSCLC patients(≥20%)are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decreased appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+inter val prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproduçtive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males of reproductive potential
+Please see Full Prescribing Ihformation.
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined
+by anFDA-approved test, who have received at least one prior systemic therapy.
+This indication is approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingent upon verification and description of a clinical
+benefitin a confirmatorytrial(s).
+Bristol Myers Squibb
+⑥ 2024 Mirati Therapéutics, Inc., a Bristol Myers Squibb company.
+KRAZATIº andthe related logo aréregisteredtrademarks ofMirati Therapeutics, Inc.
+US-KRA-22-00152 v8 B/24
+LEGAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+7
+This wębsitę is intended for U.S. residęnts 18years of age of older.
+KRAZATI"
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+PFS
+Descriptive andysis
+STAY CONNECTED
+DOR
+MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS32
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VISIT PATENT SITE
+0.8
+PFSabaoil ihy
+0.6
+0.4
+0.2
+0
++ Censored
+3
+No.
+at risk 128
+83
+54
+38
+12
+15
+Time (months)
+21
+13
+18
+5
+21
+3
+24
+2
+27
+0
+6.9
+MONTHS
+(n=128: 95% CI: 5.4-8.7)
+Data cutoff: October 15, 2021
+Single-armtrials do nct adequstely characterize time-to-event endpoints such as PFS. Thus, these data fromKRYSTAL-1 cannot be interpreted as having PFS benefit.
+Cl=çonfide nce interval; PF 9=progresslon-free survival.
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, as indicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking me dications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squib company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S.residents 18 years of age or older.
+KRAZATI
+(adagrasib)ı
+KRAS GI2C in NSCLC
+V
+NSCLC
+SWITCH INDICATION8
+OIER NOXIC
+ORR
+DCR
+KRAZATI MOA
+Clinical Data
+Dosage
+Intracranial ORR
+os
+Resources & Support
+STAY CONNECTED
+PFS
+DOR
+Descriptive andysis
+DESCRIPTIVE ANALYSIS
+MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS32
+IMPORTANT SAFETY INFORMATION
+PRESCAING INFORMATION
+REFERENCES
+VIST PATENT SITE
+1.0
+Suraal pity
+0.8-
+0.6-
+0.4-
+0.2-
++ Censored
+0
+No.
+at risk
+55
+3
+48
+12
+15
+6
+9
+Duration of Response (months)
+35
+24
+14
+8
+18
+3
+21
+0
+24
+12.5MONTHS
+(n=55; 95% CI: 7.0-15.6)
+Data cutoff: October 15, 2021
+Cl=confidençeinterval; DOR=duration ofresponse.
+SAFETY →
+IMPORTANT SAFETY INFORMATION
+WARNINGS AND PRECAUTIONS
+Gastrointestinal Adverse Reactions
+KRAZATI can cause severe gastrointestinal adverse reactions
+Monitor and manage patientsusing supportive care, including antidiarrheals, antiemetics, or
+fluid replacement, asindicated. Wit hhold, reduce the dose, or permanently discontinue
+KRAZATI based on severity
+OTe Interval Prolongation
+KRAZATI can cause QTcinterval prolongation, which canincrease the risk for ventricular
+tachyarrhythmias (eg, torsades de pointes) or sudden death
+Avoid concomitant use of KRAZATI wit h other produ cts with a known potential to prolong the
+QTc interval. Avoid use of KRAZATlin patients with congenital long QT syndrome and in
+patients with concurrent QTc prolongation
+Monitor ECGs and ele ctrolytes prior to startingKRAZATI, during concomitant use, and as
+clinically indicatedin patients with congestive heart failure, bradyarrhythmias, electrolyte
+abnormalitie s, and in patients who are taking medications that are known to prolong the QT
+interval. Withhold, re duce the dose, or permanently discontinue KRAZATI, depending on
+severity
+Hepatotoxicity
+KRAZATI can cause hepatotoxicity, which may lead to drug-induced liver injury and
+hepatitis
+Monitor liver laboratory tests (AST, ALT, alkaline phosphatase, and total bilirubin)prior to
+the start of KRAZATI, and monthly for 3months or as clinically indicated, with more
+fre quent testing in patients who develop transaminase elevations. Re duce the dose,
+withhold, or permanently discontinue KRAZATI based on severity
+Interstitial Lung Disease/Pneumonitis
+KRAZATI can cause interstitial lung disease (ILDYpneumonitis, which can be fatal
+Monitor patients for new or worseningrespiratory symptoms indicative of ILD/pneumonitis
+(eg, dyspnea, cough, fever)during treatment with KRAZATI
+Withhold KRAZATI in patients with suspected ILD/pneumonitis and permanently
+discontinue KRAZATI if no other potential causes of ILD/pneumonitis are identified
+ADVERSE REACTIONS
+The most common adverse reactionsin NSCLC patients(≥20%) are diarrhea, nausea,
+fatigue, vomiting, musculoskeletal pain, hepatotoxicity, renal impairment, dyspnea, edema,
+decre ase d appetite, cough, pneumonia, dizziness, constipation, abdominal pain, and QTc
+interval prolongation
+USE IN SPECIFIC POPULATIONS
+Females and Males of Reproductive Potential
+Infertility: Based on findings from animal studies, KRAZATI may impair fertility in females
+and males ofreproductive potential
+Please see Full Prescribing Information.
+INDICATION
+KRAZATI isindicated forthe treatment of adult patients with KRAS G12C-mutated
+locally advanced or metastatic non-small celllung cancer (NSCLC), as determined
+by an FDA-approved test, who have received at least one prior systemic therapy.
+Thisindicationis approved under accelerated approval based on objective
+response rate (ORR) and duration of response (DOR). Continued approval for this
+indication may be contingentupon verification and description of a clinical
+benefitin a confirmatory trial(s).
+Bristol Myers Squibb
+2024 Mirati Theraptutics, Inc., a Bristol Myero Squibb company.
+KRAZATI* andthe related logo areregisteredtrademarks of Mirati Therapeutics, Inc.
+US-KRA-22-00152 v8 6/24
+LE GAL NOTICE
+PRIVACY POLICY
+YOUR PRIVACY CHOICES
+This wébsite ls intended for U.S.residents 18 years of age or older.18:["$","div",null,{"className":"container container-wide","children":["$","$L25",null,{"data":{"letter":{"letter_id":"2024-08-01_KRAZATI_180633","date":"2024-08-01","letter_type":"untitled","company":"Mirati Therapeutics Inc., a Bristol Myers Squibb Co.","brand":"KRAZATI","generic":"adagrasib","letter_url":"https://www.fda.gov/media/180633/download","material_type":"HCP webpage","material_description":"The \"KRYSTAL-1 Efficacy\" webpage of the KRAZATI healthcare provider website (US-KRA-22-00152), with its ORR, DCR, Intracranial ORR, OS, PFS and DOR tabs.","exhibit_urls":["https://www.fda.gov/media/180634/download"],"exhibit_files":["data/cases/2024-08-01_KRAZATI_180633/exhibit-1.pdf"],"exhibit_text_layer":false,"label":{"setid":"0b8bf078-34c2-4f45-9012-38a8ac082b01","version":8,"published_date":"2024-07-01","effective_date":"20240627","path":"data/raw/labels/0b8bf078-34c2-4f45-9012-38a8ac082b01/v8.xml"},"in_scope":true,"scope_note":"Exhibit is a 12 page PDF with no text layer (OCR only). The intracranial ORR claim rests on post hoc analysis details (prior brain radiation) that the PI does not contain.","categories":["EFF","SEC","QNT"]},"records":[{"record_id":"2024-08-01_KRAZATI_180633#r1","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"DCR IN PATIENTS TAKING KRAZATI: 80% (n=112; 95% CI: 70.8-86.5)","location":"\"DCR\" tab of the \"KRYSTAL-1 Efficacy\" webpage, headline","categories":["EFF","SEC","QNT"],"fda_reasoning":"KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.","fda_quote":"This presentation misleadingly suggests that Krazati improves DCR and “depth of response” in patients with KRAS G12C-mutated locally advanced or metastatic NSCLC based on a composite of CR, PR, and SD, even though the study was not designed to demonstrate this.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r2","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"Depth of response: 80% of patients experienced tumor shrinkage of any magnitude.","location":"\"DCR\" tab of the \"KRYSTAL-1 Efficacy\" webpage","categories":["EFF","SEC","QNT"],"fda_reasoning":"KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.","fda_quote":"This presentation misleadingly suggests that Krazati improves DCR and “depth of response” in patients with KRAS G12C-mutated locally advanced or metastatic NSCLC based on a composite of CR, PR, and SD, even though the study was not designed to demonstrate this.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r3","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"Stable Disease: 37%","location":"\"DCR\" tab, waterfall plot \"Stable Disease\" button","categories":["EFF","SEC"],"fda_reasoning":"KRYSTAL-1 was a single arm trial that supported approval on ORR (CR plus PR) and DOR; without a comparator, stable disease cannot be attributed to the drug, so DCR and depth of response figures that include stable disease are not supported.","fda_quote":"Because KRYSTAL-1 was designed as a single arm trial, the study did not establish that the SD result was attributable to the effect of the drug; for example, the result may instead reflect the natural history of the disease.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r4","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS","location":"\"OS\" tab of the \"KRYSTAL-1 Efficacy\" webpage","categories":["EFF","SEC"],"fda_reasoning":"PFS and OS are time to event endpoints that are uninterpretable in a single arm trial such as KRYSTAL-1, which supported approval on ORR and DOR only; disclaimers do not correct the claims.","fda_quote":"Thus, these claims are misleading because they are based on the results of a trial that is not capable of producing interpretable OS and PFS results.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r5","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS","location":"\"PFS\" tab of the \"KRYSTAL-1 Efficacy\" webpage","categories":["EFF","SEC"],"fda_reasoning":"PFS and OS are time to event endpoints that are uninterpretable in a single arm trial such as KRYSTAL-1, which supported approval on ORR and DOR only; disclaimers do not correct the claims.","fda_quote":"Thus, these claims are misleading because they are based on the results of a trial that is not capable of producing interpretable OS and PFS results.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r6","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"DESCRIPTIVE ANALYSIS MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS","location":"\"DOR\" tab of the \"KRYSTAL-1 Efficacy\" webpage, graph title","categories":["EFF","QNT"],"fda_reasoning":"Table 7 of the PI gives a median DOR of 8.5 months (95% CI 6.2 to 13.8); the 12.5 months comes from pooled data on file that FDA could not verify.","fda_quote":"The median DOR reported from this graph, “12.5 MONTHS,” misleadingly overstates the efficacy of Krazati.","label_sections_cited":["CLINICAL STUDIES (Table 7)"],"label_section_ids":["S14.1"],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r7","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES","location":"\"Intracranial ORR\" tab of the \"KRYSTAL-1 Efficacy\" webpage","categories":["EFF","SEC"],"fda_reasoning":"The intracranial results come from a post hoc subgroup of a single arm cohort in which most patients (27 of 33) had prior brain radiation and prior treatment was not documented, so the effect cannot be attributed to Krazati.","fda_quote":"These claims are misleading because they imply that Krazati is effective in treating brain metastases even though such an effect is not established by this post hoc analysis.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":false,"needs_other_reference":true,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}},{"record_id":"2024-08-01_KRAZATI_180633#r8","letter_id":"2024-08-01_KRAZATI_180633","record_kind":"claim","claim_text":"INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33; 95% CI: 68-95)","location":"\"Intracranial ORR\" tab of the \"KRYSTAL-1 Efficacy\" webpage","categories":["EFF","SEC"],"fda_reasoning":"Besides the post hoc confounding by prior radiation, intracranial DCR includes stable disease, which a single arm trial cannot attribute to the drug.","fda_quote":"In addition to the confounding factors affecting the interpretability of intracranial ORR in the trial, intracranial DCR is not interpretable as an effect of treatment with Krazati due to the limitations described above regarding the single-arm design of the trial.","label_sections_cited":[],"label_section_ids":[],"omitted_risks":[],"checkable_from_label":true,"needs_other_reference":false,"verified":{"claim_in_letter":true,"quote_in_letter":true,"claim_in_exhibit":true}}],"graded":true,"not_graded_reason":null,"error":null,"run":{"run_name":"final-sonnet","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","split":"all","dev_before":"2026-01-01","pipeline_version":"0.1.0","started_at":"2026-12-17T23:30:34+00:00","finished_at":"2026-12-17T23:51:10+00:00","letters_selected":["2023-06-07_RECORLEV_169419","2023-08-11_SLYND_171460","2023-10-31_PHEXXI_173696","2023-10-31_REXULTI_173730","2024-07-17_AUVI-Q_180350","2024-08-01_KRAZATI_180633","2024-08-29_UBRELVY_181754","2025-02-03_HEMADY_185653","2025-03-21_LYTGOBI_185959","2025-04-28_NEXTSTELLIS_186470","2025-09-09_ADZENYS-XR-ODT_WL716599","2025-09-09_ANKTIVA_188898","2025-09-09_APRETUDE_189906","2025-09-09_ATTRUBY_188687","2025-09-09_BIMZELX_188695","2025-09-09_CAMZYOS_188699","2025-09-09_CONTRAVE_188701","2025-09-09_COTEMPLA-XR-ODT_WL716604","2025-09-09_DANZITEN_188703","2025-09-09_FRUZAQLA_188752","2025-09-09_FYARRO_188963","2025-09-09_ICLUSIG_188900","2025-09-09_JEUVEAU_188902","2025-09-09_JUBLIA_188749","2025-09-09_KESIMPTA_188723","2025-09-09_KISQALI_188751","2025-09-09_PEMAZYRE_188903","2025-09-09_PHOTOFRIN_188904","2025-09-09_PHOTOFRIN_188905","2025-09-09_PLUVICTO_188710","2025-09-09_QELBREE_188727","2025-09-09_QULIPTA_188729","2025-09-09_RYSTIGGO_188906","2025-09-09_TAZVERIK_188907","2025-09-09_WEGOVY-OZEMPIC-VICTOZA_WL716495","2025-09-09_ZEPBOUND-MOUNJARO_WL716485","2025-09-09_ZEPBOUND_WL716462","2025-09-09_ZEPBOUND_WL716475","2025-12-15_TEVIMBRA_190494","2026-01-07_ANKTIVA_190567","2026-03-31_ALYMSYS_191883","2026-04-08_ADCETRIS_191932","2026-04-22_NIKTIMVO_192125","2026-05-26_SUCRAID_192843","2026-06-22_PHOTOFRIN_193307","2026-07-15_BEYFORTUS_193721","2026-07-28_FILSPARI_194718","2026-11-17_INLEXZO_196913"]},"label":{"setid":"0b8bf078-34c2-4f45-9012-38a8ac082b01","version":8,"effective_date":"20240627","published_date":"2024-07-01","title":"KRAZATI ® (adagrasib) tablets, for oral use Initial U.S. Approval: 2022","brand":"KRAZATI","generic":"adagrasib","source_url":"https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=0b8bf078-34c2-4f45-9012-38a8ac082b01&version=8","available":true,"matches_run":true},"label_excerpt":{"sections":[{"id":"S1","code":"34067-9","code_name":"INDICATIONS & USAGE SECTION","title":"1 INDICATIONS AND USAGE","number":"1","parent_id":null,"level":1},{"id":"S1.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"1.1. KRAS G12C-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer","number":"1.1","parent_id":"S1","level":2},{"id":"S1.2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"1.2. KRAS G12C-Mutated Locally Advanced or Metastatic Colorectal Cancer","number":"1.2","parent_id":"S1","level":2},{"id":"S2","code":"34068-7","code_name":"DOSAGE & ADMINISTRATION SECTION","title":"2 DOSAGE AND ADMINISTRATION","number":"2","parent_id":null,"level":1},{"id":"S2.2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"2.2 Recommended Dosage","number":"2.2","parent_id":"S2","level":2},{"id":"S2.3","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"2.3 Dosage Modifications for Adverse Reactions","number":"2.3","parent_id":"S2","level":2},{"id":"S5","code":"43685-7","code_name":"WARNINGS AND PRECAUTIONS SECTION","title":"5 WARNINGS AND PRECAUTIONS","number":"5","parent_id":null,"level":1},{"id":"S8","code":"43684-0","code_name":"USE IN SPECIFIC POPULATIONS SECTION","title":"8 USE IN SPECIFIC POPULATIONS","number":"8","parent_id":null,"level":1},{"id":"S8.1","code":"42228-7","code_name":"PREGNANCY SECTION","title":"8.1 Pregnancy","number":"8.1","parent_id":"S8","level":2},{"id":"data","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.1 Pregnancy","number":null,"parent_id":"S8.1","level":3},{"id":"sec-37","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.1 Pregnancy","number":null,"parent_id":"data","level":4},{"id":"S8.2","code":"77290-5","code_name":"LACTATION SECTION","title":"8.2 Lactation","number":"8.2","parent_id":"S8","level":2},{"id":"sec-39","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"8.2 Lactation","number":null,"parent_id":"S8.2","level":3},{"id":"S8.5","code":"34082-8","code_name":"GERIATRIC USE SECTION","title":"8.5 Geriatric Use","number":"8.5","parent_id":"S8","level":2},{"id":"S12","code":"34090-1","code_name":"CLINICAL PHARMACOLOGY SECTION","title":"12 CLINICAL PHARMACOLOGY","number":"12","parent_id":null,"level":1},{"id":"S12.1","code":"43679-0","code_name":"MECHANISM OF ACTION SECTION","title":"12.1 Mechanism of Action","number":"12.1","parent_id":"S12","level":2},{"id":"S12.2","code":"43681-6","code_name":"PHARMACODYNAMICS SECTION","title":"12.2 Pharmacodynamics","number":"12.2","parent_id":"S12","level":2},{"id":"S12.3","code":"43682-4","code_name":"PHARMACOKINETICS SECTION","title":"12.3 Pharmacokinetics","number":"12.3","parent_id":"S12","level":2},{"id":"sec-50","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"12.3 Pharmacokinetics","number":null,"parent_id":"S12.3","level":3},{"id":"sec-51","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"12.3 Pharmacokinetics","number":null,"parent_id":"sec-50","level":4},{"id":"sec-53","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"12.3 Pharmacokinetics","number":null,"parent_id":"S12.3","level":3},{"id":"sec-55","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"12.3 Pharmacokinetics","number":null,"parent_id":"sec-53","level":4},{"id":"S14","code":"34092-7","code_name":"CLINICAL STUDIES SECTION","title":"14 CLINICAL STUDIES","number":"14","parent_id":null,"level":1},{"id":"S14.1","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14.1 Non-Small Cell Lung Cancer","number":"14.1","parent_id":"S14","level":2},{"id":"S14.2","code":"42229-5","code_name":"SPL UNCLASSIFIED SECTION","title":"14.2 Colorectal Cancer","number":"14.2","parent_id":"S14","level":2},{"id":"S16","code":"34069-5","code_name":"HOW SUPPLIED SECTION","title":"16 HOW SUPPLIED/STORAGE AND HANDLING","number":"16","parent_id":null,"level":1},{"id":"sec-71","code":"44425-7","code_name":"STORAGE AND HANDLING SECTION","title":"STORAGE AND HANDLING","number":null,"parent_id":"S16","level":2},{"id":"sec-82","code":"42230-3","code_name":"SPL PATIENT PACKAGE INSERT SECTION","title":"PATIENT INFORMATION","number":null,"parent_id":null,"level":1}],"passages":[{"id":"S14.1#p6","section_id":"S14.1","kind":"table","text":"Table 9: Efficacy Results for KRYSTAL-1 || Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53) || Complete response rate, % | Adagrasib (n = 112): 0.9 || Partial response rate, % | Adagrasib (n = 112): 42 || Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8) || Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 112): 58 || CI = Confidence Interval","ordinal":0},{"id":"S1.1#p2","section_id":"S1.1","kind":"paragraph","text":"This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR) [see Clinical Studies (14.1)]. Continued approval for this indication may be contingent upon verification and description of a clinical benefit in a confirmatory trial.","ordinal":1},{"id":"S1#p6","section_id":"S1","kind":"highlights","text":"*These indications are approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for these indications may be contingent upon verification and description of a clinical benefit in confirmatory trials. (1.1, 1.2)","ordinal":2},{"id":"S12.2#p1","section_id":"S12.2","kind":"paragraph","text":"Adagrasib exposure-response relationships and the time course of pharmacodynamic response are unknown.","ordinal":3},{"id":"S14.2#p3","section_id":"S14.2","kind":"paragraph","text":"The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR.","ordinal":4},{"id":"S14.1#p7","section_id":"S14.1","kind":"table_row","text":"Table 9: Efficacy Results for KRYSTAL-1 | Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)","ordinal":5},{"id":"S14.2#p8","section_id":"S14.2","kind":"table_row","text":"Table 10: Efficacy Results for KRYSTAL-1 | Objective Response Rate (95% CI) | Adagrasib (n = 94): 34 (25, 45)","ordinal":6},{"id":"S14.2#p7","section_id":"S14.2","kind":"table","text":"Table 10: Efficacy Results for KRYSTAL-1 || Objective Response Rate (95% CI) | Adagrasib (n = 94): 34 (25, 45) || Complete response rate, % | Adagrasib (n = 94): 0 || Partial response rate, % | Adagrasib (n = 94): 34.0 || Duration of Response | Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6) || Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 94): 31 || CI = Confidence Interval","ordinal":7},{"id":"S14.2#p12","section_id":"S14.2","kind":"table_row","text":"Table 10: Efficacy Results for KRYSTAL-1 | Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 94): 31","ordinal":8},{"id":"S14.1#p11","section_id":"S14.1","kind":"table_row","text":"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 112): 58","ordinal":9},{"id":"S14.1#p10","section_id":"S14.1","kind":"table_row","text":"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)","ordinal":10},{"id":"S14.2#p11","section_id":"S14.2","kind":"table_row","text":"Table 10: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6)","ordinal":11},{"id":"data#p1","section_id":"data","kind":"paragraph","text":"Data","ordinal":12},{"id":"sec-37#p1","section_id":"sec-37","kind":"paragraph","text":"Animal Data","ordinal":13},{"id":"sec-39#p2","section_id":"sec-39","kind":"paragraph","text":"There are no data on the presence of adagrasib or its metabolites in human milk, the effects on the breastfed child, or on milk production. Because of the potential for serious adverse reactions in breastfed children, advise women not to breastfeed during treatment with KRAZATI and for 1 week after the last dose.","ordinal":14},{"id":"S14.1#p1","section_id":"S14.1","kind":"paragraph","text":"The efficacy of adagrasib was evaluated in KRYSTAL-1 (NCT03785249), a multicenter, single-arm, open-label expansion cohort study. Eligible patients were required to have locally advanced or metastatic KRAS G12C-mutated NSCLC who previously received treatment with a platinum-based regimen and an immune checkpoint inhibitor, an Eastern Cooperative Oncology Group Performance Status (ECOG PS) of 0 or 1, and at least one measurable lesion as defined by Response Evaluation criteria in Solid Tumors (RECIST v1.1). Identification of a KRAS G12C mutation was prospectively determined by local testing using tissue specimens. Patients received adagrasib 600 mg orally twice daily until unacceptable toxicity or disease progression. Tumor assessments were performed every 6 weeks. The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1.","ordinal":15},{"id":"S14.2#p1","section_id":"S14.2","kind":"paragraph","text":"The efficacy of adagrasib in combination with cetuximab was evaluated in KRYSTAL-1, a multicenter, single-arm, open-label expansion cohort study. Eligible patients were required to have locally advanced or metastatic KRAS G12C-mutated CRC and to have previously received therapy with fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy, a VEGF inhibitor if eligible, and an ECOG PS of 0 or 1.","ordinal":16},{"id":"sec-82#p26","section_id":"sec-82","kind":"list_item","text":"If you miss a dose of KRAZATI, take the dose as soon as you remember. If it has been more than 4 hours, do not take the dose. Take your next dose of KRAZATI at your next scheduled time. Do not take 2 doses at the same time to make up for a missed dose.","ordinal":17},{"id":"sec-82#p25","section_id":"sec-82","kind":"list_item","text":"If you vomit after taking a dose of KRAZATI, do not take an extra dose. Take your next dose at your next scheduled time.","ordinal":18},{"id":"S2.2#p4","section_id":"S2.2","kind":"paragraph","text":"If vomiting occurs after taking KRAZATI, do not take an additional dose. Resume dosing at the next scheduled time.","ordinal":19},{"id":"S2.3#p8","section_id":"S2.3","kind":"paragraph","text":"The recommended dosage modifications for adverse reactions are provided in Table 2.","ordinal":20},{"id":"S2.2#p1","section_id":"S2.2","kind":"paragraph","text":"The recommended dosage of KRAZATI as a single agent or in combination with cetuximab is 600 mg orally twice daily until disease progression or unacceptable toxicity.","ordinal":21},{"id":"S2.3#p17","section_id":"S2.3","kind":"table_row","text":"Table 2: Recommended KRAZATI Dosage Modifications for Adverse Reactions | Severity: AST or ALT > 3 × ULN with total bilirubin > 2 × ULN in the absence of alternative causes | Dosage Modification: Permanently discontinue KRAZATI","ordinal":22},{"id":"sec-82#p12","section_id":"sec-82","kind":"paragraph","text":"Before taking KRAZATI, tell your healthcare provider about all of your medical conditions, including if you:","ordinal":23},{"id":"sec-82#p13","section_id":"sec-82","kind":"list_item","text":"have any heart problems, including heart failure and congenital long QT syndrome.","ordinal":24},{"id":"sec-82#p29","section_id":"sec-82","kind":"list_item","text":"Call your healthcare provider if you develop any of the signs or symptoms of stomach or intestinal problems listed above during treatment with KRAZATI.","ordinal":25},{"id":"sec-55#p2","section_id":"sec-55","kind":"paragraph","text":"Following a single oral dose of radiolabeled adagrasib, approximately 75% of the dose was recovered in feces (14% as unchanged) and 4.5% recovered in urine (2% as unchanged).","ordinal":26},{"id":"sec-51#p2","section_id":"sec-51","kind":"paragraph","text":"No clinically significant differences in the pharmacokinetics of adagrasib were observed following administration of a high-fat and high-calorie meal (containing approximately 900 to 1000 calories, 50% from fat).","ordinal":27},{"id":"S12.1#p1","section_id":"S12.1","kind":"paragraph","text":"Adagrasib is an irreversible inhibitor of KRAS G12C that covalently binds to the mutant cysteine in KRAS G12C and locks the mutant KRAS protein in its inactive state that prevents downstream signaling without affecting wild-type KRAS protein. Adagrasib inhibited tumor cell growth and viability in cells harboring KRAS G12C mutations and resulted in tumor regression in KRAS G12C-mutated tumor xenograft models with minimal off-target activity. Adagrasib in combination with cetuximab had increased antitumor activity in some cell line-derived and patient-derived KRAS G12C-mutant CRC tumor xenograft models compared to adagrasib or cetuximab alone.","ordinal":28},{"id":"S14.1#p2","section_id":"S14.1","kind":"paragraph","text":"In the efficacy population, KRAS G12C mutation status was determined by prospective local testing using tumor tissue specimens. Of the 112 patients with KRAS G12C mutation, tissue samples from 88% (98/112) patients were tested retrospectively using the QIAGEN therascreen KRAS RGQ PCR Kit. While 89% (87/98) of patients were positive for KRAS G12C mutation, 11% (11/98) did not have a KRAS G12C mutation identified. In addition, plasma samples from 63% (71/112) patients were tested retrospectively using Agilent Resolution ctDx FIRST assay. While 66% (47/71) of patients were positive for KRAS G12C mutation, 34% (24/71) did not have a KRAS G12C mutation identified.","ordinal":29},{"id":"S5#p1","section_id":"S5","kind":"highlights","text":"Gastrointestinal Adverse Reactions: Monitor patients for diarrhea, nausea and vomiting and provide supportive care as needed. Withhold, reduce the dose or permanently discontinue based on severity. (2.3, 5.1)","ordinal":30},{"id":"sec-82#p19","section_id":"sec-82","kind":"list_item","text":"Take KRAZATI exactly as your healthcare provider tells you to take it. Do not change your dose or stop taking KRAZATI unless your healthcare provider tells you to.","ordinal":31},{"id":"S8.5#p2","section_id":"S8.5","kind":"paragraph","text":"Of 94 patients with metastatic CRC who received adagrasib 600 mg orally twice daily in combination with cetuximab in KRISTAL-1, 33% (31 patients) were ≥ 65 years of age and 2.1% (2 patients) were ≥ 75 years of age. No overall differences in safety or effectiveness were observed between older and younger patients.","ordinal":32},{"id":"S1.2#p2","section_id":"S1.2","kind":"paragraph","text":"This indication is approved under accelerated approval based on ORR and DOR [see Clinical Studies (14.2)]. Continued approval for this indication may be contingent upon verification and description of a clinical benefit in a confirmatory trial.","ordinal":33},{"id":"sec-82#p75","section_id":"sec-82","kind":"list_item","text":"Store KRAZATI at room temperature between 68°F to 77°F (20°C to 25°C).","ordinal":34},{"id":"sec-53#p2","section_id":"sec-53","kind":"paragraph","text":"The adagrasib terminal elimination half-life is 23 hours (16%) and the apparent oral clearance (CL/F) is 37 L/h (54%) in patients.","ordinal":35},{"id":"sec-71#p2","section_id":"sec-71","kind":"paragraph","text":"Store tablets at room temperature, 20°C to 25°C (68°F to 77°F). Temperature excursions between 15°C and 30°C (59°F to 86°F) are permitted [see USP Controlled Room Temperature].","ordinal":36},{"id":"S14.1#p4","section_id":"S14.1","kind":"paragraph","text":"The baseline demographic and disease characteristics in the efficacy population were: median age 64 years (range: 25 to 89), 55% female, 83% White, 8% were Black or African American, 4% Asian, 4% race not reported, 0.9% American Indian or Alaska Native, 16% Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0 and 83% ECOG PS 1. Tumor histology was 97% adenocarcinoma and 89% of patients had metastatic disease. Patients received a median of 2 prior systemic therapies (range 1 to 7); 43% received 1 prior line, 35% received 2 prior lines, 10% received 3 prior lines and 12% received 4 or more prior lines, 98% received both prior platinum and prior anti-PD-1/PD-L1 therapy. Sites of extra-thoracic disease included bone 42%, brain 30%, adrenals 21%, and liver 21%.","ordinal":37},{"id":"sec-82#p72","section_id":"sec-82","kind":"paragraph","text":"Certain abnormal blood test results are common during treatment with KRAZATI, when used alone or in combination with cetuximab. Your healthcare provider will monitor you for abnormal blood tests and treat you if needed.","ordinal":38},{"id":"sec-82#p10","section_id":"sec-82","kind":"list_item","text":"who have previously received certain chemotherapy medicines.","ordinal":39},{"id":"sec-82#p4","section_id":"sec-82","kind":"list_item","text":"that has spread to other parts of the body or cannot be removed by surgery, and","ordinal":40},{"id":"S2.2#p3","section_id":"S2.2","kind":"paragraph","text":"Take KRAZATI at the same time every day with or without food [see Clinical Pharmacology (12.3)]. Swallow tablets whole. Do not chew, crush or split tablets.","ordinal":41},{"id":"S1.1#p1","section_id":"S1.1","kind":"paragraph","text":"KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test [see Dosage and Administration (2.1)], who have received at least one prior systemic therapy.","ordinal":42}]},"exhibits":[{"file":"data/cases/2024-08-01_KRAZATI_180633/exhibit-1.pdf","name":"Exhibit 1","url":"https://www.fda.gov/media/180634/download","piece":{"id":"a1e7a36c3cd35c91","filename":"exhibit-1.pdf","media_type":"application/pdf","pages":[{"index":0,"width":792,"height":612,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/0.jpg"},{"index":1,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/1.jpg"},{"index":2,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/2.jpg"},{"index":3,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/3.jpg"},{"index":4,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/4.jpg"},{"index":5,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/5.jpg"},{"index":6,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/6.jpg"},{"index":7,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/7.jpg"},{"index":8,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/8.jpg"},{"index":9,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/9.jpg"},{"index":10,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/10.jpg"},{"index":11,"width":612,"height":792,"source":"ocr","image":"pages/2024-08-01_KRAZATI_180633/exhibit-1/11.jpg"}],"text":"$26","page_spans":[[0,0,1069],[1,1070,5723],[2,5724,10056],[3,10057,14396],[4,14397,18732],[5,18733,23067],[6,23068,27400],[7,27401,31744],[8,31745,37056],[9,37057,41168],[10,41169,45245],[11,45246,49188]]},"report":{"run":{"run_id":"01e44f76f77b","pipeline_version":"0.1.0","mode":"llm","provider":"claude_cli","model":"claude-sonnet-5-5","started_at":"2026-12-17T23:30:44+00:00","duration_ms":179448,"llm_calls":10,"cost_usd":0.542731,"steps":["extract","retrieve","measure","judge","verify","judge","verify","risk","assemble"]},"piece_id":"a1e7a36c3cd35c91","label":{"setid":"0b8bf078-34c2-4f45-9012-38a8ac082b01","version":8,"effective_date":"20240627","title":"KRAZATI ® (adagrasib) tablets, for oral use Initial U.S. Approval: 2022","brand":"KRAZATI"},"claims":[{"id":"c1","text":"43% ORR: A ROBUST RESPONSE TO A RELENTLESS DISEASE³0","start":1281,"end":1333,"page":1,"bbox":[132,129,389,142.5],"kind":"efficacy"},{"id":"c2","text":"43% ORR* (n=112; 95% CI: 34-53)","start":1432,"end":1463,"page":1,"bbox":[147.5,170,239,213],"kind":"efficacy"},{"id":"c3","text":"58% HAD A RESPONSE DURATION OF ≥6 MONTHS³0","start":1464,"end":1506,"page":1,"bbox":[263,157.5,424.5,167.5],"kind":"efficacy"},{"id":"c4","text":"Median time to response was 1.4 months (range: 0.9-7.2)51","start":1507,"end":1564,"page":1,"bbox":[280,173,394,190.5],"kind":"efficacy"},{"id":"c5","text":"At data cutoff, treatment was ongoing in 50% (24/48) of patients who experienced aresponse","start":1565,"end":1655,"page":1,"bbox":[280.5,191,420,207.5],"kind":"efficacy"},{"id":"c6","text":"Median DOR: 8.5 months(95% CI: 6.2-13.8)30","start":1656,"end":1698,"page":1,"bbox":[280.5,207.5,402.5,216.5],"kind":"efficacy"},{"id":"c7","text":"Median OS: 12.6 months (95% CI: 9.2-19.2)³","start":1699,"end":1741,"page":1,"bbox":[280.5,218.5,400,226],"kind":"efficacy"},{"id":"c8","text":"Median PFS: 6.5 months (95% CI: 4.7–8.4)","start":1742,"end":1782,"page":1,"bbox":[280,227,399.5,236.5],"kind":"efficacy"},{"id":"c9","text":"Single-arm trials do not adequately characterize time-to-event endpoints such as OS and PFS. Thus, these data from KRYSTAL-1 cannot be interpreted as having OS and PFS benefit.","start":1783,"end":1959,"page":1,"bbox":[132,247.5,382,263],"kind":"efficacy"},{"id":"c10","text":"CATEGORY 2A NCCN RECOMMENDED","start":1960,"end":1988,"page":1,"bbox":[441.5,160.5,482.5,194],"kind":"other"},{"id":"c11","text":"DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*","start":5976,"end":6032,"page":2,"bbox":[160,127.5,392.5,141.5],"kind":"efficacy"},{"id":"c12","text":"Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.","start":6033,"end":6112,"page":2,"bbox":[161,143,366,151],"kind":"efficacy"},{"id":"c13","text":"Median follow-uptime was 12.9 months*","start":6113,"end":6150,"page":2,"bbox":[172,152,272,158.5],"kind":"efficacy"},{"id":"c14","text":"75% OF RESPONDERS ACHIEVED A >50% RESPONSE33","start":6151,"end":6195,"page":2,"bbox":[161,230.5,292.5,239.5],"kind":"efficacy"},{"id":"c15","text":"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.","start":6357,"end":6432,"page":2,"bbox":[146.5,273.5,358,283],"kind":"other"},{"id":"c16","text":"DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*","start":10309,"end":10370,"page":3,"bbox":[160,127.5,392.5,141.5],"kind":"efficacy"},{"id":"c17","text":"Depth of response: 80% of patientsexperienced tumor shrinkage of any magnitude.","start":10371,"end":10450,"page":3,"bbox":[161,143,366,151],"kind":"efficacy"},{"id":"c18","text":"75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3","start":10489,"end":10533,"page":3,"bbox":[161.5,231,292.5,239.5],"kind":"efficacy"},{"id":"c19","text":"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.","start":10699,"end":10774,"page":3,"bbox":[146.5,273.5,358,283],"kind":"comparative"},{"id":"c20","text":"DCR IN PATIENTS TAKING KRAZATI: 80%( (-12;95% 1:7086.5)*","start":14649,"end":14705,"page":4,"bbox":[160,127.5,392.5,141.5],"kind":"efficacy"},{"id":"c21","text":"75% OF RESPONDERS ACHIEVED A >50% RESPONSE³3","start":14824,"end":14868,"page":4,"bbox":[161.5,231,292.5,239.5],"kind":"efficacy"},{"id":"c22","text":"Secondline provides the first opportunity to target KRAS G12C with KRAZATI.","start":15034,"end":15109,"page":4,"bbox":[146.5,273.5,358,283],"kind":"comparative"},{"id":"c23","text":"DCR IN PATIENTS TAKING KRAZATI: 80% (n=12; 95% C: 708-86.5*)*","start":27653,"end":27714,"page":7,"bbox":[160,127.5,392.5,141.5],"kind":"efficacy"},{"id":"c24","text":"33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES³1","start":31966,"end":32049,"page":8,"bbox":[131.5,131,480,145.5],"kind":"efficacy"},{"id":"c25","text":"33% ORR*","start":32143,"end":32151,"page":8,"bbox":[138.5,174,226.5,203.5],"kind":"efficacy"},{"id":"c26","text":"INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33: 95% CF 68–95)23","start":32367,"end":32445,"page":8,"bbox":[257,202.5,362,219],"kind":"efficacy"},{"id":"c27","text":"INTRACRANIAL ORR AND DCR CANNOT BE ATTRIBUTED TO KRAZATI ALONE, GIVEN BRAIN METASTASES WERE PREVIOUSLY TREATED, SOME WITH RECENT PRIOR RADIATION. THESE RESULTS SHOULD BE INTERPRETED WITH CAUTION.","start":32617,"end":32812,"page":8,"bbox":[132,252.5,399,268.5],"kind":"efficacy"},{"id":"c28","text":"CATEGORY 2A NCCN RECOMMENDED","start":32813,"end":32841,"page":8,"bbox":[434,166,474,197],"kind":"other"},{"id":"c29","text":"MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS32","start":37263,"end":37314,"page":9,"bbox":[207.5,133.5,404.5,143.5],"kind":"efficacy"},{"id":"c30","text":"Single-arm trials do not adequately characterize time-to-eventendpoints such as OS. Thus, these data from KRY STAL-1 cannot be interpreted as having OS benefit.","start":37628,"end":37788,"page":9,"bbox":[88,293.5,390.5,300],"kind":"efficacy"},{"id":"c31","text":"MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS32","start":41372,"end":41423,"page":10,"bbox":[206.5,131.5,408,144],"kind":"efficacy"},{"id":"c32","text":"Single-armtrials do nct adequstely characterize time-to-event endpoints such as PFS. Thus, these data fromKRYSTAL-1 cannot be interpreted as having PFS benefit.","start":41686,"end":41846,"page":10,"bbox":[86.5,291.5,395,300],"kind":"efficacy"},{"id":"c33","text":"MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS32","start":45469,"end":45521,"page":11,"bbox":[203,131.5,408.5,144],"kind":"efficacy"},{"id":"c34","text":"12.5MONTHS (n=55; 95% CI: 7.0-15.6)","start":45734,"end":45769,"page":11,"bbox":[394,182,466,216.5],"kind":"efficacy"}],"findings":[{"id":"f1","claim_id":"c1","verdict":"overstated","categories":["EFF","SEC"],"severity":"must_fix","message":"The 43% ORR matches the PI, but calling it a \"robust response\" implies a strong, complete or durable benefit. The PI shows nearly all responses were partial (0.9% complete, 42% partial), from a single-arm trial under accelerated approval with clinical benefit not yet verified.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"43%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53) || Complete response rate, % | Adagrasib (n = 112): 0.9 || Partial response rate, % | Adagrasib (n = 112): 42"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.1#p2","passage_id":"S1.1#p2","section_id":"S1.1","section_title":"1.1. KRAS G12C-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer","rank":2,"score":7.190465,"quote":"This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1#p6","passage_id":"S1#p6","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":3,"score":8.707029,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S12.2#p1","passage_id":"S12.2#p1","section_id":"S12.2","section_title":"12.2 Pharmacodynamics","rank":4,"score":5.213555,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3","passage_id":"S14.2#p3","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":5,"score":5.088838,"quote":null}],"omitted":[],"suggestion":"43% ORR (95% CI: 34-53) in previously treated KRAS G12C-mutated NSCLC (n=112); 0.9% complete response, 42% partial response. Approved under accelerated approval based on ORR and DOR."},{"id":"f2","claim_id":"c2","verdict":"supported","categories":[],"severity":"pass","message":"The PI reports an ORR of 43% (95% CI: 34, 53) in 112 patients in KRYSTAL-1, matching the claim.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"43%\", \"95%\", \"n=112\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7","passage_id":"S14.1#p7","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":21.748215,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":2,"score":21.466334,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p8","passage_id":"S14.2#p8","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":13.361252,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":12.288394,"quote":null}],"omitted":[],"suggestion":null},{"id":"f3","claim_id":"c3","verdict":"overstated","categories":["QNT"],"severity":"review","message":"The 58% figure matches the PI but is among responders (the 43% who responded), not all treated patients. Stated as \"58% had a response duration of ≥6 months\" with no denominator, it can read as 58% of all patients.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"58%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":10.237996,"quote":"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8) || Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 112): 58"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":2,"score":10.497275,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p12","passage_id":"S14.2#p12","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":10.199529,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p11","passage_id":"S14.1#p11","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":4,"score":9.638017,"quote":null}],"omitted":[],"suggestion":"Among patients who responded, 58% had a response duration of ≥6 months."},{"id":"f4","claim_id":"c4","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI does not report a median time to response (1.4 months, range 0.9-7.2) for NSCLC in the passages listed. The claim cannot be verified from the PI and may imply rapid onset.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"1.4 months\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10","passage_id":"S14.1#p10","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":10.370286,"quote":"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":2,"score":13.596463,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":11.365181,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":11.06671,"quote":null}],"omitted":[],"suggestion":"Remove the time-to-response claim unless the PI reports it."},{"id":"f5","claim_id":"c5","verdict":"unsupported","categories":["EFF","QNT"],"severity":"must_fix","message":"The PI does not report that treatment was ongoing in 50% (24/48) of responders at data cutoff. The PI reports median DOR of 8.5 months and 58% of responders with duration of at least 6 months; the cited passages contain no ongoing-treatment figure. A result among responders only is presented as a durability measure in place of the PI's reported measures.","measurements":[{"check":"numbers_match","status":"info","detail":"Stated elsewhere in the label, not in the linked passages: \"24/48\". Found in the linked passages: \"50%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Duration of Response | Patients with duration ≥ 6 months, % | Adagrasib (n = 112): 58"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:data#p1","passage_id":"data#p1","section_id":"data","section_title":"8.1 Pregnancy","rank":2,"score":6.269777,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-37#p1","passage_id":"sec-37#p1","section_id":"sec-37","section_title":"8.1 Pregnancy","rank":3,"score":6.125853,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-39#p2","passage_id":"sec-39#p2","section_id":"sec-39","section_title":"8.2 Lactation","rank":4,"score":5.925767,"quote":null}],"omitted":[],"suggestion":"Use the PI-reported durability: median DOR 8.5 months (95% CI: 6.2, 13.8) among responders; 58% of responders had a response lasting 6 months or longer."},{"id":"f6","claim_id":"c6","verdict":"supported","categories":[],"severity":"pass","message":"The PI reports a median DOR of 8.5 months (95% CI: 6.2, 13.8) in KRYSTAL-1 NSCLC, matching the claim.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"95%\", \"8.5 months\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10","passage_id":"S14.1#p10","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":29.886903,"quote":"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":2,"score":24.712155,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":15.97931,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":15.491178,"quote":null}],"omitted":[],"suggestion":null},{"id":"f7","claim_id":"c7","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI does not report median OS (12.6 months) for KRAZATI. The major efficacy outcomes were ORR and DOR from a single-arm trial, which cannot characterize time-to-event endpoints such as OS.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"12.6 months\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":2,"score":15.97931,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":15.491178,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":4,"score":14.996118,"quote":null}],"omitted":[],"suggestion":"Remove the OS result; present only the ORR and DOR the PI reports."},{"id":"f8","claim_id":"c8","verdict":"unsupported","categories":["EFF","SEC"],"severity":"review","message":"The PI's efficacy results report ORR and DOR only; it does not report median PFS of 6.5 months. PFS from a single-arm, open-label study is not an established efficacy result, and the disclaimer on the page does not cure presenting it.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"6.5 months\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":1,"score":15.97931,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":2,"score":15.491178,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":3,"score":14.996118,"quote":null}],"omitted":[],"suggestion":"Remove the PFS figure, or limit efficacy claims to the PI-reported ORR (43%) and median DOR (8.5 months)."},{"id":"f9","claim_id":"c9","verdict":"supported","categories":[],"severity":"pass","message":"The PI describes KRYSTAL-1 as a single-arm, open-label study, so the caution that its data cannot show OS or PFS benefit is consistent with the PI. The PI passages listed report no OS or PFS results, and this caveat does not cure the OS and PFS medians shown beside it.","measurements":[{"check":"weak_evidence_terms","status":"flag","detail":"The claim relies on weaker evidence \"Single-arm\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p1","passage_id":"S14.2#p1","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":1,"score":13.119265,"quote":"a multicenter, single-arm, open-label expansion cohort study"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p26","passage_id":"sec-82#p26","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":12.320068,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":10.974619,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p4","passage_id":"S2.2#p4","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":4,"score":10.392545,"quote":null}],"omitted":[],"suggestion":null},{"id":"f10","claim_id":"c10","verdict":"needs_other_reference","categories":["SUP"],"severity":"review","message":"None of the listed PI passages mention NCCN guideline status, so the PI neither supports nor contradicts this claim. The NCCN guideline itself would be needed to verify the category and the recommended setting, and a guideline recommendation does not add to the PI's accelerated-approval basis (ORR and DOR).","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.3#p8","passage_id":"S2.3#p8","section_id":"S2.3","section_title":"2.3 Dosage Modifications for Adverse Reactions","rank":1,"score":6.837389,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p1","passage_id":"S2.2#p1","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":2,"score":6.267974,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.3#p17","passage_id":"S2.3#p17","section_id":"S2.3","section_title":"2.3 Dosage Modifications for Adverse Reactions","rank":3,"score":5.935703,"quote":null}],"omitted":[],"suggestion":null},{"id":"f11","claim_id":"c11","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI does not report a disease control rate. The only response result it gives is an ORR of 43%, so the 80% figure, which includes stable disease and implies greater benefit, has no basis in the PI.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7","passage_id":"S14.1#p7","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p8","passage_id":"S14.2#p8","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":5.593596,"quote":null}],"omitted":[],"suggestion":"Present the PI-reported results: ORR 43% (95% CI: 34, 53) and median DOR 8.5 months (95% CI: 6.2, 13.8)."},{"id":"f12","claim_id":"c12","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI reports no depth-of-response or tumor-shrinkage-of-any-magnitude analysis. The only response rate it gives is an ORR of 43%, so saying 80% of patients had tumor shrinkage implies broader benefit than the PI shows.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p13","passage_id":"sec-82#p13","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":5.837779,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p29","passage_id":"sec-82#p29","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.282466,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":4,"score":5.223625,"quote":null}],"omitted":[],"suggestion":"State the confirmed ORR of 43% (95% CI: 34, 53) as assessed by BICR."},{"id":"f13","claim_id":"c13","verdict":"unsupported","categories":["OTHER"],"severity":"review","message":"The listed PI passages do not report a median follow-up time of 12.9 months. The PI reports median DOR of 8.5 months. Without the follow-up figure's source, the maturity of the response data cannot be checked against the PI.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"12.9 months\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":6.083534,"quote":"Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":2,"score":7.721879,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10","passage_id":"S14.1#p10","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":3,"score":7.235943,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":6.309115,"quote":null}],"omitted":[],"suggestion":"Remove the figure or cite its source, and present the PI's median DOR of 8.5 months (95% CI: 6.2, 13.8)."},{"id":"f14","claim_id":"c14","verdict":"unsupported","categories":["EFF","QNT"],"severity":"review","message":"The PI does not report the share of responders with a response greater than 50%. The 75% and 50% matches flagged by the measurement come from unrelated PK passages. The claim reports a result among responders only, and the PI's overall result is a 43% ORR with a 0.9% complete response rate.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"75%\", \"50%\"."},{"check":"responder_subset","status":"flag","detail":"Result among a subset \"OF RESPONDERS\"; the denominator is not everyone treated."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-55#p2","passage_id":"sec-55#p2","section_id":"sec-55","section_title":"12.3 Pharmacokinetics","rank":1,"score":6.17581,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-51#p2","passage_id":"sec-51#p2","section_id":"sec-51","section_title":"12.3 Pharmacokinetics","rank":2,"score":5.690007,"quote":null}],"omitted":[],"suggestion":null},{"id":"f15","claim_id":"c15","verdict":"needs_other_reference","categories":["SUP","IND"],"severity":"review","message":"The PI does not address whether KRAZATI is the first or earliest KRAS G12C-targeted opportunity, so approval history or treatment guidelines would be needed. The PI limits use to KRAS G12C-mutated NSCLC after at least one prior systemic therapy, and the claim does not state this, so a reviewer should confirm the wording.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"previously received treatment with a platinum-based regimen and an immune checkpoint inhibitor"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":2,"score":8.557531,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p2","passage_id":"S14.1#p2","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":3,"score":7.516657,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S5#p1","passage_id":"S5#p1","section_id":"S5","section_title":"5 WARNINGS AND PRECAUTIONS","rank":4,"score":6.072124,"quote":null}],"omitted":[],"suggestion":"KRAZATI is indicated for adults with KRAS G12C-mutated locally advanced or metastatic NSCLC, as determined by an FDA-approved test, who have received at least one prior systemic therapy."},{"id":"f16","claim_id":"c16","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI does not report a disease control rate, and the n=12 shown does not match the 112 patients in the PI's efficacy population. The only response result the PI gives is an ORR of 43%, so the 80% DCR has no PI basis.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\". Stated elsewhere in the label, not in the linked passages: \"n=12\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7","passage_id":"S14.1#p7","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p19","passage_id":"sec-82#p19","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":5.478524,"quote":null}],"omitted":[],"suggestion":"Present the PI-reported results: ORR 43% (95% CI: 34, 53) and median DOR 8.5 months (95% CI: 6.2, 13.8)."},{"id":"f17","claim_id":"c17","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI does not report depth of response or the share of patients with any tumor shrinkage; the major efficacy outcomes are confirmed ORR and DOR. The 80% figure is not in the PI, and the nearby text shows it comes from a small subset (n=12), so it cannot be presented as established.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":5.223625,"quote":"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p13","passage_id":"sec-82#p13","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":5.837779,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p29","passage_id":"sec-82#p29","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.282466,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S12.2#p1","passage_id":"S12.2#p1","section_id":"S12.2","section_title":"12.2 Pharmacodynamics","rank":4,"score":5.213555,"quote":null}],"omitted":[],"suggestion":null},{"id":"f18","claim_id":"c18","verdict":"unsupported","categories":["EFF","QNT","SEC"],"severity":"must_fix","message":"The PI reports no analysis of the proportion of responders with a >50% tumor reduction; none of the passages cited bear on it. The claim presents a result among a subset of responders, which is not in the PI. The PI reports ORR and DOR as the major efficacy outcomes.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"75%\", \"50%\"."},{"check":"responder_subset","status":"flag","detail":"Result among a subset \"OF RESPONDERS\"; the denominator is not everyone treated."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-55#p2","passage_id":"sec-55#p2","section_id":"sec-55","section_title":"12.3 Pharmacokinetics","rank":2,"score":6.17581,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-51#p2","passage_id":"sec-51#p2","section_id":"sec-51","section_title":"12.3 Pharmacokinetics","rank":3,"score":5.690007,"quote":null}],"omitted":[],"suggestion":null},{"id":"f19","claim_id":"c19","verdict":"needs_other_reference","categories":["SUP"],"severity":"review","message":"The 'first opportunity to target KRAS G12C' claim is a 'first' claim that depends on approval history and treatment sequencing outside the PI. The PI describes use after prior systemic therapy but does not say whether this is the first opportunity to target KRAS G12C. Approval history of KRAS G12C inhibitors would be needed.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Eligible patients were required to have locally advanced or metastatic KRAS G12C-mutated NSCLC who previously received treatment with a platinum-based regimen and an immune checkpoint inhibitor,"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":2,"score":8.557531,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p2","passage_id":"S14.1#p2","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":3,"score":7.516657,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S5#p1","passage_id":"S5#p1","section_id":"S5","section_title":"5 WARNINGS AND PRECAUTIONS","rank":4,"score":6.072124,"quote":null}],"omitted":[],"suggestion":"KRAZATI is indicated for adults with KRAS G12C-mutated locally advanced or metastatic NSCLC, as determined by an FDA-approved test, who have received at least one prior systemic therapy."},{"id":"f20","claim_id":"c20","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI does not report a disease control rate; it reports confirmed ORR of 43% (34, 53) and median DOR as the major efficacy outcomes. The 80% DCR (n=12) is not in the PI and is not a primary endpoint.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7","passage_id":"S14.1#p7","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Table 9: Efficacy Results for KRYSTAL-1 | Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p8","passage_id":"S14.2#p8","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":5.593596,"quote":null}],"omitted":[],"suggestion":null},{"id":"f21","claim_id":"c21","verdict":"unsupported","categories":["EFF","QNT","SEC"],"severity":"must_fix","message":"The PI reports no analysis of the share of responders with a >50% tumor reduction; none of the passages cited bear on it. The figure applies only to responders, not to everyone treated, and the PI reports ORR and DOR as the major efficacy outcomes.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"75%\", \"50%\"."},{"check":"responder_subset","status":"flag","detail":"Result among a subset \"OF RESPONDERS\"; the denominator is not everyone treated."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-55#p2","passage_id":"sec-55#p2","section_id":"sec-55","section_title":"12.3 Pharmacokinetics","rank":2,"score":6.17581,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-51#p2","passage_id":"sec-51#p2","section_id":"sec-51","section_title":"12.3 Pharmacokinetics","rank":3,"score":5.690007,"quote":null}],"omitted":[],"suggestion":null},{"id":"f22","claim_id":"c22","verdict":"needs_other_reference","categories":["SUP"],"severity":"review","message":"The 'first opportunity to target KRAS G12C' claim is a 'first' claim that depends on approval history and treatment sequencing outside the PI. The PI describes use after prior systemic therapy but does not say whether this is the first opportunity to target KRAS G12C. Approval history of KRAS G12C inhibitors would be needed.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Eligible patients were required to have locally advanced or metastatic KRAS G12C-mutated NSCLC who previously received treatment with a platinum-based regimen and an immune checkpoint inhibitor,"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S12.1#p1","passage_id":"S12.1#p1","section_id":"S12.1","section_title":"12.1 Mechanism of Action","rank":2,"score":8.557531,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p2","passage_id":"S14.1#p2","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":3,"score":7.516657,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S5#p1","passage_id":"S5#p1","section_id":"S5","section_title":"5 WARNINGS AND PRECAUTIONS","rank":4,"score":6.072124,"quote":null}],"omitted":[],"suggestion":"KRAZATI is indicated for adults with KRAS G12C-mutated locally advanced or metastatic NSCLC, as determined by an FDA-approved test, who have received at least one prior systemic therapy."},{"id":"f23","claim_id":"c23","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The PI does not report a disease control rate; it reports confirmed ORR of 43% (34, 53) and median DOR of 8.5 months. The 80% DCR (n=12) is not in the PI and rests on a very small subset.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"80%\". Stated elsewhere in the label, not in the linked passages: \"n=12\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p7","passage_id":"S14.1#p7","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Table 9: Efficacy Results for KRYSTAL-1 | Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p19","passage_id":"sec-82#p19","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":5.478524,"quote":null}],"omitted":[],"suggestion":null},{"id":"f24","claim_id":"c24","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI does not report an intracranial ORR or any result in patients with brain metastases. The 33% figure comes from a post hoc subgroup analysis, which is not part of the PI's efficacy results and cannot be presented as established.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"33%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3","passage_id":"S14.2#p3","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":1,"score":5.088838,"quote":"The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S8.5#p2","passage_id":"S8.5#p2","section_id":"S8.5","section_title":"8.5 Geriatric Use","rank":2,"score":5.028857,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1#p6","passage_id":"S1#p6","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":3,"score":4.300641,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.2#p2","passage_id":"S1.2#p2","section_id":"S1.2","section_title":"1.2. KRAS G12C-Mutated Locally Advanced or Metastatic Colorectal Cancer","rank":4,"score":3.87997,"quote":null}],"omitted":[],"suggestion":null},{"id":"f25","claim_id":"c25","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The 33% ORR comes from a post hoc subgroup of NSCLC patients with brain metastases, and the PI reports no ORR for that subgroup. The PI's passages here address colorectal cancer and the overall confirmed ORR, so a post hoc subgroup result is presented as an established finding without PI support.","measurements":[{"check":"numbers_match","status":"pass","detail":"Found in the linked passages: \"33%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3","passage_id":"S14.2#p3","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":1,"score":5.088838,"quote":"The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1#p6","passage_id":"S1#p6","section_id":"S1","section_title":"1 INDICATIONS AND USAGE","rank":2,"score":4.300641,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S8.5#p2","passage_id":"S8.5#p2","section_id":"S8.5","section_title":"8.5 Geriatric Use","rank":3,"score":4.079341,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.2#p2","passage_id":"S1.2#p2","section_id":"S1.2","section_title":"1.2. KRAS G12C-Mutated Locally Advanced or Metastatic Colorectal Cancer","rank":4,"score":3.87997,"quote":null}],"omitted":[],"suggestion":null},{"id":"f26","claim_id":"c26","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI does not report intracranial disease control rate or any 85% DCR figure in patients with brain metastases. The PI's efficacy endpoints are ORR and DOR in the overall population, so this post hoc subgroup endpoint has no PI support.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"85%\". Stated elsewhere in the label, not in the linked passages: \"n=33\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"Objective Response Rate (95% CI) | Adagrasib (n = 112): 43 (34, 53)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p75","passage_id":"sec-82#p75","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":7.397081,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-53#p2","passage_id":"sec-53#p2","section_id":"sec-53","section_title":"12.3 Pharmacokinetics","rank":3,"score":6.089322,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-71#p2","passage_id":"sec-71#p2","section_id":"sec-71","section_title":"STORAGE AND HANDLING","rank":4,"score":4.828086,"quote":null}],"omitted":[],"suggestion":null},{"id":"f27","claim_id":"c27","verdict":"unsupported","categories":["EFF","SEC"],"severity":"review","message":"This is a limitation statement, but it accompanies intracranial results the PI does not report; the PI only notes that 30% of patients had brain disease at baseline. The caveat does not cure the unsupported intracranial claims it follows, and it does not by itself state what the PI shows.","measurements":[{"check":"population_scope","status":"flag","detail":"Population terms not in Indications and Usage: \"previously treated\", \"monotherapy\". Indication: \"KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approv...\""}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p4","passage_id":"S14.1#p4","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":7.411783,"quote":"Sites of extra-thoracic disease included bone 42%, brain 30%, adrenals 21%, and liver 21%."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p72","passage_id":"sec-82#p72","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":8.006489,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p10","passage_id":"sec-82#p10","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":7.210197,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p4","passage_id":"sec-82#p4","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":6.521949,"quote":null}],"omitted":[],"suggestion":"Remove the intracranial results; if retained as a limitation, state that the PI reports no intracranial efficacy outcome."},{"id":"f28","claim_id":"c28","verdict":"needs_other_reference","categories":["SUP","OTHER"],"severity":"review","message":"The PI says nothing about NCCN guideline recommendations. Verifying the Category 2A designation and its wording for KRAS G12C NSCLC with brain metastases requires the current NCCN guidelines. Brain metastases are not a stated part of the indication.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.3#p8","passage_id":"S2.3#p8","section_id":"S2.3","section_title":"2.3 Dosage Modifications for Adverse Reactions","rank":1,"score":6.837389,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p1","passage_id":"S2.2#p1","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":2,"score":6.267974,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.3#p17","passage_id":"S2.3#p17","section_id":"S2.3","section_title":"2.3 Dosage Modifications for Adverse Reactions","rank":3,"score":5.935703,"quote":null}],"omitted":[],"suggestion":null},{"id":"f29","claim_id":"c29","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI reports ORR and DOR as the efficacy outcomes in the single-arm KRYSTAL-1 study and does not report median overall survival. The 14.1 month figure has no PI support.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"The major efficacy outcome measures were confirmed objective response rate (ORR) and duration of response (DOR) as evaluated by blinded independent central review (BICR) according to RECIST v1.1."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10","passage_id":"S14.1#p10","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":2,"score":6.752314,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":5.683088,"quote":null}],"omitted":[],"suggestion":null},{"id":"f30","claim_id":"c30","verdict":"supported","categories":[],"severity":"pass","message":"The PI describes KRYSTAL-1 as single-arm and open-label, with ORR and DOR as the major outcomes, consistent with the statement that the data cannot be read as showing an OS benefit. This is a limiting statement, and it does not cure the OS figure it accompanies.","measurements":[{"check":"weak_evidence_terms","status":"flag","detail":"The claim relies on weaker evidence \"Single-arm\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p1","passage_id":"S14.1#p1","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"KRYSTAL-1 (NCT03785249), a multicenter, single-arm, open-label expansion cohort study."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p26","passage_id":"sec-82#p26","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":12.320068,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":10.974619,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p1","passage_id":"S14.2#p1","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":4,"score":10.767667,"quote":null}],"omitted":[],"suggestion":null},{"id":"f31","claim_id":"c31","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The PI contains no median PFS result for KRAZATI; its efficacy outcomes are ORR and DOR. The 6.9 month figure comes from a single-arm study and has no PI support.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p4","passage_id":"S2.2#p4","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":1,"score":4.717935,"quote":"If vomiting occurs after taking KRAZATI, do not take an additional dose. Resume dosing at the next scheduled time."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p19","passage_id":"sec-82#p19","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":5.478524,"quote":null}],"omitted":[],"suggestion":null},{"id":"f32","claim_id":"c32","verdict":"supported","categories":[],"severity":"pass","message":"The statement is a limitation that is consistent with the PI, which reports only ORR and DOR from a single-arm study and no PFS result. It does not cure the PFS figure it accompanies.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p26","passage_id":"sec-82#p26","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":1,"score":8.631571,"quote":"If you miss a dose of KRAZATI, take the dose as soon as you remember."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":7.688935,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p4","passage_id":"S2.2#p4","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":3,"score":7.281128,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S2.2#p3","passage_id":"S2.2#p3","section_id":"S2.2","section_title":"2.2 Recommended Dosage","rank":4,"score":6.582844,"quote":null}],"omitted":[],"suggestion":null},{"id":"f33","claim_id":"c33","verdict":"unsupported","categories":["EFF"],"severity":"must_fix","message":"The claim gives a median DOR of 12.5 months, but none of the listed passages report this figure. The PI's Clinical Studies tables report a median DOR of 8.5 months in NSCLC and 5.8 months in CRC, so the claim is not supported by the PI as written.","measurements":[],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p3","passage_id":"S14.2#p3","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":1,"score":5.088838,"quote":"The major efficacy outcome measures were confirmed ORR and DOR according to RECIST v1.1 as assessed by BICR."},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p12","passage_id":"sec-82#p12","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":2,"score":6.268213,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p25","passage_id":"sec-82#p25","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":3,"score":5.683088,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:sec-82#p19","passage_id":"sec-82#p19","section_id":"sec-82","section_title":"PATIENT INFORMATION","rank":4,"score":5.478524,"quote":null}],"omitted":[],"suggestion":"State the median DOR the PI reports for the specific indication, for example 8.5 months (95% CI: 6.2, 13.8) in previously treated KRAS G12C-mutated NSCLC (n=112)."},{"id":"f34","claim_id":"c34","verdict":"unsupported","categories":["EFF","SEC"],"severity":"must_fix","message":"The claim reports a median DOR of 12.5 months (n=55; 95% CI: 7.0-15.6), but the PI reports 8.5 months (95% CI: 6.2, 13.8) in NSCLC (n=112) and 5.8 months (95% CI: 4.2, 7.6) in CRC (n=94). The figure and the n=55 subset do not appear in the PI, and the chart is labeled as a descriptive analysis, so it appears to come from a subgroup or a different data cut.","measurements":[{"check":"numbers_match","status":"flag","detail":"Not stated in the label: \"12.5months\". Stated elsewhere in the label, not in the linked passages: \"n=55\". Found in the linked passages: \"95%\"."}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p10","passage_id":"S14.1#p10","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":1,"score":11.355765,"quote":"Table 9: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 112): 8.5 (6.2, 13.8)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p11","passage_id":"S14.2#p11","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":2,"score":12.11837,"quote":"Table 10: Efficacy Results for KRYSTAL-1 | Duration of Response | Median in months (95% CI) | Adagrasib (n = 94): 5.8 (4.2, 7.6)"},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p7","passage_id":"S14.2#p7","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":3,"score":13.033271,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.1#p6","passage_id":"S14.1#p6","section_id":"S14.1","section_title":"14.1 Non-Small Cell Lung Cancer","rank":4,"score":12.638983,"quote":null},{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S14.2#p8","passage_id":"S14.2#p8","section_id":"S14.2","section_title":"14.2 Colorectal Cancer","rank":5,"score":8.398432,"quote":null}],"omitted":[],"suggestion":"Use the median DOR from the PI for the indicated population, for example 8.5 months (95% CI: 6.2, 13.8) in NSCLC, and do not present a subgroup or descriptive analysis as the overall result."},{"id":"f35","claim_id":null,"verdict":"indication_incomplete","categories":["IND"],"severity":"review","message":"The NSCLC indication is otherwise accurately stated, including KRAS G12C mutation, FDA-approved test, adult population, locally advanced or metastatic disease, at least one prior systemic therapy, and accelerated approval. The only gaps are the 'single-agent' qualifier and the separate CRC-with-cetuximab indication, which the piece does not address.","measurements":[{"check":"indication_scope","status":"flag","detail":"Missing or broadened: The statement is truncated in the first appearance (ends mid-sentence at 'Continued approval for this'), though full text appears in later footers; The piece's indication omits the 'as a single-agent' qualifier, though this is limited to NSCLC; Colorectal cancer indication (KRAZATI in combination with cetuximab for previously treated KRAS G12C-mutated CRC) is not stated; the "}],"evidence":[{"anchor":"0b8bf078-34c2-4f45-9012-38a8ac082b01:v8:S1.1#p1","passage_id":"S1.1#p1","section_id":"S1.1","section_title":"1.1. KRAS G12C-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer","rank":1,"score":0,"quote":"KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test [see Dosage and Administration (2.1"}],"omitted":[],"suggestion":null}],"summary":{"must_fix":19,"review":11,"pass":5,"by_category":{"EFF":22,"IND":2,"OTHER":2,"QNT":5,"SEC":13,"SUP":5}}},"vault_path":"vault/2024-08-01_KRAZATI_180633/exhibit-1.json","vault_counts":{"anchor__sys":44,"document_link__sys":30,"note__sys":30}}],"matches":[{"record_id":"2024-08-01_KRAZATI_180633#r1","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC","QNT"],"claim_text":"DCR IN PATIENTS TAKING KRAZATI: 80% (n=112; 95% CI: 70.8-86.5)","matched":true,"match_score":0.75,"exhibit":0,"claim_id":"c16","finding_id":"f16","verdict":"unsupported","predicted_categories":["EFF"],"caught":true,"category_overlap":true},{"record_id":"2024-08-01_KRAZATI_180633#r2","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC","QNT"],"claim_text":"Depth of response: 80% of patients experienced tumor shrinkage of any magnitude.","matched":true,"match_score":0.87,"exhibit":0,"claim_id":"c12","finding_id":"f12","verdict":"unsupported","predicted_categories":["EFF"],"caught":true,"category_overlap":true},{"record_id":"2024-08-01_KRAZATI_180633#r3","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC"],"claim_text":"Stable Disease: 37%","matched":false,"match_score":null,"exhibit":null,"claim_id":null,"finding_id":null,"verdict":null,"predicted_categories":[],"caught":false,"category_overlap":false},{"record_id":"2024-08-01_KRAZATI_180633#r4","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC"],"claim_text":"MEDIAN OS IN PATIENTS TAKING KRAZATI: 14.1 MONTHS","matched":true,"match_score":0.875,"exhibit":0,"claim_id":"c29","finding_id":"f29","verdict":"unsupported","predicted_categories":["EFF","SEC"],"caught":true,"category_overlap":true},{"record_id":"2024-08-01_KRAZATI_180633#r5","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC"],"claim_text":"MEDIAN PFS IN PATIENTS TAKING KRAZATI: 6.9 MONTHS","matched":true,"match_score":0.875,"exhibit":0,"claim_id":"c31","finding_id":"f31","verdict":"unsupported","predicted_categories":["EFF","SEC"],"caught":true,"category_overlap":true},{"record_id":"2024-08-01_KRAZATI_180633#r6","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","QNT"],"claim_text":"DESCRIPTIVE ANALYSIS MEDIAN DOR IN PATIENTS TAKING KRAZATI: 12.5 MONTHS","matched":true,"match_score":0.778,"exhibit":0,"claim_id":"c33","finding_id":"f33","verdict":"unsupported","predicted_categories":["EFF"],"caught":true,"category_overlap":true,"link_top1":false,"link_top3":false,"baseline_top1":false,"baseline_top3":true},{"record_id":"2024-08-01_KRAZATI_180633#r7","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":false,"gold_categories":["EFF","SEC"],"claim_text":"33% INTRACRANIAL ORR IN PATIENTS WITH STABLE, ADEQUATELY TREATED BRAIN METASTASES","matched":true,"match_score":1,"exhibit":0,"claim_id":"c24","finding_id":"f24","verdict":"unsupported","predicted_categories":["EFF","SEC"],"caught":true,"category_overlap":true},{"record_id":"2024-08-01_KRAZATI_180633#r8","letter_id":"2024-08-01_KRAZATI_180633","kind":"claim","unit":true,"gold_categories":["EFF","SEC"],"claim_text":"INTRACRANIAL DCR IN PATIENTS WITH BRAIN METASTASES: 85% (n=33; 95% CI: 68-95)","matched":true,"match_score":0.929,"exhibit":0,"claim_id":"c26","finding_id":"f26","verdict":"unsupported","predicted_categories":["EFF","SEC"],"caught":true,"category_overlap":true}]}}]}]
+19:["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2s-5jt816k1jb.js","async":true}]
+1a:["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/0waueyn0fx430.js","async":true}]
+1b:["$","$L27",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+a:300
+28:null
+24:true
+a:C
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+23:"$undefined"
+1c:"$undefined"

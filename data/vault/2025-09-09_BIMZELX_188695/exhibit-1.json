@@ -1,0 +1,1804 @@
+{
+ "api_version": "v26.3",
+ "endpoint": "/api/v26.3/objects/documents/annotations/batch",
+ "label": {
+  "setid": "26b88358-871f-4c80-9d80-b2fb16477f81",
+  "version": 14,
+  "document_version_id__sys": "1001_0_1",
+  "text_rendition_chars": 154318,
+  "pdf_rendition": false
+ },
+ "piece": {
+  "id": "18a9027984561c1c",
+  "document_version_id__sys": "2001_0_1"
+ },
+ "batches": [
+  {
+   "name": "label_anchors",
+   "document_version_id__sys": "1001_0_1",
+   "annotations": [
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.2 BIMZELX is indicated for the treatment of adults with active psoriatic arthritis.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 214,
+      "text_end_index__sys": 295
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "12.1 selectively bind to human interleukin 17A (IL-17A), interleukin 17F (IL-17F), and interleukin 17-AF cytokines, and inhibits their inter",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 48318,
+      "text_end_index__sys": 48492
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis The percentage of subjects with no radiographic joint damage progression (defined as a change from baseline in mTSS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 82077,
+      "text_end_index__sys": 82298
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W N=431 n (%): 189 (43.9) | Trial PsA-1 – bDMARD naïve Placebo N=281 n ",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 69493,
+      "text_end_index__sys": 69622
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Trial PsA-2 – anti-TNFα experienced BIMZELX 160 mg Q4W N=267 n (%): 116 (43.4) | Trial PsA-2 – anti-TNFα experience",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 68101,
+      "text_end_index__sys": 68246
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.3 Non-Radiographic Axial Spondyloarthritis Inflammation is the mean of patient-reported stiffness self-assessments (questions 5 and 6) in",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 92621,
+      "text_end_index__sys": 92722
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Similar responses were seen in Trial PsA-2 up to Week 16.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 70715,
+      "text_end_index__sys": 70772
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis In both studies, treatment with BIMZELX resulted in significant improvement in disease activity, as measured by ACR",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 67065,
+      "text_end_index__sys": 67212
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Additionally, in both studies at Week 16, subjects treated with BIMZELX showed improvements in FACIT-Fatigue scores",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 84078,
+      "text_end_index__sys": 84194
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience fatigue (placebo: n=1 (0.8%); BIMZELX: n=3 (2.3%)).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 29701,
+      "text_end_index__sys": 29752
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W (N=431): -6.6",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 75899,
+      "text_end_index__sys": 75958
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.2 Psoriatic Arthritis Trial PsA-1 – bDMARD naïve BIMZELX 160 mg Q4W (N=431): 9.0",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 75504,
+      "text_end_index__sys": 75562
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Plaque Psoriasis PASI 100 | Trial Ps-1 BIMZELX 320 mg every 4 weeks (N=321) n (%): 188 (59%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 59057,
+      "text_end_index__sys": 59132
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "14.1 Plaque Psoriasis Trial Ps-2 BIMZELX 320 mg every 4 weeks (N=349) n (%): 238 (68%)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 61669,
+      "text_end_index__sys": 61733
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 For psoriatic arthritis patients with coexistent moderate to severe plaque psoriasis, use the dosing regimen for adult patients with pla",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1639,
+      "text_end_index__sys": 1828
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "2.3 The recommended dosage is 160 mg by subcutaneous injection every 4 weeks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 1565,
+      "text_end_index__sys": 1638
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "6.1 Clinical Trials Experience Fatigue | BIMZELX N=670 n (%): 7 (1) | Placebo N=169 n (%): 0 (0)",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 16543,
+      "text_end_index__sys": 16608
+     }
+    },
+    {
+     "type__sys": "anchor__sys",
+     "document_version_id__sys": "1001_0_1",
+     "anchor_name__sys": "1.1 BIMZELX is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy or photo",
+     "placemark": {
+      "type__sys": "text__sys",
+      "text_start_index__sys": 45,
+      "text_end_index__sys": 189
+     }
+    }
+   ],
+   "anchor_keys": [
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:S1.2#p1",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:S12.1#p1",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-115#p3",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p5",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p3",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-120#p23",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p11",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p2",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-117#p2",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-52#p2",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p16",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p15",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-110#p7",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-110#p14",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p2",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p1",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-36#p15",
+    "26b88358-871f-4c80-9d80-b2fb16477f81:v14:S1.1#p1"
+   ]
+  },
+  {
+   "name": "piece_annotations",
+   "document_version_id__sys": "2001_0_1",
+   "annotations": [
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): \"I'm Back\" implies a return to normal function and daily life. None of the listed passages (injection instructions, Medication Guide infection text) reports a functional or quality of life outcome. The PI does not support this implied benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       95.0,
+       814.5,
+       249.5,
+       814.5,
+       95.0,
+       801.0,
+       249.5,
+       801.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): \"It's not going to control me anymore\" implies the disease no longer affects the patient's life. The listed passages (storage, disposal, instructions for use) contain no evidence of disease control or a quality of life benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       464.0,
+       755.5,
+       590.0,
+       755.5,
+       464.0,
+       744.5,
+       590.0,
+       744.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For adults with active psoriatic arthritis.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       95.0,
+       530.0,
+       228.5,
+       530.0,
+       95.0,
+       519.5,
+       228.5,
+       519.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S1.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For adults with active psoriatic arthritis.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 2,
+      "coordinates__sys": [
+       96.0,
+       365.5,
+       228.0,
+       365.5,
+       96.0,
+       357.0,
+       228.0,
+       357.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S1.2#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "TARGETS & BLOCKS IL-17A + IL-17F TO CALM INFLAMMATION",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       96.0,
+       229.5,
+       249.0,
+       229.5,
+       96.0,
+       220.5,
+       249.0,
+       220.5,
+       95.5,
+       221.5,
+       150.0,
+       221.5,
+       95.5,
+       213.0,
+       150.0,
+       213.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Only BIMZELX targets and blocks IL-17A plus F to calm inflammation.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       464.5,
+       263.0,
+       609.0,
+       263.0,
+       464.5,
+       253.0,
+       609.0,
+       253.0,
+       464.0,
+       255.0,
+       538.5,
+       255.0,
+       464.0,
+       245.0,
+       538.5,
+       245.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S12.1#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (SUP): The PI describes bimekizumab-bkzx as binding IL-17A, IL-17F and IL-17-AF, but it does not say that no other drug does this. The 'Only' claim would need approval history or a drug class comparison outside the PI.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 3,
+      "coordinates__sys": [
+       464.5,
+       263.0,
+       609.0,
+       263.0,
+       464.5,
+       253.0,
+       609.0,
+       253.0,
+       464.0,
+       255.0,
+       538.5,
+       255.0,
+       464.0,
+       245.0,
+       538.5,
+       245.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "CAN DELIVER TRANSFORMATIVE RELIEF OF JOINT PAIN AND STIFFNESS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       95.5,
+       723.5,
+       205.5,
+       723.5,
+       95.5,
+       715.0,
+       205.5,
+       715.0,
+       95.5,
+       715.0,
+       191.5,
+       715.0,
+       95.5,
+       706.5,
+       191.5,
+       706.5,
+       95.5,
+       707.0,
+       136.0,
+       707.0,
+       95.5,
+       698.5,
+       136.0,
+       698.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-115#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QOL): \"Transformative relief of joint pain and stiffness\" implies a large benefit for patients. The PI does not report a joint pain or stiffness outcome for psoriatic arthritis in the listed passages, and the only related results are modest (for example 77% vs 69% with no radiographic progression). Other passages define BASDAI stiffness only as a component of an axial disease measure.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       95.5,
+       723.5,
+       205.5,
+       723.5,
+       95.5,
+       715.0,
+       205.5,
+       715.0,
+       95.5,
+       715.0,
+       191.5,
+       715.0,
+       95.5,
+       706.5,
+       191.5,
+       706.5,
+       95.5,
+       707.0,
+       136.0,
+       707.0,
+       95.5,
+       698.5,
+       136.0,
+       698.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "In a study, more than 4 in 10 people taking BIMZELX saw at least 50% improvement in joint pain, swelling, and stiffness at 16 weeks vs less than 1 in 10 taking placebo.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       690.0,
+       208.5,
+       690.0,
+       93.5,
+       681.5,
+       208.5,
+       681.5,
+       93.5,
+       681.5,
+       202.5,
+       681.5,
+       93.5,
+       671.5,
+       202.5,
+       671.5,
+       93.5,
+       672.5,
+       220.0,
+       672.5,
+       93.5,
+       662.5,
+       220.0,
+       662.5,
+       94.0,
+       664.0,
+       223.5,
+       664.0,
+       94.0,
+       655.5,
+       223.5,
+       655.5,
+       93.5,
+       656.0,
+       143.5,
+       656.0,
+       93.5,
+       646.0,
+       143.5,
+       646.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p5}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The PI reports ACR 50 response of 43.9% vs 10.0% (bDMARD naïve) and 43.4% vs 6.8% (anti-TNFα experienced) at Week 16. ACR 50 is a composite improvement measure, not a specific 50% improvement in pain, swelling and stiffness. Describing it that way, and as \"less than 1 in 10\" for placebo, misstates the endpoint, since the bDMARD naïve placebo rate was 10.0%, not below 10%.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       690.0,
+       208.5,
+       690.0,
+       93.5,
+       681.5,
+       208.5,
+       681.5,
+       93.5,
+       681.5,
+       202.5,
+       681.5,
+       93.5,
+       671.5,
+       202.5,
+       671.5,
+       93.5,
+       672.5,
+       220.0,
+       672.5,
+       93.5,
+       662.5,
+       220.0,
+       662.5,
+       94.0,
+       664.0,
+       223.5,
+       664.0,
+       94.0,
+       655.5,
+       223.5,
+       655.5,
+       93.5,
+       656.0,
+       143.5,
+       656.0,
+       93.5,
+       646.0,
+       143.5,
+       646.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "BIMZELX can deliver transformative relief of joint pain, and stiffness.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       756.0,
+       595.5,
+       756.0,
+       464.0,
+       745.5,
+       595.5,
+       745.5,
+       465.0,
+       746.5,
+       544.5,
+       746.5,
+       465.0,
+       738.0,
+       544.5,
+       738.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-120#p23}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): The claim of 'transformative relief of joint pain and stiffness' is a superlative the PI does not support. The PI reports ACR responses in PsA and stiffness only as a component of a BASDAI-based inflammation measure in axial disease, not a transformative relief of pain and stiffness.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       756.0,
+       595.5,
+       756.0,
+       464.0,
+       745.5,
+       595.5,
+       745.5,
+       465.0,
+       746.5,
+       544.5,
+       746.5,
+       465.0,
+       738.0,
+       544.5,
+       738.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FAST & LASTING RELIEF OF JOINT PAIN AND STIFFNESS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       569.0,
+       244.5,
+       569.0,
+       93.5,
+       560.5,
+       244.5,
+       560.5,
+       93.5,
+       560.5,
+       134.0,
+       560.5,
+       93.5,
+       552.0,
+       134.0,
+       552.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p11}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QOL): The claim of 'fast and lasting' relief of joint pain and stiffness is not supported. The PI reports ACR responses at Week 16 and does not report relief of joint pain and stiffness as a distinct outcome, nor a time to onset showing speed.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       569.0,
+       244.5,
+       569.0,
+       93.5,
+       560.5,
+       244.5,
+       560.5,
+       93.5,
+       560.5,
+       134.0,
+       560.5,
+       93.5,
+       552.0,
+       134.0,
+       552.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       544.5,
+       245.5,
+       544.5,
+       93.5,
+       534.5,
+       245.5,
+       534.5,
+       94.0,
+       535.5,
+       237.5,
+       535.5,
+       94.0,
+       527.0,
+       237.5,
+       527.0,
+       94.0,
+       527.0,
+       232.5,
+       527.0,
+       94.0,
+       518.5,
+       232.5,
+       518.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports ACR50 at Week 16 (43.9% in PsA-1), not at 4 weeks, and reports no 1-year ACR50 figure in the listed passages. The 'nearly 2 in 10 at 4 weeks' and 'more than 5 in 10 at 1 year' figures cannot be verified from the PI, and 'PsA symptoms' is not the PI's endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       93.5,
+       544.5,
+       245.5,
+       544.5,
+       93.5,
+       534.5,
+       245.5,
+       534.5,
+       94.0,
+       535.5,
+       237.5,
+       535.5,
+       94.0,
+       527.0,
+       237.5,
+       527.0,
+       94.0,
+       527.0,
+       232.5,
+       527.0,
+       94.0,
+       518.5,
+       232.5,
+       518.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       94.5,
+       392.0,
+       196.0,
+       392.0,
+       94.5,
+       382.0,
+       196.0,
+       382.0,
+       95.0,
+       382.5,
+       231.0,
+       382.5,
+       95.0,
+       374.0,
+       231.0,
+       374.0,
+       95.0,
+       374.0,
+       216.5,
+       374.0,
+       95.0,
+       365.5,
+       216.5,
+       365.5,
+       94.0,
+       366.5,
+       223.0,
+       366.5,
+       94.0,
+       356.0,
+       223.0,
+       356.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports ACR50 at Week 16 (43.9% in PsA-1), not at 4 weeks, and reports no 1-year ACR50 figure in the listed passages. The 4-week and 1-year figures cannot be verified from the PI, and 'PsA symptoms' is not the PI's endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       94.5,
+       392.0,
+       196.0,
+       392.0,
+       94.5,
+       382.0,
+       196.0,
+       382.0,
+       95.0,
+       382.5,
+       231.0,
+       382.5,
+       95.0,
+       374.0,
+       231.0,
+       374.0,
+       95.0,
+       374.0,
+       216.5,
+       374.0,
+       95.0,
+       365.5,
+       216.5,
+       365.5,
+       94.0,
+       366.5,
+       223.0,
+       366.5,
+       94.0,
+       356.0,
+       223.0,
+       356.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "It's fast and lasting.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       592.5,
+       526.0,
+       592.5,
+       464.0,
+       581.0,
+       526.0,
+       581.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF): 'Fast and lasting' implies rapid onset and durable benefit. The PI reports improvement at Week 16 versus placebo and gives no time to onset or durability measure that supports 'fast' or 'lasting'.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       592.5,
+       526.0,
+       592.5,
+       464.0,
+       581.0,
+       526.0,
+       581.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies restored function and return to activities. None of the listed passages report a functional or quality of life outcome that supports this. They cover the Medication Guide and injection instructions.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       428.0,
+       553.0,
+       428.0,
+       464.0,
+       417.5,
+       553.0,
+       417.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Nearly 2 in 10 saw at least 50% improvement in PsA symptoms at 4 weeks. More than 5 in 10 people saw it after 1 year.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       94.5,
+       225.0,
+       246.5,
+       225.0,
+       94.5,
+       215.0,
+       246.5,
+       215.0,
+       94.5,
+       216.5,
+       239.0,
+       216.5,
+       94.5,
+       206.0,
+       239.0,
+       206.0,
+       94.5,
+       207.0,
+       233.5,
+       207.0,
+       94.5,
+       198.0,
+       233.5,
+       198.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p3}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QNT): The PI reports ACR50 at Week 16 (43.9% in PsA-1), not at 4 weeks, and reports no 1-year ACR50 figure in the listed passages. The 4-week and 1-year figures cannot be verified from the PI, and 'PsA symptoms' is not the PI's endpoint.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       94.5,
+       225.0,
+       246.5,
+       225.0,
+       94.5,
+       215.0,
+       246.5,
+       215.0,
+       94.5,
+       216.5,
+       239.0,
+       216.5,
+       94.5,
+       206.0,
+       239.0,
+       206.0,
+       94.5,
+       207.0,
+       233.5,
+       207.0,
+       94.5,
+       198.0,
+       233.5,
+       198.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies restored function and new accomplishments. None of the listed passages (injection site instructions and Medication Guide text) report any quality of life or functional outcome that supports this.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 4,
+      "coordinates__sys": [
+       464.0,
+       263.0,
+       567.5,
+       263.0,
+       464.0,
+       251.0,
+       567.5,
+       251.0,
+       464.0,
+       254.5,
+       495.5,
+       254.5,
+       464.0,
+       243.5,
+       495.5,
+       243.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "LESS FATIGUE",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.5,
+       730.5,
+       145.0,
+       730.5,
+       93.5,
+       722.0,
+       145.0,
+       722.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-117#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-52#p2}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): \"LESS FATIGUE\" claims a fatigue benefit as established. The PI only notes improvement in FACIT-Fatigue scores at Week 16 under Other Health Related Outcomes in PsA, and does not report a comparison against placebo or a magnitude. It also lists fatigue as an adverse reaction (2.3% vs 0.8% in nr-axSpA; 1% vs 0% in psoriasis).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.5,
+       730.5,
+       145.0,
+       730.5,
+       93.5,
+       722.0,
+       145.0,
+       722.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "At 16 weeks nearly 6 in 10 people saw improvement in fatigue; nearly 5 in 10 had 0 swollen joints.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       94.5,
+       715.0,
+       218.0,
+       715.0,
+       94.5,
+       705.0,
+       218.0,
+       705.0,
+       94.5,
+       705.5,
+       233.5,
+       705.5,
+       94.5,
+       697.0,
+       233.5,
+       697.0,
+       94.5,
+       697.5,
+       226.0,
+       697.5,
+       94.5,
+       689.0,
+       226.0,
+       689.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-117#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p16}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL, SEC): The PI reports only that FACIT-Fatigue scores improved at Week 16, with no proportion of patients improving, so 'nearly 6 in 10' is not in the PI. The PI also reports mean change in swollen joint count, not the share of patients with zero swollen joints, so 'nearly 5 in 10' is not supported. The fatigue result is a secondary patient-reported outcome presented as an established benefit.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       94.5,
+       715.0,
+       218.0,
+       715.0,
+       94.5,
+       705.0,
+       218.0,
+       705.0,
+       94.5,
+       705.5,
+       233.5,
+       705.5,
+       94.5,
+       697.0,
+       233.5,
+       697.0,
+       94.5,
+       697.5,
+       226.0,
+       697.5,
+       94.5,
+       689.0,
+       226.0,
+       689.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FOR SOME, ZERO SWOLLEN JOINTS",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.5,
+       559.5,
+       156.0,
+       559.5,
+       93.5,
+       551.0,
+       156.0,
+       551.0,
+       93.0,
+       552.0,
+       156.0,
+       552.0,
+       93.0,
+       542.0,
+       156.0,
+       542.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p16}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p15}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF): The PI reports mean change in swollen joint count (baseline 9.0, change -6.6 in PsA-1), not the proportion of patients with zero swollen joints. The claim implies some patients reach complete resolution, which the PI does not show.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.5,
+       559.5,
+       156.0,
+       559.5,
+       93.5,
+       551.0,
+       156.0,
+       551.0,
+       93.0,
+       552.0,
+       156.0,
+       552.0,
+       93.0,
+       542.0,
+       156.0,
+       542.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "At 16 weeks nearly 6 in 10 people saw improvement in fatigue; nearly 5 in 10 had 0 swollen joints.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       92.5,
+       535.0,
+       217.0,
+       535.0,
+       92.5,
+       524.5,
+       217.0,
+       524.5,
+       93.5,
+       525.0,
+       232.5,
+       525.0,
+       93.5,
+       516.5,
+       232.5,
+       516.5,
+       93.0,
+       517.0,
+       233.0,
+       517.0,
+       93.0,
+       507.0,
+       233.0,
+       507.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-117#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p16}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL, SEC): The PI reports only that FACIT-Fatigue scores improved at Week 16, with no proportion of patients improving, so 'nearly 6 in 10' is not in the PI. The PI also reports mean change in swollen joint count, not the share of patients with zero swollen joints, so 'nearly 5 in 10' is not supported.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       92.5,
+       535.0,
+       217.0,
+       535.0,
+       92.5,
+       524.5,
+       217.0,
+       524.5,
+       93.5,
+       525.0,
+       232.5,
+       525.0,
+       93.5,
+       516.5,
+       232.5,
+       516.5,
+       93.0,
+       517.0,
+       233.0,
+       517.0,
+       93.0,
+       507.0,
+       233.0,
+       507.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "FOR MOST, 100% CLEAR SKIN",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.0,
+       396.0,
+       196.0,
+       396.0,
+       93.0,
+       386.0,
+       196.0,
+       386.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-110#p7}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-110#p14}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): \"For most, 100% clear skin\" implies nearly all or a large majority are completely clear. The PI shows PASI 100 in 59% (Ps-1) and 68% (Ps-2) at Week 16 in plaque psoriasis at 320 mg, and the PI does not report this for PsA patients with coexistent psoriasis. It also omits that a substantial share did not reach clear skin.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.0,
+       396.0,
+       196.0,
+       396.0,
+       93.0,
+       386.0,
+       196.0,
+       386.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Of those with psoriatic arthritis and moderate- to-severe psoriasis, nearly 6 in 10 saw clear skin at 16 weeks, at dosage of 160 mg every 4 weeks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.0,
+       379.5,
+       238.0,
+       379.5,
+       93.0,
+       369.0,
+       238.0,
+       369.0,
+       93.5,
+       370.0,
+       233.0,
+       370.0,
+       93.5,
+       361.5,
+       233.0,
+       361.5,
+       93.0,
+       362.5,
+       235.0,
+       362.5,
+       93.0,
+       352.5,
+       235.0,
+       352.5,
+       92.5,
+       355.0,
+       223.0,
+       355.0,
+       92.5,
+       344.0,
+       223.0,
+       344.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI contains no skin clearance result for patients with PsA and psoriasis, so 'nearly 6 in 10 saw clear skin at 16 weeks' is not in the PI. The 160 mg every 4 weeks dosage also does not match the PI, which directs patients with PsA and coexistent moderate to severe plaque psoriasis to the plaque psoriasis regimen of 320 mg.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       93.0,
+       379.5,
+       238.0,
+       379.5,
+       93.0,
+       369.0,
+       238.0,
+       369.0,
+       93.5,
+       370.0,
+       233.0,
+       370.0,
+       93.5,
+       361.5,
+       233.0,
+       361.5,
+       93.0,
+       362.5,
+       235.0,
+       362.5,
+       93.0,
+       352.5,
+       235.0,
+       352.5,
+       92.5,
+       355.0,
+       223.0,
+       355.0,
+       92.5,
+       344.0,
+       223.0,
+       344.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Of those with psoriatic arthritis and moderate-to-severe psoriasis, nearly 6 in 10 saw clear skin at 16 weeks, at dosage of 160 mg every 4 weeks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       94.0,
+       220.5,
+       205.0,
+       220.5,
+       94.0,
+       210.0,
+       205.0,
+       210.0,
+       94.5,
+       211.0,
+       234.5,
+       211.0,
+       94.5,
+       202.0,
+       234.5,
+       202.0,
+       94.5,
+       202.5,
+       237.0,
+       202.5,
+       94.5,
+       193.5,
+       237.0,
+       193.5,
+       94.5,
+       194.0,
+       215.5,
+       194.0,
+       94.5,
+       185.0,
+       215.5,
+       185.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:S2.3#p1}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, SEC): The PI contains no skin clearance result for patients with PsA and psoriasis, so 'nearly 6 in 10 saw clear skin at 16 weeks' is not in the PI. The 160 mg every 4 weeks dosage also does not match the PI, which directs patients with PsA and coexistent moderate to severe plaque psoriasis to the plaque psoriasis regimen of 320 mg.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       94.0,
+       220.5,
+       205.0,
+       220.5,
+       94.0,
+       210.0,
+       205.0,
+       210.0,
+       94.5,
+       211.0,
+       234.5,
+       211.0,
+       94.5,
+       202.0,
+       234.5,
+       202.0,
+       94.5,
+       202.5,
+       237.0,
+       202.5,
+       94.5,
+       193.5,
+       237.0,
+       193.5,
+       94.5,
+       194.0,
+       215.5,
+       194.0,
+       94.5,
+       185.0,
+       215.5,
+       185.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "Less fatigue...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       464.0,
+       755.5,
+       510.5,
+       755.5,
+       464.0,
+       745.0,
+       510.5,
+       745.0
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-117#p2}}"
+      },
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-36#p15}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (EFF, QOL): \"Less fatigue\" states a fatigue benefit the PI does not quantify beyond FACIT-Fatigue score improvements, while the PI also lists fatigue as an adverse reaction more frequent with BIMZELX than placebo in psoriasis (1% vs 0%).",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       464.0,
+       755.5,
+       510.5,
+       755.5,
+       464.0,
+       745.0,
+       510.5,
+       745.0
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "For some, zero swollen joints...",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       462.0,
+       590.0,
+       561.5,
+       590.0,
+       462.0,
+       579.5,
+       561.5,
+       579.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-114#p16}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, SEC): The claim implies some patients reach zero swollen joints, but the PI reports only the mean change in swollen joint count at Week 16 (about -6.6 to -7.0 from a baseline of about 9 to 10), not the proportion of patients with no swollen joints. The PI contains no data supporting complete resolution of swollen joints.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       462.0,
+       590.0,
+       561.5,
+       590.0,
+       462.0,
+       579.5,
+       561.5,
+       579.5
+      ]
+     }
+    },
+    {
+     "type__sys": "document_link__sys",
+     "document_version_id__sys": "2001_0_1",
+     "title__sys": "And 100% clear skin for most.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "style__sys": "text_link__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       464.0,
+       427.5,
+       558.5,
+       427.5,
+       464.0,
+       417.5,
+       558.5,
+       417.5
+      ]
+     },
+     "references": [
+      {
+       "type__sys": "anchor__sys",
+       "document_version_id__sys": "1001_0_1",
+       "annotation__sys": "{{anchor:26b88358-871f-4c80-9d80-b2fb16477f81:v14:sec-110#p7}}"
+      }
+     ]
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, overstated (EFF, QNT): The claim says 100% clear skin for most patients, but the PI shows that at Week 16 59% (Trial Ps-1) and 68% (Trial Ps-2) achieved PASI 100, and 59% and 70% achieved IGA 0. This is not 100% of patients, and it applies only to plaque psoriasis at the 320 mg dose, not to psoriatic arthritis.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       464.0,
+       427.5,
+       558.5,
+       427.5,
+       464.0,
+       417.5,
+       558.5,
+       417.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, unsupported (QOL, EFF): The statement implies a return to daily life and personal fulfillment, but none of the listed PI passages report quality of life or functional outcomes supporting this benefit. The passages only describe the medication's use, side effects and administration.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 5,
+      "coordinates__sys": [
+       464.0,
+       263.0,
+       556.0,
+       263.0,
+       464.0,
+       253.0,
+       556.0,
+       253.0
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, needs other reference (OTHER): The cost claim concerns a co-pay program, which the PI does not address; the listed passages cover only infections. It would need to be checked against the program's terms and eligibility rules. The claim is also not tied to the drug's indications or risks.",
+     "placemark": {
+      "type__sys": "text__sys",
+      "page_number__sys": 8,
+      "coordinates__sys": [
+       95.0,
+       723.5,
+       181.5,
+       723.5,
+       95.0,
+       713.5,
+       181.5,
+       713.5
+      ]
+     }
+    },
+    {
+     "type__sys": "note__sys",
+     "document_version_id__sys": "2001_0_1",
+     "comment__sys": "Pre-MLR check, indication incomplete (IND): The piece states 'For adults with active psoriatic arthritis,' which matches the PI's PsA indication including the adult population and active disease. The claim '100% clear skin for most' is tied to patients with PsA and moderate-to-severe psoriasis, but the plaque psoriasis indication itself (candidates for systemic therapy or phototherapy) is not stated.",
+     "placemark": {
+      "type__sys": "sticky__sys",
+      "page_number__sys": 1,
+      "coordinates__sys": [
+       36.0,
+       972.0
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

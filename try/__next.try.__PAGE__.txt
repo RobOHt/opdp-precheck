@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js"
+3:I[36852,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+d:"/opdp-precheck/_next/static/chunks/2bgeqaj74aer4.js"
+e:"/opdp-precheck/_next/static/chunks/1ibz1ghfgji-q.js"
+f:I[71,["$2","$d","$e"],"TryIt"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:I[27201,["$2"],"IconMark"]
+:HL["/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"container container-wide section","children":[["$","p",null,{"className":"eyebrow","children":"Try it"}],["$","h1",null,{"children":"Check your own copy"}],["$","p",null,{"className":"lede","children":"Paste promotional copy and name the drug. Your browser fetches the current label from openFDA, splits it into passages by section, finds the claims, links each one to the passages that bear on it and to those that state its figures, and runs the measurement checks. Nothing leaves your browser except the label request, and the judge request if you add a key."}],["$","p",null,{"className":"small muted","style":{"maxWidth":"60em"},"children":"This is a TypeScript port of the core's first pass. Tests run it against the Python code on every claim of the published run and require the same passages, scores and check wording. The model steps (verdict, re-judge, second look) are ported too, but run only with your key."}],["$","div",null,{"style":{"marginTop":28},"children":["$","$Lf",null,{}]}]]}],[["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/2bgeqaj74aer4.js","async":true}],["$","script","script-1",{"src":"/opdp-precheck/_next/static/chunks/1ibz1ghfgji-q.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$8"}}]]
+9:[["children",{"s":"try","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/opdp-precheck/_next/static/chunks/3sft-0e4-tj2-.css","precedence":"next"}],["$","script","script-0",{"src":"/opdp-precheck/_next/static/chunks/3xhg0bk-oi5jk.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lede","children":"That page does not exist here."}],["$","p",null,{"children":[["$","$L6",null,{"href":"/","children":"Go to the overview"}]," or ",["$","$L6",null,{"href":"/cases/","children":"browse the cases"}],"."]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"children":[["$","p",null,{"children":[["$","strong",null,{"children":"OPDP Precheck"}]," is an independent demo by ","Robin Zhong",". It is not affiliated with Solstice Health, Veeva or the FDA, and it is not regulatory advice."]}],["$","p",null,{"children":"Sources: FDA Office of Prescription Drug Promotion untitled and warning letters and the exhibits FDA published with them; DailyMed prescribing information pinned to the version in force on each letter date; openFDA for the live label in Try it."}]]}],["$","div",null,{"children":[["$","p",null,{"children":["$","$L6",null,{"href":"/method/","children":"How it works and its limits"}]}],["$","p",null,{"children":["$","a",null,{"href":"https://github.com/RobOHt/opdp-precheck","children":"Source code on GitHub"}]}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Try it · OPDP Precheck"}],["$","meta","1",{"name":"description","content":"Paste promotional copy and check it against the current FDA label in your browser."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/opdp-precheck/favicon.svg"}],["$","$L18","4",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$8"}},"u":"$@1a","b":"dpSfixTgIp6TFtWLxYSfM"}
+12:null
+8:300
+1a:true
+8:C
+a:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"
